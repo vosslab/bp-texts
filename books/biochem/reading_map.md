@@ -17,7 +17,7 @@ edition, and use the course book when an instructor link or current online versi
 | 03 | Amino acid ionization; protein structure and folding | [1.3 Amino Acids and Peptides](ch03/index.md); [1.4 Proteins: Structure and Folding](ch04/index.md) |
 | 04 | Protein purification, electrophoresis, centrifugation, chromatography | [1.5 Protein Purification](ch05/index.md) |
 | 05 | Enzymes, thermodynamics, and introduction to kinetics | [2.6 Enzyme Thermodynamics](ch06/index.md); [2.7 Enzyme Kinetics](ch07/index.md) |
-| 06 | Michaelis-Menten kinetics, catalytic strategies, regulation, and inhibition | [2.7 Enzyme Kinetics](ch07/index.md), including [2.7.2.1 How Enzymes Work](ch07/7.2.1.md); [2.8 Enzyme Regulation](ch08/index.md) |
+| 06 | Michaelis-Menten kinetics, catalytic strategies, regulation, and inhibition | [2.7 Enzyme Kinetics](ch07/index.md), including [2.7.2.1 How Enzymes Work](ch07/07.02.01.md); [2.8 Enzyme Regulation](ch08/index.md) |
 | 07 | Allostery, hemoglobin, ligand binding, and irreversible inhibition | [2.8 Enzyme Regulation](ch08/index.md); [1.4 Proteins: Structure and Folding](ch04/index.md) |
 | 08 | Monosaccharides, oligosaccharides, and polysaccharides | [3.9 Carbohydrates](ch09/index.md) |
 | 09 | Nucleotides, DNA structure, and RNA | [3.10 Nucleic Acids](ch10/index.md) |

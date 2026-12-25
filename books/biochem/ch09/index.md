@@ -1,6 +1,6 @@
 # 3.9 Carbohydrates
 
-[Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 2.8.4 Oxygen-Binding Proteins and Allosterism](../ch08/8.4.md) &middot; [Next: 3.9.1 Carbohydrates overview](9.1.md)
+[Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 2.8.4 Oxygen-Binding Proteins and Allosterism](../ch08/08.04.md) &middot; [Next: 3.9.1 Carbohydrates overview](09.01.md)
 
 **Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/09%3A_Carbohydrates)
 
@@ -12,14 +12,14 @@
 
 ## Sections
 
-- [3.9.1 Carbohydrates overview](9.1.md)
-- [3.9.2 Monosaccharides](9.2.md)
-- [3.9.3 Disaccharides](9.3.md)
-- [3.9.4 Polysaccharides](9.4.md)
-- [3.9.5 Glycoconjugates - Proteoglycans, Glycoproteins, Glycolipids and Cell Walls](9.5.md)
-- [3.9.6 The Sugar Code and Lectin Decoding](9.6.md)
-- [3.9.7 Chapter 7 Problems](9.7.md)
-- [3.9.8 Chapter 7 Problems - Answer Key](9.8.md)
+- [3.9.1 Carbohydrates overview](09.01.md)
+- [3.9.2 Monosaccharides](09.02.md)
+- [3.9.3 Disaccharides](09.03.md)
+- [3.9.4 Polysaccharides](09.04.md)
+- [3.9.5 Glycoconjugates - Proteoglycans, Glycoproteins, Glycolipids and Cell Walls](09.05.md)
+- [3.9.6 The Sugar Code and Lectin Decoding](09.06.md)
+- [3.9.7 Chapter 7 Problems](09.07.md)
+- [3.9.8 Chapter 7 Problems - Answer Key](09.08.md)
 
 ## Practice problems
 

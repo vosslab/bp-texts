@@ -99,9 +99,9 @@ This lesson follows Neil Voss's BCHM 355/455 lectures 02C (pH) and 02D (Buffers)
 worked examples, and calculated figure are original BP Texts material released under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Read the locally available [section 1.2.3: pH and Buffers](ch02/2.3.md),
-[section 1.2.4: Weak Acids and Bases, pH and pKa](ch02/2.4.md), and
-[section 1.2.5: Buffering against pH Changes in Biological Systems](ch02/2.5.md)
+Read the locally available [section 1.2.3: pH and Buffers](ch02/02.03.md),
+[section 1.2.4: Weak Acids and Bases, pH and pKa](ch02/02.04.md), and
+[section 1.2.5: Buffering against pH Changes in Biological Systems](ch02/02.05.md)
 alongside this lesson.
 
 - Kevin Ahern, Indira Rajagopal, and Taralyn Tan review water ionization, pH, and buffer behavior

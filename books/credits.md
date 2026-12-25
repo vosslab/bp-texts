@@ -31,10 +31,10 @@ source when editing converted material.
 
 The downloaded collection contains 144 PDFs; the source catalog lists 146 web pages. These counts alone do not show that content is missing. The [detailed licensing pages](biochem/back/licensing_1.md) and [second detailed licensing page](biochem/back/licensing_2.md) add records, but some footer details differ from the report. For example:
 
-- [1.2.3: pH and Buffers](biochem/ch02/2.3.md) gives CC BY-SA 4.0 for the page and CC BY-NC-SA 4.0 for its upstream sections.
-- [1.2.4: Weak Acids and Bases, pH and pKa](biochem/ch02/2.4.md) lists an upstream section as CC BY 4.0.
-- [1.2.5: Buffering against pH Changes in Biological Systems](biochem/ch02/2.5.md) says no license is indicated for its upstream sections.
+- [1.2.3: pH and Buffers](biochem/ch02/02.03.md) gives CC BY-SA 4.0 for the page and CC BY-NC-SA 4.0 for its upstream sections.
+- [1.2.4: Weak Acids and Bases, pH and pKa](biochem/ch02/02.04.md) lists an upstream section as CC BY 4.0.
+- [1.2.5: Buffering against pH Changes in Biological Systems](biochem/ch02/02.05.md) says no license is indicated for its upstream sections.
 
-The local [table of contents](biochem/front/contents.md) and [section 3.9.3](biochem/ch09/9.3.md) have no declared page license. The [cover](biochem/front/cover.md) has no page-license evidence in the PDF. Check the relevant source page and rights holder when terms are unclear or absent.
+The local [table of contents](biochem/front/contents.md) and [section 3.9.3](biochem/ch09/09.03.md) have no declared page license. The [cover](biochem/front/cover.md) has no page-license evidence in the PDF. Check the relevant source page and rights holder when terms are unclear or absent.
 
 </div>

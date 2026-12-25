@@ -1,6 +1,6 @@
 # 2.8 Enzyme Regulation
 
-[Unit 2. Enzymes](../index.md#unit-2-enzymes) &middot; [Previous: 2.7.5 Binding - The First Step Towards Protein Function](../ch07/7.5.md) &middot; [Next: 2.8.1 Regulation of Enzyme Activity](8.1.md)
+[Unit 2. Enzymes](../index.md#unit-2-enzymes) &middot; [Previous: 2.7.5 Binding - The First Step Towards Protein Function](../ch07/07.05.md) &middot; [Next: 2.8.1 Regulation of Enzyme Activity](08.01.md)
 
 **Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/08%3A_Enzyme_Regulation)
 
@@ -12,10 +12,10 @@
 
 ## Sections
 
-- [2.8.1 Regulation of Enzyme Activity](8.1.md)
-- [2.8.2 Mechanisms of Catalysis](8.2.md)
-- [2.8.3 Control of Enzymatic Activity](8.3.md)
-- [2.8.4 Oxygen-Binding Proteins and Allosterism](8.4.md)
+- [2.8.1 Regulation of Enzyme Activity](08.01.md)
+- [2.8.2 Mechanisms of Catalysis](08.02.md)
+- [2.8.3 Control of Enzymatic Activity](08.03.md)
+- [2.8.4 Oxygen-Binding Proteins and Allosterism](08.04.md)
 
 ## Practice problems
 

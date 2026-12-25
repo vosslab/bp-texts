@@ -1,6 +1,6 @@
 # 3.11 Lipids
 
-[Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 3.10.7 Bioinformatics](../ch10/10.7.md) &middot; [Next: 3.11.1 Introduction to lipids](11.1.md)
+[Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 3.10.7 Bioinformatics](../ch10/10.07.md) &middot; [Next: 3.11.1 Introduction to lipids](11.01.md)
 
 **Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/11%3A_Lipids)
 
@@ -12,9 +12,9 @@
 
 ## Sections
 
-- [3.11.1 Introduction to lipids](11.1.md)
-- [3.11.2 Lipids Aggregates in Water - Micelles and Liposomes](11.2.md)
-- [3.11.3 Structure and Function - Lipids and Membranes](11.3.md)
+- [3.11.1 Introduction to lipids](11.01.md)
+- [3.11.2 Lipids Aggregates in Water - Micelles and Liposomes](11.02.md)
+- [3.11.3 Structure and Function - Lipids and Membranes](11.03.md)
 
 ## Practice problems
 
