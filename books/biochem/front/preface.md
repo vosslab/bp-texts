@@ -141,7 +141,7 @@ We greatly appreciate the help of Leslie Loew, Ion Moreau, Jonathan Karr, Bilal 
 
 ## References
 
-1. Loertscher et al. Identification of Threshold Concepts for Biochemistry. [CBE—Life Sciences Education](https://www.lifescied.org/journal/lse), [Vol. 13, No. 3](https://www.lifescied.org/toc/lse/13/3) (2017).
+1. Loertscher et al. Identification of Threshold Concepts for Biochemistry. [CBE-Life Sciences Education](https://www.lifescied.org/journal/lse), [Vol. 13, No. 3](https://www.lifescied.org/toc/lse/13/3) (2017).
 
 [https://doi.org/10.1187/cbe.14-04-0066](https://doi.org/10.1187/cbe.14-04-0066)
 

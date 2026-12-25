@@ -9,6 +9,7 @@
 # font checks, audits, and dependency updates. Verify the production build locally.
 # Every push to main automatically updates GitHub Pages. Actions and its build
 # scripts only install committed dependencies, build, upload, and publish the site.
+# dist/ matches mkdocs.yml and the local project build; quality gates run locally.
 name: Deploy GitHub Pages
 
 on:
@@ -38,11 +39,11 @@ jobs:
           cache: pip
           cache-dependency-path: pip_requirements.txt
       - run: source source_me.sh && python3 -m pip install --disable-pip-version-check -r pip_requirements.txt
-      - run: source source_me.sh && python3 -m mkdocs build --site-dir site
+      - run: source source_me.sh && python3 -m mkdocs build --site-dir dist
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: dist
 
   deploy:
     name: Publish Pages artifact

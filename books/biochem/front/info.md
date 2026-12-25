@@ -18,21 +18,11 @@ Most, but not all, pages in the library have licenses that allow people to chang
 
 ![LibreTexts logo and owl mascot.](info_assets/libretexts_logo.webp)
 
-LibreTexts is the adaptable, user-friendly non-profit open education resource platform that educators
-
-trust for creating, customizing, and sharing accessible, interactive textbooks, adaptive homework, and
-
-ancillary materials. We collaborate with individuals and organizations to champion open education
-
-initiatives, support institutional publishing programs, drive curriculum development projects, and more.
+LibreTexts is the adaptable, user-friendly non-profit open education resource platform that educators trust to create, customize, and share accessible, interactive textbooks, adaptive homework, and ancillary materials. The project collaborates with individuals and organizations to champion open education initiatives, support institutional publishing programs, and drive curriculum development.
 
 The LibreTexts libraries are powered by [NICE CXone Expert](https://www.nice.com/resources/cxone-expert-knowledge-management). Support came from the Department of Education Open Textbook Pilot Project, the California Education Learning Lab, the UC Davis Office of the Provost, the UC Davis Library, the California State University Affordable Learning Solutions Program, and Merlot. The material also received support from the National Science Foundation under Grant Nos. 1246120, 1525057, and 1413739.
 
-Any opinions, findings, and conclusions or recommendations expressed in this material are those of the
-
-author(s) and do not necessarily reflect the views of the National Science Foundation nor the US
-
-Department of Education.
+Any opinions, findings, conclusions, or recommendations expressed in this material belong to the author(s) and do not necessarily reflect the views of the National Science Foundation or the US Department of Education.
 
 For information about adoptions or adaptations, contact [info@LibreTexts.org](mailto:info@LibreTexts.org) or visit [LibreTexts](https://libretexts.org).
 

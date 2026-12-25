@@ -5,6 +5,7 @@
 ### Behavior or Interface Changes
 - Kept the Pages release gates local, simplified the root build script to build `dist/`, and documented the inactive root workflow seed and manual installation process in `AGENTS.md` and `docs/HUMAN_GUIDANCE.md`.
 - Corrected human guidance to describe local testing and publishing working content without requiring personal approval of PDF drafts.
+- Updated published biochemistry chapter and section titles and local navigation labels, clarified the cover artwork alt text, and encoded reversible reaction arrows as HTML character references.
 
 ## 2026-12-24
 

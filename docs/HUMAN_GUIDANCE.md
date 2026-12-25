@@ -20,4 +20,6 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I test content locally and publish working content in the editable textbook.
 - I use short book paths such as `/bp-texts/biochem/` and `/bp-texts/genetics/`. Chapter numbers
   continue across units, and section and subsection numbering restarts within each chapter.
+- I keep biochemistry chapter URLs under stable `ch01` through `ch13` folders; unit numbers belong
+  in navigation and displayed references, while section filenames retain their chapter numbering.
 

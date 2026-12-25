@@ -46,7 +46,7 @@ textbook.
 **Consequence.** Reviewers check the draft locally and move only working content into
 `books/biochem/` for publication.
 
-**Owner.** [import_libretexts.py](../tools/import_libretexts.py) and [README.md](../README.md)
+**Owner.** [import_libretexts.py](../tools/libretexts/import_libretexts.py) and [README.md](../README.md)
 
 ### Book URL structure
 
@@ -75,9 +75,12 @@ section.
 make the course's four broader groups clear.
 
 **Consequence.** Use the unit and chapter numbers in chapter labels and include the unit prefix in
-section and subsection references.
+section and subsection references. Store chapter pages under stable `ch01` through `ch13`
+directories, with section files such as `ch13/13.6.md`; unit membership stays in navigation and
+display labels rather than the URL path.
 
-**Owner.** [books/biochem/reading_map.md](../books/biochem/reading_map.md) and
+**Owner.** [tools/libretexts/import_libretexts.py](../tools/libretexts/import_libretexts.py),
+[books/biochem/reading_map.md](../books/biochem/reading_map.md), and
 [books/biochem/index.md](../books/biochem/index.md)
 
 ### Imported source names
