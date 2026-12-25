@@ -1,7 +1,12 @@
-# Install the committed dependencies, build and verify the required site files,
-# then upload and publish the Pages artifact.
+# Keep this inactive seed at the repository root throughout site work.
+# Agents edit only this root copy. A human manually installs it at
+# .github/workflows/deploy-pages.yml.
 # Run type checks, lint, unit and browser tests, font checks, audits, and
-# dependency updates locally before pushing.
+# dependency updates locally BEFORE pushing.
+# After installation, GitHub Actions automatically builds and publishes
+# GitHub Pages on every push to main.
+# All release gates are local only. GitHub Actions runs no release gates.
+# Pushed content should already compile and work.
 name: Deploy GitHub Pages
 
 on:
@@ -25,12 +30,14 @@ jobs:
       pages: read
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
         with:
-          # Update this after local maintenance validates a newer Node major.
-          node-version: 26
-          cache: npm
-      - run: npm ci --no-audit
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: pip_requirements.txt
+      - run: source source_me.sh && python3 -m pip install --requirement pip_requirements.txt
       - run: ./build_github_pages.sh
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
@@ -40,6 +47,7 @@ jobs:
   deploy:
     name: Publish Pages artifact
     needs: build
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       pages: write

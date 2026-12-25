@@ -9,7 +9,7 @@ to proteins, enzymes, membranes, and the biochemistry of the senses.
 
 <div class="bp-reading__card bp-reading__card--featured" markdown="1">
 
-## [Textbook contents](biochemistry/text/index.md)
+## [Textbook contents](biochem/index.md)
 
 Browse the 13 chapters and their sections.
 
@@ -17,7 +17,7 @@ Browse the 13 chapters and their sections.
 
 <div class="bp-reading__card" markdown="1">
 
-## [Course reading map](biochemistry/index.md)
+## [Course reading map](biochem/reading_map.md)
 
 Find the readings for each of the 12 lectures.
 
@@ -25,7 +25,7 @@ Find the readings for each of the 12 lectures.
 
 <div class="bp-reading__card" markdown="1">
 
-## [pH and buffers](biochemistry/ph.md)
+## [pH and buffers](biochem/ph.md)
 
 See how a buffer responds to added acid or base, then try two practice questions.
 

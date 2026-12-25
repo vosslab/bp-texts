@@ -16,7 +16,9 @@ Fundamentals of Biochemistry is designed to help readers understand many topics 
 
 These strongly emphasize scientific inquiry and reasoning skills, which are perhaps best assessed by open-ended questions derived from the literature in which students must employ higher level Bloom skills of application and analysis.
 
-![Figure from source page 1](learning_goals_assets/p001_01.webp)
+![Bloom's taxonomy pyramid from remembering through creating, with a short description of each level.](learning_goals_assets/blooms_taxonomy_pyramid.webp)
+
+Figure adapted from [Expert Learning](https://expertlearn.com/blooms-taxonomy/).
 
 The ability to apply, analyze, and evaluate information and concepts are at the heart of scientific inquiry and reasoning skills which are central to the competency standards.
 

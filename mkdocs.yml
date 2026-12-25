@@ -8,7 +8,7 @@ validation:
     omitted_files: ignore
 
 exclude_docs: |
-  /biochemistry/practice.html
+  /biochem/practice.html
 
 theme:
   name: material
@@ -35,22 +35,22 @@ plugins:
 nav:
   - Home: index.md
   - Biochemistry:
-      - Overview: biochemistry/index.md
-      - pH: biochemistry/ph.md
-      - Book contents: biochemistry/text/index.md
-      - 1. Molecules of Life: biochemistry/text/01/index.md
-      - 2. Chemistry of Water: biochemistry/text/02/index.md
-      - 3. Amino Acids and Peptides: biochemistry/text/03/index.md
-      - "4. Proteins: Structure and Folding": biochemistry/text/04/index.md
-      - 5. Protein Purification: biochemistry/text/05/index.md
-      - 6. Enzyme Thermodynamics: biochemistry/text/06/index.md
-      - 7. Enzyme Kinetics: biochemistry/text/07/index.md
-      - 8. Enzyme Regulation: biochemistry/text/08/index.md
-      - 9. Carbohydrates: biochemistry/text/09/index.md
-      - 10. Nucleic Acids: biochemistry/text/10/index.md
-      - 11. Lipids: biochemistry/text/11/index.md
-      - 12. Membranes and Membrane Proteins: biochemistry/text/12/index.md
-      - 13. Biochemistry of Our Senses: biochemistry/text/13/index.md
+      - Book contents: biochem/index.md
+      - Course reading map: biochem/reading_map.md
+      - pH: biochem/ph.md
+      - 1. Molecules of Life: biochem/01/index.md
+      - 2. Chemistry of Water: biochem/02/index.md
+      - 3. Amino Acids and Peptides: biochem/03/index.md
+      - "4. Proteins: Structure and Folding": biochem/04/index.md
+      - 5. Protein Purification: biochem/05/index.md
+      - 6. Enzyme Thermodynamics: biochem/06/index.md
+      - 7. Enzyme Kinetics: biochem/07/index.md
+      - 8. Enzyme Regulation: biochem/08/index.md
+      - 9. Carbohydrates: biochem/09/index.md
+      - 10. Nucleic Acids: biochem/10/index.md
+      - 11. Lipids: biochem/11/index.md
+      - 12. Membranes and Membrane Proteins: biochem/12/index.md
+      - 13. Biochemistry of Our Senses: biochem/13/index.md
   - Credits: credits.md
 
 extra_css:

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25
+
+### Behavior or Interface Changes
+- Kept the Pages release gates local, simplified the root build script to build `dist/`, and documented the inactive root workflow seed and manual installation process in `AGENTS.md` and `docs/HUMAN_GUIDANCE.md`.
+- Corrected human guidance to describe local testing and publishing working content without requiring personal approval of PDF drafts.
+
 ## 2026-12-24
 
 ### Additions and New Features

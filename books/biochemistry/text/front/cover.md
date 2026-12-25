@@ -10,12 +10,8 @@
 
 **Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
-![Cover from source page 1](cover_assets/p001_01.webp)
+![Cover artwork for BCHM 355/455 Biochemistry by Neil Voss at Roosevelt University.](cover_assets/biochemistry_cover_artwork.webp)
 
-## BCHM 355/455:
+## BCHM 355/455: Biochemistry
 
-## BIOCHEMISTRY
-
-## Neil Voss
-
-## Roosevelt University
+Neil Voss | Roosevelt University

@@ -52,15 +52,15 @@ An online text has some advantages in addition to cost over hardback textbooks. 
 
 These offer clear advantages over static graphs (which we also choose to incorporate). Key constants in the mathematical equation can be changed using sliders with updated graphs shown in real time. For example, users can change rate constants, dissociation constants, and other parameter in way that change the apparent form of the graph. This will make the constants less abstract and give users insight into their fundamental meaning. An example is the graph for the concentration of the macromolecule:ligand complex (ML) vs free ligand (L) shown below. L<sub>0</sub> and M<sub>0</sub> are the total ligand and macromolecule concentrations, respectively.
 
-![Figure from source page 3](preface_assets/p003_03.webp)
+![Ligand-macromolecule complex concentration (ML) plotted against free ligand concentration (L), showing a rising hyperbolic curve.](preface_assets/ligand_binding_curve.webp)
 
-If ![Inline notation](preface_assets/p003_01.webp){ width="56" }, then the equations simplifies to:
+If L<sub>0</sub> &lt;&lt; M<sub>0</sub>, then the equation simplifies to:
 
-![Equation from source page 3](preface_assets/p003_04.webp)
+ML = (M<sub>0</sub>)(L<sub>0</sub>) / (K<sub>D</sub> + L)
 
-This is a graph for a hyperbola. If ![Inline notation](preface_assets/p003_02.webp){ width="51" } (equivalent to L &lt;&lt; K<sub>D</sub> ) then the equation becomes
+This is a graph for a hyperbola. If K<sub>D</sub> &gt;&gt; L (equivalent to L &lt;&lt; K<sub>D</sub>), then the equation becomes:
 
-![Equation from source page 3](preface_assets/p003_05.webp)
+[ML] = (M<sub>0</sub> / K<sub>D</sub>)L (1)
 
 Under these conditions, ML is a linear function of L. Now change the slider for K<sub>D</sub> in the interactive graph and see how the initial hyperbola changes into an apparently linear function when L &lt;&lt; K<sub>D</sub>.
 
@@ -76,9 +76,9 @@ dropdown menu. This requires some knowledge of the iCn3D GUI. Alternatively, the
 
 Explore the model of the nucleosome below. This structure shows how doubled-stranded DNA is packed around an octamer of pairs of 4 basic proteins called histones that are found in the eukaryotic nucleus. One member of each pair of histones is shown in cartoon rendering, while the other member of the pair is shown in the same color but in spacefill rendering. Each strand of DNA is shown in a different shade of gray.
 
-![Figure : Human nucleosome (3afa). (Copyright; author via source).iCn3D](preface_assets/p004_03.webp)
+![Human nucleosome structure (PDB 3afa), with histone proteins and DNA shown in distinct colors and renderings.](preface_assets/human_nucleosome.webp)
 
-![Inline notation](preface_assets/p004_01.webp){ width="9" }<sup>iCn3D</sup> Figure ![Inline notation](preface_assets/p004_02.webp){ width="13" }: Human nucleosome (3afa). (Copyright; author via source).
+iCn3D Figure 10: Human nucleosome (3afa). (Copyright; author via source.)
 
 NCBI
 
@@ -94,7 +94,7 @@ VCell (Virtual Cell) is a platform for the mathematical modeling of cell biologi
 
 Modeling is very important especially when our intuitions are insufficient to account for observed results. Take for example the reactions of three enzymes involved in cell signaling in the <strong>mitogen activated protein kinase (MAPK)</strong> cascade system as illustrated in the scheme below. (We will explore this in more detail later in the text).
 
-![Figure from source page 4](preface_assets/p004_04.webp)
+![Three-step MAPK kinase cascade showing phosphorylation and feedback inhibition from MAPK-PP to the first reaction.](preface_assets/mapk_signaling_pathway.webp)
 
 A protein kinase is an enzyme that covalently transfers a terminal phosphate <strong>(P)</strong> from ATP to a protein. Line 1 shows one protein kinase, MAPKKK, that is phosphorylated (by another kinase not shown) to become MAPKKK-<strong>P</strong>. MAPKKK-<strong>P</strong>in turn is an active protein kinase that doubly phosphorylates MAPKK (line 2) to form MAPKK-<strong>PP</strong>. MAPKK-<strong>PP</strong> is in turn yet another downstream kinase, which doubly phosphorylates MAPK to form MAPK-<strong>PP</strong>. These phosphorylation reactions are shown in green in the reaction diagram. If you plot the concentration of MAPKKK (the starting enzyme with a cellular concentration set to 100 nM and MAPK-<strong>PP</strong> (initial concentration of MAPK is 300 nM) vs time for a specific set of conditions, you get the very predictable graph shown in the left panel below. However, if you allow the final product of the cascade (MAPK-<strong>PP</strong>), to inhibit the very first reaction in the cascade (Rx 1 forward, red blunt arrow), you get the remarkable oscillatory graph shown in the right panel of the figure.
 
@@ -141,7 +141,7 @@ We greatly appreciate the help of Leslie Loew, Ion Moreau, Jonathan Karr, Bilal 
 
 ## References
 
-1\. Loertscher et al. Identification of Threshold Concepts for Biochemistry. [<strong>CBE&#8212;Life Sciences Education</strong>](https://www.lifescied.org/journal/lse)[<strong>Vol. 13, No. 3</strong>](https://www.lifescied.org/toc/lse/13/3) ![Inline notation](preface_assets/p007_01.webp){ width="6" }(2017).
+1. Loertscher et al. Identification of Threshold Concepts for Biochemistry. [CBE—Life Sciences Education](https://www.lifescied.org/journal/lse), [Vol. 13, No. 3](https://www.lifescied.org/toc/lse/13/3) (2017).
 
 [https://doi.org/10.1187/cbe.14-04-0066](https://doi.org/10.1187/cbe.14-04-0066)
 

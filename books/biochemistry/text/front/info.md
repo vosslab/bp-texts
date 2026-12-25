@@ -36,7 +36,7 @@ needs of their students. Unlike traditional textbooks, LibreTexts&#8217; web bas
 
 integration of advanced features and new technologies to support learning.
 
-![Figure from source page 1](info_assets/p001_01.webp)
+![LibreTexts logo and owl mascot.](info_assets/libretexts_logo.webp)
 
 LibreTexts is the adaptable, user-friendly non-profit open education resource platform that educators
 

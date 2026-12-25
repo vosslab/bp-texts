@@ -15,7 +15,7 @@ import pymupdf
 
 
 PDF_DIR = pathlib.Path("LOCAL_ONLY/Upper-Level_Introductory_Biochemistry")
-TEXT_DIR = pathlib.Path("books/biochemistry/text")
+REVIEW_DIR = pathlib.Path("LOCAL_ONLY/biochemistry-import-review")
 BOOK_URL = (
 	"https://bio.libretexts.org/Courses/Roosevelt_University/"
 	"BCHM_355_455_Biochemistry_%28Roosevelt_University%29"
@@ -274,7 +274,7 @@ def index_text(pages: list[SourcePage]) -> str:
 	"""Build a textbook table of contents from the source export order."""
 	index = pathlib.Path("index.md")
 	lines = [
-		f"# {BOOK_TITLE}", "", "[Course reading map](../index.md)", "",
+		f"# {BOOK_TITLE}", "", "[Course reading map](reading_map.md)", "",
 		"This editable edition follows the LibreTexts PDF export. Each reading gives its source credit",
 		"and license. Some figures and passages have separate terms.", "",
 		"## Front matter", "",
@@ -357,7 +357,7 @@ def course_links(page: SourcePage) -> str:
 	if page.order == (2, 4):
 		return (
 			"## Course practice\n\nPractice acid-base calculations after reading this section.\n\n"
-			'--8<-- "biochemistry/practice.html"'
+			'--8<-- "biochem/practice.html"'
 		)
 	return ""
 
@@ -379,7 +379,7 @@ def render_page(pages, index, body, destinations) -> str:
 		links.append(page_link(f"Next: {following.title}", following.path, page.path))
 	blocks = [f"# {markdown_text(page.title)}", " &middot; ".join(links), source_note(page)]
 	if page.order in ((2, 3), (2, 4), (2, 5)):
-		blocks.append("See also the course lesson on [pH and buffers](../../ph.md).")
+		blocks.append("See also the course lesson on [pH and buffers](../ph.md).")
 	body = localize_links(body.strip(), page, destinations)
 	first, _, rest = body.partition("\n")
 	first = re.sub(r"^#+\s+", "", first)
@@ -449,7 +449,7 @@ def main() -> None:
 	args = parser.parse_args()
 	root = get_repo_root()
 	pdf_dir = root / PDF_DIR
-	output_dir = args.output if args.output else root / TEXT_DIR
+	output_dir = args.output if args.output else root / REVIEW_DIR
 	pdf_files = list(pdf_dir.glob("*.pdf"))
 	if not pdf_files:
 		raise FileNotFoundError(f"No source PDFs in {pdf_dir}")

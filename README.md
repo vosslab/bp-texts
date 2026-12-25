@@ -4,24 +4,24 @@ BP Texts is an editable biochemistry textbook and course reading site for BCHM 3
 
 ## Edit the book
 
-Prose and headings in the Markdown files under `books/` are editable. Imported illustrations, complex tables, and some equations remain WebP crops named `pNNN_NN`, where `NNN` is the source PDF page; captions and item-specific terms stay with them. The [course map](books/biochemistry/index.md) links 12 lecture blocks to the local 13-chapter edition, and the [text contents](books/biochemistry/text/index.md) links the imported readings. The import was automated, so review scientific notation before relying on it.
+Prose and headings in the Markdown files under `books/` are editable. The published biochemistry readings preserve source figures and equations as named artwork where they need image form; captions and item-specific terms stay with them. Number images are converted to text. The [course map](books/biochem/reading_map.md) links 12 lecture blocks to the local 13-chapter edition, and the [text contents](books/biochem/index.md) links the imported readings at [vosslab.github.io/bp-texts/biochem/](https://vosslab.github.io/bp-texts/biochem/).
 
-The [pH and buffers lesson](books/biochemistry/ph.md) is the pilot for original textbook prose, an animated titration SVG, and embedded practice questions in [practice.html](books/biochemistry/practice.html). Edit each source directly. Keep shared reading styles in `books/reading.css` and site behavior in `books/main.js`.
+The [pH and buffers lesson](books/biochem/ph.md) is the pilot for original textbook prose, an animated titration SVG, and embedded practice questions in [practice.html](books/biochem/practice.html). Edit each source directly. Keep shared reading styles in `books/reading.css` and site behavior in `books/main.js`; the build copies it to `dist/main.js`.
 
 ## Optional PDF import
 
-The editable Markdown edition was imported from the complete LibreTexts PDF export. To repeat or review the conversion, place the source PDFs in `LOCAL_ONLY/Upper-Level_Introductory_Biochemistry/`, then install the import-only packages and run:
+The editable Markdown edition was imported from the complete LibreTexts PDF export. To review a conversion, place the source PDFs in `LOCAL_ONLY/Upper-Level_Introductory_Biochemistry/`, then install the import-only packages and run:
 
 ```sh
 source source_me.sh && python3 -m pip install pymupdf pillow
-source source_me.sh && python3 tools/import_libretexts.py --output /tmp/biochemistry-import-review
+source source_me.sh && python3 tools/import_libretexts.py
 ```
 
-Review the generated files in the output directory before copying any into `books/biochemistry/text/`. Without `--output`, the importer writes to the book directory, but it skips existing Markdown and refuses to overwrite existing asset directories. Keep source PDFs and review material in `LOCAL_ONLY/` or another untracked location; do not add them to the site. The importer is not part of the site build.
+By default, the importer writes a draft to `LOCAL_ONLY/biochemistry-import-review/`. Use `--output PATH` to choose a different review directory. Review the generated content, check it locally, and publish only the working content in `books/biochem/`. The importer preserves existing Markdown and refuses to overwrite existing asset directories in its output. Keep source PDFs and review material in `LOCAL_ONLY/` or another untracked location; do not add them to the site. The importer is not part of the site build.
 
 ## Build and preview
 
-Install the site dependencies and build locally:
+Install the committed MkDocs packages from `pip_requirements.txt`, then build or preview the site:
 
 ```sh
 source source_me.sh && python3 -m pip install -r pip_requirements.txt
@@ -29,7 +29,9 @@ source source_me.sh && python3 -m pip install -r pip_requirements.txt
 ./run_web_server.sh
 ```
 
-The build writes to `dist/`. GitHub Actions builds on pushes to `main` and supports manual runs; deployment occurs for `main`. Review the local build before pushing changes to `main` to publish them. See [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml) for the workflow.
+Both scripts build the site into `dist/`; `run_web_server.sh` also serves it locally for preview. To check the content locally with strict MkDocs warnings, run `source source_me.sh && python3 -m mkdocs build --strict`.
+
+The [deploy-pages.yml](deploy-pages.yml) file is a workflow seed, not an active GitHub Actions workflow. After review, I manually place it at `.github/workflows/deploy-pages.yml`. Once installed, it builds on pushes to `main` and publishes only from `main`, including manual runs on that branch. Review the local build before pushing to `main` to publish.
 
 ## Sources and credits
 

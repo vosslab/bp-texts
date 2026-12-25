@@ -24,4 +24,4 @@ edition, and use the course book when an instructor link or current online versi
 
 The local textbook edition has 13 chapters; the course schedule has 12 lecture blocks. The
 lecture map repeats chapters where topics span more than one class. Each chapter index links to
-its sections, and the [book contents](text/index.md) lists all chapters.
+its sections, and the [book contents](../biochem/index.md) lists all chapters.

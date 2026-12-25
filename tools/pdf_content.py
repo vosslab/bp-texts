@@ -17,6 +17,21 @@ from PIL import Image
 HEADER_BOTTOM = 47
 FOOTER_TOP = 749
 
+# Verified MathJax path signatures from the LibreTexts PDF export.
+OUTLINE_DIGITS = {
+	'clclccllccllcclc': '1',
+	'ccccccccclclllccllccc': '2',
+	'clcclllccllccclcl': '7',
+	'cllllccllccllcclllllclll': '4',
+	'cccccccccccccclccccccccccc': '3',
+	'ccccccccccclcccccccccccccc': '6',
+	'ccccccccccccccccclccccccccclc': '5',
+	'ccccccccccclcccccccccccc': '9',
+	'ccccccccccccccc': '0',
+	'cccccccccccccclccccclcc': '8',
+}
+OUTLINE_DOT = 'cccc'
+
 
 @dataclasses.dataclass
 class Fragment:
@@ -413,6 +428,45 @@ def _vector_rectangles(
 	return result
 
 
+def _outline_number(rect: pymupdf.Rect, drawings: list[dict]) -> str:
+	"""Return an aligned run of outlined digits fully contained in the crop."""
+	parts = []
+	contained = rect + (-0.3, -0.3, 0.3, 0.3)
+	for path in drawings:
+		path_rect = path['rect']
+		if not contained.contains(path_rect) or path_rect.width > 470 or path_rect.height > 680:
+			continue
+		if path['type'] != 'fs':
+			continue
+		signature = ''.join(item[0] for item in path['items'])
+		value = OUTLINE_DIGITS.get(signature, '.' if signature == OUTLINE_DOT else '')
+		if not value:
+			continue
+		parts.append((path_rect, value))
+	if len(parts) < 2:
+		return ''
+	parts.sort(key=lambda part: part[0].x0)
+	digit_ends = [part[0].y1 for part in parts if part[1] != '.']
+	if not digit_ends:
+		return ''
+	for index, (path_rect, value) in enumerate(parts):
+		if index and path_rect.x0 - parts[index - 1][0].x1 > 2.1:
+			return ''
+		if value == '.' and (
+			index == 0 or index == len(parts) - 1 or path_rect.width > 1.5
+			or path_rect.height > 1.5 or abs(path_rect.y1 - max(digit_ends)) > 1.1
+		):
+			return ''
+		if value != '.' and (
+			path_rect.height < 3 or abs(path_rect.y1 - max(digit_ends)) > 1.1
+		):
+			return ''
+	value = ''.join(part[1] for part in parts)
+	if not re.fullmatch(r'\d+(?:\.\d+)*', value):
+		return ''
+	return value
+
+
 def _bands(rects: list[pymupdf.Rect], tolerance: float) -> list[pymupdf.Rect]:
 	bands = []
 	for rect in sorted(rects, key=lambda rect: rect.y0):
@@ -424,8 +478,8 @@ def _bands(rects: list[pymupdf.Rect], tolerance: float) -> list[pymupdf.Rect]:
 
 
 def _inline_images(
-	rows: list[Row], vectors: list[pymupdf.Rect],
-) -> tuple[list[tuple[Row, pymupdf.Rect]], list[pymupdf.Rect]]:
+	rows: list[Row], vectors: list[pymupdf.Rect], drawings: list[dict],
+) -> tuple[list[tuple[Row, pymupdf.Rect, str]], list[pymupdf.Rect]]:
 	assigned: dict[int, list[pymupdf.Rect]] = {}
 	centers = [sorted(
 		(char['bbox'][0] + char['bbox'][2]) / 2 for fragment in row.fragments
@@ -461,15 +515,18 @@ def _inline_images(
 		row = rows[index]
 		for group in groups:
 			rect = _union(group)
+			value = _outline_number(rect, drawings)
 			# A line can begin or end with paths beyond the selectable text.
 			if rect.x1 >= row.rect.x0 - 4 and rect.x0 <= row.rect.x1 + 4:
-				result.append((row, rect))
+				result.append((row, rect, value))
 			else:
 				remainder.extend(group)
 	return result, remainder
 
 
-def _vector_regions(rows: list[Row], vectors: list[pymupdf.Rect]) -> list[Illustration]:
+def _vector_regions(
+	rows: list[Row], vectors: list[pymupdf.Rect], drawings: list[dict],
+) -> list[Illustration]:
 	regions = []
 	labels = [row.rect for row in rows if row.size < 8.3]
 	for band in _bands(vectors + labels, tolerance=8):
@@ -481,7 +538,8 @@ def _vector_regions(rows: list[Row], vectors: list[pymupdf.Rect]) -> list[Illust
 		)):
 			continue
 		role = 'Equation' if band.height < 50 and len(parts) > 4 else 'Figure'
-		regions.append(Illustration(band, role))
+		value = _outline_number(band, drawings)
+		regions.append(Illustration(band, 'Equation', value) if value else Illustration(band, role))
 	return regions
 
 
@@ -618,16 +676,25 @@ def _page_markdown(
 	rows = _rows(fragments)
 	_classify(rows)
 	vectors = _vector_rectangles(drawings, rows, occupied)
-	inline, remainder = _inline_images(rows, vectors)
-	figures = _vector_regions(rows, remainder)
+	inline, remainder = _inline_images(rows, vectors, drawings)
+	figures = _vector_regions(rows, remainder, drawings)
 	rows = [row for row in rows if not _intersects(row.rect, (figure.rect for figure in figures))]
 	regions = pictures + tables + clipped + figures
 	index = 0
-	for row, rect in inline:
+	for row, rect, value in inline:
+		if value:
+			row.fragments.append(Fragment(rect, row.baseline, row.size, '', row.block, [], value))
+			row.rect |= rect
+			continue
 		index += 1
 		source = _asset(page, asset_dir, rect, index, inline=True)
 		width = round((rect.width + 1.2) * 1.6)
-		tag = f'![Inline notation]({source}){{ width="{width}" }}'
+		description = _markdown(_row_text(row))
+		if description:
+			description = f'Inline notation: {description}'
+		else:
+			description = 'Inline notation'
+		tag = f'![{description}]({source}){{ width="{width}" }}'
 		row.fragments.append(Fragment(rect, row.baseline, row.size, '', row.block, [], tag))
 		row.rect |= rect
 	for region in sorted(regions, key=lambda region: (region.rect.y0, region.rect.x0)):
