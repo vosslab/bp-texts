@@ -1,14 +1,5 @@
 # 1.5 Protein Purification
 
-[Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: 1.4.8 Problems - Predicting Protein Structure and Function Using Machine Learning and AI Programs](../ch04/04.08.md) &middot; [Next: 1.5.1 Protein Purification](05.01.md)
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/05%3A_Protein_Purification)
-
-**Source credit** LibreTexts.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 ## Sections
 
@@ -27,6 +18,16 @@
 
 ## Practice problems
 
---8<-- "biochem/ch05/column_chromatography.html"
+--8<-- "biochem/ch05/bpw/column_chromatography.html"
 
 [Topic 05](https://biologyproblems.org/biochemistry/topic05/)
+
+## Source and licensing
+
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/05%3A_Protein_Purification)
+
+**Source credit** LibreTexts.
+
+**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

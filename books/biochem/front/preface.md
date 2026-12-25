@@ -1,14 +1,5 @@
 # Preface from the authors
 
-[Textbook contents](../index.md) &middot; [Previous: Licensing](licensing_1.md) &middot; [Next: Licensing (second page)](licensing_2.md)
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/05%3A_Preface_from_the_Authors)
-
-**Source credit** The export does not identify a page author.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 ## Philosophy
 
@@ -155,3 +146,13 @@ We greatly appreciate the help of Leslie Loew, Ion Moreau, Jonathan Karr, Bilal 
 [4. iCn3D: Wang J, Youkharibache P, Zhang D, Lanczycki CJ, Geer RC, Madej T, Phan L, Ward M, Lu S, Marchler GH, Wang Y,](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [Bryant SH, Geer LY, Marchler-Bauer A. iCn3D, a Web-based 3D Viewer for Sharing 1D/2D/3D Representations of Biomolecular](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [Structures.](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [<strong><em>Bioinformatics.</em></strong>](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [<strong>2020</strong>](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [Jan 1;36(1):131-135. (Epub 2019 June 20.) doi: 10.1093/bioinformatics/btz502. \[PubMed PMID:](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [31218344\]](https://www.ncbi.nlm.nih.gov/pubmed/31218344)
 
 5\. The PyMOL Molecular Graphics System, Version 2.0 Schr&#246;dinger, LLC.
+
+## Source and licensing
+
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/05%3A_Preface_from_the_Authors)
+
+**Source credit** The export does not identify a page author.
+
+**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

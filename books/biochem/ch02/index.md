@@ -1,14 +1,5 @@
 # 1.2 Chemistry of Water
 
-[Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: 1.1.9 Abiotic Origins of Life](../ch01/01.09.md) &middot; [Next: 1.2.1 Water](02.01.md)
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/02%3A_Chemistry_of_Water)
-
-**Source credit** LibreTexts.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 ## Sections
 
@@ -24,6 +15,16 @@
 
 ## Practice problems
 
---8<-- "biochem/ch02/buffer_ratio.html"
+--8<-- "biochem/ch02/bpw/ph_comparison.html"
 
 [Topic 02](https://biologyproblems.org/biochemistry/topic02/)
+
+## Source and licensing
+
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/02%3A_Chemistry_of_Water)
+
+**Source credit** LibreTexts.
+
+**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

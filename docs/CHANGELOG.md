@@ -3,6 +3,7 @@
 ## 2026-12-25
 
 ### Behavior or Interface Changes
+- Moved biochemistry question HTML into chapter `bpw/` folders, updated chapter includes and the Pages exclusion pattern, and replaced the duplicate buffer-ratio overview question with the sourced water-versus-tomato pH comparison.
 - Kept the Pages release gates local, simplified the root build script to build `dist/`, and documented the inactive root workflow seed and manual installation process in `AGENTS.md` and `docs/HUMAN_GUIDANCE.md`.
 - Corrected human guidance to describe local testing and publishing working content without requiring personal approval of PDF drafts.
 - Updated published biochemistry chapter and section titles and local navigation labels, clarified the cover artwork alt text, and encoded reversible reaction arrows as HTML character references.

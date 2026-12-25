@@ -1,14 +1,5 @@
 # Table of contents
 
-[Textbook contents](../index.md) &middot; [Previous: Information page](info.md) &middot; [Next: Licensing](licensing_1.md)
-
-**Source** [LibreTexts page 154145](https://bio.libretexts.org/@go/page/154145)
-
-**Source credit** The export does not identify a page author.
-
-**Page license** The export does not declare a license for this page.
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 This is the source table of contents, so it keeps the original chapter and section numbers. For the current unit-numbered contents, see [Textbook contents](../index.md).
 
@@ -108,74 +99,74 @@ This is the source table of contents, so it keeps the original chapter and secti
     - [7.2.1: How Enzymes Work](../ch07/07.02.01.md)
     - [7.2.2: Kinetics without Enzymes](../ch07/07.02.02.md)
     - [7.2.3: Kinetics with Enzymes](../ch07/07.02.03.md)
-    - [7.2.4: Enzyme Inhibition](../ch07/07.02.04.md)
-    - [7.2.5: Enzymatic Reaction Mechanisms](../ch07/07.02.05.md)
-    - [7.2.6: Enzymes and Protein Regulation](../ch07/07.02.06.md)
-    - [7.2.7: Ribozymes - RNA Enzymes](../ch07/07.02.07.md)
-    - [7.2.8: Cofactors and Catalysis - A Little Help From My Friends](../ch07/07.02.08.md)
+    - [7.2.4: Enzyme Inhibition](../ch08/08.02.md)
+    - [7.2.5: Enzymatic Reaction Mechanisms](../ch07/07.02.04.md)
+    - [7.2.6: Enzymes and Protein Regulation](../ch09/09.02.md)
+    - [7.2.7: Ribozymes - RNA Enzymes](../ch07/07.02.05.md)
+    - [7.2.8: Cofactors and Catalysis - A Little Help From My Friends](../ch07/07.02.06.md)
 - [7.3: Basic Principles of Catalysis](../ch07/07.03.md)
 - [7.4: Derivation of Michaelis-Menten equation](../ch07/07.04.md)
 - [7.5: Binding - The First Step Towards Protein Function](../ch07/07.05.md)
 
 ## [8: Enzyme Regulation](../ch08/index.md)
 
-- [8.1: Regulation of Enzyme Activity](../ch08/08.01.md)
-- [8.2: Mechanisms of Catalysis](../ch08/08.02.md)
-- [8.3: Control of Enzymatic Activity](../ch08/08.03.md)
-- [8.4: Oxygen-Binding Proteins and Allosterism](../ch08/08.04.md)
+- [8.1: Regulation of Enzyme Activity](../ch08/08.03.md)
+- [8.2: Mechanisms of Catalysis](../ch08/08.01.md)
+- [8.3: Control of Enzymatic Activity](../ch09/09.01.md)
+- [8.4: Oxygen-Binding Proteins and Allosterism](../ch09/09.03.md)
 
-## [9: Carbohydrates](../ch09/index.md)
+## [9: Carbohydrates](../ch10/index.md)
 
-- [9.1: Carbohydrates overview](../ch09/09.01.md)
-- [9.2: Monosaccharides](../ch09/09.02.md)
-- [9.3: Disaccharides](../ch09/09.03.md)
-- [9.4: Polysaccharides](../ch09/09.04.md)
-- [9.5: Glycoconjugates - Proteoglycans, Glycoproteins, Glycolipids and Cell Walls](../ch09/09.05.md)
-- [9.6: The Sugar Code and Lectin Decoding](../ch09/09.06.md)
-- [9.7: Chapter 7 Problems](../ch09/09.07.md)
-- [9.8: Chapter 7 Problems - Answer Key](../ch09/09.08.md)
+- [9.1: Carbohydrates overview](../ch10/10.01.md)
+- [9.2: Monosaccharides](../ch10/10.02.md)
+- [9.3: Disaccharides](../ch10/10.03.md)
+- [9.4: Polysaccharides](../ch10/10.04.md)
+- [9.5: Glycoconjugates - Proteoglycans, Glycoproteins, Glycolipids and Cell Walls](../ch10/10.05.md)
+- [9.6: The Sugar Code and Lectin Decoding](../ch10/10.06.md)
+- [9.7: Chapter 7 Problems](../ch10/10.07.md)
+- [9.8: Chapter 7 Problems - Answer Key](../ch10/10.08.md)
 
-## [10: Nucleic Acids](../ch10/index.md)
+## [10: Nucleic Acids](../ch11/index.md)
 
-- [10.1: Structure and Function - Nucleic Acids](../ch10/10.01.md)
-- [10.2: Nucleic Acids - Structure and Function](../ch10/10.02.md)
-- [10.3: Nucleic Acids - RNA Structure and Function](../ch10/10.03.md)
-- [10.4: Nucleic Acids - Comparison of DNA and RNA](../ch10/10.04.md)
-- [10.5: Enzymes for Genetic modifications](../ch10/10.05.md)
-- [10.6: DNA Isolation, Sequencing, and Synthesis](../ch10/10.06.md)
-- [10.7: Bioinformatics](../ch10/10.07.md)
+- [10.1: Structure and Function - Nucleic Acids](../ch11/11.01.md)
+- [10.2: Nucleic Acids - Structure and Function](../ch11/11.02.md)
+- [10.3: Nucleic Acids - RNA Structure and Function](../ch11/11.03.md)
+- [10.4: Nucleic Acids - Comparison of DNA and RNA](../ch11/11.04.md)
+- [10.5: Enzymes for Genetic modifications](../ch11/11.05.md)
+- [10.6: DNA Isolation, Sequencing, and Synthesis](../ch11/11.06.md)
+- [10.7: Bioinformatics](../ch11/11.07.md)
 
-## [11: Lipids](../ch11/index.md)
+## [11: Lipids](../ch12/index.md)
 
-- [11.1: Introduction to lipids](../ch11/11.01.md)
-- [11.2: Lipids Aggregates in Water - Micelles and Liposomes](../ch11/11.02.md)
-- [11.3: Structure and Function - Lipids and Membranes](../ch11/11.03.md)
+- [11.1: Introduction to lipids](../ch12/12.01.md)
+- [11.2: Lipids Aggregates in Water - Micelles and Liposomes](../ch12/12.02.md)
+- [11.3: Structure and Function - Lipids and Membranes](../ch12/12.03.md)
 
-## [12: Membranes and Membrane Proteins](../ch12/index.md)
+## [12: Membranes and Membrane Proteins](../ch13/index.md)
 
-- [12.1: Basic Concepts in Membranes](../ch12/12.01.md)
-- [12.2: Membrane Bilayer and Monolayer Assemblies - Structures and Dynamics](../ch12/12.02.md)
-- [12.3: Working with Lipids](../ch12/12.03.md)
-- [12.4: Transport in Membranes](../ch12/12.04.md)
-- [12.5: Problems](../ch12/12.05.md)
-- [12.6: Membranes and Membrane Proteins](../ch12/12.06.md)
-- [12.7: Diffusion Across a Membrane - Passive and Facilitated Diffusion](../ch12/12.07.md)
-- [12.8: Diffusion Across a Membrane - Channels](../ch12/12.08.md)
-- [12.9: Diffusion Across a Membrane - Pores](../ch12/12.09.md)
-- [12.10: Active Transport](../ch12/12.10.md)
+- [12.1: Basic Concepts in Membranes](../ch13/13.01.md)
+- [12.2: Membrane Bilayer and Monolayer Assemblies - Structures and Dynamics](../ch13/13.02.md)
+- [12.3: Working with Lipids](../ch13/13.03.md)
+- [12.4: Transport in Membranes](../ch13/13.04.md)
+- [12.5: Problems](../ch13/13.05.md)
+- [12.6: Membranes and Membrane Proteins](../ch13/13.06.md)
+- [12.7: Diffusion Across a Membrane - Passive and Facilitated Diffusion](../ch13/13.07.md)
+- [12.8: Diffusion Across a Membrane - Channels](../ch13/13.08.md)
+- [12.9: Diffusion Across a Membrane - Pores](../ch13/13.09.md)
+- [12.10: Active Transport](../ch13/13.10.md)
 
-## [13: Biochemistry of Our Senses](../ch13/index.md)
+## [13: Biochemistry of Our Senses](../ch14/index.md)
 
-- [13.1: Cell Signaling](../ch13/13.01.md)
-- [13.2: Ligand-gated Ion Channel Receptors](../ch13/13.02.md)
-- [13.3: Nuclear Hormone Receptors](../ch13/13.03.md)
-- [13.4: G-protein Coupled Receptors (GPCRs)](../ch13/13.04.md)
-- [13.5: Receptor Tyrosine Kinases (RTKs)](../ch13/13.05.md)
-- [13.6: Gated Ion Channels - Neural Signaling](../ch13/13.06.md)
-- [13.7: Signal Transduction - Vision and Olfaction](../ch13/13.07.md)
-- [13.8: Signal Transduction - Taste (Gustation)](../ch13/13.08.md)
-- [13.9: Signal Transduction - Temperature](../ch13/13.09.md)
-- [13.10: Signal Transduction - Pressure](../ch13/13.10.md)
+- [13.1: Cell Signaling](../ch14/14.01.md)
+- [13.2: Ligand-gated Ion Channel Receptors](../ch14/14.02.md)
+- [13.3: Nuclear Hormone Receptors](../ch14/14.03.md)
+- [13.4: G-protein Coupled Receptors (GPCRs)](../ch14/14.04.md)
+- [13.5: Receptor Tyrosine Kinases (RTKs)](../ch14/14.05.md)
+- [13.6: Gated Ion Channels - Neural Signaling](../ch14/14.06.md)
+- [13.7: Signal Transduction - Vision and Olfaction](../ch14/14.07.md)
+- [13.8: Signal Transduction - Taste (Gustation)](../ch14/14.08.md)
+- [13.9: Signal Transduction - Temperature](../ch14/14.09.md)
+- [13.10: Signal Transduction - Pressure](../ch14/14.10.md)
 
 ## Back matter
 
@@ -183,3 +174,13 @@ This is the source table of contents, so it keeps the original chapter and secti
 - [Glossary](../back/glossary.md)
 - [Detailed Licensing](../back/licensing_1.md)
 - [Detailed Licensing](../back/licensing_2.md)
+
+## Source and licensing
+
+**Source** [LibreTexts page 154145](https://bio.libretexts.org/@go/page/154145)
+
+**Source credit** The export does not identify a page author.
+
+**Page license** The export does not declare a license for this page.
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

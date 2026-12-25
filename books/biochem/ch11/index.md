@@ -1,23 +1,28 @@
-# 3.11 Lipids
+# 3.11 Nucleic Acids
 
-[Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 3.10.7 Bioinformatics](../ch10/10.07.md) &middot; [Next: 3.11.1 Introduction to lipids](11.01.md)
 
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/11%3A_Lipids)
+## Sections
+
+- [3.10.1 Structure and Function - Nucleic Acids](11.01.md)
+- [3.10.2 Nucleic Acids - Structure and Function](11.02.md)
+- [3.10.3 Nucleic Acids - RNA Structure and Function](11.03.md)
+- [3.10.4 Nucleic Acids - Comparison of DNA and RNA](11.04.md)
+- [3.10.5 Enzymes for Genetic modifications](11.05.md)
+- [3.10.6 DNA Isolation, Sequencing, and Synthesis](11.06.md)
+- [3.10.7 Bioinformatics](11.07.md)
+
+## Practice problems
+
+--8<-- "biochem/ch11/bpw/dna_structure.html"
+
+[Topic 11](https://biologyproblems.org/biochemistry/topic11/)
+
+## Source and licensing
+
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/10%3A_Nucleic_Acids)
 
 **Source credit** LibreTexts.
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
 
 **Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
-
-## Sections
-
-- [3.11.1 Introduction to lipids](11.01.md)
-- [3.11.2 Lipids Aggregates in Water - Micelles and Liposomes](11.02.md)
-- [3.11.3 Structure and Function - Lipids and Membranes](11.03.md)
-
-## Practice problems
-
---8<-- "biochem/ch11/lipid_chemical_formula.html"
-
-[Topic 12](https://biologyproblems.org/biochemistry/topic12/)

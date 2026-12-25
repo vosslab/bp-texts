@@ -26,10 +26,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I use short book paths such as `/bp-texts/biochem/` and `/bp-texts/genetics/`. Chapter numbers
   continue across units, and section and subsection numbering restarts within each chapter.
 - I want Biology Problems (BPW) to remain an independent homework collection that courses can
-  pair with the textbook. Keep each question with its corresponding chapter; course slides point
-  students to textbook readings.
-- I want each book to carry its own source credits and license terms, and each BPW question kept
-  with its corresponding book chapter.
+  pair with the textbook. Keep each question with its corresponding chapter and each book with its
+  own source credits and license terms; course slides point students to the textbook.
 - I keep biochemistry chapter URLs under stable `ch01` through `ch14` folders; unit numbers belong
   in navigation and displayed references, while section filenames retain their chapter numbering.
   Unit 4 remains provisionally named Other and includes `4.14 Cell Signaling and the Senses`.

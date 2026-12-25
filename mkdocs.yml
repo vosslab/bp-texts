@@ -4,7 +4,7 @@ docs_dir: books
 site_dir: dist
 
 exclude_docs: |
-  /biochem/ch*/*.html
+  /biochem/ch*/bpw/*.html
 
 theme:
   name: material
@@ -33,10 +33,10 @@ nav:
   - Upper-Level Introductory Biochemistry:
       - biochem/index.md
       - Front matter:
-        - biochem/front/cover.md
-        - biochem/front/title.md
+        - "Original cover": biochem/front/cover.md
+        - "Title page": biochem/front/title.md
         - biochem/front/info.md
-        - biochem/front/contents.md
+        - "Original LibreTexts contents": biochem/front/contents.md
         - biochem/front/licensing_1.md
         - biochem/front/preface.md
         - biochem/front/licensing_2.md
@@ -80,7 +80,6 @@ nav:
           - "biochem/ch04/04.04.md"
           - "biochem/ch04/04.05.md"
           - "biochem/ch04/04.06.md"
-          - "biochem/ch04/04.08.md"
           - "1.4.7 The Three-Dimensional Structure of Proteins":
             - "biochem/ch04/04.07.md"
             - "biochem/ch04/04.07.01.md"
@@ -98,6 +97,7 @@ nav:
             - "biochem/ch04/04.07.13.md"
             - "biochem/ch04/04.07.14.md"
             - "biochem/ch04/04.07.15.md"
+          - "biochem/ch04/04.08.md"
         - "1.5 Protein Purification":
           - "biochem/ch05/index.md"
           - "biochem/ch05/05.01.md"
@@ -124,9 +124,6 @@ nav:
         - "2.7 Enzyme Kinetics":
           - "biochem/ch07/index.md"
           - "biochem/ch07/07.01.md"
-          - "biochem/ch07/07.03.md"
-          - "biochem/ch07/07.04.md"
-          - "biochem/ch07/07.05.md"
           - "2.7.2 Enzyme Activity":
             - "biochem/ch07/07.02.md"
             - "biochem/ch07/07.02.01.md"
@@ -135,26 +132,21 @@ nav:
             - "biochem/ch07/07.02.04.md"
             - "biochem/ch07/07.02.05.md"
             - "biochem/ch07/07.02.06.md"
-            - "biochem/ch07/07.02.07.md"
-            - "biochem/ch07/07.02.08.md"
-        - "2.8 Enzyme Regulation":
+          - "biochem/ch07/07.03.md"
+          - "biochem/ch07/07.04.md"
+          - "biochem/ch07/07.05.md"
+        - "2.8 Enzyme Inhibition":
           - "biochem/ch08/index.md"
           - "biochem/ch08/08.01.md"
           - "biochem/ch08/08.02.md"
           - "biochem/ch08/08.03.md"
-          - "biochem/ch08/08.04.md"
-      - "Unit 3. Macromolecules":
-        - "3.9 Carbohydrates":
+        - "2.9 Enzyme Allostery":
           - "biochem/ch09/index.md"
           - "biochem/ch09/09.01.md"
           - "biochem/ch09/09.02.md"
           - "biochem/ch09/09.03.md"
-          - "biochem/ch09/09.04.md"
-          - "biochem/ch09/09.05.md"
-          - "biochem/ch09/09.06.md"
-          - "biochem/ch09/09.07.md"
-          - "biochem/ch09/09.08.md"
-        - "3.10 Nucleic Acids":
+      - "Unit 3. Macromolecules":
+        - "3.10 Carbohydrates":
           - "biochem/ch10/index.md"
           - "biochem/ch10/10.01.md"
           - "biochem/ch10/10.02.md"
@@ -163,25 +155,22 @@ nav:
           - "biochem/ch10/10.05.md"
           - "biochem/ch10/10.06.md"
           - "biochem/ch10/10.07.md"
-        - "3.11 Lipids":
+          - "biochem/ch10/10.08.md"
+        - "3.11 Nucleic Acids":
           - "biochem/ch11/index.md"
           - "biochem/ch11/11.01.md"
           - "biochem/ch11/11.02.md"
           - "biochem/ch11/11.03.md"
-        - "3.12 Membranes and Membrane Proteins":
+          - "biochem/ch11/11.04.md"
+          - "biochem/ch11/11.05.md"
+          - "biochem/ch11/11.06.md"
+          - "biochem/ch11/11.07.md"
+        - "3.12 Lipids":
           - "biochem/ch12/index.md"
           - "biochem/ch12/12.01.md"
           - "biochem/ch12/12.02.md"
           - "biochem/ch12/12.03.md"
-          - "biochem/ch12/12.04.md"
-          - "biochem/ch12/12.05.md"
-          - "biochem/ch12/12.06.md"
-          - "biochem/ch12/12.07.md"
-          - "biochem/ch12/12.08.md"
-          - "biochem/ch12/12.09.md"
-          - "biochem/ch12/12.10.md"
-      - "Unit 4. Other":
-        - "4.13 Cell Signaling and the Senses":
+        - "3.13 Membranes and Membrane Proteins":
           - "biochem/ch13/index.md"
           - "biochem/ch13/13.01.md"
           - "biochem/ch13/13.02.md"
@@ -193,17 +182,30 @@ nav:
           - "biochem/ch13/13.08.md"
           - "biochem/ch13/13.09.md"
           - "biochem/ch13/13.10.md"
+      - "Unit 4. Other":
+        - "4.14 Cell Signaling and the Senses":
+          - "biochem/ch14/index.md"
+          - "biochem/ch14/14.01.md"
+          - "biochem/ch14/14.02.md"
+          - "biochem/ch14/14.03.md"
+          - "biochem/ch14/14.04.md"
+          - "biochem/ch14/14.05.md"
+          - "biochem/ch14/14.06.md"
+          - "biochem/ch14/14.07.md"
+          - "biochem/ch14/14.08.md"
+          - "biochem/ch14/14.09.md"
+          - "biochem/ch14/14.10.md"
       - Back matter:
         - "biochem/back/subject_index.md"
         - "biochem/back/glossary.md"
         - "biochem/back/licensing_1.md"
         - "biochem/back/licensing_2.md"
-  - Credits: credits.md
+        - "biochem/credits.md"
 
 extra_css:
-  - reading.css
+  - assets/reading.css
 extra_javascript:
-  - main.js
+  - assets/practice.js
 
 markdown_extensions:
   - tables

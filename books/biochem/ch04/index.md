@@ -1,14 +1,5 @@
 # 1.4 Proteins: Structure and Folding
 
-[Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: 1.3.5 From Amino Acids to Peptides](../ch03/03.05.md) &middot; [Next: 1.4.1 The Structure of Proteins- An Overview](04.01.md)
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/04%3A_Proteins-_Structure_and_Folding)
-
-**Source credit** LibreTexts.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 ## Sections
 
@@ -38,6 +29,16 @@
 
 ## Practice problems
 
---8<-- "biochem/ch04/protein_structure.html"
+--8<-- "biochem/ch04/bpw/protein_structure.html"
 
 [Topic 04](https://biologyproblems.org/biochemistry/topic04/)
+
+## Source and licensing
+
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/04%3A_Proteins-_Structure_and_Folding)
+
+**Source credit** LibreTexts.
+
+**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

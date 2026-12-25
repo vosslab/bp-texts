@@ -1,14 +1,5 @@
 # 1.3 Amino Acids and Peptides
 
-[Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: 1.2.8 Chapter 2 Questions](../ch02/02.08.md) &middot; [Next: 1.3.1 Amino Acids and Peptides](03.01.md)
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/03%3A_Amino_Acids_and_Peptides)
-
-**Source credit** LibreTexts.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 ## Sections
 
@@ -20,6 +11,16 @@
 
 ## Practice problems
 
---8<-- "biochem/ch03/amino_acid_side_chains.html"
+--8<-- "biochem/ch03/bpw/amino_acid_side_chains.html"
 
 [Topic 03](https://biologyproblems.org/biochemistry/topic03/)
+
+## Source and licensing
+
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/03%3A_Amino_Acids_and_Peptides)
+
+**Source credit** LibreTexts.
+
+**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

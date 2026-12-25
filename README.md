@@ -1,39 +1,36 @@
 # BP Texts
 
-BP Texts is a catalog of independent, editable textbooks and open homework collections for biology courses. Its biochemistry textbook and Biology Problems questions are separate resources that courses can use together.
+These open biology books pair scientific explanations with figures, worked examples, and practice questions, helping students check concepts as editors revise chapters in Markdown.
 
-Browse the [BP Texts catalog](books/index.md), published at `/bp-texts/`.
+## Explore the books
 
-## Biochemistry textbook
+- [Browse the book catalog](books/index.md) for the available biology texts.
+- [Read Upper-Level Introductory Biochemistry](books/biochem/index.md), an editable text whose 14 chapters match topics 1-14 in Biology Problems.
+- [Work through pH and buffer examples](books/biochem/ch02/02.04.04.md): pH 5.2 has about 32 times as much hydronium as pH 6.7.
+- [View the myoglobin heme animation](books/biochem/ch04/04.06_assets/myoglobin_heme_animation.webp) from the protein chapter.
 
-The independent textbook, *Upper-Level Introductory Biochemistry*, is published at [`/bp-texts/biochem/`](books/biochem/index.md). Course slides point students to readings; the book does not prescribe a lecture order. Its chapters follow the textbook's continuous numbering across four units:
+Biology Problems is a separate homework collection, with questions embedded in their corresponding textbook chapters. For example, the [hydrophobic molecules question](books/biochem/ch01/bpw/hydrophobic_molecules.html) appears with the first chapter.
 
-- Unit 1, Proteins: chapters 1-5.
-- Unit 2, Enzymes: chapters 6-9, including 2.8 Enzyme Inhibition and 2.9 Enzyme Allostery.
-- Unit 3, Macromolecules: chapters 10-13.
-- Unit 4, Other: chapter 14, including 4.14 Cell Signaling and the Senses.
+## Build and preview
 
-Chapter and section pages use two-digit numeric components in their paths, while displayed numbering stays unpadded. For example, `ch08/08.02.md` uses assets in `ch08/08.02_assets/`; a nested page can be `ch07/07.02.03.md` with assets in `ch07/07.02.03_assets/`. The pH examples are in [`ch02/02.04.04.md`](books/biochem/ch02/02.04.04.md).
-
-## Biology Problems
-
-Biology Problems (BPW) is an independent homework collection. Its biochemistry chapters use the textbook's chapter numbers and unit groupings: chapters 1-5 cover Proteins, 6-9 Enzymes, and 10-13 Macromolecules; Unit 4, Other, includes chapter 14. Each question lives with its corresponding chapter under `books/biochem/chNN/`. Courses can assign questions alongside readings, and BPW keeps its own organization.
-
-## Preview and build
-
-Install the committed Python packages and build or preview the site:
+With Python 3 available, install the site's packages and start a local preview:
 
 ```sh
 source source_me.sh && python3 -m pip install -r pip_requirements.txt
-./devel/build_github_pages.sh
 ./devel/run_web_server.sh
 ```
 
-The local server previews the built site. The importer at [`devel/import_libretexts.py`](devel/import_libretexts.py) is a one-time draft converter for the original source readings. It processes source material in its original order and does not map it to the current chapter structure. The live book is maintained in its Markdown files; the importer is not part of the build.
+The script builds the site and serves it locally; the server output shows its address. To create the static site in `dist/` for Pages deployment, run `./devel/build_github_pages.sh`.
+
+## Editing the textbook
+
+The biochemistry chapters use continuous numbering across units. Chapter and section paths use two-digit numeric components, while displayed numbering stays unpadded. For example, `ch08/08.02.md` uses assets in `ch08/08.02_assets/`; a nested page can be `ch07/07.02.03.md` with assets in `ch07/07.02.03_assets/`.
+
+The Markdown files are the maintained book. The one-time draft importer at [devel/import_libretexts.py](devel/import_libretexts.py) processes the original source documents in their original order; it does not map them to the current chapter structure and is not part of the build.
 
 ## Sources and licenses
 
-Public source credits link to source pages and preserve applicable license terms. See the biochemistry book's [credits and licenses](books/biochem/credits.md) page for imported material and the [CC BY 4.0 license](LICENSE.CC-BY-4.0) for original non-code material and adapted Biology Problems questions. Code uses the [AGPL 3.0 license](LICENSE.AGPL-3.0).
+The book credits imported material and records applicable terms on its [credits and licenses](books/biochem/credits.md) page. Original non-code material and adapted Biology Problems questions use the [CC BY 4.0 license](LICENSE.CC-BY-4.0); code uses the [AGPL 3.0 license](LICENSE.AGPL-3.0).
 
 ## GitHub Pages
 

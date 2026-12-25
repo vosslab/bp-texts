@@ -1,14 +1,5 @@
 # Embedded interactive mathematical graphs and models
 
-[Textbook contents](../index.md) &middot; [Previous: Biochemistry foundation concepts and learning goals and objectives](learning_goals.md) &middot; [Next: 1.1 Molecules of Life](../ch01/index.md)
-
-**Source** [LibreTexts page 158531](https://bio.libretexts.org/@go/page/158531)
-
-**Source credit** The export does not identify a page author.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (PDF footer).
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 ## Embedded Interactive Mathematical Graphs and Models (Vcell and Minisidewider)
 
@@ -48,3 +39,13 @@ All of these chapter sections have embedded graphs (using Calc3D Graphs) and tho
 - [28.4: The next step - Downstream intracellular signaling](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.04%3A__The_next_step_-_Downsteam_intracellular_signaling)
 - [28.7: Calcium Signaling](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.07%3A_Calcium_Signaling)
 - [28.13: Regulation of the Cell Cycle by Protein Kinases](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.13%3A_Regulation_of_the_Cell_Cycle_by_Protein_Kinases)
+
+## Source and licensing
+
+**Source** [LibreTexts page 158531](https://bio.libretexts.org/@go/page/158531)
+
+**Source credit** The export does not identify a page author.
+
+**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (PDF footer).
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

@@ -1,14 +1,5 @@
 # Information page
 
-[Textbook contents](../index.md) &middot; [Previous: Title page](title.md) &middot; [Next: Table of contents](contents.md)
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/02%3A_InfoPage)
-
-**Source credit** LibreTexts.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
-
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
 This text is shared through the [Open Education Resource (OER) LibreTexts Project](https://libretexts.org). Like the thousands of other texts on the platform, it is freely available for reading, printing, and "consuming."
 
@@ -27,3 +18,13 @@ Any opinions, findings, conclusions, or recommendations expressed in this materi
 For information about adoptions or adaptations, contact [info@LibreTexts.org](mailto:info@LibreTexts.org) or visit [LibreTexts](https://libretexts.org).
 
 This text was compiled on 03/04/2026
+
+## Source and licensing
+
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/02%3A_InfoPage)
+
+**Source credit** LibreTexts.
+
+**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
+
+**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.

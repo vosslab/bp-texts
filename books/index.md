@@ -10,13 +10,11 @@
 
 ## [Upper-Level Introductory Biochemistry](biochem/index.md)
 
-An editable introduction to the chemistry of life, from protein structure and enzyme
+An introduction to the chemistry of life, from protein structure and enzyme
 activity to membranes, nucleic acids, and cell signaling.
 
 </div>
 
 </article>
-
-[Credits and licenses](credits.md)
 
 </div>

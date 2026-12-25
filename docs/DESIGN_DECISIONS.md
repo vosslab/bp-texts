@@ -63,8 +63,8 @@ under [books/biochem/](../books/biochem/)
 directly under `books/`. The independent biochemistry book is titled "Upper-Level Introductory
 Biochemistry" and uses `books/biochem/`, which publishes at `/bp-texts/biochem/`; a future genetics
 book can use `books/genetics/` and publish at `/bp-texts/genetics/`. Biology Problems is a separate
-homework collection, with each question stored alongside its corresponding chapter. Course slides
-direct students to textbook readings; neither resource organizes its content by lecture order.
+homework collection, with each question stored alongside its corresponding chapter. Neither
+resource organizes its content by lecture order.
 
 **Why.** A catalog makes multiple books discoverable while short, stable book paths are easy to
 share. Keeping course scheduling outside the book leaves its content usable independently.
