@@ -1,37 +1,21 @@
 <div class="bp-reading" markdown="1">
 
-# BCHM 355/455 Biochemistry
+# BP Texts
 
-Read the textbook alongside the BCHM 355/455 lectures, from the chemistry of water
-to proteins, enzymes, membranes, and the biochemistry of the senses.
+<article class="bp-reading__book" markdown="1">
 
-<div class="bp-reading__cards" markdown="1">
+![Molecular model of myoglobin with a red heme group and gold iron atom](biochem/ch04/04.06_assets/myoglobin_heme.webp){ .bp-reading__book-cover }
 
-<div class="bp-reading__card bp-reading__card--featured" markdown="1">
+<div class="bp-reading__book-details" markdown="1">
 
-## [Textbook contents](biochem/index.md)
+## [Upper-Level Introductory Biochemistry](biochem/index.md)
 
-Browse the 13 chapters, organized across four units with continuous chapter numbering.
-
-</div>
-
-<div class="bp-reading__card" markdown="1">
-
-## [Course reading map](biochem/reading_map.md)
-
-Find the readings for each of the 12 lectures.
+An editable introduction to the chemistry of life, from protein structure and enzyme
+activity to membranes, nucleic acids, and cell signaling.
 
 </div>
 
-<div class="bp-reading__card" markdown="1">
-
-## [pH and buffers](biochem/ph.md)
-
-See how a buffer responds to added acid or base, then try two practice questions.
-
-</div>
-
-</div>
+</article>
 
 [Credits and licenses](credits.md)
 

@@ -27,4 +27,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch05/column_chromatography.html"
+
 [Topic 05](https://biologyproblems.org/biochemistry/topic05/)

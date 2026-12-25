@@ -1,6 +1,4 @@
-# BCHM 355/455 Biochemistry
-
-[Course reading map](reading_map.md)
+# Upper-Level Introductory Biochemistry
 
 This editable edition follows the LibreTexts PDF export. Each reading gives its source credit and license. Some figures and passages have separate terms.
 
@@ -39,6 +37,7 @@ Numbers use unit.chapter.section.subsection order. Figure labels retain their so
 - [1.2.2 The multiple roles of water](ch02/02.02.md)
 - [1.2.3 pH and Buffers](ch02/02.03.md)
 - [1.2.4 Weak Acids and Bases, pH and pKa](ch02/02.04.md)
+    - [1.2.4.4 Worked Examples on pH and Buffers](ch02/02.04.04.md)
 - [1.2.5 Buffering against pH Changes in Biological Systems](ch02/02.05.md)
 - [1.2.6 Solubility in an aqueous world - noncovalent interactions in depth](ch02/02.06.md)
 - [1.2.7 Solubility in an aqueous world - The Hydrophobic Effect](ch02/02.07.md)

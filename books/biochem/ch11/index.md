@@ -18,4 +18,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch11/lipid_chemical_formula.html"
+
 [Topic 12](https://biologyproblems.org/biochemistry/topic12/)

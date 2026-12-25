@@ -20,4 +20,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch03/amino_acid_side_chains.html"
+
 [Topic 03](https://biologyproblems.org/biochemistry/topic03/)

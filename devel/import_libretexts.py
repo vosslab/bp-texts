@@ -20,7 +20,7 @@ BOOK_URL = (
 	"https://bio.libretexts.org/Courses/Roosevelt_University/"
 	"BCHM_355_455_Biochemistry_%28Roosevelt_University%29"
 )
-BOOK_TITLE = "BCHM 355/455 Biochemistry"
+BOOK_TITLE = "Upper-Level Introductory Biochemistry"
 CC_URL = "https://creativecommons.org/licenses/"
 SOURCE_ID = re.compile(r"https://bio\.libretexts\.org/@go/page/(\d+)")
 PAGE_CREDIT = re.compile(
@@ -115,21 +115,8 @@ def is_chapter_page(page: SourcePage) -> bool:
 
 
 def display_title(page: SourcePage) -> str:
-	"""Render the source title with book numbering and the requested display names."""
-	if not is_chapter_page(page):
-		return page.title
-	chapter = page.order[0]
-	unit = 1 if chapter <= 5 else 2 if chapter <= 8 else 3 if chapter <= 12 else 4
-	source_number = ".".join(str(part) for part in page.order)
-	number = ".".join(str(part) for part in (unit, *page.order))
-	title = re.sub(rf"^{re.escape(source_number)}:\s*", "", page.title)
-	if page.order == (4,):
-		title = "Proteins: Structure and Folding"
-	elif page.order == (13,):
-		title = "Cell Signaling and the Senses"
-	elif page.order == (4, 7, 14):
-		title = "Predicting Protein Structure from Sequence and Sequence from Structure and Function"
-	return f"{number} {title}"
+	"""Return the page title exactly as numbered in the source export."""
+	return page.title
 
 
 def get_catalog(catalog_pdf: pathlib.Path) -> dict[tuple[str, str], tuple[str, str]]:
@@ -300,7 +287,7 @@ def index_text(pages: list[SourcePage]) -> str:
 	"""Build a textbook table of contents from the source export order."""
 	index = pathlib.Path("index.md")
 	lines = [
-		f"# {BOOK_TITLE}", "", "[Course reading map](reading_map.md)", "",
+		f"# {BOOK_TITLE}", "",
 		"This editable edition follows the LibreTexts PDF export. Each reading gives its source credit",
 		"and license. Some figures and passages have separate terms.", "",
 		"## Front matter", "",
@@ -377,47 +364,13 @@ def localize_links(
 	return content
 
 
-def course_links(page: SourcePage) -> str:
-	"""Add course guidance where the reading and practice topics align."""
-	if len(page.order) == 1:
-		chapter = page.order[0]
-		topics = [chapter] if chapter < 8 else [8, 9] if chapter == 8 else [chapter + 1]
-		links = [
-			f"[Topic {topic:02}](https://biologyproblems.org/biochemistry/topic{topic:02}/)"
-			for topic in topics
-		]
-		return "## Practice problems\n\n" + " &middot; ".join(links)
-	if page.order == (2, 4):
-		return (
-			"## Course practice\n\nPractice acid-base calculations after reading this section.\n\n"
-			'--8<-- "biochem/practice.html"'
-		)
-	return ""
-
-
 def render_page(
 	pages: list[SourcePage], index: int, body: str,
 	destinations: dict[str, pathlib.Path],
 ) -> str:
-	"""Assemble editor-ready body content, attribution and navigation."""
+	"""Assemble source material first, followed by its source and license note."""
 	page = pages[index]
-	links = ["[Textbook contents](../index.md)"]
-	if len(page.order) > 1 and is_chapter_page(page):
-		links.append("[Chapter overview](index.md)")
-	if len(page.order) == 3:
-		parent_order = page.order[:2]
-		parent = ".".join(f"{part:02}" for part in parent_order)
-		parent_page = next(entry for entry in pages if entry.order == parent_order)
-		links.append(f"[{display_title(parent_page)}]({parent}.md)")
-	if index:
-		previous = pages[index - 1]
-		links.append(page_link(f"Previous: {display_title(previous)}", previous.path, page.path))
-	if index + 1 < len(pages):
-		following = pages[index + 1]
-		links.append(page_link(f"Next: {display_title(following)}", following.path, page.path))
-	blocks = [f"# {markdown_text(display_title(page))}", " &middot; ".join(links), source_note(page)]
-	if page.order in ((2, 3), (2, 4), (2, 5)):
-		blocks.append("See also the course lesson on [pH and buffers](../ph.md).")
+	blocks = [f"# {markdown_text(display_title(page))}"]
 	body = localize_links(body.strip(), page, destinations, {entry.path: display_title(entry) for entry in pages})
 	first, _, rest = body.partition("\n")
 	first = re.sub(r"^#+\s+", "", first)
@@ -425,8 +378,8 @@ def render_page(
 	first = re.sub(r"^<strong>(.+)</strong>$", r"\1", first)
 	if html.unescape(first).strip().casefold() == page.title.casefold():
 		body = rest.lstrip()
-	# The chapter and section overview PDFs contain a title, links, and attribution.
-	# The credit is already above, so render their source links as a structured list.
+	# Chapter and section overview PDFs contain only a title, links, and attribution.
+	# Render their source links as a structured list before the source note.
 	if is_chapter_page(page) and (len(page.order) == 1 or page.order in ((4, 7), (7, 2))):
 		body = section_links(pages, page)
 	if page.path == pathlib.Path("front/contents.md"):
@@ -439,9 +392,7 @@ def render_page(
 		)
 	if body:
 		blocks.append(body)
-	practice = course_links(page)
-	if practice:
-		blocks.append(practice)
+	blocks.extend(("## Source and licensing", source_note(page)))
 	content = "\n\n".join(blocks) + "\n"
 	return content
 

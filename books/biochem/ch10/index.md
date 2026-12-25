@@ -22,4 +22,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch10/dna_structure.html"
+
 [Topic 11](https://biologyproblems.org/biochemistry/topic11/)

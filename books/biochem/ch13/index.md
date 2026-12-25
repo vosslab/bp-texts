@@ -25,4 +25,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch13/sensory_coding.html"
+
 [Topic 14](https://biologyproblems.org/biochemistry/topic14/)

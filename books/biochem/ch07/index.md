@@ -28,4 +28,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch07/michaelis_menten.html"
+
 [Topic 07](https://biologyproblems.org/biochemistry/topic07/)

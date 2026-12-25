@@ -24,4 +24,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch01/hydrophobic_molecules.html"
+
 [Topic 01](https://biologyproblems.org/biochemistry/topic01/)

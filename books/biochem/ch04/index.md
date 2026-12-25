@@ -38,4 +38,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch04/protein_structure.html"
+
 [Topic 04](https://biologyproblems.org/biochemistry/topic04/)

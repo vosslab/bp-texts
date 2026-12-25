@@ -10,9 +10,13 @@
 
 **Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
-![Biochemistry textbook cover by Neil Voss, Roosevelt University](cover_assets/biochemistry_cover_artwork.webp)
+<details markdown='1'>
+<summary>Original LibreTexts course cover</summary>
 
-## BCHM 355/455: Biochemistry
+![Original LibreTexts course cover for BCHM 355/455 Biochemistry, by Neil Voss, Roosevelt University](cover_assets/biochemistry_cover_artwork.webp)
+
+</details>
+
+# Upper-Level Introductory Biochemistry
 
 Neil Voss
-Roosevelt University

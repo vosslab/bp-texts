@@ -29,7 +29,8 @@ while [ "$#" -gt 0 ]; do
 done
 
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-cd "${script_dir}"
+repo_root="$(cd -- "${script_dir}/.." && pwd)"
+cd "${repo_root}"
 if ! command -v node >/dev/null 2>&1; then
 	echo "ERROR: node not found on PATH. Install Node.js first." >&2
 	exit 1

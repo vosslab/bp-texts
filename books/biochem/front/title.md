@@ -10,4 +10,4 @@
 
 **Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
-BCHM 355/455 Biochemistry (Roosevelt University)
+# Upper-Level Introductory Biochemistry

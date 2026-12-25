@@ -22,6 +22,11 @@ and uses the [SIL Open Font License 1.1](assets/fonts/OFL.txt).
 
 ## Imported textbook material
 
+The myoglobin heme still and animation in [section 1.4.6](biochem/ch04/04.06.md) are by Voss Lab
+and are based on [PDB 1MBN](https://www.rcsb.org/structure/1MBN). The source project is
+[protein-structure-animator](https://github.com/vosslab/protein-structure-animator). Both files are
+shared unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 The textbook imports material from multiple source books. Contributors include Kevin Ahern,
 Indira Rajagopal, Taralyn Tan, Henry Jakubowski, and Patricia Flatt. Source captions and
 item-specific terms are retained where available. Prose and headings are editable Markdown.

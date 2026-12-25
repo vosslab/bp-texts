@@ -23,4 +23,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch09/carbohydrate_structure.html"
+
 [Topic 10](https://biologyproblems.org/biochemistry/topic10/)

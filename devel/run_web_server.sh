@@ -3,7 +3,8 @@
 
 set -euo pipefail
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-cd "${script_dir}"
+repo_root="$(cd -- "${script_dir}/.." && pwd)"
+cd "${repo_root}"
 
 server_pid=""
 opener_pid=""
@@ -29,7 +30,7 @@ if command -v open >/dev/null 2>&1 && [ -t 0 ]; then
 	opener_pid=$!
 fi
 
-(source source_me.sh && python3 -m http.server "${PORT}" --directory dist) &
+(set +u; source source_me.sh; set -u; python3 -m http.server "${PORT}" --directory dist) &
 server_pid=$!
 wait "${server_pid}"
 wait_status=$?

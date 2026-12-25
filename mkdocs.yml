@@ -4,7 +4,7 @@ docs_dir: books
 site_dir: dist
 
 exclude_docs: |
-  /biochem/practice.html
+  /biochem/ch*/*.html
 
 theme:
   name: material
@@ -30,10 +30,8 @@ plugins:
 
 nav:
   - Home: index.md
-  - Biochemistry:
+  - Upper-Level Introductory Biochemistry:
       - biochem/index.md
-      - biochem/reading_map.md
-      - biochem/ph.md
       - Front matter:
         - biochem/front/cover.md
         - biochem/front/title.md
@@ -62,6 +60,7 @@ nav:
           - "biochem/ch02/02.02.md"
           - "biochem/ch02/02.03.md"
           - "biochem/ch02/02.04.md"
+          - "1.2.4.4 Worked Examples on pH and Buffers": "biochem/ch02/02.04.04.md"
           - "biochem/ch02/02.05.md"
           - "biochem/ch02/02.06.md"
           - "biochem/ch02/02.07.md"

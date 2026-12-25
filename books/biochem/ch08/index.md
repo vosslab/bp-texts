@@ -19,4 +19,7 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch08/enzyme_inhibition.html"
+--8<-- "biochem/ch08/hemoglobin_affinity.html"
+
 [Topic 08](https://biologyproblems.org/biochemistry/topic08/) &middot; [Topic 09](https://biologyproblems.org/biochemistry/topic09/)

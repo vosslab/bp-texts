@@ -16,11 +16,14 @@
 - [1.2.2 The multiple roles of water](02.02.md)
 - [1.2.3 pH and Buffers](02.03.md)
 - [1.2.4 Weak Acids and Bases, pH and pKa](02.04.md)
+  - [1.2.4.4 Worked Examples on pH and Buffers](02.04.04.md)
 - [1.2.5 Buffering against pH Changes in Biological Systems](02.05.md)
 - [1.2.6 Solubility in an aqueous world - noncovalent interactions in depth](02.06.md)
 - [1.2.7 Solubility in an aqueous world - The Hydrophobic Effect](02.07.md)
 - [1.2.8 Chapter 2 Questions](02.08.md)
 
 ## Practice problems
+
+--8<-- "biochem/ch02/buffer_ratio.html"
 
 [Topic 02](https://biologyproblems.org/biochemistry/topic02/)

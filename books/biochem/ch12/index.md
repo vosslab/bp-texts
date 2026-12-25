@@ -25,4 +25,6 @@
 
 ## Practice problems
 
+--8<-- "biochem/ch12/membrane_diffusion.html"
+
 [Topic 13](https://biologyproblems.org/biochemistry/topic13/)
