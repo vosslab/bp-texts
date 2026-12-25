@@ -21,6 +21,7 @@ sdist/
 site/
 
 # === ZENSICAL === [PROPAGATED - LOCAL EDITS OVERWRITTEN]
+/dist/
 /site/
 
 # -------------------- LOCAL REPOSITORY RULES --------------------

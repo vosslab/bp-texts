@@ -46,7 +46,10 @@ textbook.
 **Consequence.** Reviewers check the draft locally and move only working content into
 `books/biochem/` for publication.
 
-**Owner.** [import_libretexts.py](../tools/libretexts/import_libretexts.py) and [README.md](../README.md)
+**Why.** The importer depends on the checkout's fixed chapter tree and snippets, so it is a
+repository-specific maintainer command rather than a standalone user utility.
+
+**Owner.** [devel/import_libretexts.py](../devel/import_libretexts.py) and [README.md](../README.md)
 
 ### Book URL structure
 
@@ -79,7 +82,7 @@ section and subsection references. Store chapter pages under stable `ch01` throu
 directories, with section files such as `ch13/13.6.md`; unit membership stays in navigation and
 display labels rather than the URL path.
 
-**Owner.** [tools/libretexts/import_libretexts.py](../tools/libretexts/import_libretexts.py),
+**Owner.** [devel/import_libretexts.py](../devel/import_libretexts.py),
 [books/biochem/reading_map.md](../books/biochem/reading_map.md), and
 [books/biochem/index.md](../books/biochem/index.md)
 

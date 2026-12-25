@@ -284,8 +284,6 @@ def source_contents(page: SourcePage, pages: list[SourcePage]) -> str:
 				if target is None:
 					continue
 				label = " ".join(pdf_page.get_textbox(annotation["from"]).split())
-				if is_chapter_page(target):
-					label = display_title(target)
 				link = page_link(label, target.path, page.path)
 				if target.path.name == "subject_index.md":
 					lines.extend(("", "## Back matter", ""))
@@ -456,7 +454,7 @@ def write_new_text(path: pathlib.Path, content: str) -> None:
 
 def import_pages(pages: list[SourcePage], output_dir: pathlib.Path) -> None:
 	"""Write new pages and their figures without replacing existing files."""
-	import pdf_content
+	import libretexts_pdf
 
 	destinations = {url_key(page.url): page.path for page in pages if page.url}
 	destinations.update({f"/@go/page/{page.page_id}": page.path for page in pages if page.page_id})
@@ -471,7 +469,7 @@ def import_pages(pages: list[SourcePage], output_dir: pathlib.Path) -> None:
 			raise FileExistsError(f"Review existing assets before importing {target}: {asset_dir}")
 		with tempfile.TemporaryDirectory(dir=target.parent) as staging:
 			staged_assets = pathlib.Path(staging) / asset_dir.name
-			body = pdf_content.convert(page.pdf, staged_assets)
+			body = libretexts_pdf.convert(page.pdf, staged_assets)
 			content = render_page(pages, index, body, destinations)
 			if staged_assets.exists():
 				staged_assets.rename(asset_dir)

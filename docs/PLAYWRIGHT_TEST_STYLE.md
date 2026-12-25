@@ -65,9 +65,8 @@ the browser tests out of the fast pytest lane.
 Test the shipped or rendered output over HTTP, so a passing test reflects what a
 user actually receives.
 
-- Build first, then serve the build. A game builds to `dist/` and serves that
-  directory; a MkDocs site builds rendered routes (`mkdocs build` or
-  `mkdocs serve`, output under `site/`).
+- Both Pages templates use `./devel/build_github_pages.sh` to build into `dist/`.
+  Build first, then serve the directory the workflow uploads.
 - In the runner model, let the `playwright.config.ts` `webServer` block own the
   server so every worker shares one managed instance.
 - Set `testIgnore: ["**/_temp*", "**/dist_*/**"]` in `playwright.config.ts` so
@@ -77,7 +76,7 @@ user actually receives.
 - Pin a random free port into an environment variable so parallel workers agree
   on the same URL.
 
-A repo can wrap the runner flow in a `run_playwright_tests.sh` that preflights
+A repo can wrap the runner flow in a `devel/run_playwright_tests.sh` that preflights
 tooling, rebuilds on `--build`, forwards remaining arguments to
 `npx playwright test`, and prints a single PASS or FAIL line. Reuse that shape
 where a repo wants one entry point.

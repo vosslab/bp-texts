@@ -14,7 +14,7 @@ The editable Markdown edition was imported from the complete LibreTexts PDF expo
 
 ```sh
 source source_me.sh && python3 -m pip install pymupdf pillow
-source source_me.sh && python3 tools/libretexts/import_libretexts.py
+source source_me.sh && python3 devel/import_libretexts.py
 ```
 
 By default, the importer writes a draft to `LOCAL_ONLY/biochemistry-import-review/`. Use `--output PATH` to choose a different review directory. Review the generated content, check it locally, and publish only the working content in `books/biochem/`. The importer preserves existing Markdown and refuses to overwrite existing asset directories in its output. Keep source PDFs and review material in `LOCAL_ONLY/` or another untracked location; do not add them to the site. The importer is not part of the site build.

@@ -12,14 +12,14 @@ reviewing Zensical readiness with the maintainer.
 ## Set up Material
 
 Keep the reviewed `mkdocs-material` version, its compatible MkDocs dependency and required
-plugins in `pip_requirements.txt`. Commit version pins after local testing. Keep public
-content separate from repository guidance. For a new site, start with `content/index.md`
-and this root `mkdocs.yml` configuration.
+plugins in `pip_requirements.txt`. Commit version pins after local testing.
+
+For a new site, create `site_docs/index.md` and use this root `mkdocs.yml` configuration.
 
 ```yaml
 site_name: Example site
-docs_dir: content
-site_dir: site
+docs_dir: site_docs
+site_dir: dist
 theme:
   name: material
   font: false
@@ -31,7 +31,10 @@ nav:
   keep established public paths, navigation labels and anchors stable.
 - Bundle approved fonts and licenses with site assets. Register their CSS in `extra_css`.
   Check the rendered fonts, contrast, keyboard navigation and mobile layout locally.
-- Preserve existing source directories and generation steps. Treat `site/` as generated output.
+- Edit public Markdown and assets in `site_docs/`. Keep repository guidance in `docs/`.
+  Preserve the configured `docs_dir` and generation steps on existing sites.
+- Reserve `dist/` for generated files. Each build can replace its contents. Preview and
+  test the built site from `dist/` so the browser sees the files that Pages publishes.
 
 ## Build and review locally
 
@@ -39,14 +42,20 @@ Run these commands from the repository root. The strict build is a local check.
 
 ```bash
 source source_me.sh && python3 -m pip install -r pip_requirements.txt
-source source_me.sh && python3 -m mkdocs build --strict --site-dir site
+source source_me.sh && python3 -m mkdocs build --strict --site-dir dist
 source source_me.sh && python3 -m mkdocs serve
 ```
 
-For Pages, keep `deploy-pages.yml` at the root. A human copies it into
+## Build for GitHub Pages
+
+Run `./devel/build_github_pages.sh` locally to produce the same `dist/` directory that
+Actions publishes. The script loads `source_me.sh` and builds with MkDocs Material. Add
+site-specific generation steps here. Propagation preserves your copy.
+
+Keep `deploy-pages.yml` at the root. A human copies it into
 `.github/workflows/deploy-pages.yml`. Complete all checks and dependency maintenance locally
-before pushing. A push to `main` automatically builds with `python3 -m mkdocs build --site-dir site`
-and publishes `site/`.
+before pushing. Each push to `main` installs the committed requirements, runs the script
+and publishes `dist/`.
 
 ## Review the Zensical migration
 
@@ -58,6 +67,6 @@ and publishes `site/`.
 3. Compare representative URLs, anchors, navigation, search, code blocks, admonitions,
    diagrams, fonts and downloads. Record missing behavior and keep production on Material
    while the site depends on it.
-4. After maintainer approval, update dependencies, local commands and the root seed together.
-   Have a human update the installed workflow. Retain the known working Material revision
-   for rollback. Evaluate `zensical.toml` separately from the builder change.
+4. After maintainer approval, update dependencies, local commands and the Pages build script.
+   If the workflow needs changes, update the root seed and have a human sync the installed
+   copy. Retain the working Material revision for rollback. Evaluate `zensical.toml` separately.

@@ -3,6 +3,7 @@
 import collections
 import collections.abc
 import dataclasses
+import hashlib
 import html
 import itertools
 import pathlib
@@ -556,16 +557,44 @@ def _vector_regions(
 
 
 def _asset(
-	page: pymupdf.Page, directory: pathlib.Path, rect: pymupdf.Rect, index: int, inline: bool,
+	page: pymupdf.Page, directory: pathlib.Path, rect: pymupdf.Rect,
+	description: str, inline: bool,
 ) -> str:
 	directory.mkdir(parents=True, exist_ok=True)
 	padding = 0.6 if inline else 1.25
 	clip = (rect + (-padding, -padding, padding, padding)) & page.rect
 	pixmap = page.get_pixmap(matrix=pymupdf.Matrix(2.5, 2.5), clip=clip, alpha=False)
 	picture = Image.frombytes('RGB', (pixmap.width, pixmap.height), pixmap.samples)
-	name = f'p{page.number + 1:03d}_{index:02d}.webp'
-	picture.save(directory / name, 'WEBP', quality=90)
+	name = _asset_name(description)
+	path = directory / f'{name}.webp'
+	if path.exists():
+		content = hashlib.sha256(picture.tobytes()).hexdigest()[:8]
+		path = directory / f'{name}_{content}.webp'
+	if not path.exists():
+		picture.save(path, 'WEBP', quality=90)
+	name = path.name
 	return f'{directory.name}/{name}'
+
+
+def _asset_name(description: str) -> str:
+	"""Turn a caption or nearby scientific context into a concise file slug."""
+	value = html.unescape(description)
+	value = re.sub(r'!\[[^]]*\]\([^)]*\)', ' ', value)
+	value = re.sub(r'<[^>]+>|[*_`#>]', ' ', value)
+	value = re.sub(r'https?://\S+', ' ', value)
+	value = re.sub(
+		r'^(?:figure|fig\.?|table)\s*(?:\d+(?:\.\d+)*(?:[a-z])?\s*[:.)-]?\s*)',
+		'', value, flags=re.IGNORECASE,
+	)
+	value = re.sub(r'\b(?:figure|fig\.?|table)\s+\d+(?:\.\d+)*\b', ' ', value,
+		flags=re.IGNORECASE)
+	if re.fullmatch(r'\s*\d+(?:\.\d+)*\s*', value):
+		value = ''
+	value = re.sub(r'[^A-Za-z0-9]+', '_', value).strip('_').lower()
+	value = re.sub(r'_+', '_', value)[:72].rstrip('_')
+	value = re.sub(r'^(?:figure|fig|table|equation)_+', '', value)
+	value = re.sub(r'^\d+(?:_\d+)+_', '', value)
+	return value or 'scientific_illustration'
 
 
 def _heading_level(row: Row, has_title: bool) -> int:
@@ -580,6 +609,30 @@ def _heading_level(row: Row, has_title: bool) -> int:
 
 def _caption(row: Row) -> bool:
 	return bool(re.match(r'^(fig(?:ure)?\.?|table)\b', _row_text(row), re.IGNORECASE))
+
+
+def _illustration_description(region: Illustration, rows: list[Row]) -> str:
+	"""Use a nearby caption, then local scientific text and its section heading."""
+	caption = min((
+		row for row in rows if _caption(row)
+		and min(abs(row.rect.y0 - region.rect.y1), abs(region.rect.y0 - row.rect.y1)) <= 24
+	), key=lambda row: min(abs(row.rect.y0 - region.rect.y1),
+		abs(region.rect.y0 - row.rect.y1)), default=None)
+	if caption:
+		return _row_text(caption)
+
+	heading = max((row for row in rows if row.role == 'heading'
+		and row.rect.y1 <= region.rect.y0), key=lambda row: row.rect.y1, default=None)
+	context = min((row for row in rows if row.role != 'heading' and not _caption(row)
+		and row.size >= 8.3 and abs(row.rect.y0 - region.rect.y1) <= 42),
+		key=lambda row: min(abs(row.rect.y0 - region.rect.y1),
+			abs(region.rect.y0 - row.rect.y1)), default=None)
+	parts = [region.role]
+	if heading:
+		parts.append(_row_text(heading))
+	if context:
+		parts.append(_row_text(context))
+	return ': '.join(parts)
 
 
 def figure_alt(description: str) -> str:
@@ -692,16 +745,15 @@ def _page_markdown(
 	figures = _vector_regions(rows, remainder, drawings)
 	rows = [row for row in rows if not _intersects(row.rect, (figure.rect for figure in figures))]
 	regions = pictures + tables + clipped + figures
-	index = 0
 	for row, rect, value in inline:
 		if value:
 			row.fragments.append(Fragment(rect, row.baseline, row.size, '', row.block, [], value))
 			row.rect |= rect
 			continue
-		index += 1
-		source = _asset(page, asset_dir, rect, index, inline=True)
+		description = _row_text(row) or 'Inline notation'
+		source = _asset(page, asset_dir, rect, description, inline=True)
 		width = round((rect.width + 1.2) * 1.6)
-		description = _markdown(_row_text(row))
+		description = _markdown(description)
 		if description:
 			description = f'Inline notation: {description}'
 		else:
@@ -712,14 +764,8 @@ def _page_markdown(
 	for region in sorted(regions, key=lambda region: (region.rect.y0, region.rect.x0)):
 		if region.text:
 			continue
-		index += 1
-		source = _asset(page, asset_dir, region.rect, index, inline=False)
-		description = f'{region.role} from source page {page.number + 1}'
-		if region.role == 'Figure':
-			following = min((row for row in rows if row.rect.y0 >= region.rect.y1 - 1),
-				key=lambda row: row.rect.y0, default=None)
-			if following and following.rect.y0 - region.rect.y1 <= 20 and _caption(following):
-				description = _row_text(following)
+		description = _illustration_description(region, rows)
+		source = _asset(page, asset_dir, region.rect, description, inline=False)
 		region.text = f'![{figure_alt(_markdown(description))}]({source})'
 	has_title = has_title or any(row.role == 'heading' and row.size > 12.5 for row in rows)
 	layout = ''

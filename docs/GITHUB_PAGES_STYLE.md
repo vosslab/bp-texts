@@ -15,7 +15,26 @@ installation and changes to the active workflow for a human.
 A human selects GitHub Actions as the Pages source and manually copies the root seed to
 `.github/workflows/deploy-pages.yml`. Keep both files. For an existing installation, compare
 the two copies and have the human apply reviewed changes while preserving site-specific build
-steps, schedules and artifact paths. Propagation supplies a missing seed and refreshes this guide.
+steps and schedules. Propagation supplies a missing seed and refreshes this guide.
+
+## Separate source and output
+
+Run `./devel/build_github_pages.sh` from the repository root for either site family.
+Edit TypeScript sources in `src/` and new MkDocs Material content in `site_docs/`.
+Keep repository guidance in `docs/`. Preview and test the same `dist/` directory that
+Actions uploads. The build can replace everything in that directory.
+
+For an existing site, keep the configured source directory. When changing the output
+directory, update the build, local test server, ignore rules and Pages upload path together.
+
+## Migrate an existing builder
+
+Before propagating to a site with a tracked `build_github_pages.sh` at the root, use
+`git mv build_github_pages.sh devel/build_github_pages.sh` to preserve its custom steps.
+If both copies exist, reconcile the site-specific steps in `devel/`. Keep the script
+executable and resolve paths from the repository root. Update package scripts, preview
+and test commands, and the root workflow seed together. Have a human sync the installed
+workflow before the next push.
 
 ## Keep actions current
 
@@ -39,7 +58,7 @@ on the revision being pushed.
 - Build the production site locally with the committed dependencies. Inspect the generated
   entry page, links, fonts and assets at the published base path. Resolve failures locally.
 - Trace the workflow through build scripts, package hooks and generator settings. Keep checks
-  such as `tsc --noEmit`, `check_codebase.sh` and strict warning enforcement in local commands.
+  such as `tsc --noEmit`, `devel/check_codebase.sh` and strict warning enforcement in local commands.
 
 ## Publish automatically from main
 
@@ -47,16 +66,12 @@ Once installed, GitHub Actions automatically updates GitHub Pages on every push 
 Actions only installs the committed dependencies, builds the site, uploads the generated
 directory and publishes it. Keep that same scope in every command Actions calls.
 
-| Site | REPO_TYPE | Install and build | Upload |
-| --- | --- | --- | --- |
-| TypeScript | `typescript,githubpages` | `npm ci --no-audit` then `./build_github_pages.sh` | `dist/` |
-| MkDocs Material | `zensical,githubpages` | Install `pip_requirements.txt` then build with Material | `site/` |
+For TypeScript, Actions installs with `npm ci --no-audit`. Run `./devel/update_dependencies.sh`,
+`./devel/check_codebase.sh`, `./devel/build_github_pages.sh` and
+`./devel/run_playwright_tests.sh` locally. Preview the site with `./devel/run_web_server.sh`.
+Review `package.json` and `package-lock.json` together. Validate Node changes locally.
+Check that `dist/index.html` loads `main.js` as a module and that `dist/.nojekyll` is present.
 
-For TypeScript, run `./update_dependencies.sh`, `./check_codebase.sh`, `./build_github_pages.sh`
-and the project's browser suite (`./run_playwright_tests.sh`) locally. Review `package.json`
-and `package-lock.json` together. Validate Node changes locally. Check that `dist/index.html`
-loads `main.js` as a module and that `dist/.nojekyll` is present.
-
-For MkDocs Material, follow `docs/ZENSICAL_STYLE.md`. Use `theme.name: material` in
-`mkdocs.yml` and the reviewed `mkdocs-material` dependency. Keep Material as the production
-builder until the maintainer approves migration.
+For MkDocs Material, Actions installs the reviewed dependencies from `pip_requirements.txt`.
+Keep site generation in the build script. Use `theme.name: material` in `mkdocs.yml` and
+follow `docs/ZENSICAL_STYLE.md` for local validation.

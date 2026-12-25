@@ -22,4 +22,8 @@ echo "Installing Chromium and Firefox for Playwright..."
 npx playwright install chromium firefox
 
 echo "Playwright setup complete."
-echo "  bash run_playwright_tests.sh - run Playwright tests (or: npm run test:playwright)"
+if [ -x ./devel/run_playwright_tests.sh ]; then
+	echo "  ./devel/run_playwright_tests.sh - build as needed and run Playwright tests"
+else
+	echo "  npm run test:playwright - run Playwright tests"
+fi

@@ -26,6 +26,7 @@
 - Added source links for the missing heme and section 12.3 apparatus, and checked multiple-choice options against the question bank.
 - Replaced inline HTML in the figure alt text for section 4.7.10 with plain text.
 - Synchronized shared style guides, tests, and repository support files from the starter template.
+- Synchronized shared style guides, tests, and repository support files from the starter template.
 
 ### Removals and Deprecations
 

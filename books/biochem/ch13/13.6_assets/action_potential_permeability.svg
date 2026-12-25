@@ -62,9 +62,9 @@
              C496 229 520 231 548 232
              C578 233 607 232 630 232"
           fill="none" stroke="#176151" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="274" cy="105" r="6" fill="#fafaf5" stroke="#176151" stroke-width="3"/>
+    <circle cx="294" cy="91" r="6" fill="#fafaf5" stroke="#176151" stroke-width="3"/>
     <path d="M409 273 l7 -7 l7 7 l-7 7 Z" fill="#fafaf5" stroke="#176151" stroke-width="2.5"/>
-    <text class="small" x="282" y="91" fill="#176151">peak</text>
+    <text class="small" x="303" y="86" fill="#176151">peak</text>
     <text class="small" x="421" y="290" fill="#176151">brief undershoot</text>
   </g>
 
@@ -100,8 +100,8 @@
     <text x="327" y="361" fill="#8e3d12" font-weight="700">Na&#8314; permeability</text>
 
     <path d="M342 371 L357 371" fill="none" stroke="#176151" stroke-width="1.7" stroke-dasharray="8 5"/>
-    <path d="M367 365 L373 371 L367 377 L361 371 Z" fill="#fafaf5" stroke="#176151" stroke-width="2.5"/>
-    <text x="405" y="350" fill="#176151" font-weight="700">K&#8314; permeability</text>
+    <path d="M367 363 L373 369 L367 375 L361 369 Z" fill="#fafaf5" stroke="#176151" stroke-width="2.5"/>
+    <text x="405" y="335" fill="#176151" font-weight="700">K&#8314; permeability</text>
   </g>
 
   <g id="time-guides" fill="none" stroke="#9aa99e" stroke-width="1.3" stroke-dasharray="4 6">
