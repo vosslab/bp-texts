@@ -103,7 +103,7 @@
     - [3.10.1 Cellulose](../ch10/10.01.md#cellulose)
     - [3.10.4.3 &beta; 1,4 links](../ch10/10.04.md#31043-14-links)
 - **centrifugation**
-    - [1.5.1.3 Centrifugation](../ch05/05.01.md#1513-centrifugation)
+    - [1.5.1.4 Centrifugation](../ch05/05.01.04.md#1513-centrifugation)
 - **chemical bond**
     - [1.1.6 Chemical Bonds](../ch01/01.06.md#chemical-bonds)
 - **chitin**
@@ -161,7 +161,7 @@
     - [1.1.6 Ionic Bonds](../ch01/01.06.md#ionic-bonds)
     - [2.6.6 Oxidation vs. Reduction in Metabolism](../ch06/06.06.md#oxidation-vs-reduction-in-metabolism)
 - **electrophoresis**
-    - [1.5.1.7 Electrophoresis: Separation and Analysis](../ch05/05.01.md#1517-electrophoresis-separation-and-analysis)
+    - [1.5.1.2 Gel Electrophoresis and Protein Analysis](../ch05/05.01.02.md)
     - [1.5.4 Gel Electrophoresis and SDS-PAGE](../ch05/05.04.md)
 - **electroporation**
     - [3.13.9.1 Pores and Pore-Forming Proteins (PFPs)](../ch13/13.09.md#31391-pores-and-pore-forming-proteins-pfps)
@@ -628,12 +628,11 @@
 - **zymogens**
     - [2.9.2 Zymogen Activation](../ch09/09.02.md#zymogen-activation)
 
-## Source and licensing
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/zz%3A_Back_Matter/10%3A_Index)
+<!-- credit
+**Source** "Index" (back matter 10), *Upper-Level Introductory Biochemistry*,
+original LibreTexts edition.
 
 **Source credit** The export does not identify a page author.
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
-
-**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.
+-->

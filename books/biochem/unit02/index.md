@@ -12,6 +12,7 @@ description: >-
 
 ## Chapters
 
-BP Texts based this summary on the chapters in this unit. See the
-[LibreTexts unit listing](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/02%3A_Unit_2_-_Enzymes)
-and [credits and licenses](../credits.md).
+<!-- credit
+*Upper-Level Introductory Biochemistry*, original LibreTexts edition, "Unit 2 - Enzymes"
+(section 02).
+-->

@@ -3,8 +3,17 @@ site_url: https://vosslab.github.io/bp-texts/
 docs_dir: books
 site_dir: dist
 
-exclude_docs: |
-  /biochem/ch*/bpw/*.html
+not_in_nav: |
+  /biochem/front/cover.md
+  /biochem/front/info.md
+  /biochem/front/contents.md
+  /biochem/front/licensing_1.md
+  /biochem/front/licensing_2.md
+  /biochem/back/licensing_1.md
+  /biochem/back/licensing_2.md
+
+hooks:
+  - devel/textbook_credits.py
 
 theme:
   name: material
@@ -72,7 +81,12 @@ nav:
         - "biochem/ch04/04.02.md"
         - "biochem/ch04/04.03.md"
         - "biochem/ch04/04.04.md"
-        - "biochem/ch04/04.05.md"
+        - "1.4.5 Analyses of Protein Structure":
+          - "biochem/ch04/04.05.md"
+          - "biochem/ch04/04.05.01.md"
+          - "biochem/ch04/04.05.02.md"
+          - "biochem/ch04/04.05.03.md"
+          - "biochem/ch04/04.05.04.md"
         - "biochem/ch04/04.06.md"
         - "1.4.7 The Three-Dimensional Structure of Proteins":
           - "biochem/ch04/04.07.md"
@@ -94,7 +108,12 @@ nav:
         - "biochem/ch04/04.08.md"
       - "1.5 Protein Purification":
         - "biochem/ch05/index.md"
-        - "biochem/ch05/05.01.md"
+        - "1.5.1 Protein Purification":
+          - "biochem/ch05/05.01.md"
+          - "biochem/ch05/05.01.01.md"
+          - "biochem/ch05/05.01.02.md"
+          - "biochem/ch05/05.01.03.md"
+          - "biochem/ch05/05.01.04.md"
         - "biochem/ch05/05.02.md"
         - "biochem/ch05/05.03.md"
         - "biochem/ch05/05.04.md"
@@ -200,25 +219,11 @@ nav:
     - Back matter:
       - Glossary: "biochem/back/glossary.md"
       - Credits: "biochem/credits.md"
-    - LibreTexts source records:
-      - Original cover: "biochem/front/cover.md"
-      - Information page: "biochem/front/info.md"
-      - Original LibreTexts contents: "biochem/front/contents.md"
-      - Historical licensing record 1: "biochem/front/licensing_1.md"
-      - Historical licensing record 2: "biochem/front/licensing_2.md"
-      - Detailed licensing report 1: "biochem/back/licensing_1.md"
-      - Detailed licensing report 2: "biochem/back/licensing_2.md"
 
 extra_css:
   - "assets/textbook.css"
-
-extra_javascript:
-  - "assets/practice.js"
 
 markdown_extensions:
   - tables
   - md_in_html
   - attr_list
-  - pymdownx.snippets:
-      base_path: books
-      check_paths: true

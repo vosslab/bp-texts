@@ -54,8 +54,8 @@ fi
 if [ "$FORCE_BUILD" -eq 1 ]; then
 	echo "==> --build flag set: rebuilding dist/..."
 	bash devel/build_github_pages.sh
-elif [ ! -f dist/index.html ] || [ ! -f dist/assets/practice.js ]; then
-	echo "==> dist/index.html or dist/assets/practice.js missing: running devel/build_github_pages.sh..."
+elif [ ! -f dist/index.html ] || [ ! -f dist/assets/textbook.css ]; then
+	echo "==> dist/index.html or dist/assets/textbook.css missing: running devel/build_github_pages.sh..."
 	bash devel/build_github_pages.sh
 fi
 

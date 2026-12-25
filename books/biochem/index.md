@@ -15,6 +15,7 @@ description: >-
 
 [Preface](front/preface.md) &middot; [Credits and licenses](credits.md)
 
-BP Texts adapted this overview from the
-[LibreTexts book page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)),
-which credits Neil Voss (Roosevelt University) and lists multiple licenses.
+<!-- credit
+Neil Voss, Roosevelt University. *Upper-Level Introductory Biochemistry*, original LibreTexts
+edition. The original edition used multiple licenses.
+-->

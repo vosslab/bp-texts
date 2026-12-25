@@ -9,11 +9,3 @@ description: >-
 # 2.9 Enzyme Allostery
 
 ## Sections
-
-## Practice problems
-
---8<-- "biochem/ch09/bpw/hemoglobin_affinity.html"
-
-## Source and licensing
-
-This chapter overview and section organization are original BP Texts content and are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each section retains its own source credits and license terms.

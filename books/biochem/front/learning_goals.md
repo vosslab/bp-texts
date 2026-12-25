@@ -154,12 +154,11 @@ The AAMC has defined the [core concepts and content areas](https://students-resi
 
 5E. Principles of chemical thermodynamics and kinetics.
 
-## Source and licensing
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/07%3A_Biochemistry_Foundation_Concepts_and_Learning_Goals_and_Objectives)
+<!-- credit
+**Source** "Biochemistry Foundation Concepts and Learning Goals and Objectives" (front matter 07), *Upper-Level Introductory Biochemistry*,
+original LibreTexts edition.
 
 **Source credit** The export does not identify a page author.
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
-
-**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.
+-->

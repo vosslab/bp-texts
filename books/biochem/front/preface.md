@@ -20,7 +20,9 @@ If you have ever tried to see the world through glasses containing just one lens
 
 Fundamentals of Biochemistry is a classical textbook given its coverage and depth. It follows the arrangements and sequence of typical commercial textbooks to allow easier adoption by faculty and for ease of use by students. We have tried to not focus too much on human biochemistry, which is most likely emphasized in many biochemistry courses. Yet in reality, students who take biochemistry are often in a pre-medical track. We hope to populate chapters with problems based on the research literature to enable a more problem-solving approach.
 
+<!--
 We have deliberately chosen to incorporate graphs and some text from published materials that can be shared through Creative Common licenses. It would not have been possible to create a text without using such materials, as we did not have a publishing company supporting our work. We have done our best to attribute materials not directly made by us to the original authors. We apologize if we neglected to give attribution to those who sources we have used. The complexities of writing a book over many years in what free time we could devote to the project increases the likelihood of such omissions. In reality, we view ourselves as authors (of original materials) and compilers (of materials licensed through Creative Commons) of this textbook.
+-->
 
 This book, as with any first edition text, will contain many mistakes. We hope these most are in the form of typos and grammatical errors. Given our backgrounds and the limitations of our own knowledge, there will also likely be conceptual mistakes. We ask for your forgiveness for these and ask you to help correct them.
 
@@ -68,7 +70,12 @@ Explore the model of the nucleosome below. This structure shows how doubled-stra
 
 ![Human nucleosome structure (PDB 3afa), with histone proteins and DNA shown in distinct colors and renderings.](preface_assets/human_nucleosome.webp)
 
-iCn3D Figure 10: Human nucleosome (3afa). (Copyright; author via source.)
+iCn3D Figure 10: Human nucleosome (3afa).
+
+<!-- credit
+Figure 10. The original LibreTexts preface (front matter 05) marks the figure as copyrighted and
+refers to the source for the author. [NCBI iCn3D model](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6).
+-->
 
 [Open the human nucleosome model in iCn3D](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6)
 
@@ -104,9 +111,13 @@ We hope that all the different learning modalities we incorporate into Fundament
 
 Assessment questions are typically given at the end of chapters in traditional biochemistry texts.  As they are targeted to specific chapters, they are more likely to address ideas expressed in a chapter and less likely to be summative across chapters. In addition, although specific questions may use data and findings from the research literature, the questions are less likely to intentionally address learning goals tied to students&#8217; abilities to read and understand research papers, an arguably difficult task.  Finally, the question when tied to specific chapters might not be relevant to larger issues of the day, such as the development of new antivirals targeting pandemic viruses.
 
-To address these issues, we have developed a new approach for assessment questions housed in this book.   We have created LGAs with data, graphs, and images derived from 1 or more research papers (with the correct Creative Commons permissions). The LGAs also serve as a way for students to read and explore the research literature in a guided way.  We have written traditional
+To address these issues, we have developed a new approach for assessment questions housed in this book.   We have created LGAs with data, graphs, and images derived from 1 or more research papers. The LGAs also serve as a way for students to read and explore the research literature in a guided way.  We have written traditional
 
 LGAs and those based on the world's greatest challenges (and problems). These include climate change, trauma, information integrity, and addiction.  More will be added in the future.
+
+<!--
+(with the correct Creative Commons permissions)
+-->
 
 Much of the content covered in biochemistry classes is in service to the premedical curriculum, which focuses almost exclusively on human health as opposed to the emerging notion of &#8220;one health".  The LGAs linked to global challenges allow us to cover in an organized way the  &#8220;underserved&#8221; areas (based on traditional biochemistry courses) in biochemistry.
 
@@ -131,12 +142,11 @@ We greatly appreciate the help of Leslie Loew, Ion Moreau, Jonathan Karr, Bilal 
 
 5\. The PyMOL Molecular Graphics System, Version 2.0 Schr&#246;dinger, LLC.
 
-## Source and licensing
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/05%3A_Preface_from_the_Authors)
+<!-- credit
+**Source** "Preface from the Authors" (front matter 05), *Upper-Level Introductory Biochemistry*,
+original LibreTexts edition.
 
 **Source credit** The export does not identify a page author.
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
-
-**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.
+-->

@@ -11,7 +11,7 @@ description: >-
 
 ## Chapters
 
-BP Texts adapted this summary from the
-[LibreTexts unit overview](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/04%3A_Biochemistry_of_Our_Senses),
-which credits LibreTexts and marks the source page as public domain. See the book's
-[credits and licenses](../credits.md).
+<!-- credit
+LibreTexts. "Biochemistry of Our Senses" (section 04), *Upper-Level Introductory Biochemistry*,
+original LibreTexts edition. Public domain.
+-->

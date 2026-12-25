@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # Detailed licensing (second page)
 
 This report preserves the source records and their original numbering. For this edition, see [Credits and licenses](../credits.md).
@@ -6,7 +11,7 @@ This report preserves the source records and their original numbering. For this 
 
 ## Overview
 
-<strong>Title:</strong> [Upper-Level Introductory Biochemistry](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29)
+<strong>Title:</strong> [Upper-Level Introductory Biochemistry](../index.md)
 
 <strong>Webpages:</strong> 146
 
@@ -17,8 +22,8 @@ This report preserves the source records and their original numbering. For this 
 
 ### By Page
 
-- [Upper-Level Introductory Biochemistry](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
-    - [Front Matter](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Upper-Level Introductory Biochemistry](../index.md) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
+    - [Front Matter](../front/contents.md#front-matter) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
         - [TitlePage](../front/title.md) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
         - [InfoPage](../front/info.md) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
         - [Table of Contents](../front/contents.md) - *Undeclared*
@@ -163,18 +168,17 @@ This report preserves the source records and their original numbering. For this 
 - [13.8: Signal Transduction - Taste (Gustation)](../ch14/14.08.md) [-](https://creativecommons.org/licenses/by-sa/4.0/) [*CC*](https://creativecommons.org/licenses/by-sa/4.0/) [*BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
 - [13.9: Signal Transduction - Temperature](../ch14/14.09.md) [-](https://creativecommons.org/licenses/by-sa/4.0/) [*CC BY-SA*](https://creativecommons.org/licenses/by-sa/4.0/) [*4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
 - [13.10: Signal Transduction - Pressure](../ch14/14.10.md) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
-- [Back Matter](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/zz%3A_Back_Matter) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Back Matter](../front/contents.md#back-matter) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
     - [Index](subject_index.md) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
     - [Glossary](glossary.md) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
     - [Detailed Licensing](licensing_1.md) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
-    - [Detailed Licensing](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/zz%3A_Back_Matter/22%3A_Detailed_Licensing) - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
+    - Detailed Licensing - [*CC BY-SA 4.0*](https://creativecommons.org/licenses/by-sa/4.0/)
 
-## Source and licensing
-
-**Source** [LibreTexts page 158637](https://bio.libretexts.org/@go/page/158637)
+<!-- credit
+**Source** "Detailed Licensing" (page 158637), *Upper-Level Introductory Biochemistry*,
+original LibreTexts edition.
 
 **Source credit** The export does not identify a page author.
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (PDF footer).
-
-**Adaptation** BP Texts reproduced this record from the LibreTexts edition. Individual items retain their source terms.
+-->

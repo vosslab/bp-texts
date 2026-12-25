@@ -5,32 +5,45 @@
 ### Additions and New Features
 - Made the collection home separate from `/biochem/` and kept credits with the book.
 - Added icons and linked breadcrumbs to show where topics sit in the book hierarchy.
-- Added `tests/test_embedded_html.py` to report missing HTML includes with their source lines.
 - Replaced number-only images with text and gave figures and equations descriptive filenames.
 - Replaced four link-only sections and an empty problem page with two biochemistry lessons and seven practice problems with answers.
-- Added student summaries for the biochemistry book and its 137 unit, chapter, section, and
-  standalone-subsection pages. Added summaries for 483 subsection headings within
-  sections, including 289 numbered and 194 unnumbered headings.
+- Added student summaries for the biochemistry book and its 145 numbered pages. Added summaries
+  for 475 headings within pages, including 266 numbered and 209 unnumbered headings.
 - Added 115 square SVG thumbnails for unit, chapter, and section introductions.
 - Expanded the subject index to 213 terms across 22 letters, with 345 links to pages and headings.
-  Of these, 277 link to specific headings and 68 to page tops.
+  Of these, 276 link to specific headings and 69 to page tops.
+- Added guides for classroom use, related projects, book architecture and file structure,
+  installation, editing, file formats, and troubleshooting. Added an instructor FAQ and unreleased
+  drafts for news and release history.
+- Added subject index and buffer example WebP screenshots to the instructor adoption guide.
 
 ### Behavior or Interface Changes
 - Clarified the biology books README description, fixed the biochemistry cover contents link and chapter 9 overview, and consolidated the DNA packing figure credit with its complete source, author, license, and WebP conversion note.
-- Moved biochemistry question HTML into chapter `bpw/` folders, updated chapter includes and the Pages exclusion pattern, and replaced the duplicate buffer-ratio overview question with the sourced water-versus-tomato pH comparison.
+- Before retiring the embeds, moved biochemistry question HTML into chapter `bpw/` folders,
+  updated chapter includes and the Pages exclusion pattern, and replaced the duplicate buffer-ratio
+  overview question with the sourced water-versus-tomato pH comparison.
 - Kept the Pages release gates local, simplified the root build script to build `dist/`, and documented the inactive root workflow seed and manual installation process in `AGENTS.md` and `docs/HUMAN_GUIDANCE.md`.
 - Corrected human guidance to describe local testing and publishing working content without requiring personal approval of PDF drafts.
 - Updated published biochemistry chapter and section titles and local navigation labels, clarified the cover artwork alt text, and encoded reversible reaction arrows as HTML character references.
 - Split enzyme regulation into chapter 8 on inhibition and chapter 9 on allostery to match Biology Problems. Renumbered the remaining chapters through 14 and padded page and asset paths to two digits.
-- Revised the README for professors adopting the texts, pointing to examples and optional homework. Kept PDF import optional and for review only.
+- Kept PDF import optional for preparing review drafts.
 - Moved setup details to `docs/DESIGN_DECISIONS.md` and removed the lecture map.
 - Added simple numbered links at contents headings and used the native MkDocs table of contents
   for headings within pages. Breadcrumbs combine numbered prefixes with topic-only short titles
-  on all 137 unit, chapter, section, and standalone subsection pages.
+  on all 145 numbered pages.
+- Split 1.4.5 Analyses of Protein Structure and 1.5.1 Protein Purification into four topic pages
+  each, preserving 96 figures, summaries, and learning goals. Saved fragments for 32 moved
+  headings now highlight the corresponding topic link in the parent contents list.
 - Added `.bp-subsummary` paragraphs beneath numbered and unnumbered subsection headings,
   including seven numbered References headings and one numbered Additional Resources heading.
-- Put 60 long learning goal lists in expandable panels with any goal-specific attributions.
-  Page credits and licensing remain visible.
+- Put 60 long learning goal lists in expandable panels.
+- Revised the README for instructors evaluating the book. It shows how to assign the acetate
+  worked example and where to find optional homework and reuse terms.
+- Moved external source records into comments beside the source material. The build collects them
+  by page on Credits and licenses, which is excluded from lesson search.
+- Made the Markdown edition a full local fork. Redirected references to the Roosevelt University
+  LibreTexts course to their local textbook destinations where available. Local source comments
+  preserve upstream titles, available page IDs, source authorship, and applicable license terms.
 
 ### Fixes and Maintenance
 - Reworded six subject-index labels with slashes so they pass the Markdown link path check.
@@ -58,11 +71,38 @@
 - Corrected textbook headings while preserving their link fragments, and clarified reversible
   binding in the Chapter 9 summaries.
 - Added an accessible credits list documenting the sources and changes for 25 adapted thumbnails.
+- Updated the optional LibreTexts importer to write plain-text upstream source details and record
+  the origin of the license, such as the source PDF footer, in the book's credit comment format.
+- Updated the instructor and editing guides to describe the local fork and Markdown exercises.
+- Repaired four damaged source URLs. Added missing figure and model links, restored the source
+  for Figure 4.5.11, corrected the X-ray crystallography caption for Figure 4.5.18, and identified
+  the authors and volume editor separately for Figures 5.1.20 and 5.1.21.
+- Restored the source for the 6SDZ transthyretin-derived fibril and corrected the HET-s model
+  links.
+- Restored the instruction to record edits in the changelog. The owner handles Git and staging,
+  including commands that use Git indirectly.
+- Split long bullets in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) to fit the guidance format.
 
 ### Removals and Deprecations
+- Removed 15 broken Biology Problems HTML embeds, their question snippets, and the JavaScript and
+  CSS for embedded practice. Chapter indexes now introduce and link to their sections. Existing
+  Markdown exercises stay with the lessons.
 - Retired the separate menu template and Python layout hook. The MkDocs theme now renders
   introductions and numbered contents links directly. Renamed the stylesheet to
   `books/assets/textbook.css`.
+- Removed project and agent self-credit from the textbook. Source authors and reuse terms appear
+  in the book's credits.
+
+### Developer Tests and Notes
+
+- Updated the Playwright preflight to check for the built textbook stylesheet. Replaced the
+  missing-include check that reported source lines with `tests/test_textbook_links.py`, which
+  guards against upstream course links throughout the book and BPW HTML in chapter indexes.
+- Before the local-fork cleanup, strict production and offline builds passed. Each build verified
+  33,176 local `href` and `src` references and 2,640 fragments, including all 32 saved fragments.
+  In desktop Chromium, two sample bookmarks highlighted their corresponding topic links.
+- Before the local-fork cleanup, filesystem-discovery pytest reported 4,063 passed and one
+  skipped, with no warnings.
 
 ## 2026-12-24
 

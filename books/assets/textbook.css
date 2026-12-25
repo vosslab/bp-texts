@@ -10,21 +10,15 @@
 	--bp-line: var(--md-default-fg-color--lightest, #d5dfdc);
 	--bp-accent: #12675f;
 	--bp-accent-dark: #0d4d48;
-	--bp-accent-text: #fff;
 	--bp-surface: #f8fbfa;
 	--bp-wash: #e9f3ef;
-	--bp-feedback-error: #934131;
-	--bp-feedback-error-bg: #fbedeb;
 }
 
 [data-md-color-scheme="slate"] {
 	--bp-accent: #70d7c1;
 	--bp-accent-dark: #a8ebdd;
-	--bp-accent-text: #17332e;
 	--bp-surface: #232f33;
 	--bp-wash: #203b3b;
-	--bp-feedback-error: #ffbaaa;
-	--bp-feedback-error-bg: #4a2c2c;
 }
 
 body,
@@ -90,19 +84,13 @@ body,
 	margin-block: 0.75rem 0;
 }
 
-.bp-page a,
-.bpw-practice a {
+.bp-page a {
 	text-decoration: underline;
 	text-underline-offset: 0.15em;
-}
-
-.bp-page a {
 	color: var(--bp-accent-dark);
 }
 
-.bp-page a:focus-visible,
-.bpw-practice :is(button, a, input):focus-visible,
-.bpw-practice .bpw-practice__answers summary:focus-visible {
+.bp-page a:focus-visible {
 	outline: 3px solid var(--bp-accent);
 	outline-offset: 3px;
 }
@@ -140,6 +128,11 @@ body,
 
 .md-typeset .bp-textbook > :is(p, ul, ol) {
 	max-inline-size: 72ch;
+}
+
+.md-typeset .bp-textbook .bp-contents-anchor:has(> :target) {
+	background: var(--bp-wash);
+	text-decoration: underline;
 }
 
 .md-typeset .bp-intro {
@@ -321,114 +314,6 @@ body,
 	outline-offset: 2px;
 }
 
-.bpw-practice {
-	margin-block: 1.5rem;
-	padding: clamp(0.75rem, 3vw, 1.25rem);
-	border: 1px solid var(--bp-line);
-	border-radius: 0.65rem;
-}
-
-.bpw-practice h2 {
-	margin-block-start: 0;
-}
-
-.bpw-practice__question {
-	margin-block: 1.25rem;
-	padding-block-start: 1rem;
-	border-block-start: 1px solid var(--bp-line);
-}
-
-.bpw-practice__question fieldset {
-	min-inline-size: 0;
-	margin: 0;
-	padding: 0;
-	border: 0;
-}
-
-.bpw-practice__question legend {
-	font-weight: 700;
-}
-
-.bpw-practice__options {
-	display: grid;
-	gap: 0.25rem;
-	margin-block: 0.5rem 0.75rem;
-}
-
-.bpw-practice__options label {
-	display: flex;
-	width: fit-content;
-	min-block-size: 2.2rem;
-	align-items: center;
-	gap: 0.6rem;
-	padding-inline: 0.5rem 1rem;
-	border: 1px solid transparent;
-	border-radius: 0.3rem;
-	cursor: pointer;
-}
-
-.bpw-practice__options label:hover,
-.bpw-practice__options label:focus-within {
-	border-color: var(--bp-accent);
-}
-
-.bpw-practice__options input {
-	margin: 0;
-	accent-color: var(--bp-accent);
-}
-
-.bpw-practice__check {
-	min-block-size: 2.2rem;
-	padding: 0.35rem 0.8rem;
-	border: 1px solid var(--bp-accent);
-	border-radius: 0.3rem;
-	background: var(--bp-accent);
-	color: var(--bp-accent-text);
-	font: inherit;
-	font-weight: 700;
-	cursor: pointer;
-}
-
-.bpw-practice__check:hover {
-	border-color: var(--bp-accent-dark);
-	background: var(--bp-accent-dark);
-}
-
-.bpw-practice p.bpw-practice__feedback {
-	margin: 0;
-}
-
-.bpw-practice p.bpw-practice__feedback:not(:empty) {
-	margin-block-start: 0.75rem;
-	padding: 0.65rem 0.8rem;
-	border-inline-start: 0.2rem solid var(--bp-accent);
-	background: var(--bp-wash);
-}
-
-.bpw-practice p.bpw-practice__feedback[data-state="incorrect"] {
-	border-color: var(--bp-feedback-error);
-	background: var(--bp-feedback-error-bg);
-}
-
-.bpw-practice .bpw-practice__answers {
-	border-color: var(--bp-line);
-	box-shadow: none;
-	font-size: inherit;
-}
-
-.bpw-practice .bpw-practice__answers summary {
-	padding-inline-start: 0.75rem;
-	background: var(--bp-wash);
-}
-
-.bpw-practice .bpw-practice__answers summary::before {
-	display: none;
-}
-
-.bpw-practice__attribution {
-	font-size: 0.85em;
-}
-
 @media print {
 	.md-header,
 	.md-tabs,
@@ -437,9 +322,7 @@ body,
 	.md-top,
 	.md-search,
 	.md-content__button,
-	.md-source-file,
-	.bpw-practice__check,
-	.bpw-practice__feedback {
+	.md-source-file {
 		display: none !important;
 	}
 
@@ -458,40 +341,12 @@ body,
 
 	.bp-catalog__book {
 		break-inside: avoid;
-	}
-
-	.bpw-practice__question {
-		break-inside: avoid;
-	}
-
-	.bp-catalog__book {
 		border-color: #777;
 		background: #fff;
 		color: #000;
 	}
 
-	.bpw-practice,
-	.bpw-practice .bpw-practice__answers {
-		border-color: #777;
-		background: #fff !important;
-		color: #000;
-	}
-
-	.bpw-practice__options label {
-		min-block-size: auto;
-	}
-
-	.bpw-practice .bpw-practice__answers summary {
-		background: #fff;
-		color: #000;
-	}
-
-	.bpw-practice .bpw-practice__answers:not([open]) {
-		display: none;
-	}
-
-	.bp-page a,
-	.bpw-practice a {
+	.bp-page a {
 		color: #000 !important;
 	}
 

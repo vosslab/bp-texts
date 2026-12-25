@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # Original LibreTexts contents
 
 
@@ -175,12 +180,11 @@ This is the source table of contents, so it keeps the original chapter and secti
 - [Detailed Licensing](../back/licensing_1.md)
 - [Detailed Licensing](../back/licensing_2.md)
 
-## Source and licensing
-
-**Source** [LibreTexts page 154145](https://bio.libretexts.org/@go/page/154145)
+<!-- credit
+**Source** "Table of Contents" (page 154145), *Upper-Level Introductory Biochemistry*,
+original LibreTexts edition.
 
 **Source credit** The export does not identify a page author.
 
 **Page license** The export does not declare a license for this page.
-
-**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.
+-->

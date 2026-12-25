@@ -1,14 +1,19 @@
+---
+search:
+  exclude: true
+---
+
 <div class="bp-page" markdown="1">
 
 # Credits and licenses
 
-Check the credit on each chapter, figure, or practice question for its reuse terms.
+See the collected credits below for sources and reuse terms by page.
 
-## Original BP Texts material
+## Original material
 
-Original text, figures, and other non-code content created for BP Texts use
+Original text, figures, and other non-code material use
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
-Credit BP Texts and identify your changes when reusing this material.
+Identify any changes when reusing this material.
 
 The source code uses the
 [GNU Affero General Public License, version 3](https://www.gnu.org/licenses/agpl-3.0.html).
@@ -16,15 +21,9 @@ The source code uses the
 The bundled Atkinson Hyperlegible Next font is by the Atkinson Hyperlegible Next Project Authors
 and uses the [SIL Open Font License 1.1](../assets/fonts/OFL.txt).
 
-## Biology Problems material
-
-Practice problems adapted from Neil Voss's *Biology Problems* use
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each adaptation credits Neil Voss and
-links to its source.
-
 ## Thumbnail artwork
 
-Original BP Texts thumbnails use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Original thumbnails use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Other thumbnails adapt artwork from [Servier Medical Art](https://smart.servier.com/) via
 [Bioicons](https://bioicons.com/) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 The adapted SVGs name the source artwork and describe changes such as cropping, recoloring, and
@@ -96,24 +95,26 @@ shared unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/
 
 ## Imported textbook material
 
-The textbook imports material from multiple source books. Contributors include Kevin Ahern,
-Indira Rajagopal, Taralyn Tan, Henry Jakubowski, and Patricia Flatt. Source captions and
-item-specific terms are retained where available. Check the relevant source page and rights holder
-when terms are unclear or absent.
+This textbook includes material adapted from multiple source books and some page summaries from
+Neil Voss's earlier LibreTexts edition at Roosevelt University. See the
+[original table of contents](front/contents.md) for the scope and numbering of that edition.
+Contributors include Kevin Ahern, Indira Rajagopal, Taralyn Tan, Henry Jakubowski, and Patricia Flatt.
 
-Where available and relevant, BP Texts adapted page summaries from the
-[Roosevelt University biochemistry edition on LibreTexts](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)).
-Refer to the source credit on each page for its applicable terms. BP Texts wrote summaries
-where the source lacked a suitable description.
+A source page and the material it incorporates can carry different licenses. For example,
+the collected credits for [*pH and Buffers*](ch02/02.03.md) record CC BY-SA 4.0 for the page and
+CC BY-NC-SA 4.0 for material it incorporates. If reuse terms are unclear or missing,
+consult the historical licensing reports and the rights holder.
 
-The [detailed licensing pages](back/licensing_1.md) and
-[second detailed licensing page](back/licensing_2.md) list source terms. Some source records have
-different terms for the page and upstream material. For example:
+## Historical records
 
-- [1.2.3: pH and Buffers](ch02/02.03.md) gives CC BY-SA 4.0 for the page and CC BY-NC-SA 4.0 for its upstream sections.
-- [1.2.4: Weak Acids and Bases, pH and pKa](ch02/02.04.md) lists an upstream section as CC BY 4.0.
-- [1.2.5: Buffering against pH Changes in Biological Systems](ch02/02.05.md) says no license is indicated for its upstream sections.
-
-The local [table of contents](front/contents.md) and [3.10.3: Disaccharides](ch10/10.03.md) have no declared page license. The [cover](front/cover.md) has no page-license evidence in the source.
+- [Original cover](front/cover.md)
+- [Historical publisher information](front/info.md)
+- [Original table of contents](front/contents.md)
+- [First historical licensing page](front/licensing_1.md)
+- [Second historical licensing page](front/licensing_2.md)
+- [First detailed licensing report](back/licensing_1.md)
+- [Second detailed licensing report](back/licensing_2.md)
 
 </div>
+
+<!-- page-credits -->

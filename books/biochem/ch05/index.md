@@ -12,17 +12,8 @@ description: >-
 
 ## Sections
 
-## Practice problems
-
---8<-- "biochem/ch05/bpw/column_chromatography.html"
-
-
-## Source and licensing
-
-**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/05%3A_Protein_Purification)
-
-**Source credit** LibreTexts.
+<!-- credit
+**Earlier edition chapter** 05: Protein Purification.
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
-
-**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.
+-->

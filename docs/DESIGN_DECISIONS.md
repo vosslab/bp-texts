@@ -8,7 +8,7 @@ the reasoning a later reader needs. Guidance Neil Voss states belongs in
 <!-- VENDORED HEADER: END -->
 
 Write each decision as a level-three heading with these four fields. `Owner` names the
-authoritative code or contract document, rather than a person.
+authoritative code or contract document.
 
 ```markdown
 ### <decision title>
@@ -28,7 +28,7 @@ authoritative code or contract document, rather than a person.
 [pip_requirements.txt](../pip_requirements.txt). Install them with
 `source source_me.sh && python3 -m pip install -r pip_requirements.txt`. Run the local preview with
 [`devel/run_web_server.sh`](../devel/run_web_server.sh). The canonical build command is
-[`devel/build_github_pages.sh`](../devel/build_github_pages.sh); it writes the complete site to
+[`devel/build_github_pages.sh`](../devel/build_github_pages.sh). It writes the complete site to
 `dist/`. The inactive root workflow seed uploads that same directory. Preview and site tests use
 the built `dist/` output.
 
@@ -36,7 +36,7 @@ the built `dist/` output.
 preview and the Pages artifact aligned.
 
 **Consequence.** Keep the Pages build, local preview, and site tests pointed at `dist/`. Run
-release checks locally; the inactive workflow seed only installs Python dependencies, builds,
+release checks locally. The inactive workflow seed installs Python dependencies, builds,
 uploads, and publishes the site when a human installs it.
 
 **Owner.** [devel/build_github_pages.sh](../devel/build_github_pages.sh),
@@ -44,30 +44,27 @@ uploads, and publishes the site when a human installs it.
 [devel/run_playwright_tests.sh](../devel/run_playwright_tests.sh), [mkdocs.yml](../mkdocs.yml),
 and [deploy-pages.yml](../deploy-pages.yml)
 
-### Direct Markdown textbook editing
+### Independent Markdown textbook
 
-**Decision.** Treat the Markdown under [books/biochem/](../books/biochem/) as the live textbook
-source. Keep [devel/import_libretexts.py](../devel/import_libretexts.py) as an optional one-time
-draft tool; building or publishing the site does not invoke it or regenerate textbook content.
+**Decision.** Maintain the textbook as an independent fork in [books/biochem/](../books/biochem/).
+The Markdown and local assets are the live sources for editing, building, and publishing.
 
-**Why.** The importer helped create the initial editable conversion, while later textbook work
-needs direct editorial control over those source files.
+**Why.** Local sources let editors revise the book and preserve working lessons and credits as the
+source editions change.
 
-**Consequence.** Make textbook edits directly in Markdown and keep the importer out of the Pages
-build and routine content workflow.
+**Consequence.** Edit lessons and exercises directly in Markdown. Preserve identifying details and
+license terms for retained material in local credits without links to LibreTexts source pages.
 
-**Owner.** [devel/import_libretexts.py](../devel/import_libretexts.py) and the Markdown sources
-under [books/biochem/](../books/biochem/)
+**Owner.** [books/biochem/](../books/biochem/)
 
 ### Book URL structure
 
-**Decision.** Use `/bp-texts/` as the BP Texts catalog and give each book one short directory
+**Decision.** Use `/bp-texts/` as the catalog and give each book one short directory
 directly under `books/`. The independent biochemistry book is titled "Upper-Level Introductory
-Biochemistry" and uses `books/biochem/`, which publishes at `/bp-texts/biochem/`; a future genetics
+Biochemistry" and uses `books/biochem/`, which publishes at `/bp-texts/biochem/`. A future genetics
 book can use `books/genetics/` and publish at `/bp-texts/genetics/`. Keep each book's source credits
-and license terms with that book. Biology Problems is a separate homework collection, with each
-question stored alongside its corresponding chapter. Neither resource organizes its content by
-lecture order.
+and license terms with that book. Biology Problems is a separate homework collection. Leave lecture
+sequencing to instructors.
 
 **Why.** A catalog makes multiple books discoverable while short, stable book paths are easy to
 share. Keeping course scheduling outside the book leaves its content usable independently.
@@ -81,12 +78,13 @@ catalog to link to books. Add a directory only when the book has real content.
 
 ### Biochemistry textbook navigation
 
-**Decision.** Organize the textbook as unit, chapter, section, and subsection. Render simple
-numbered links at contents headings using the MkDocs navigation tree. Use icon breadcrumbs and
-the native table of contents for headings within a page. Link the subject index from the book
-home and sidebar. Index entries link directly to relevant pages or headings. Render page
-introductions in the Jinja theme from Markdown metadata, with a summary and a thumbnail where
-provided.
+**Decision.** Organize the textbook as unit, chapter, section, and subsection. Make navigation
+reference-first, with direct routes to topics and their place in the hierarchy. Leave lesson
+sequencing to instructors. Render numbered links at contents headings using the MkDocs navigation
+tree. Use icon breadcrumbs and the native table of contents for headings within a page. Link the
+subject index from the book home and sidebar. Index entries link directly to relevant pages or
+headings. Render page introductions in the Jinja theme from Markdown metadata, with a summary and
+a thumbnail where provided.
 
 **Why.** Students look up specific textbook information and need to know where a topic lives.
 Numbered links and breadcrumbs expose its place in the hierarchy, while the subject index
@@ -102,44 +100,33 @@ first H2. Contents links use the book's displayed numbering. A section can also 
 standalone subsection from its text, as section 1.2.4 does for the worked examples in 1.2.4.4.
 Keep page summaries in YAML front matter under `description: >-`. Set square thumbnails on
 unit, chapter, and section pages with `thumbnail: thumbnails/subject.svg`, relative to the
-Markdown file. Keep inline subsection summaries beneath their headings and page credits and
-licensing visible in the lesson.
-For long learning goal lists, use a `<details class="bp-goals" markdown="1">` block with
-`<summary>Learning goals</summary>` and include any goal-specific attribution inside.
+Markdown file. Keep inline subsection summaries beneath their headings. Keep source attribution in
+standalone credit comments collected for the Credits and licenses page.
 
 **Owner.** [mkdocs.yml](../mkdocs.yml), [overrides/main.html](../overrides/main.html),
 [overrides/partials/path.html](../overrides/partials/path.html),
 [books/assets/textbook.css](../books/assets/textbook.css), and the Markdown under
 [books/biochem/](../books/biochem/), including [subject_index.md](../books/biochem/back/subject_index.md).
 
-### Chapter-local homework HTML
+### Durable external credits and artwork names
 
-**Decision.** Store embedded BPW HTML in each chapter's `chNN/bpw/` directory. Reference each file
-from Markdown using its path relative to the `books/` include base, such as
-`biochem/ch07/bpw/michaelis_menten.html`.
+**Decision.** Keep each external author's name, source details, and applicable license terms in a
+standalone multiline `<!-- credit` block ending in `-->` beside its Markdown content. The build
+collects these records on the book's Credits and licenses page. Do not credit the project or agents.
+Keep teaching references near the relevant scientific discussion. Do not put
+license details in lessons, learning-goal provenance, or visible footers. Keep genuine figure
+numbers in prose or source notes when they help identify the material. Give artwork files
+descriptive basenames without figure or page numbers. Scientific notation and PDB identifiers may
+remain in artwork names when they describe the content.
 
-**Why.** Chapter-local paths keep each question with its corresponding chapter, while a shared
-include base lets the book's Markdown refer to the embedded files consistently.
+**Why.** Standalone source records preserve durable attribution as lessons change, while collecting
+them on one page keeps source and license details available without interrupting student reading.
+Descriptive artwork names remain meaningful when figures move or their numbering changes.
 
-**Consequence.** Keep HTML paths valid and check them locally with
-[`tests/test_embedded_html.py`](../tests/test_embedded_html.py) using pytest.
+**Consequence.** When a partial revision changes retained source material, update its attribution.
+Retire a credit only when its material is fully replaced. Preserve separate credits for retained
+items. Name artwork for its scientific subject. Omit source PDF, page, and figure numbers from
+artwork filenames.
 
-**Owner.** [`tests/test_embedded_html.py`](../tests/test_embedded_html.py), [mkdocs.yml](../mkdocs.yml),
-and the chapter Markdown and HTML files under [books/biochem/](../books/biochem/)
-
-### Public source credits and artwork names
-
-**Decision.** Credit textbook pages with source-page links and their applicable license terms, without
-putting PDF filenames in public credits. Keep genuine figure numbers in prose or source notes when
-they help identify the material; give artwork files descriptive basenames without figure or page
-numbers. Scientific notation and PDB identifiers may remain in artwork names when they describe
-the content.
-
-**Why.** Source-page links give readers a useful path to the material and its terms. Descriptive
-artwork names remain meaningful when figures move or their numbering changes.
-
-**Consequence.** Keep source links and license terms with each page. Name artwork for its
-scientific subject, not its source PDF, page, or figure number.
-
-**Owner.** Source references in the Markdown files under [books/biochem/](../books/biochem/) and
-their artwork directories.
+**Owner.** [devel/textbook_credits.py](../devel/textbook_credits.py) and source comments in the
+Markdown under [books/biochem/](../books/biochem/).

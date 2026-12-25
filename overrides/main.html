@@ -6,7 +6,12 @@
       {% set entry = node.children[0] if node.is_section else node %}
       {% if entry.is_page and (not units_only or entry.file.src_uri.startswith("biochem/unit")) %}
         <li>
-          <a href="{{ entry.url | url | e }}">{{ entry.title | striptags | e }}</a>
+          <a{% if entry.meta.previous_anchors %} class="bp-contents-anchor"{% endif %}
+            href="{{ entry.url | url | e }}">
+            {%- for anchor in entry.meta.previous_anchors -%}
+              <span id="{{ anchor | e }}"></span>
+            {%- endfor -%}
+            {{ entry.title | striptags | e }}</a>
           {% if units_only %}{{ contents(node) }}{% endif %}
         </li>
       {% endif %}

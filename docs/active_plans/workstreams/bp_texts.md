@@ -1,8 +1,72 @@
-# BP Texts workstream ledger
+# Biochemistry textbook workstream ledger
+
+## Local fork cleanup on 2026-12-25
+
+- Removed 15 broken Biology Problems embeds and the HTML snippets, JavaScript, and CSS that
+  supported them. Chapter indexes introduce and link to sections. Existing Markdown exercises
+  remain in the lessons, and Biology Problems remains a separate homework collection.
+- References to the Roosevelt University LibreTexts course use local textbook links where
+  available. Credit comments preserve source titles, available page IDs, authorship, and
+  applicable license terms. The optional LibreTexts importer and editing guides follow this format.
+- The Playwright preflight checks for the built textbook stylesheet. The textbook link regression
+  test replaces the missing-include check and guards against upstream course URLs throughout the
+  book and BPW HTML in chapter indexes. The counts below predate this cleanup.
+
+## Earlier closeout for 2026-12-25
+
+- The instructor adoption guide shows the subject index and buffer example in WebP screenshots.
+  Its walkthrough matches the acetate practice question. Supporting guides cover classroom use,
+  related projects, local setup, editing, architecture, file layout, formats, troubleshooting, and
+  instructor questions. News and release history remain drafts. The human guidance bullets were
+  split to fit the required format.
+- Credits and licenses collected external source records from 158 Markdown files and 15 practice
+  snippets under all 159 other book pages. Lesson search excluded the credits. The source audit
+  verified retention of URLs and 2,041 image uses, with four damaged URLs repaired. It added
+  missing figure and model links, restored the source for Figure 4.5.11, corrected the X-ray caption
+  for Figure 4.5.18, and identified the authors and editor separately for Figures 5.1.20 and 5.1.21.
+  The final correction restores the source for 6SDZ and corrects the HET-s model links. The
+  optional LibreTexts importer records the license origin, such as a PDF footer, in the same credit
+  comment as the source.
+- Sections 1.4.5 and 1.5.1 each have four topic pages. The split preserved 96 figures, summaries,
+  and learning goals. Both builds preserved all 32 saved fragments. In desktop Chromium, two
+  sample bookmarks highlighted their corresponding topic links.
+- The book home, 145 numbered pages, and 475 inline headings have summaries. The inline headings
+  include 266 numbered and 209 unnumbered headings. The hierarchy uses 115 thumbnails. The index
+  has 213 terms and 345 links, of which 276 lead to headings and 69 lead to page tops.
+- After the final model credit corrections, strict production and offline builds passed. The
+  verifier checked 33,176 local `href` and `src` references and 2,640 fragments in each build.
+  Filesystem-discovery pytest reported 4,063 passed, one empty parametrization skipped, and no
+  warnings. Ordinary pytest discovery invokes Git.
+- The final credits check found 841 records and 1,167 links, counting each destination once per
+  page, with zero mismatches. The original external destinations were retained, with four
+  damaged URLs repaired.
+- Editorial follow-up for 1.5.1.2. The isoelectric focusing paragraph gives pH below the pI for
+  both cases. The negatively charged case requires pH above the pI.
+- One helper ran `git status --short` in violation of the owner-only Git instruction. No staging,
+  commit, or publication occurred.
+
+### Documentation report
+
+- `docset-updater` added [FAQ.md](../../FAQ.md), [FILE_FORMATS.md](../../FILE_FORMATS.md), and
+  [TROUBLESHOOTING.md](../../TROUBLESHOOTING.md). `see-also-docs` added
+  [RELATED_PROJECTS.md](../../RELATED_PROJECTS.md).
+- `setup-install-usage-docs` added [INSTALL.md](../../INSTALL.md) and [USAGE.md](../../USAGE.md).
+  `arch-docs` added [CODE_ARCHITECTURE.md](../../CODE_ARCHITECTURE.md) and
+  [FILE_STRUCTURE.md](../../FILE_STRUCTURE.md). `news-release-docs` added unreleased drafts in
+  [NEWS.md](../../NEWS.md) and [RELEASE_HISTORY.md](../../RELEASE_HISTORY.md).
+- `readme-docs` updated [README.md](../../../README.md). The instructor editorial review score
+  rose from 69/100 to 92/100, with the largest gain from the worked example and screenshots. The
+  README prompt now matches the practice question. `screenshot-docs` added
+  [bp_subject_index.webp](../../screenshots/bp_subject_index.webp) and
+  [bp_buffer_example.webp](../../screenshots/bp_buffer_example.webp).
+- `agents-md-fixer` updated [AGENTS.md](../../../AGENTS.md). The documentation pass also updated
+  [HUMAN_GUIDANCE.md](../../HUMAN_GUIDANCE.md), [DESIGN_DECISIONS.md](../../DESIGN_DECISIONS.md),
+  [CHANGELOG.md](../../CHANGELOG.md), and this ledger. The review flagged no documents to move or
+  delete.
 
 ## Earlier import and review
 
-The BP Texts catalog links to Upper-Level Introductory Biochemistry, an independent textbook in
+The textbook catalog links to Upper-Level Introductory Biochemistry, an independent textbook in
 editable Markdown. Its four units contain 14 chapters. Chapter 8 covers enzyme inhibition and
 chapter 9 covers allostery, matching Biology Problems. Readers can choose among 97 sections, 22
 subsections on separate pages and 289 subsections within sections. The book links to all 1,927
@@ -23,7 +87,7 @@ The specification, quality and integration reviews passed. The proofreading list
 intentional edits and removed controls. The comparison found no substantial drop in phrase
 matches between Markdown and HTML.
 
-## Current textbook layout
+## Earlier textbook layout
 
 Students can follow the unit, chapter, section, and subsection hierarchy or go straight to the
 subject index. Simple numbered lists appear at contents headings. The theme uses the MkDocs
@@ -49,7 +113,7 @@ its square thumbnail.
   renders the numbered labels and icons. The editing conventions are in
   [DESIGN_DECISIONS.md](../../DESIGN_DECISIONS.md#biochemistry-textbook-navigation).
 
-### Current verification
+### Earlier layout verification
 
 - Specification, quality, and independent integration reviews passed after the index corrections.
   The integration review checked the chapter 5 breadcrumb, the full path to subsection 1.2.4.4,

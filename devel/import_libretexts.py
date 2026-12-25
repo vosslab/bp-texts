@@ -29,14 +29,15 @@ PAGE_CREDIT = re.compile(
 )
 CREDIT_LICENSE = re.compile(r"is licensed (CC [A-Z-]+ \d\.\d)\b")
 MARKDOWN_LINK = re.compile(
-	r'\[((?:\\[^\n]|[^\[\]\\\n])*)\]\(<?(https?://(?:[^\s()<>"]|\([^\s()]*\))+)>?\)',
+	r'(?<!!)\[((?:\\[^\n]|[^\[\]\\\n])*)\]\(<?(https?://(?:[^\s()<>"]|\([^\s()]*\))+)>?\)',
 )
+SHORT_PAGE_PATH = re.compile(r"/@go/page/(\d+)")
 
 # Preserve the export order, including the two editions of each licensing page.
 MATTER = {
 	"00000_a_Cover": ("front/cover.md", "Cover", "", "Neil Voss"),
 	"00000_a_TitlePage": ("front/title.md", "Title page", "01", ""),
-	"00000_B_InfoPage": ("front/info.md", "Information page", "02", "LibreTexts"),
+	"00000_B_InfoPage": ("front/info.md", "Information page", "02", ""),
 	"00000_C_Table_of_Contents": ("front/contents.md", "Table of contents", "03", ""),
 	"00000_D_Licensing": ("front/licensing_1.md", "Licensing", "04", ""),
 	"00000_E_Preface_from_the_Authors": (
@@ -62,7 +63,7 @@ MATTER = {
 
 @dataclasses.dataclass(frozen=True)
 class SourcePage:
-	"""A source PDF and the metadata used for its local reading page."""
+	"""A source PDF and the metadata used for its local textbook page."""
 
 	pdf: pathlib.Path
 	path: pathlib.Path
@@ -246,7 +247,7 @@ def page_link(title: str, path: pathlib.Path, origin: pathlib.Path) -> str:
 
 
 def section_links(pages: list[SourcePage], overview: SourcePage) -> str:
-	"""Render the overview's source section list as links to the local readings."""
+	"""Render the overview's source section list as local page links."""
 	depth = len(overview.order)
 	lines = ["## Sections" if depth == 1 else "## Subsections", ""]
 	for section in pages:
@@ -288,8 +289,6 @@ def index_text(pages: list[SourcePage]) -> str:
 	index = pathlib.Path("index.md")
 	lines = [
 		f"# {BOOK_TITLE}", "",
-		"This editable edition follows the LibreTexts PDF export. Each reading gives its source credit",
-		"and license. Some figures and passages have separate terms.", "",
 		"## Front matter", "",
 	]
 	units = {1: "Proteins", 2: "Enzymes", 3: "Macromolecules", 4: "Other"}
@@ -315,51 +314,55 @@ def index_text(pages: list[SourcePage]) -> str:
 
 
 def source_note(page: SourcePage) -> str:
-	"""Show distinct source-page, upstream, and adaptation credits."""
-	if page.page_id:
-		original = f"[LibreTexts page {page.page_id}](https://bio.libretexts.org/@go/page/{page.page_id})"
-	elif page.url:
-		source_url = page.url.replace("(", "%28").replace(")", "%29")
-		original = f"[LibreTexts source page]({source_url})"
-	else:
-		original = f"[LibreTexts course text]({BOOK_URL})"
-	notes = [f"**Source** {original}"]
-	if page.credit:
-		notes.append(f"**Source credit** {markdown_text(page.credit.rstrip('.'))}.")
-	else:
-		notes.append("**Source credit** The export does not identify a page author.")
+	"""Render source-page attribution and rights as Markdown for a hidden credit comment."""
+	title = markdown_text(page.title)
+	page_number = f", earlier edition page {page.page_id}" if page.page_id else ""
+	notes = [f"**Source** {title}{page_number}."]
+	credit = page.credit.rstrip(".")
+	if credit and credit.casefold() != "libretexts":
+		notes.append(f"**Source credit** {markdown_text(credit)}.")
+	evidence = f" ({page.license_evidence})" if page.license_evidence else ""
 	if page.license.startswith("CC "):
 		code, version = page.license.removeprefix("CC ").lower().split()
 		link = f"[{page.license}]({CC_URL}{code}/{version}/)"
-		notes.append(f"**Page license** {link} ({page.license_evidence}).")
+		notes.append(f"**Page license** {link}{evidence}.")
 	else:
-		notes.append("**Page license** The export does not declare a license for this page.")
+		notes.append(f"**Page license** The export does not declare a license for this page{evidence}.")
 	if page.upstream_licenses:
-		licenses = ", ".join(page.upstream_licenses)
-		notes.append(f"**Upstream licenses in the PDF** {licenses}.")
+		licenses = []
+		for license_name in page.upstream_licenses:
+			code, version = license_name.removeprefix("CC ").lower().split()
+			licenses.append(f"[{license_name}]({CC_URL}{code}/{version}/)")
+		notes.append(f"**Upstream licenses** {', '.join(licenses)}.")
 	if page.unknown_upstream:
-		notes.append("The source also lists upstream material with no license indicated.")
-	notes.append(
-		"**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms."
-	)
-	content = "\n\n".join(notes)
+		notes.append("The source lists upstream material with no license indicated.")
+	content = "<!-- credit\n" + "\n\n".join(notes) + "\n-->"
 	return content
 
 
 def localize_links(
 	body: str, page: SourcePage, destinations: dict[str, pathlib.Path], titles: dict[pathlib.Path, str],
 ) -> str:
-	"""Point links among the imported chapters to their local copies."""
+	"""Resolve archived course pages locally and keep short page IDs as evidence."""
+	course_path = url_key(BOOK_URL)
+
 	def replace_link(match: re.Match[str]) -> str:
+		label = match[1]
 		url = html.unescape(match[2])
 		parts = urllib.parse.urlsplit(url)
-		if parts.hostname != "bio.libretexts.org" or parts.fragment or parts.query:
+		if parts.hostname != "bio.libretexts.org":
 			return match[0]
-		target = destinations.get(url_key(url))
-		if target is None or target == page.path:
-			return match[0]
-		label = local_link_label(markdown_text(titles[target]))
-		return f"[{label}]({os.path.relpath(target, page.path.parent)})"
+		path = url_key(url)
+		target = destinations.get(path)
+		if target is not None and target != page.path:
+			return page_link(titles[target], target, page.path)
+		short_page = SHORT_PAGE_PATH.fullmatch(path)
+		if short_page and target is None:
+			credit = f"{label} (LibreTexts page {short_page[1]})"
+			return credit
+		if target == page.path or path == course_path or path.startswith(course_path + "/"):
+			return label
+		return match[0]
 	content = MARKDOWN_LINK.sub(replace_link, body)
 	return content
 
@@ -368,7 +371,7 @@ def render_page(
 	pages: list[SourcePage], index: int, body: str,
 	destinations: dict[str, pathlib.Path],
 ) -> str:
-	"""Assemble source material first, followed by its source and license note."""
+	"""Assemble textbook content followed by a hidden source and rights comment."""
 	page = pages[index]
 	blocks = [f"# {markdown_text(display_title(page))}"]
 	body = localize_links(body.strip(), page, destinations, {entry.path: display_title(entry) for entry in pages})
@@ -392,7 +395,7 @@ def render_page(
 		)
 	if body:
 		blocks.append(body)
-	blocks.extend(("## Source and licensing", source_note(page)))
+	blocks.append(source_note(page))
 	content = "\n\n".join(blocks) + "\n"
 	return content
 

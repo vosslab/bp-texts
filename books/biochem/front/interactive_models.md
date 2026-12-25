@@ -6,7 +6,7 @@
 
 ## Optional models in *Fundamentals of Biochemistry*
 
-These links open examples in the original textbook.
+These links open examples in Henry Jakubowski and Patricia Flatt's textbook.
 
 - [Binding](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/05%3A_Protein_Function/5.01%3A__Binding_-_The_First_Step_Toward_Protein_Function) (non-kinetic graphs)
 - [Oxygen binding proteins and allosterism](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/05%3A_Protein_Function/5.03%3A_Oxygen-Binding_Proteins_and_Allosterism) (non-kinetic graphs)
@@ -20,12 +20,11 @@ These links open examples in the original textbook.
 - [Calcium signaling](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.07%3A_Calcium_Signaling)
 - [Regulation of the cell cycle by protein kinases](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.13%3A_Regulation_of_the_Cell_Cycle_by_Protein_Kinases)
 
-## Source and licensing
-
-**Source** [LibreTexts page 158531](https://bio.libretexts.org/@go/page/158531)
+<!-- credit
+**Source** "Embedded Interactive Mathematical Graphs and Models (Vcell and Minisidewider)" (page 158531), *Upper-Level Introductory Biochemistry*,
+original LibreTexts edition.
 
 **Source credit** The export does not identify a page author.
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
-
-**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.
+-->
