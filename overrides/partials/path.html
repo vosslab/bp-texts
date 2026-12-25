@@ -3,22 +3,34 @@
   {% set title = item.title %}
   {% set label = title %}
   {% set icon = "format-paragraph" %}
+  {% set short_title = item.meta.short_title if item.meta else none %}
+  {% set prefix = none %}
   {% if item == nav.homepage %}
     {% set label = "Books" %}
     {% set icon = "bookshelf" %}
-  {% elif item.meta and item.meta.short_title %}
-    {% set label = item.meta.short_title %}
-    {% set icon = "book" %}
   {% elif title.startswith("Unit ") %}
+    {% set unit_number = title.split(" ")[1].rstrip(".") %}
+    {% set prefix = "Unit " ~ unit_number %}
     {% set icon = "layers" %}
   {% else %}
     {% set code = title.split(" ") | first %}
     {% set parts = code.split(".") %}
-    {% if code.replace(".", "").isdigit() and parts | length == 2 %}
-      {% set icon = "book-open-variant" %}
-    {% elif code.replace(".", "").isdigit() and parts | length == 3 %}
-      {% set icon = "file-document" %}
+    {% if code.replace(".", "").isdigit() %}
+      {% if parts | length == 2 %}
+        {% set prefix = "Ch " ~ parts[1] %}
+        {% set icon = "book-open-variant" %}
+      {% elif parts | length == 3 %}
+        {% set prefix = code %}
+        {% set icon = "file-document" %}
+      {% elif parts | length == 4 %}
+        {% set prefix = code %}
+      {% endif %}
+    {% elif short_title %}
+      {% set icon = "book" %}
     {% endif %}
+  {% endif %}
+  {% if short_title and item != nav.homepage %}
+    {% set label = prefix ~ ": " ~ short_title if prefix else short_title %}
   {% endif %}
   <li>
     <a href="{{ item.url | url | e }}"{% if current %} aria-current="page"{% endif %} title="{{ title | e }}">

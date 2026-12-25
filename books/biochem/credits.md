@@ -1,4 +1,4 @@
-<div class="bp-reading" markdown="1">
+<div class="bp-page" markdown="1">
 
 # Credits and licenses
 
@@ -103,7 +103,7 @@ when terms are unclear or absent.
 
 Where available and relevant, BP Texts adapted page summaries from the
 [Roosevelt University biochemistry edition on LibreTexts](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)).
-Refer to the source credit on each reading for its applicable terms. BP Texts wrote summaries
+Refer to the source credit on each page for its applicable terms. BP Texts wrote summaries
 where the source lacked a suitable description.
 
 The [detailed licensing pages](back/licensing_1.md) and

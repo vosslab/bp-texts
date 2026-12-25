@@ -1,4 +1,5 @@
 ---
+short_title: Protein Purification
 thumbnail: thumbnails/protein_purification.svg
 description: >-
   Isolating a protein begins with a mixture of cellular material and proceeds through

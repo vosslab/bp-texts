@@ -1,4 +1,5 @@
 ---
+short_title: Enzyme Thermodynamics
 thumbnail: thumbnails/reaction_energy_landscape.svg
 description: >-
   Gibbs free energy predicts which direction a reaction favors under particular conditions. Enzymes

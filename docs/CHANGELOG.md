@@ -4,15 +4,16 @@
 
 ### Additions and New Features
 - Made the collection home separate from `/biochem/` and kept credits with the book.
-- Added icons and linked breadcrumbs to show where readings sit in the book hierarchy.
+- Added icons and linked breadcrumbs to show where topics sit in the book hierarchy.
 - Added `tests/test_embedded_html.py` to report missing HTML includes with their source lines.
 - Replaced number-only images with text and gave figures and equations descriptive filenames.
 - Replaced four link-only sections and an empty problem page with two biochemistry lessons and seven practice problems with answers.
 - Added student summaries for the biochemistry book and its 137 unit, chapter, section, and
   standalone-subsection pages. Added summaries for 483 subsection headings within
   sections, including 289 numbered and 194 unnumbered headings.
-- Added 115 square SVG thumbnails for units, chapters, and sections. The reading pages reuse
-  the same artwork in their parent menus and use a shared icon for subsections.
+- Added 115 square SVG thumbnails for unit, chapter, and section introductions.
+- Expanded the subject index to 213 terms across 22 letters, with 345 links to pages and headings.
+  Of these, 277 link to specific headings and 68 to page tops.
 
 ### Behavior or Interface Changes
 - Clarified the biology books README description, fixed the biochemistry cover contents link and chapter 9 overview, and consolidated the DNA packing figure credit with its complete source, author, license, and WebP conversion note.
@@ -23,22 +24,23 @@
 - Split enzyme regulation into chapter 8 on inhibition and chapter 9 on allostery to match Biology Problems. Renumbered the remaining chapters through 14 and padded page and asset paths to two digits.
 - Revised the README for professors adopting the texts, pointing to examples and optional homework. Kept PDF import optional and for review only.
 - Moved setup details to `docs/DESIGN_DECISIONS.md` and removed the lecture map.
-- Replaced reading-menu navigation with a unit, chapter, section, and subsection reference
-  hierarchy. Authored contents headings use numbered links, and inline subsections use the MkDocs
-  table of contents. Subject links, full breadcrumbs, destination summaries, and thumbnails guide
-  students to specific information.
-- Added `.bp-subsummary` paragraphs for every four-part numbered H2 on section pages, including
-  seven References and one Additional Resources heading. Unmarked credits, labels, and answer keys
-  stay outside the menus.
+- Added simple numbered links at contents headings and used the native MkDocs table of contents
+  for headings within pages. Breadcrumbs combine numbered prefixes with topic-only short titles
+  on all 137 unit, chapter, section, and standalone subsection pages.
+- Added `.bp-subsummary` paragraphs beneath numbered and unnumbered subsection headings,
+  including seven numbered References headings and one numbered Additional Resources heading.
 - Put 60 long learning goal lists in expandable panels with any goal-specific attributions.
   Page credits and licensing remain visible.
 
 ### Fixes and Maintenance
+- Reworded six subject-index labels with slashes so they pass the Markdown link path check.
+- Refined subject-index links for protein structure, epitopes, matter, and the periodic table so
+  they open the relevant discussion, exercise, or figure.
 - Corrected the salting-out explanation in section 1.4.7.9, updated the review ledger and saved a local proofreading list.
 - Corrected the acid dissociation expression in section 1.2.4.
 - Restored the sequencing exercise, the enzyme class table and the Hofmeister comparison as editable text.
 - Reassembled protein figure captions and fatty acid labels, and replaced a clipped lipid panel with the original molecular models.
-- Cleaned up source links and stray PDF references, and corrected the display of scientific symbols in subsection menus.
+- Cleaned up source links and stray PDF references, and corrected scientific notation in the earlier subsection previews.
 - Removed LibreTexts PDF prompts and copied search controls from lessons, consolidated source credits, and corrected references to the old chapter numbers.
 - Restored missing equations for catalysis, enzyme kinetics and binding as editable text. Replaced instructions for unavailable simulation controls with questions about the graphs.
 - Corrected the micelle and partitioning exercises, completed the truncated solvent-mixing question and labeled the external model files as supplements.
@@ -52,10 +54,15 @@
   credits and identified Servier Medical Art sources via Bioicons in the adapted SVGs.
 - Added hidden answers to Chapter 1 practice and repaired Chapter 2 Exercise 2.6.1 using its
   existing figures.
-- Rewrote nine figure alt descriptions and preserved scientific notation in reading previews.
-- Corrected reading headings while preserving their link fragments, and clarified reversible
+- Rewrote nine figure alt descriptions and preserved scientific notation in the earlier previews.
+- Corrected textbook headings while preserving their link fragments, and clarified reversible
   binding in the Chapter 9 summaries.
 - Added an accessible credits list documenting the sources and changes for 25 adapted thumbnails.
+
+### Removals and Deprecations
+- Retired the separate menu template and Python layout hook. The MkDocs theme now renders
+  introductions and numbered contents links directly. Renamed the stylesheet to
+  `books/assets/textbook.css`.
 
 ## 2026-12-24
 

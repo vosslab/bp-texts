@@ -1,4 +1,5 @@
 ---
+short_title: Nucleic Acids
 thumbnail: thumbnails/dna_double_helix.svg
 description: >-
   The chemistry of DNA supports stable information storage, while RNA folds into shapes suited

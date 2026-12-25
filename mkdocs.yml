@@ -29,9 +29,6 @@ theme:
 plugins:
   - search
 
-hooks:
-  - devel/reading_layout.py
-
 nav:
   - Home: index.md
   - Upper-Level Introductory Biochemistry:
@@ -213,7 +210,7 @@ nav:
       - Detailed licensing report 2: "biochem/back/licensing_2.md"
 
 extra_css:
-  - "assets/reading.css"
+  - "assets/textbook.css"
 
 extra_javascript:
   - "assets/practice.js"

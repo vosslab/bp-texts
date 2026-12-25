@@ -16,7 +16,7 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want to publish with MkDocs Material on GitHub Pages, then transition to Zensical after Spring semester.
 - I prefer the MkDocs site to build with Python tooling alone.
 - The base setup in `~/nsh/PROBLEMS/biology-problems-website/` and `~/nsh/LEGO/nilbc-web/` is a good example.
-- I want the source readings converted into fully editable Markdown, with provenance on every page. I edit the book directly in Markdown and keep each book usable independently of a course.
+- I want the source material converted into fully editable Markdown, with provenance on every page. I edit the book directly in Markdown and keep each book usable independently of a course.
 - I want this independent textbook to stand on its own, with source links and licenses in its credits. Lessons should not include LibreTexts download prompts or copied site navigation.
 - I keep the Pages workflow seed inactive at the repository root throughout site work. Agents edit only that root seed, and I manually install it at `.github/workflows/deploy-pages.yml`.
 - Before pushing, I run all release gates locally, including type checks, lint, unit and browser tests, font checks, audits, and dependency updates. After I install the workflow, GitHub Actions automatically builds and publishes Pages on pushes to `main`; no release gates run in Actions, and pushed content should already compile and work.
@@ -40,9 +40,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want the biochemistry book navigation to use breadcrumbs from unit to chapter to section to
   subsection, with an icon at each level.
 - I want the student edition to have square images for units, chapters, and sections, with
-  short summaries that help students find the right reading down to the subsection level.
-- Reading menus feel strange to me and do not help students find what they need. Students usually
-  look for specific textbook information, so I want the book organized as unit, chapter, section,
-  and subsection, with clear directions showing where each topic lives.
+  short summaries that help students find information down to the subsection level.
+- Students use this textbook as a reference to look up specific information. I want them to see
+  where topics fit by unit, chapter, section, and subsection.
+- I want breadcrumbs to show numbers with short topic titles such as `Ch 5: Protein Purification`.
 - I check embedded HTML snippet paths locally with `pytest` before publishing textbook changes.
 

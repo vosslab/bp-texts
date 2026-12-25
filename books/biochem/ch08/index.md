@@ -1,4 +1,5 @@
 ---
+short_title: Enzyme Inhibition
 thumbnail: thumbnails/inhibitor_blocks_enzyme.svg
 description: >-
   The active site of a protease shows how enzymes make specific bonds easier to break. Inhibitors

@@ -1,4 +1,5 @@
 ---
+short_title: Proteins
 hide: [toc]
 thumbnail: thumbnails/folded_protein.svg
 description: >-
@@ -11,6 +12,6 @@ description: >-
 
 ## Chapters
 
-BP Texts wrote this summary from the readings in this unit. See the
+BP Texts based this summary on the chapters in this unit. See the
 [LibreTexts unit listing](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/01%3A_Unit_1_-_Proteins)
 and [credits and licenses](../credits.md).

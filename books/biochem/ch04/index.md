@@ -1,4 +1,5 @@
 ---
+short_title: Protein Structure and Folding
 thumbnail: thumbnails/protein_folding.svg
 description: >-
   Amino acid sequence sets the possibilities for how proteins fold, assemble, and work.

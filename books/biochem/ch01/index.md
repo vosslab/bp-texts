@@ -1,4 +1,5 @@
 ---
+short_title: Molecules of Life
 thumbnail: thumbnails/molecules_of_life.svg
 description: >-
   Carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur make up much of the molecular

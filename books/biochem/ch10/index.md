@@ -1,4 +1,5 @@
 ---
+short_title: Carbohydrates
 thumbnail: thumbnails/carbohydrate_glycan.svg
 description: >-
   Sugars can join in several orientations and at several positions. The resulting chains can

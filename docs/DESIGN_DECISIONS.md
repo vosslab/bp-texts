@@ -79,32 +79,38 @@ catalog to link to books. Add a directory only when the book has real content.
 [books/biochem/index.md](../books/biochem/index.md), and the per-book Markdown files under
 [books/](../books/)
 
-### Biochemistry chapter structure
+### Biochemistry textbook navigation
 
-**Decision.** Organize biochemistry references as unit, chapter, section, and subsection. Link
-units to their chapters, chapters to their sections, and sections with separate subsection pages
-to those pages. Use simple numbered links at authored contents headings, full breadcrumbs on every
-page, and the existing MkDocs table of contents for subsections within a section. Link the subject
-index prominently from the book and sidebar, and link directly from it to subject headings. Show
-each destination's thumbnail and summary. Keep chapter directories alongside unit directories.
+**Decision.** Organize the textbook as unit, chapter, section, and subsection. Render simple
+numbered links at contents headings using the MkDocs navigation tree. Use icon breadcrumbs and
+the native table of contents for headings within a page. Link the subject index from the book
+home and sidebar. Index entries link directly to relevant pages or headings. Render page
+introductions in the Jinja theme from Markdown metadata, with a summary and a thumbnail where
+provided.
 
 **Why.** Students look up specific textbook information and need to know where a topic lives.
-Numbered links and full breadcrumbs expose its place in the hierarchy, while the subject index
+Numbered links and breadcrumbs expose its place in the hierarchy, while the subject index
 provides direct routes to topics.
 
-**Consequence.** Keep chapter URLs stable and show full named breadcrumbs from unit through the
-current page. Contents links use the book's displayed numbering, including context-specific
-numbering such as `02.04` linking to `1.2.4.4`. Keep summaries in each destination's YAML front
-matter under `description: >-` and square thumbnails on unit, chapter, and section destinations
-with `thumbnail: thumbnails/subject.svg`, relative to the Markdown file. Use the existing MkDocs
-table of contents for inline subsections. Keep page credits and licensing visible in the lesson.
+**Consequence.** Keep chapter URLs stable and chapter directories alongside unit directories.
+Give each unit, chapter, section, and standalone subsection a topic-only `short_title` in YAML.
+Breadcrumbs add the displayed number automatically, with unit labels such as `Unit 1: Proteins`,
+chapter labels such as `Ch 5: Protein Purification`,
+and section or subsection labels such as `1.5.8: Affinity Chromatography`. Keep existing H1 titles
+unchanged. For a contents list, use `Units`, `Chapters`, `Sections`, or `Subsections` as the
+first H2. Contents links use the book's displayed numbering. A section can also link to a
+standalone subsection from its text, as section 1.2.4 does for the worked examples in 1.2.4.4.
+Keep page summaries in YAML front matter under `description: >-`. Set square thumbnails on
+unit, chapter, and section pages with `thumbnail: thumbnails/subject.svg`, relative to the
+Markdown file. Keep inline subsection summaries beneath their headings and page credits and
+licensing visible in the lesson.
 For long learning goal lists, use a `<details class="bp-goals" markdown="1">` block with
 `<summary>Learning goals</summary>` and include any goal-specific attribution inside.
 
-**Owner.** [mkdocs.yml](../mkdocs.yml), [devel/reading_layout.py](../devel/reading_layout.py),
-[overrides/partials/reading.html](../overrides/partials/reading.html),
-[overrides/partials/path.html](../overrides/partials/path.html), and the Markdown sources
-under [books/biochem/](../books/biochem/), including [02.04.md](../books/biochem/ch02/02.04.md).
+**Owner.** [mkdocs.yml](../mkdocs.yml), [overrides/main.html](../overrides/main.html),
+[overrides/partials/path.html](../overrides/partials/path.html),
+[books/assets/textbook.css](../books/assets/textbook.css), and the Markdown under
+[books/biochem/](../books/biochem/), including [subject_index.md](../books/biochem/back/subject_index.md).
 
 ### Chapter-local homework HTML
 
@@ -123,7 +129,7 @@ and the chapter Markdown and HTML files under [books/biochem/](../books/biochem/
 
 ### Public source credits and artwork names
 
-**Decision.** Credit readings with source-page links and their applicable license terms, without
+**Decision.** Credit textbook pages with source-page links and their applicable license terms, without
 putting PDF filenames in public credits. Keep genuine figure numbers in prose or source notes when
 they help identify the material; give artwork files descriptive basenames without figure or page
 numbers. Scientific notation and PDB identifiers may remain in artwork names when they describe
@@ -132,7 +138,7 @@ the content.
 **Why.** Source-page links give readers a useful path to the material and its terms. Descriptive
 artwork names remain meaningful when figures move or their numbering changes.
 
-**Consequence.** Keep source links and license terms with each reading. Name artwork for its
+**Consequence.** Keep source links and license terms with each page. Name artwork for its
 scientific subject, not its source PDF, page, or figure number.
 
 **Owner.** Source references in the Markdown files under [books/biochem/](../books/biochem/) and

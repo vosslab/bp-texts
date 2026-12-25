@@ -23,19 +23,55 @@ The specification, quality and integration reviews passed. The proofreading list
 intentional edits and removed controls. The comparison found no substantial drop in phrase
 matches between Markdown and HTML.
 
-## Student edition
+## Current textbook layout
 
-### Current reference requirements
+Students can follow the unit, chapter, section, and subsection hierarchy or go straight to the
+subject index. Simple numbered lists appear at contents headings. The theme uses the MkDocs
+navigation tree for the links and the native table of contents for headings within each page.
+Section 1.2.4 also links from its text to the worked examples in 1.2.4.4 and their practice
+problems. The destination page shows its summary and, for units, chapters, and sections,
+its square thumbnail.
 
-Students use the book to find specific information. The reference hierarchy is unit, chapter,
-section, and subsection. Units link to chapters, chapters to sections, and sections to separate
-subsection pages. Authored contents headings use simple numbered links. Each page has full named
-breadcrumbs, and the subject index links directly to relevant headings. Inline subsections use
-the existing MkDocs table of contents. Each destination shows its thumbnail and summary.
+- The subject index is linked from the book home and sidebar. It has 213 terms under 22 letter
+  headings and 345 links, including 277 direct heading links and 68 links to page tops.
+- All 137 unit, chapter, section, and standalone subsection pages have topic-only
+  `short_title` metadata. Breadcrumbs add numbers automatically, for example `Unit 1: Proteins`,
+  `Ch 5: Protein Purification`, and `1.5.8: Affinity Chromatography`. Page headings retain
+  their full titles.
 
-The earlier rendered-page preview checks below document the previous menu design and its output.
-They are historical checks, not evidence that the current reference requirements have been
-implemented or verified.
+### Source ownership
+
+- Layout and styling live in [main.html](../../../overrides/main.html) and
+  [textbook.css](../../../books/assets/textbook.css). MkDocs provides the navigation and page metadata.
+- Reference links live in [subject_index.md](../../../books/biochem/back/subject_index.md),
+  the book home and lesson Markdown, and [mkdocs.yml](../../../mkdocs.yml).
+- Breadcrumb topic titles live in page front matter, and [path.html](../../../overrides/partials/path.html)
+  renders the numbered labels and icons. The editing conventions are in
+  [DESIGN_DECISIONS.md](../../DESIGN_DECISIONS.md#biochemistry-textbook-navigation).
+
+### Current verification
+
+- Specification, quality, and independent integration reviews passed after the index corrections.
+  The integration review checked the chapter 5 breadcrumb, the full path to subsection 1.2.4.4,
+  and all 345 index destinations in both builds.
+- The strict MkDocs build, the production Pages build, and the local file-URL build passed. The
+  verifier checked 154 HTML files in each of the production and local builds, including 31,802
+  local `href` and `src` references, 2,915 fragment references, 137 short titles, 411 numbered
+  breadcrumb labels, 483 inline contents links, and 115 square thumbnails. See
+  `LOCAL_ONLY/student-review/reference-final.log`.
+
+  ```bash
+  source source_me.sh && python3 LOCAL_ONLY/student-review/reference.py dist LOCAL_ONLY/student-preview
+  ```
+
+- All 621 summaries and 1,303 retained headings matched the baseline. The build uses the theme
+  directly, and the verifier checked the current summaries and thumbnail paths after removal of the
+  layout hook and its custom metadata warnings.
+- The filesystem-discovery pytest run passed 3,959 tests with one empty parametrization skipped.
+  See `LOCAL_ONLY/student-tests/pytest-filesystem.log`.
+- Verification used source and generated HTML. Browser review and deployment were not performed.
+
+## Earlier student edition preview
 
 ### Workstream evidence
 
@@ -44,13 +80,13 @@ implemented or verified.
   and 57 gaps. See `LOCAL_ONLY/student-sources/comparison.html`,
   `LOCAL_ONLY/student-sources/libretexts_summaries.json`, and
   `LOCAL_ONLY/student-sources/libretexts_summary_gaps.json`.
-- Five pairs of artwork and reading agents covered chapters 1-3, 4-5, 6-9, 10-12, and 13-14 in
+- Five pairs of artwork and editorial agents covered chapters 1-3, 4-5, 6-9, 10-12, and 13-14 in
   parallel. The corresponding artwork slices included unit 1 with chapters 1-3, unit 2 with
   chapters 6-9, unit 3 with chapters 10-12, and unit 4 with chapters 13-14.
-- The editorial agent integrated summaries and source credits. The layout agent integrated
-  thumbnails, breadcrumbs, reading menus, and expandable learning goals into the MkDocs theme.
+- The earlier preview added summaries, source credits, thumbnails, breadcrumbs, linked topic
+  previews, and expandable learning goals.
 - Specification and quality review fixes covered source credits on five landing pages, nine figure
-  alt descriptions, scientific notation in menu previews, and corrected headings with retained
+  alt descriptions, scientific notation in previews, and corrected headings with retained
   link fragments. The sandwich ELISA explanation now describes two antibodies recognizing the same
   antigen, and the chapter 8 and 9 summaries describe reversible uncompetitive binding.
 - The artwork review covered 115 square SVGs. The book credits list 25 adapted thumbnails
@@ -62,7 +98,7 @@ implemented or verified.
   It also verified 15 practice blocks and 138 linked rows in the local source comparison. The
   final proofreading correction names ethene in the chapter 1 apple-ripening example.
 
-### Build and verification
+### Historical build and verification
 
 - The strict and production builds passed with `source source_me.sh && python3 -m mkdocs build --strict`
   and `./devel/build_github_pages.sh`. The built output check covered 154 HTML documents,
@@ -75,13 +111,13 @@ implemented or verified.
   ```
 
 - The local preview build passed. The preview check verified 31,758 local references across 152
-  biochemistry pages and 620 menu links.
+  biochemistry pages and 620 preview links.
 
   ```bash
   source source_me.sh && python3 -m mkdocs build --strict --no-directory-urls --site-dir LOCAL_ONLY/student-preview
   ```
 - Pytest used temporary filesystem discovery and reported 3,979 passed and one skip for the empty
-  `test_init_files` parameter set. See `LOCAL_ONLY/student-tests/pytest-filesystem.log`.
+  `test_init_files` parameter set.
 
   ```bash
   source source_me.sh && python3 LOCAL_ONLY/student-tests/run_pytest_filesystem.py -q -rs tests/ tests/test_embedded_html.py

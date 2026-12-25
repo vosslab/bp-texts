@@ -1,4 +1,5 @@
 ---
+short_title: Membranes and Membrane Proteins
 thumbnail: thumbnails/membrane_protein_overview.svg
 description: >-
   Lipid bilayers form dynamic barriers that separate cells and their compartments. Pumps,

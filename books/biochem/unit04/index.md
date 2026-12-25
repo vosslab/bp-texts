@@ -1,4 +1,5 @@
 ---
+short_title: Other
 hide: [toc]
 thumbnail: thumbnails/cell_signals_and_senses.svg
 description: >-

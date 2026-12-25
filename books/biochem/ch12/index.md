@@ -1,4 +1,5 @@
 ---
+short_title: Lipids
 thumbnail: thumbnails/lipid_bilayer.svg
 description: >-
   Lipids can pack energy into fat droplets, form the bilayers around cells, or act as signals.

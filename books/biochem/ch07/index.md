@@ -1,4 +1,5 @@
 ---
+short_title: Enzyme Kinetics
 thumbnail: thumbnails/enzyme_reaction_rate.svg
 description: >-
   An enzyme's reaction rate reflects how it binds substrate and how quickly it completes the

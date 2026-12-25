@@ -1,4 +1,5 @@
 ---
+short_title: Macromolecules
 hide: [toc]
 thumbnail: thumbnails/macromolecular_collection.svg
 description: >-
@@ -11,6 +12,6 @@ description: >-
 
 ## Chapters
 
-BP Texts wrote this summary from the readings in this unit. See the
+BP Texts based this summary on the chapters in this unit. See the
 [LibreTexts unit listing](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/03%3A_Unit_3_-_Macromolecules)
 and [credits and licenses](../credits.md).

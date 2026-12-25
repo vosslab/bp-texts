@@ -1,4 +1,5 @@
 ---
+short_title: Amino Acids and Peptides
 thumbnail: thumbnails/amino_acids_and_peptides.svg
 description: >-
   Amino acids share a backbone, but their side chains differ in polarity, charge, and

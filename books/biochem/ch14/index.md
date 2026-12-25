@@ -1,4 +1,5 @@
 ---
+short_title: Cell Signaling and the Senses
 thumbnail: thumbnails/cell_signaling_and_senses.svg
 description: >-
   Ligand-gated channels, nuclear hormone receptors, G protein-coupled receptors, and receptor

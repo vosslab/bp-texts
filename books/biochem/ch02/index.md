@@ -1,4 +1,5 @@
 ---
+short_title: Chemistry of Water
 thumbnail: thumbnails/water_chemistry.svg
 description: >-
   Water's polarity shapes the way ions, polar molecules, and nonpolar molecules behave in
