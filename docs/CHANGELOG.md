@@ -19,7 +19,11 @@
 - Moved setup details to `docs/DESIGN_DECISIONS.md` and removed the lecture map.
 
 ### Fixes and Maintenance
+- Corrected the salting-out explanation in section 1.4.7.9, updated the review ledger and saved a local proofreading list.
 - Corrected the acid dissociation expression in section 1.2.4.
+- Restored the sequencing exercise, the enzyme class table and the Hofmeister comparison as editable text.
+- Reassembled protein figure captions and fatty acid labels, and replaced a clipped lipid panel with the original molecular models.
+- Cleaned up source links and stray PDF references, and corrected the display of scientific symbols in subsection menus.
 
 ## 2026-12-24
 

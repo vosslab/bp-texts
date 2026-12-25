@@ -1,21 +1,20 @@
 # BP Texts workstream ledger
 
-The editable import and site passed integration review. The import covers 144 PDFs and 1,348
-pages, with 150 built HTML files. Review included the restored conversion output, editorial
-repairs, source links, and question-bank comparison. Verification reported 1,034 passed and 1
-skipped, with no `__init__` files. The standalone book-to-markdown validator reports only HTML,
-image, and filename findings by design.
+The BP Texts catalog links to Upper-Level Introductory Biochemistry, an independent textbook in
+editable Markdown. Its four units contain 14 chapters. Chapter 8 covers enzyme inhibition and
+chapter 9 covers allostery, matching Biology Problems. Readers can choose among 97 sections, 22
+subsections on separate pages and 289 subsections within sections. The book links to all 1,927
+retained assets. Numbers that appeared as separate images are now text.
 
-| Area | Review status | Evidence or remaining work |
+| Area | Review status | Current evidence |
 | --- | --- | --- |
-| Course map and source import | Reviewed | Full editable import, page provenance, and 12-lecture map for 13 chapters; second conversion repairs reviewed. |
-| Lessons and editorial repairs | Reviewed | Sections 4.5, 7.2.6, 7.2.8, 13.6, and 13.8 reviewed; repairs cover tables, equations, diagrams, and assembled fragmented figures, including preface charts. |
-| BPW practice questions and SVG | Reviewed | Questions and SVG included in the lesson. |
-| Captions and license record | Reviewed | Caption source URLs and license exceptions recorded. |
-| Landing page, credits, and site | Reviewed | Strict build passed; local references checked across 150 HTML files and all 144 PDFs accounted for. |
-| Source links and questions | Reviewed | Added links for missing heme and section 12.3 apparatus; checked multiple-choice options against the question bank. |
-| Browser and deployment | Not performed | No live browser review or deployment. |
+| Source import | Accepted | 144 PDFs with 1,348 pages retain individual source URLs and mixed terms. |
+| Lesson and question quality | Accepted | 15 chapter-local BPW HTML snippets, 16 questions, and 72 answers passed the non-browser JavaScript harness including resets. |
+| README and faculty review | Accepted | All 10 README links returned HTTP 200. The editorial estimate for faculty adoption rose from 43/100 to 94/100. Concrete sample lessons made the largest difference. |
+| Site integration | Accepted | Python-only strict and production builds passed with `source source_me.sh && python3 -m mkdocs build --strict` and `./devel/build_github_pages.sh` without Node on PATH. Checks covered 153 navigation entries, 154 HTML files including 404, 28,366 internal links, and 729 breadcrumb links. |
+| Test integration | Accepted | Pytest used temporary filesystem discovery to avoid Git. Results were 3,729 passed and one empty parametrization skipped. The missing-include negative check detected both paths. |
+| Proofreading review | Review lead | 54 of 1,332 eligible PDF pages had under 75 percent seven-word phrase matches. Review tables, images, and edits using `LOCAL_ONLY/biochemistry-import-review/proofreading.tsv`. |
+| Browser and deployment | Not performed | The local build was verified. No browser review, push, or deployment was performed. The owner manually installs the root workflow. |
 
-WebP conversion and Markdown rendering limits are documented. Structural QA found 42 of 1,332 pages
-with at least 12 source phrases have under 75% phrase matches in editable Markdown. This is a
-proofreading advisory because tables and other content are often rendered as images.
+The specification, quality and integration reviews passed. The phrase matches help prioritize
+proofreading.
