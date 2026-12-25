@@ -67,9 +67,11 @@ the picture.
 **Why.** Image conversion can discard the model data that iCn3D appends to an exported PNG.
 Students can download the coordinates and restore the view even if the picture changes.
 
-**Consequence.** Do not add JPEG or PNG raster assets to books. Name the iCn3D triplet
-`subject_icn3d.webp`, `subject_icn3d.pdb`, and `subject_icn3d_state.txt`. Other standalone PDB
-downloads remain coordinate-only unless they have a saved view.
+**Consequence.** Each figure serves a teaching purpose. Use a Goodsell illustration for a
+structural overview and keep a labeled view when students need to identify specific contacts.
+The PDB supplies coordinates for a molecular viewer. Include a saved view only when it helps
+students reproduce a particular selection or orientation. A model download can reuse the
+lesson's existing illustration.
 
 **Owner.** [FILE_FORMATS.md](FILE_FORMATS.md) and [books/](../books/).
 

@@ -56,9 +56,31 @@ description: >-
 - Use WebP at quality 95 or 90 for local raster illustrations and animations in `books/`.
   Encode still images from their originals with `cwebp -q 95` or `cwebp -q 90`. Use SVG for
   vector artwork.
-- In the lesson's `_assets/` directory, keep a saved iCn3D model's picture, coordinates and
-  view together as `subject_icn3d.webp`, `subject_icn3d.pdb` and `subject_icn3d_state.txt`.
-  A standalone PDB download needs only the coordinates.
+- Put molecular coordinates in the lesson's `_assets/` directory. A PDB file works on its own.
+  For a specific iCn3D selection, pair `subject_icn3d.pdb` with `subject_icn3d_state.txt`.
+  Use the clearest illustration in the lesson and avoid duplicate viewer screenshots.
+
+### Rebuild the TAS1R3 illustration
+
+The [taste lesson](../books/biochem/ch14/14.08.md) uses the full docked TAS1R3 subunit to
+locate sucrose. The [scene](../devel/illustrations/sucrose_bound_tas1r3.json) enlarges the
+ligand atoms for visibility. The two labeled close-ups show individual contacts.
+
+From the repository root, fill blank B-factor fields in a temporary copy for the renderer.
+This preserves the coordinates and all reported B-factors. The Goodsell renderer
+(`illustrate` 26.12.0) writes WebP at quality 90 by default.
+
+```sh
+assets=books/biochem/ch14/14.08_assets
+mkdir -p LOCAL_ONLY/sucrose-art
+input=LOCAL_ONLY/sucrose-art/review.pdb
+awk '/^(ATOM  |HETATM)/ && substr($0,61,6) ~ /^ +$/ {
+    $0 = substr($0,1,60) "  0.00" substr($0,67)
+} { print }' "$assets/sucrose_bound_tas1r3_icn3d.pdb" > "$input"
+"$HOME/nsh/RUST/goodsell-oxillustrate-rs/target/release/illustrate" "$input" \
+    --style goodsell --scene devel/illustrations/sucrose_bound_tas1r3.json \
+    --output "$assets/sucrose_bound_tas1r3.webp"
+```
 
 ## Works and page sources
 

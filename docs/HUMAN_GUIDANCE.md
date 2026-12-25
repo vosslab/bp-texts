@@ -26,6 +26,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   sources. Keep the book's molecular model files with their lessons.
 - I use WebP at `-q 95` or `-q 90` for local raster images. I don't need lossless encoding.
   Keep PNG and JPEG files out of `books/`.
+- Keep the PDF import functions available for future books. I edit the textbook in Markdown.
+- I prefer Goodsell-style images from `~/nsh/RUST/goodsell-oxillustrate-rs/` for protein
+  structures. Follow the image replacement checklist from my slide builder.
 - I keep the Pages workflow seed inactive at the repository root throughout site work. Agents edit only that root seed, and I manually install it at `.github/workflows/deploy-pages.yml`.
 - Before pushing, I run all release gates locally, including type checks, lint, unit and browser
   tests, font checks, audits, and dependency updates. After workflow installation, GitHub Actions

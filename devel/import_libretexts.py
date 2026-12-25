@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import the local BCHM 355/455 LibreTexts export into editable Markdown."""
+"""Recover editable review drafts from the original biochemistry PDF export."""
 
 import argparse
 import dataclasses
@@ -7,15 +7,15 @@ import html
 import os
 import pathlib
 import re
-import subprocess
 import tempfile
 import urllib.parse
 
 import pymupdf
 
 
-PDF_DIR = pathlib.Path("LOCAL_ONLY/Upper-Level_Introductory_Biochemistry")
-REVIEW_DIR = pathlib.Path("LOCAL_ONLY/biochemistry-import-review")
+PROJECT_DIR = pathlib.Path(__file__).resolve().parents[1]
+PDF_DIR = PROJECT_DIR / "LOCAL_ONLY/Upper-Level_Introductory_Biochemistry"
+REVIEW_DIR = PROJECT_DIR / "LOCAL_ONLY/biochemistry-import-review"
 BOOK_URL = (
 	"https://bio.libretexts.org/Courses/Roosevelt_University/"
 	"BCHM_355_455_Biochemistry_%28Roosevelt_University%29"
@@ -76,15 +76,6 @@ class SourcePage:
 	credit: str
 	upstream_licenses: tuple[str, ...]
 	unknown_upstream: bool
-
-
-def get_repo_root() -> pathlib.Path:
-	"""Resolve the owning checkout from the command's working directory."""
-	result = subprocess.run(
-		["git", "rev-parse", "--show-toplevel"], check=True, capture_output=True, text=True,
-	)
-	root = pathlib.Path(result.stdout.strip())
-	return root
 
 
 def url_key(url: str) -> str:
@@ -406,7 +397,7 @@ def write_new_text(path: pathlib.Path, content: str) -> None:
 		stream.write(content)
 
 
-def import_pages(pages: list[SourcePage], output_dir: pathlib.Path) -> None:
+def import_pages(pages: list[SourcePage], output_dir: pathlib.Path, *, quality: int = 95) -> None:
 	"""Write new pages and their figures without replacing existing files."""
 	import libretexts_pdf
 
@@ -423,7 +414,7 @@ def import_pages(pages: list[SourcePage], output_dir: pathlib.Path) -> None:
 			raise FileExistsError(f"Review existing assets before importing {target}: {asset_dir}")
 		with tempfile.TemporaryDirectory(dir=target.parent) as staging:
 			staged_assets = pathlib.Path(staging) / asset_dir.name
-			body = libretexts_pdf.convert(page.pdf, staged_assets)
+			body = libretexts_pdf.convert(page.pdf, staged_assets, quality=quality)
 			content = render_page(pages, index, body, destinations)
 			if staged_assets.exists():
 				staged_assets.rename(asset_dir)
@@ -433,15 +424,24 @@ def import_pages(pages: list[SourcePage], output_dir: pathlib.Path) -> None:
 	print(f"Imported {written} of {len(pages)} source PDFs. Existing Markdown was preserved.")
 
 
-def main() -> None:
-	"""Import the book with the local source export as the only content input."""
+def parse_args() -> argparse.Namespace:
+	"""Accept local review paths and the supported WebP quality settings."""
 	parser = argparse.ArgumentParser(description=__doc__)
-	parser.add_argument("--output", type=pathlib.Path, help="write a review copy to this directory")
+	parser.add_argument("--pdf-dir", type=pathlib.Path, default=PDF_DIR, help="biochemistry export directory")
+	parser.add_argument("--output", type=pathlib.Path, default=REVIEW_DIR, help="directory for review drafts")
+	parser.add_argument("-q", "--quality", type=int, choices=(90, 95), default=95, help="WebP quality (default 95)")
 	parser.add_argument("--index-only", action="store_true", help="create only the textbook contents")
 	args = parser.parse_args()
-	root = get_repo_root()
-	pdf_dir = root / PDF_DIR
-	output_dir = args.output if args.output else root / REVIEW_DIR
+	if args.output.resolve().is_relative_to((PROJECT_DIR / "books").resolve()):
+		parser.error("Choose a review directory outside books/.")
+	return args
+
+
+def main() -> None:
+	"""Recover source material for review without touching maintained lessons."""
+	args = parse_args()
+	pdf_dir = args.pdf_dir
+	output_dir = args.output
 	pdf_files = list(pdf_dir.glob("*.pdf"))
 	if not pdf_files:
 		raise FileNotFoundError(f"No source PDFs in {pdf_dir}")
@@ -452,7 +452,7 @@ def main() -> None:
 	if not index.exists():
 		write_new_text(index, index_text(pages))
 	if not args.index_only:
-		import_pages(pages, output_dir)
+		import_pages(pages, output_dir, quality=args.quality)
 
 
 if __name__ == "__main__":

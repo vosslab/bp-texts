@@ -29,3 +29,13 @@ source source_me.sh && python3 -m mkdocs --version
 
 See [USAGE.md](USAGE.md) to build or preview the book with the configured theme and extensions.
 
+## Optional PDF import
+
+Only the [PDF recovery tools](USAGE.md#recover-a-pdf-for-review) need PyMuPDF and Pillow.
+Both are listed in [pip_requirements-dev.txt](../pip_requirements-dev.txt). To install just
+those two packages, run this command from the repository root.
+
+```bash
+source source_me.sh && python3 -m pip install 'pymupdf>=2.2' pillow
+```
+

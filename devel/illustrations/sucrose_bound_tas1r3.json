@@ -1,0 +1,60 @@
+{
+  "width": 1200,
+  "height": 900,
+  "orientation": [180, 45, 0],
+  "background": [1, 1, 1],
+  "framing": {
+    "margin": 48
+  },
+  "shadows": {
+    "enabled": true,
+    "decrement": 0.0023,
+    "slope": 2,
+    "threshold": 1,
+    "brightness_floor": 0.26
+  },
+  "outlines": {
+    "adaptive": false,
+    "contour_enabled": true,
+    "subunit_enabled": true,
+    "residue_enabled": false,
+    "kernel": 3,
+    "depth_min": 0,
+    "depth_max": 5
+  },
+  "atom_rules": [
+    {
+      "selector": {
+        "kind": "hetero",
+        "residue_name": "LIG",
+        "element": "O"
+      },
+      "color": [0.92, 0.20, 0.20],
+      "radius": 2.2
+    },
+    {
+      "selector": {
+        "kind": "hetero",
+        "residue_name": "LIG",
+        "element": "C"
+      },
+      "color": [0.98, 0.72, 0.12],
+      "radius": 2.2
+    },
+    {
+      "selector": {
+        "kind": "hetero",
+        "residue_name": "LIG"
+      },
+      "color": [0.98, 0.72, 0.12],
+      "radius": 2.0
+    },
+    {
+      "selector": {
+        "kind": "polymer"
+      },
+      "color": [0.50, 0.39, 0.70],
+      "radius": 1.55
+    }
+  ]
+}

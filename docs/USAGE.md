@@ -48,6 +48,22 @@ A successful build prints `Built dist/ for GitHub Pages.` Look for the catalog a
 `dist/.nojekyll`. The build output also includes the generated credits at
 `dist/biochem/credits/index.html`.
 
+## Recover a PDF for review
+
+The optional [PDF converter](../devel/libretexts_pdf.py) recovers Markdown and WebP figures.
+The [batch importer](../devel/import_libretexts.py) knows the original biochemistry export's
+catalog and numbering. Run it from the repository root with the local export in
+`LOCAL_ONLY/Upper-Level_Introductory_Biochemistry/`.
+
+```bash
+source source_me.sh && python3 devel/import_libretexts.py --output LOCAL_ONLY/biochemistry-import-review
+```
+
+Use `--pdf-dir` to point to an export stored elsewhere. Keep the review output outside `books/`.
+Existing Markdown is preserved. WebP quality defaults to 95. Use `-q 90` for smaller figures.
+Check the source authors, terms, illustrations and links before adapting a passage to the
+[book's Markdown format](FILE_FORMATS.md). The site builds from the edited pages in `books/`.
+
 ## Open a model download
 
 Use the WebP link for a still image. To explore a model, download its coordinates (PDB) and

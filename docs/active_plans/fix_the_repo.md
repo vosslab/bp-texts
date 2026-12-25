@@ -240,8 +240,8 @@ sources:
   generated books remain independent of that host.
 - Agents do not run Git and the hook blocks `rm` on these paths, so give the owner one ready-to-paste
   delete command.
-- Exit criteria: a case-insensitive search for `libretexts` finds nothing in `books/`, `devel/`,
-  `tools/`, the README or requirements. Each local model opens in iCn3D.
+- Exit criteria: published lessons and assets contain no former-host branding or URLs. The
+  optional local PDF importer can recognize the export format. Verify local model downloads.
 - Parallel-plan ready: yes, by chapter.
 
 ### Milestone: M5 summaries
@@ -298,7 +298,7 @@ The filesystem runner is used because ordinary pytest discovery calls Git.
 | Attribution lost in cleanup | License breach | Author missing from the before/after check | M3 reviewer | M3 before M4; delete reports last |
 | Noncommercial pages limit reuse | Book is not fully CC BY | Someone reuses it commercially | Owner | Label accurately; list pages for later rewriting |
 | Recolor hides a scientific distinction | Misleading figure | Two objects share a color | M2 reviewer | 8-image trial, then review all 115 |
-| iCn3D cannot load models from GitHub Pages | Broken "alternate view" links | Cross-site load fails | M4 implementer | Test one after the first deploy; otherwise offer download only |
+| A published model download fails | Students cannot restore the view | Missing or incorrect model file | M4 implementer | Check a PDB and its saved view after the first deployment |
 
 ## Rollout and release checklist
 
@@ -307,7 +307,7 @@ The filesystem runner is used because ordinary pytest discovery calls Git.
 - [ ] Owner runs the delete command
 - [ ] Owner reviews the local preview in light and dark modes
 - [ ] Owner commits and pushes
-- [ ] After deploy, open one iCn3D "alternate view" link
+- [ ] After deployment, download one PDB and its matching saved view and open them in iCn3D
 
 ## Documentation close-out requirements
 

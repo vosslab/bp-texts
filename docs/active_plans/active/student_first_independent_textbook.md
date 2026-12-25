@@ -3,7 +3,7 @@
 ## Context
 
 The book started as a fork of the owner's LibreTexts course and still carries that history: LibreTexts
-names, links, credits, historical pages and import tools. LibreTexts wrote none of the content. The
+names, links, credits and historical pages. LibreTexts wrote none of the content. The
 landing pages are bare link lists, breadcrumbs start at the site catalog, and the theme is teal
 instead of the course purple.
 
@@ -23,7 +23,8 @@ legacy scaffolding.
 - A student can go from units to chapters to sections by reading cards with a picture and a description.
 - Breadcrumbs start at the unit.
 - The book credits the people who wrote it, with the license each author gave.
-- No LibreTexts name or URL remains in the book, tools or current docs.
+- No LibreTexts name or URL remains in published book or site content. The local import adapter may
+  recognize source URLs and export conventions.
 - The site uses the Biochemistry Lecture purple, with a distinct shade for each unit.
 
 ## Design philosophy
@@ -44,7 +45,8 @@ but it leaves entries such as "Edition page 154216", which tell a reader nothing
 - Build unit, chapter and section cards, and unit-first breadcrumbs.
 - Apply the purple theme in light and dark modes, and recolor 115 thumbnails.
 - Replace page-level source prose with a works registry.
-- Remove LibreTexts links, historical pages and import tools. Host the model files locally.
+- Remove LibreTexts links and historical pages from published book content. Retain optional PDF
+  import tooling for future source exports.
 - Review all 145 summaries against the genetics guide.
 - Update guidance and docs that contradict these decisions.
 
@@ -153,7 +155,7 @@ sources:
 | M1 | Structure hook, templates | Navigation and cards |
 | M2 | CSS tokens, thumbnails | Rendered pages in both color modes |
 | M3 | Works registry, credits hook | Attribution accuracy |
-| M4 | Lesson links, models, retired tools | No LibreTexts left |
+| M4 | Lesson links, models, historical pages | Independent published book |
 | M5 | Summaries | Accuracy and guide fit |
 | M6 | Docs, tests | Closeout |
 
@@ -170,7 +172,7 @@ sources:
 | `books/biochem/**/*.md` | Front matter, link cleanup, summaries; remove magic H2s and `previous_anchors` |
 | `books/biochem/**/thumbnails/*.svg` | Recolor in place |
 | `books/biochem/front/{contents,cover,info,licensing_1,licensing_2}.md`, `back/licensing_{1,2}.md` and unused assets | Delete after M3 extracts their license facts |
-| `devel/import_libretexts.py`, `devel/libretexts_pdf.py`, `tools/libretexts/`, `pymupdf` requirement | Retire |
+| `devel/import_libretexts.py`, `devel/libretexts_pdf.py`, `pymupdf` and `pillow` development requirements | Retain as optional review-draft import tooling |
 | `tests/test_textbook_links.py`, `tests/playwright/smoke.spec.ts` | Update; new |
 | `docs/`, `README.md` | See documentation close-out |
 
@@ -181,7 +183,7 @@ sources:
 | M1 | Student navigation | Structure hook, cards, breadcrumbs | Students choose by reading |
 | M2 | Purple theme | Tokens, unit shades, thumbnails | Matches the course |
 | M3 | Real authorship | Works registry, honest licenses | Credits name people |
-| M4 | LibreTexts removal | Links, models, history, tools | Fully independent |
+| M4 | LibreTexts removal | Published links, models, history | Fully independent published book |
 | M5 | Summaries | Review 145 descriptions | Cards read well |
 | M6 | Closeout | Docs, tests, full build | Ready to commit |
 
@@ -231,14 +233,15 @@ sources:
   - **Original source elsewhere:** link there.
   - **Bibliography entry:** keep author, title and year; drop the host. Section 3.11.5 has the most.
   - **LibreTexts-only further reading:** drop the link and keep the sentence if it still makes sense.
-  - **Model files:** save in the page's `_assets/` folder. Keep iCn3D PNGs byte-for-byte, because they
-    may carry model data that WebP conversion would destroy.
-- Retire the historical pages and importer. First copy the importer to `LOCAL_ONLY/`, since the
-  genetics PDFs may need it.
+  - **Model files:** save in the page's `_assets/` folder. Extract the iCn3D coordinates and saved
+    view before converting the picture to WebP at quality 95 or 90. Check both downloads in iCn3D.
+- Retire the historical pages after preserving their license facts. Retain the importer as a
+  source-aware, optional review-draft tool. It may recognize a source host in input, while
+  generated books remain independent of that host.
 - Agents do not run Git and the hook blocks `rm` on these paths, so give the owner one ready-to-paste
   delete command.
-- Exit criteria: a case-insensitive search for `libretexts` finds nothing in `books/`, `devel/`,
-  `tools/`, the README or requirements. Each local model opens in iCn3D.
+- Exit criteria: published lessons and assets contain no former-host branding or URLs. The
+  optional local PDF importer can recognize the export format. Verify local model downloads.
 - Parallel-plan ready: yes, by chapter.
 
 ### Milestone: M5 summaries
@@ -261,10 +264,10 @@ sources:
 
 ## Test and verification strategy
 
-**Permanent tests** (three, each protecting a lasting decision)
+**Permanent tests**
 
 - `tests/test_textbook_links.py`: no LibreTexts name or URL in `books/`. On failure, cite the author or
-  link locally. Keep the existing BPW rule.
+  link locally. Keep the existing BPW rule and check that local raster images are WebP files.
 - A small pytest for the structure hook: sample paths give the right level, number and trail.
 - `tests/playwright/smoke.spec.ts`: click home, unit, chapter, section, then return by breadcrumb.
 
@@ -295,7 +298,7 @@ The filesystem runner is used because ordinary pytest discovery calls Git.
 | Attribution lost in cleanup | License breach | Author missing from the before/after check | M3 reviewer | M3 before M4; delete reports last |
 | Noncommercial pages limit reuse | Book is not fully CC BY | Someone reuses it commercially | Owner | Label accurately; list pages for later rewriting |
 | Recolor hides a scientific distinction | Misleading figure | Two objects share a color | M2 reviewer | 8-image trial, then review all 115 |
-| iCn3D cannot load models from GitHub Pages | Broken "alternate view" links | Cross-site load fails | M4 implementer | Test one after the first deploy; otherwise offer download only |
+| A published model download fails | Students cannot restore the view | Missing or incorrect model file | M4 implementer | Check a PDB and its saved view after the first deployment |
 
 ## Rollout and release checklist
 
@@ -304,7 +307,7 @@ The filesystem runner is used because ordinary pytest discovery calls Git.
 - [ ] Owner runs the delete command
 - [ ] Owner reviews the local preview in light and dark modes
 - [ ] Owner commits and pushes
-- [ ] After deploy, open one iCn3D "alternate view" link
+- [ ] After deployment, download one PDB and its matching saved view and open them in iCn3D
 
 ## Documentation close-out requirements
 
@@ -314,7 +317,8 @@ The filesystem runner is used because ordinary pytest discovery calls Git.
   hook, works registry and color entries.
 - `docs/REPO_COLOR_PALETTE.md` (new): book and unit color assignments.
 - `docs/FILE_FORMATS.md`, `CODE_ARCHITECTURE.md`, `FILE_STRUCTURE.md`, `INSTALL.md`, `USAGE.md`,
-  `RELEASE_HISTORY.md` and `README.md`: match the new contracts and drop the importer.
+  `RELEASE_HISTORY.md` and `README.md`: match the new contracts and document optional
+  review-draft import tooling.
 - `docs/CHANGELOG.md`: update at each milestone. Past entries keep their mentions of LibreTexts as history.
 - Move this plan to `docs/archive/` when finished (owner, with `git mv`).
 

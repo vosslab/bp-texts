@@ -21,6 +21,9 @@
 - Refreshed the README WebP screenshots of the subject index and buffer example for the purple theme.
 
 ### Behavior or Interface Changes
+- Replaced four viewer screenshots in the taste lesson with a Goodsell illustration of sucrose
+  docked to TAS1R3. Kept the labeled contact diagrams, grouped optional model downloads, and
+  recorded the editable scene and rendering command.
 - Clarified the biology books README description, fixed the biochemistry cover contents link and chapter 9 overview, and consolidated the DNA packing figure credit with its complete source, author, license, and WebP conversion note.
 - Before retiring the embeds, moved biochemistry question HTML into chapter `bpw/` folders,
   updated chapter includes and the Pages exclusion pattern, and replaced the duplicate buffer-ratio
@@ -56,6 +59,8 @@
   students choose what to read. Added the biochemistry summary writing guide.
 
 ### Fixes and Maintenance
+- Retained the PDF import functions and their optional development dependencies. The importer
+  now accepts local review paths, runs without Git and writes WebP at quality 95 or 90.
 - Converted 20 PNGs and two single-frame GIFs to WebP at quality 95. Preserved the coordinates
   and saved views of 19 iCn3D models in separate PDB and text downloads. Updated the lessons
   and added a WebP check for local raster artwork.
@@ -110,8 +115,8 @@
 - Removed project and agent self-credit from the textbook. Source authors and reuse terms appear
   in the book's credits.
 - Replaced lesson links to the former host and moved 25 supplemental assets into the book,
-  including 21 iCn3D models. Excluded seven historical pages from the student build and backed
-  up the two retired PDF importer scripts for the owner.
+  including 21 iCn3D models. Excluded seven historical pages from the student preview and backed
+  up the two PDF importer scripts.
 
 ### Developer Tests and Notes
 
