@@ -2,14 +2,14 @@
   <title id="title">Membrane pore</title>
   <desc id="desc">A cutaway pore-forming protein has a wide opening through the lipid bilayer.</desc>
   <rect width="160" height="160" fill="#fff1da"/>
-<ellipse cx="81" cy="87" rx="60" ry="31" fill="#f8d6a9" stroke="#183c50" stroke-width="3"/>
-<path d="M22 88 Q30 111 81 117 Q130 116 140 89 V105 Q128 126 81 130 Q35 126 22 105 Z" fill="#edbd85" stroke="#183c50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="81" cy="87" rx="60" ry="31" fill="#f8d6a9" stroke="#492c46" stroke-width="3"/>
+<path d="M22 88 Q30 111 81 117 Q130 116 140 89 V105 Q128 126 81 130 Q35 126 22 105 Z" fill="#edbd85" stroke="#492c46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M40 105 l0 13 M52 111 l0 12 M65 115 l0 12 M96 116 l0 11 M109 113 l0 10 M124 107 l0 11" fill="none" stroke="#ad7555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M48 66 Q80 44 113 65 L108 101 Q106 116 80 119 Q54 116 52 101 Z" fill="#218d87" stroke="#183c50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M58 85 L63 109 M74 90 L77 116 M99 87 L98 112" fill="none" stroke="#91d4c5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="80" cy="65" rx="34" ry="23" fill="#91d4c5" stroke="#183c50" stroke-width="3"/>
-<ellipse cx="80" cy="64" rx="21" ry="12" fill="#183c50" stroke="#183c50" stroke-width="3"/>
-<path d="M62 68 Q80 77 98 68" fill="none" stroke="#567a88" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="79" cy="32" r="6" fill="#ee816d" stroke="#183c50" stroke-width="2"/>
+<path d="M48 66 Q80 44 113 65 L108 101 Q106 116 80 119 Q54 116 52 101 Z" fill="#9468a2" stroke="#492c46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 85 L63 109 M74 90 L77 116 M99 87 L98 112" fill="none" stroke="#d6b7e8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="80" cy="65" rx="34" ry="23" fill="#d6b7e8" stroke="#492c46" stroke-width="3"/>
+<ellipse cx="80" cy="64" rx="21" ry="12" fill="#492c46" stroke="#492c46" stroke-width="3"/>
+<path d="M62 68 Q80 77 98 68" fill="none" stroke="#846a82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="79" cy="32" r="6" fill="#ee816d" stroke="#492c46" stroke-width="2"/>
 <path d="M80 41 v18 m-4 -5 l4 5 4 -5" fill="none" stroke="#ee816d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

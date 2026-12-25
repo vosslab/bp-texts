@@ -4,36 +4,36 @@
   <rect width="160" height="160" fill="#fff1da"/>
   <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
     <g id="branched-sugar-chain">
-      <path d="M23 107 L58 92 L94 107 L131 90 M94 107 V61 L127 43" fill="none" stroke="#153f4a" stroke-width="5"/>
+      <path d="M23 107 L58 92 L94 107 L131 90 M94 107 V61 L127 43" fill="none" stroke="#472f48" stroke-width="5"/>
       <g transform="translate(23 107) scale(0.52)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#153f4a" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#153f4a" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#153f4a" stroke-width="2.5"/>
+        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
+        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
+        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(58 92) scale(0.52)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#153f4a" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#153f4a" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#153f4a" stroke-width="2.5"/>
+        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
+        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
+        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(94 107) scale(0.52)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#153f4a" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#153f4a" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#153f4a" stroke-width="2.5"/>
+        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
+        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
+        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(131 90) scale(0.52)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#153f4a" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#153f4a" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#153f4a" stroke-width="2.5"/>
+        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
+        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
+        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(94 61) scale(0.52)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#a9d6c7" stroke="#153f4a" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#153f4a" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#153f4a" stroke-width="2.5"/>
+        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#d5c1e6" stroke="#472f48" stroke-width="4"/>
+        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
+        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(127 43) scale(0.52)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#a9d6c7" stroke="#153f4a" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#153f4a" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#153f4a" stroke-width="2.5"/>
+        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#d5c1e6" stroke="#472f48" stroke-width="4"/>
+        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
+        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
       </g>
     </g>
   </g>

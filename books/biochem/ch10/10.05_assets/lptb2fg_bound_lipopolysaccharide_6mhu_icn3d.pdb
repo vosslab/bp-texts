@@ -1,0 +1,402 @@
+HEADER    PDB From iCn3D                                      1
+TITLE     JSG
+HETATM    1  C4  LIG A   1     115.648 107.076 105.787  1.00                 C  
+HETATM    2  C5  LIG A   1     115.133 107.888 104.590  1.00                 C  
+HETATM    3  C6  LIG A   1     113.618 107.627 104.402  1.00                 C  
+HETATM    4  C7  LIG A   1     115.084 109.846 109.474  1.00                 C  
+HETATM    5  C8  LIG A   1     115.565 110.644 110.691  1.00                 C  
+HETATM    6  N2  LIG A   1     115.890 109.834 108.399  1.00                 N  
+HETATM    7  C3  LIG A   1     116.460 107.971 106.747  1.00                 C  
+HETATM    8  C1  LIG A   1     115.312 110.002 105.946  1.00                 C  
+HETATM    9  C2  LIG A   1     115.478 109.078 107.201  1.00                 C  
+HETATM   10  CAL LIG A   1     110.644 113.615 107.175  1.00                 C  
+HETATM   11  CAN LIG A   1     110.912 113.753 108.665  1.00                 C  
+HETATM   12  CAP LIG A   1     112.395 113.971 108.810  1.00                 C  
+HETATM   13  CAR LIG A   1     113.096 112.672 108.340  1.00                 C  
+HETATM   14  CAT LIG A   1     112.709 112.316 106.935  1.00                 C  
+HETATM   15  CAV LIG A   1     113.128 110.860 106.804  1.00                 C  
+HETATM   16  CAX LIG A   1     112.206 105.858 102.789  1.00                 C  
+HETATM   17  CBA LIG A   1     112.747 107.157 102.146  1.00                 C  
+HETATM   18  CBB LIG A   1     113.963 106.875 101.251  1.00                 C  
+HETATM   19  CBC LIG A   1     113.970 107.966 100.174  1.00                 C  
+HETATM   20  CBE LIG A   1     112.895 107.496  99.181  1.00                 C  
+HETATM   21  CBG LIG A   1     111.501 107.557  99.952  1.00                 C  
+HETATM   22  CBI LIG A   1     110.528 106.354  99.792  1.00                 C  
+HETATM   23  CBK LIG A   1     109.708 106.461  98.509  1.00                 C  
+HETATM   24  CBM LIG A   1     115.963 109.639 101.548  1.00                 C  
+HETATM   25  CBP LIG A   1     115.919 109.462 100.034  1.00                 C  
+HETATM   26  CBQ LIG A   1     115.151 110.651  99.454  1.00                 C  
+HETATM   27  CBR LIG A   1     115.414 110.752  97.962  1.00                 C  
+HETATM   28  CBT LIG A   1     116.907 110.923  97.752  1.00                 C  
+HETATM   29  CBV LIG A   1     117.627 109.694  98.290  1.00                 C  
+HETATM   30  CBX LIG A   1     119.147 109.869  98.201  1.00                 C  
+HETATM   31  CBZ LIG A   1     119.589 110.172  96.769  1.00                 C  
+HETATM   32  CCB LIG A   1     113.166 105.939  97.285  1.00                 C  
+HETATM   33  CCC LIG A   1     114.538 105.736  96.611  1.00                 C  
+HETATM   34  CCD LIG A   1     114.715 106.774  95.526  1.00                 C  
+HETATM   35  CCE LIG A   1     113.524 106.803  94.528  1.00                 C  
+HETATM   36  CCF LIG A   1     112.149 106.759  95.222  1.00                 C  
+HETATM   37  CCG LIG A   1     111.333 105.468  94.919  1.00                 C  
+HETATM   38  CCH LIG A   1     111.466 105.037  93.451  1.00                 C  
+HETATM   39  CCO LIG A   1     116.859 107.571  94.893  1.00                 C  
+HETATM   40  CCP LIG A   1     116.910 108.296  93.562  1.00                 C  
+HETATM   41  CCQ LIG A   1     117.387 107.302  92.498  1.00                 C  
+HETATM   42  CCR LIG A   1     118.772 106.733  92.871  1.00                 C  
+HETATM   43  CCS LIG A   1     118.677 106.075  94.247  1.00                 C  
+HETATM   44  CCT LIG A   1     120.053 105.566  94.690  1.00                 C  
+HETATM   45  CCU LIG A   1     119.988 104.060  94.958  1.00                 C  
+HETATM   46  CDB LIG A   1     118.973 102.841  96.704  1.00                 C  
+HETATM   47  CDC LIG A   1     117.646 103.605  96.867  1.00                 C  
+HETATM   48  CDD LIG A   1     117.164 103.652  98.324  1.00                 C  
+HETATM   49  CDE LIG A   1     118.326 104.010  99.253  1.00                 C  
+HETATM   50  CDF LIG A   1     119.406 102.914  99.155  1.00                 C  
+HETATM   51  CDG LIG A   1     119.336 101.970 100.372  1.00                 C  
+HETATM   52  CDH LIG A   1     119.457 102.763 101.673  1.00                 C  
+HETATM   53  CDO LIG A   1     109.482 114.528 110.443  1.00                 C  
+HETATM   54  CDP LIG A   1     108.623 115.641 111.066  1.00                 C  
+HETATM   55  CDQ LIG A   1     109.388 116.483 112.093  1.00                 C  
+HETATM   56  CDR LIG A   1     109.804 115.647 113.303  1.00                 C  
+HETATM   57  CDS LIG A   1     108.641 115.392 114.263  1.00                 C  
+HETATM   58  CDT LIG A   1     109.098 114.292 115.225  1.00                 C  
+HETATM   59  CDU LIG A   1     108.275 114.261 116.510  1.00                 C  
+HETATM   60  CDV LIG A   1     108.278 115.636 117.153  1.00                 C  
+HETATM   61  CDW LIG A   1     107.975 115.557 118.652  1.00                 C  
+HETATM   62  CDX LIG A   1     108.793 114.477 119.351  1.00                 C  
+HETATM   63  CDY LIG A   1     108.240 114.285 120.760  1.00                 C  
+HETATM   64  CDZ LIG A   1     108.828 115.337 121.698  1.00                 C  
+HETATM   65  CEA LIG A   1     108.415 115.009 123.130  1.00                 C  
+HETATM   66  CEB LIG A   1     109.395 115.662 124.100  1.00                 C  
+HETATM   67  CEE LIG A   1     113.837 114.955 110.288  1.00                 C  
+HETATM   68  CEF LIG A   1     114.583 114.847 111.605  1.00                 C  
+HETATM   69  CEG LIG A   1     113.895 115.652 112.685  1.00                 C  
+HETATM   70  CEH LIG A   1     114.462 115.204 114.025  1.00                 C  
+HETATM   71  CEI LIG A   1     113.542 114.181 114.671  1.00                 C  
+HETATM   72  CEJ LIG A   1     113.008 114.800 115.953  1.00                 C  
+HETATM   73  CEK LIG A   1     113.142 113.831 117.121  1.00                 C  
+HETATM   74  CEL LIG A   1     113.145 114.636 118.417  1.00                 C  
+HETATM   75  CEM LIG A   1     113.025 113.702 119.612  1.00                 C  
+HETATM   76  CEN LIG A   1     113.119 114.532 120.885  1.00                 C  
+HETATM   77  CEO LIG A   1     112.990 113.607 122.088  1.00                 C  
+HETATM   78  CEP LIG A   1     113.467 114.335 123.343  1.00                 C  
+HETATM   79  CEQ LIG A   1     113.022 113.587 124.602  1.00                 C  
+HETATM   80  CER LIG A   1     113.425 112.112 124.541  1.00                 C  
+HETATM   81  CEW LIG A   1     115.157 109.972 112.027  1.00                 C  
+HETATM   82  CEX LIG A   1     115.785 110.711 113.218  1.00                 C  
+HETATM   83  CEY LIG A   1     115.528 109.954 114.523  1.00                 C  
+HETATM   84  CEZ LIG A   1     115.669 110.934 115.687  1.00                 C  
+HETATM   85  CFA LIG A   1     115.661 110.193 117.022  1.00                 C  
+HETATM   86  CFB LIG A   1     115.598 111.219 118.147  1.00                 C  
+HETATM   87  CFC LIG A   1     115.586 110.544 119.516  1.00                 C  
+HETATM   88  CFD LIG A   1     115.965 111.595 120.556  1.00                 C  
+HETATM   89  CFE LIG A   1     116.570 110.950 121.804  1.00                 C  
+HETATM   90  CFF LIG A   1     116.745 112.029 122.870  1.00                 C  
+HETATM   91  CFG LIG A   1     117.915 111.714 123.796  1.00                 C  
+HETATM   92  CFH LIG A   1     119.227 112.042 123.089  1.00                 C  
+HETATM   93  CFK LIG A   1     116.449 106.512 108.781  1.00                 C  
+HETATM   94  CFL LIG A   1     116.868 107.013 110.151  1.00                 C  
+HETATM   95  CFM LIG A   1     116.844 105.992 111.278  1.00                 C  
+HETATM   96  CFN LIG A   1     117.121 106.832 112.508  1.00                 C  
+HETATM   97  CFO LIG A   1     118.330 106.307 113.266  1.00                 C  
+HETATM   98  CFP LIG A   1     118.304 106.916 114.663  1.00                 C  
+HETATM   99  CFQ LIG A   1     116.959 106.600 115.335  1.00                 C  
+HETATM  100  CFR LIG A   1     117.193 105.989 116.704  1.00                 C  
+HETATM  101  CFS LIG A   1     117.994 106.990 117.524  1.00                 C  
+HETATM  102  CFT LIG A   1     119.028 106.241 118.340  1.00                 C  
+HETATM  103  CFU LIG A   1     118.286 105.368 119.338  1.00                 C  
+HETATM  104  CFV LIG A   1     117.671 106.270 120.391  1.00                 C  
+HETATM  105  CFW LIG A   1     118.753 106.692 121.365  1.00                 C  
+HETATM  106  CFX LIG A   1     118.134 107.654 122.356  1.00                 C  
+HETATM  107  CGB LIG A   1     112.827 110.846 112.174  1.00                 C  
+HETATM  108  CGC LIG A   1     111.371 110.422 112.253  1.00                 C  
+HETATM  109  CGD LIG A   1     110.761 111.077 113.488  1.00                 C  
+HETATM  110  CGE LIG A   1     111.235 110.314 114.717  1.00                 C  
+HETATM  111  CGF LIG A   1     110.690 110.961 115.981  1.00                 C  
+HETATM  112  CGG LIG A   1     109.956 109.906 116.796  1.00                 C  
+HETATM  113  CGH LIG A   1     109.459 110.533 118.089  1.00                 C  
+HETATM  114  CGI LIG A   1     110.627 110.662 119.056  1.00                 C  
+HETATM  115  CGJ LIG A   1     110.063 110.769 120.467  1.00                 C  
+HETATM  116  CGK LIG A   1     111.148 110.446 121.489  1.00                 C  
+HETATM  117  CGL LIG A   1     110.533 110.396 122.883  1.00                 C  
+HETATM  118  CGM LIG A   1     109.480 109.289 122.943  1.00                 C  
+HETATM  119  CGN LIG A   1     114.515 105.915 111.996  1.00                 C  
+HETATM  120  CGP LIG A   1     113.902 105.201 113.199  1.00                 C  
+HETATM  121  CGQ LIG A   1     112.471 105.709 113.377  1.00                 C  
+HETATM  122  CGR LIG A   1     112.166 105.921 114.861  1.00                 C  
+HETATM  123  CGS LIG A   1     113.205 106.846 115.505  1.00                 C  
+HETATM  124  CGT LIG A   1     112.667 107.372 116.838  1.00                 C  
+HETATM  125  CGU LIG A   1     113.721 107.231 117.939  1.00                 C  
+HETATM  126  CGV LIG A   1     113.025 107.228 119.302  1.00                 C  
+HETATM  127  CGW LIG A   1     114.032 106.944 120.407  1.00                 C  
+HETATM  128  CGX LIG A   1     113.369 106.049 121.445  1.00                 C  
+HETATM  129  CGY LIG A   1     113.118 106.854 122.714  1.00                 C  
+HETATM  130  CGZ LIG A   1     114.422 106.990 123.489  1.00                 C  
+HETATM  131  CHA LIG A   1     114.124 107.026 124.988  1.00                 C  
+HETATM  132  CHB LIG A   1     114.248 108.459 125.504  1.00                 C  
+HETATM  133  NAO LIG A   1     110.122 114.819 109.299  1.00                 N  
+HETATM  134  O1  LIG A   1     114.019 110.649 105.726  1.00                 O  
+HETATM  135  O3  LIG A   1     117.099 107.171 107.782  1.00                 O  
+HETATM  136  O4  LIG A   1     116.418 105.946 105.343  1.00                 O  
+HETATM  137  O5  LIG A   1     115.615 109.266 104.723  1.00                 O  
+HETATM  138  O6  LIG A   1     113.115 108.148 103.160  1.00                 O  
+HETATM  139  O7  LIG A   1     114.021 109.231 109.494  1.00                 O  
+HETATM  140  OAM LIG A   1     111.209 114.743 106.495  1.00                 O  
+HETATM  141  OAQ LIG A   1     112.680 114.254 110.192  1.00                 O  
+HETATM  142  OAS LIG A   1     114.519 112.752 108.339  1.00                 O  
+HETATM  143  OAU LIG A   1     111.277 112.381 106.754  1.00                 O  
+HETATM  144  OAY LIG A   1     111.055 105.897 103.275  1.00                 O  
+HETATM  145  OAZ LIG A   1     112.939 104.847 102.740  1.00                 O  
+HETATM  146  OBD LIG A   1     115.299 108.175  99.608  1.00                 O  
+HETATM  147  OBF LIG A   1     113.266 106.170  98.733  1.00                 O  
+HETATM  148  OBH LIG A   1     111.731 107.884 101.378  1.00                 O  
+HETATM  149  OBJ LIG A   1     111.240 105.112  99.825  1.00                 O  
+HETATM  150  OBL LIG A   1     109.261 105.154  98.154  1.00                 O  
+HETATM  151  OBN LIG A   1     116.930 109.101 102.125  1.00                 O  
+HETATM  152  OBO LIG A   1     115.095 110.368 102.080  1.00                 O  
+HETATM  153  OBS LIG A   1     114.721 111.890  97.429  1.00                 O  
+HETATM  154  OBU LIG A   1     117.337 112.083  98.475  1.00                 O  
+HETATM  155  OBW LIG A   1     117.306 109.564  99.670  1.00                 O  
+HETATM  156  OBY LIG A   1     119.548 110.943  99.056  1.00                 O  
+HETATM  157  OCA LIG A   1     120.953 110.607  96.793  1.00                 O  
+HETATM  158  OCI LIG A   1     114.548 104.451  95.988  1.00                 O  
+HETATM  159  OCJ LIG A   1     115.927 106.490  94.803  1.00                 O  
+HETATM  160  OCK LIG A   1     113.623 107.986  93.680  1.00                 O  
+HETATM  161  OCL LIG A   1     112.359 106.975  96.640  1.00                 O  
+HETATM  162  OCM LIG A   1     109.954 105.690  95.227  1.00                 O  
+HETATM  163  OCN LIG A   1     110.861 106.014  92.601  1.00                 O  
+HETATM  164  OCV LIG A   1     117.808 109.407  93.654  1.00                 O  
+HETATM  165  OCW LIG A   1     117.441 107.956  91.220  1.00                 O  
+HETATM  166  OCX LIG A   1     119.215 105.769  91.891  1.00                 O  
+HETATM  167  OCY LIG A   1     118.180 107.042  95.212  1.00                 O  
+HETATM  168  OCZ LIG A   1     120.440 106.230  95.890  1.00                 O  
+HETATM  169  ODA LIG A   1     120.015 103.787  96.371  1.00                 O  
+HETATM  170  ODI LIG A   1     116.608 103.006  96.071  1.00                 O  
+HETATM  171  ODJ LIG A   1     116.588 102.385  98.671  1.00                 O  
+HETATM  172  ODK LIG A   1     118.867 105.286  98.857  1.00                 O  
+HETATM  173  ODL LIG A   1     119.247 102.116  97.936  1.00                 O  
+HETATM  174  ODM LIG A   1     120.383 100.997 100.312  1.00                 O  
+HETATM  175  ODN LIG A   1     119.329 101.869 102.774  1.00                 O  
+HETATM  176  OEC LIG A   1     109.521 113.409 110.948  1.00                 O  
+HETATM  177  OED LIG A   1     110.554 117.035 111.480  1.00                 O  
+HETATM  178  OES LIG A   1     114.333 115.562 109.351  1.00                 O  
+HETATM  179  OET LIG A   1     114.200 117.028 112.481  1.00                 O  
+HETATM  180  OFJ LIG A   1     113.726 109.810 112.216  1.00                 O  
+HETATM  181  OFY LIG A   1     115.669 105.572 108.640  1.00                 O  
+HETATM  182  OFZ LIG A   1     115.592 105.288 111.430  1.00                 O  
+HETATM  183  OGA LIG A   1     113.074 112.048 112.137  1.00                 O  
+HETATM  184  OGO LIG A   1     113.972 106.929 111.559  1.00                 O  
+HETATM  185  OHD LIG A   1     114.522 104.705 106.117  1.00                 O  
+HETATM  186  OHE LIG A   1     115.689 104.040 104.035  1.00                 O  
+HETATM  187  OHF LIG A   1     116.789 103.727 106.248  1.00                 O  
+HETATM  188  OHH LIG A   1     111.354 116.526 104.916  1.00                 O  
+HETATM  189  OHI LIG A   1     110.642 114.261 104.218  1.00                 O  
+HETATM  190  OHJ LIG A   1     109.167 115.642 105.680  1.00                 O  
+HETATM  191  OHL LIG A   1     119.348 106.925  89.805  1.00                 O  
+HETATM  192  OHM LIG A   1     121.233 107.007  91.410  1.00                 O  
+HETATM  193  OHN LIG A   1     120.704 104.893  90.210  1.00                 O  
+HETATM  194  OHP LIG A   1     113.404 109.743  95.455  1.00                 O  
+HETATM  195  OHQ LIG A   1     114.122 110.255  93.161  1.00                 O  
+HETATM  196  OHR LIG A   1     111.781 109.588  93.604  1.00                 O  
+HETATM  197  PHC LIG A   1     115.813 104.465 105.436  1.00                 P  
+HETATM  198  PHG LIG A   1     110.520 115.338 105.203  1.00                 P  
+HETATM  199  PHK LIG A   1     120.230 106.180  90.731  1.00                 P  
+HETATM  200  PHO LIG A   1     113.188 109.512  94.007  1.00                 P  
+CONECT    1    2  136    7
+CONECT    2    1    3  137
+CONECT    3    2  138
+CONECT    4    6  139    5
+CONECT    5    4   81
+CONECT    6    4    9
+CONECT    7    1    9  135
+CONECT    8  137  134    9
+CONECT    9    6    7    8
+CONECT   10  140  143   11
+CONECT   11   10   12  133
+CONECT   12   11   13  141
+CONECT   13   12   14  142
+CONECT   14   13  143   15
+CONECT   15   14  134
+CONECT   16   17  145  144
+CONECT   17   16   18  148  138
+CONECT   18   17   19
+CONECT   19   18   20  146
+CONECT   20   19  147   21
+CONECT   21   20   22  148
+CONECT   22   21   23  149
+CONECT   23   22  150
+CONECT   24   25  152  151
+CONECT   25   24   26  146  155
+CONECT   26   25   27
+CONECT   27   26  153   28
+CONECT   28   27   29  154
+CONECT   29   28   30  155
+CONECT   30   29   31  156
+CONECT   31   30  157
+CONECT   32   33  161  147
+CONECT   33   32   34  158
+CONECT   34   33   35  159
+CONECT   35   34  160   36
+CONECT   36   35   37  161
+CONECT   37   36   38  162
+CONECT   38   37  163
+CONECT   39   40  159  167
+CONECT   40   39   41  164
+CONECT   41   40  165   42
+CONECT   42   41  166   43
+CONECT   43   42   44  167
+CONECT   44   43   45  168
+CONECT   45   44  169
+CONECT   46  169   47  173
+CONECT   47   46  170   48
+CONECT   48   47  171   49
+CONECT   49   48  172   50
+CONECT   50   49  173   51
+CONECT   51   50  174   52
+CONECT   52   51  175
+CONECT   53  133  176   54
+CONECT   54   53   55
+CONECT   55   54  177   56
+CONECT   56   55   57
+CONECT   57   56   58
+CONECT   58   57   59
+CONECT   59   58   60
+CONECT   60   59   61
+CONECT   61   60   62
+CONECT   62   61   63
+CONECT   63   62   64
+CONECT   64   63   65
+CONECT   65   64   66
+CONECT   66   65
+CONECT   67  178  141   68
+CONECT   68   67   69
+CONECT   69   68  179   70
+CONECT   70   69   71
+CONECT   71   70   72
+CONECT   72   71   73
+CONECT   73   72   74
+CONECT   74   73   75
+CONECT   75   74   76
+CONECT   76   75   77
+CONECT   77   76   78
+CONECT   78   77   79
+CONECT   79   78   80
+CONECT   80   79
+CONECT   81    5  180   82
+CONECT   82   81   83
+CONECT   83   82   84
+CONECT   84   83   85
+CONECT   85   84   86
+CONECT   86   85   87
+CONECT   87   86   88
+CONECT   88   87   89
+CONECT   89   88   90
+CONECT   90   89   91
+CONECT   91   90   92
+CONECT   92   91
+CONECT   93  135  181   94
+CONECT   94   93   95
+CONECT   95   94  182   96
+CONECT   96   95   97
+CONECT   97   96   98
+CONECT   98   97   99
+CONECT   99   98  100
+CONECT  100   99  101
+CONECT  101  100  102
+CONECT  102  101  103
+CONECT  103  102  104
+CONECT  104  103  105
+CONECT  105  104  106
+CONECT  106  105
+CONECT  107  183  180  108
+CONECT  108  107  109
+CONECT  109  108  110
+CONECT  110  109  111
+CONECT  111  110  112
+CONECT  112  111  113
+CONECT  113  112  114
+CONECT  114  113  115
+CONECT  115  114  116
+CONECT  116  115  117
+CONECT  117  116  118
+CONECT  118  117
+CONECT  119  182  184  120
+CONECT  120  119  121
+CONECT  121  120  122
+CONECT  122  121  123
+CONECT  123  122  124
+CONECT  124  123  125
+CONECT  125  124  126
+CONECT  126  125  127
+CONECT  127  126  128
+CONECT  128  127  129
+CONECT  129  128  130
+CONECT  130  129  131
+CONECT  131  130  132
+CONECT  132  131
+CONECT  133   11   53
+CONECT  134    8   15
+CONECT  135    7   93
+CONECT  136    1  197
+CONECT  137    2    8
+CONECT  138    3   17
+CONECT  139    4
+CONECT  140   10  198
+CONECT  141   12   67
+CONECT  142   13
+CONECT  143   10   14
+CONECT  144   16
+CONECT  145   16
+CONECT  146   19   25
+CONECT  147   20   32
+CONECT  148   17   21
+CONECT  149   22
+CONECT  150   23
+CONECT  151   24
+CONECT  152   24
+CONECT  153   27
+CONECT  154   28
+CONECT  155   25   29
+CONECT  156   30
+CONECT  157   31
+CONECT  158   33
+CONECT  159   34   39
+CONECT  160   35  200
+CONECT  161   32   36
+CONECT  162   37
+CONECT  163   38
+CONECT  164   40
+CONECT  165   41
+CONECT  166   42  199
+CONECT  167   39   43
+CONECT  168   44
+CONECT  169   45   46
+CONECT  170   47
+CONECT  171   48
+CONECT  172   49
+CONECT  173   46   50
+CONECT  174   51
+CONECT  175   52
+CONECT  176   53
+CONECT  177   55
+CONECT  178   67
+CONECT  179   69
+CONECT  180   81  107
+CONECT  181   93
+CONECT  182   95  119
+CONECT  183  107
+CONECT  184  119
+CONECT  185  197
+CONECT  186  197
+CONECT  187  197
+CONECT  188  198
+CONECT  189  198
+CONECT  190  198
+CONECT  191  199
+CONECT  192  199
+CONECT  193  199
+CONECT  194  200
+CONECT  195  200
+CONECT  196  200
+CONECT  197  136  185  186  187
+CONECT  198  140  188  189  190
+CONECT  199  166  191  192  193
+CONECT  200  160  194  195  196

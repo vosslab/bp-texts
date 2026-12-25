@@ -1,0 +1,30 @@
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.6 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.3
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+hide annotation cdd
+select chain stru2_A
+select $stru2.A:44-243 | name Achain2
+select chain stru3_A
+highlight level up
+select $stru3.A:44 | name AChain3
+select $stru:chemicals@C21,C22,C23,C24,C25,C26,C27,C28,C29,C211,C212,C213,C214,C31,C32,C33,C34,C35,C36,C37,C38,C39,C311,C312,C313,C314 | name nonpolarAcylChains
+select sets Achain2
+color secondary structure yellow
+color secondary structure yellow
+select sets AChain3
+color secondary structure yellow
+color secondary structure yellow
+select sets Achain2
+select sets AChain3
+color secondary structure yellow
+color secondary structure yellow
+select sets AChain3
+select sets stru3_A
+color secondary structure yellow
+color secondary structure yellow
+select sets nonpolarAcylChains
+color 0FF
+set background transparent
+set background transparent|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"0.1020","_y":"0.6521","_z":"0.7435","_w":"0.1070"}}

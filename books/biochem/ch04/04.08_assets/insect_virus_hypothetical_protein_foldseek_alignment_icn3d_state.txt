@@ -1,0 +1,31 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.1
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+hide annotation cdd
+select chain stru_A
+color secondary structure yellow
+color secondary structure yellow
+select chain stru2_A
+color confidence
+color confidence
+set background transparent
+set background transparent
+clear all
+hide annotation cdd
+view annotations
+select chain stru2_A
+clear all
+hide annotation cdd
+view annotations
+hide annotation cdd
+view annotations
+set view detailed view
+select chain stru_A
+select $stru.A:1-408 | name Query
+color 4169E1
+select chain stru2_A
+select $stru2.A:1-151 | name Target
+color FFA500
+clear all|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"-0.3642","_y":"-0.08582","_z":"0.4479","_w":"-0.8120"}}

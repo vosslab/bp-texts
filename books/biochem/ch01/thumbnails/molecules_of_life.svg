@@ -2,30 +2,30 @@
   <title id="title">A molecular model</title>
   <desc id="desc">A large, schematic ball-and-stick motif introduces the chemical structures that make up living systems. The highlighted colors do not identify a specific molecule.</desc>
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#dce4fe"/><stop offset="56%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></radialGradient>
 <radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
 <radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
 <radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
-<path d="M19 65 C17 37 38 18 67 18 M98 140 C122 135 141 116 145 99" fill="none" stroke="#a6d9cf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect width="160" height="160" fill="#ebefff"/>
+<path d="M19 65 C17 37 38 18 67 18 M98 140 C122 135 141 116 145 99" fill="none" stroke="#c3caf1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
 <g id="molecular-model">
-<line x1="34" y1="92" x2="58" y2="73" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<line x1="58" y1="73" x2="90" y2="79" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<line x1="90" y1="79" x2="116" y2="62" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<line x1="116" y1="62" x2="130" y2="35" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<line x1="116" y1="62" x2="138" y2="86" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<line x1="90" y1="79" x2="89" y2="109" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<line x1="89" y1="109" x2="63" y2="130" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<line x1="58" y1="73" x2="46" y2="45" stroke="#15465a" stroke-width="7" stroke-linecap="round" />
-<circle cx="130" cy="35" r="11" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="46" cy="45" r="11" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="138" cy="86" r="10" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="63" cy="130" r="11" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="34" cy="92" r="13" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="89" cy="109" r="13" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="116" cy="62" r="14" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="58" cy="73" r="15" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
-<circle cx="90" cy="79" r="17" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="2"/>
+<line x1="34" y1="92" x2="58" y2="73" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<line x1="58" y1="73" x2="90" y2="79" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<line x1="90" y1="79" x2="116" y2="62" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<line x1="116" y1="62" x2="130" y2="35" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<line x1="116" y1="62" x2="138" y2="86" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<line x1="90" y1="79" x2="89" y2="109" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<line x1="89" y1="109" x2="63" y2="130" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<line x1="58" y1="73" x2="46" y2="45" stroke="#403a5e" stroke-width="7" stroke-linecap="round" />
+<circle cx="130" cy="35" r="11" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="46" cy="45" r="11" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="138" cy="86" r="10" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="63" cy="130" r="11" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="34" cy="92" r="13" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="89" cy="109" r="13" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="116" cy="62" r="14" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="58" cy="73" r="15" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
+<circle cx="90" cy="79" r="17" fill="url(#gold-sphere)" stroke="#403a5e" stroke-width="2"/>
 </g>
 </svg>

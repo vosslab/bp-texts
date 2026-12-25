@@ -1,0 +1,95 @@
+ahern_rajagopal_free_and_easy:
+  title: Biochemistry Free and Easy
+  authors: Kevin Ahern and Indira Rajagopal
+  url: https://kevingahern.com/wp-content/uploads/2022/09/Biochemistry-Free-and-Easy.zip
+  license: All rights reserved
+  license_note: >-
+    The adapted section carries the reported license notice. The authors' PDF states
+    "All rights reserved." Permission from the original rights holders remains unresolved.
+ahern_rajagopal_tan_free_for_all:
+  title: Biochemistry Free For All
+  authors: Kevin Ahern, Indira Rajagopal, and Taralyn Tan
+  url: https://biochem.oregonstate.edu/undergraduate/educational-resources
+  license: CC BY-NC
+blaber_biochemistry:
+  title: Biochemistry lecture notes
+  authors: Michael Blaber
+  url: https://med.fsu.edu/biosci/retired-faculty
+  license: license not stated
+facciotti_introductory_biology:
+  title: 'BIS 2A: Introductory Biology - Molecules to Cell'
+  authors: Marc Facciotti
+  url: https://facciotti.bme.ucdavis.edu/
+  license: license not stated
+hallee_jakubowski_structure_prediction:
+  title: Predicting Structure and Function of Biomolecules Through Natural Language Processing Tools
+  authors: Logan Hallee and Henry Jakubowski
+  url: https://lhallee.github.io/
+  license: license not stated
+jakubowski_biochemistry_online:
+  title: 'Biochemistry Online: An Approach Based on Chemical Logic'
+  authors: Henry Jakubowski
+  url: https://employees.csbsju.edu/hjakubowski/classes/ch331/bcintro/default.html
+  license: CC BY-NC 4.0
+jakubowski_flatt_fundamentals:
+  title: Fundamentals of Biochemistry
+  authors: Henry Jakubowski and Patricia Flatt
+  url: https://employees.csbsju.edu/hjakubowski/
+  license: license not stated
+openstax_biology:
+  title: Biology
+  authors: Yael Avissar, Jung Choi, Jean DeSaix, Vladimir Jurukovski, Robert Wise, and Connie Rye (OpenStax)
+  url: https://courses.modernstates.org/assets/courseware/e1cd44a30ce77fc556ccab6571d51cd6/asset-v1%3AModernStatesX%2BBiology%2B2017_T1%2Btype%40asset%2Bblock/Biology-LR2.pdf
+  license: CC BY 4.0
+openstax_concepts_of_biology:
+  title: Concepts of Biology
+  authors: Samantha Fowler, Rebecca Roush, and James Wise (OpenStax)
+  url: https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/ConceptsBiology-OP.pdf
+  license: CC BY 4.0
+unnamed_questions:
+  title: Fundamentals of Biochemistry
+  authors: author not identified
+  url: https://employees.csbsju.edu/hjakubowski/
+  license: license not stated
+unnamed_early_material:
+  title: Upper-Level Introductory Biochemistry
+  authors: author not identified
+  url: null
+  license: license not stated
+voss_ph_and_buffers:
+  title: Worked Examples on pH and Buffers
+  authors: Neil Voss
+  url: null
+  license: CC BY 4.0
+wong_cells:
+  title: 'Cells: Molecules and Mechanisms'
+  authors: E. V. Wong
+  url: https://www.axopub.com/Downloads/Cells/cells_complete.pdf
+  license: CC BY-NC-SA 3.0
+genovese_reisert_kefalov_sensory_transduction:
+  title: 'Sensory Transduction in Photoreceptors and Olfactory Sensory Neurons: Common Features and Distinct
+    Characteristics'
+  authors: Federico Genovese, Johannes Reisert, and Vladimir J. Kefalov
+  url: https://doi.org/10.3389/fncel.2021.761416
+  license: CC BY 4.0
+ahmad_dalziel_taste_receptors:
+  title: G Protein-Coupled Receptors in Taste Physiology and Pharmacology
+  authors: Raise Ahmad and Julie E. Dalziel
+  url: https://doi.org/10.3389/fphar.2020.587664
+  license: CC BY 4.0
+lamas_rueda_ruzafa_herrera_perez_thermosensitivity:
+  title: 'Ion Channels and Thermosensitivity: TRP, TREK, or Both?'
+  authors: J. Antonio Lamas, Lola Rueda-Ruzafa, and Salvador Herrera-Pérez
+  url: https://doi.org/10.3390/ijms20102371
+  license: CC BY 4.0
+fang_et_al_piezo_channels:
+  title: Structure, kinetic properties and biological function of mechanosensitive Piezo channels
+  authors: Xiang-Zhi Fang, Ting Zhou, Ji-Qian Xu, Ya-Xin Wang, Miao-Miao Sun, Ya-Jun He, Shang-Wen Pan,
+    Wei Xiong, Zhe-Kang Peng, Xue-Hui Gao, and You Shang
+  url: https://doi.org/10.1186/s13578-020-00522-z
+  license: CC BY 4.0
+procko_jakubowski_how_enzymes_work:
+  title: How Enzymes Work
+  authors: Kristen Procko and Henry Jakubowski
+  url: https://employees.csbsju.edu/hjakubowski/
+  license: license not stated

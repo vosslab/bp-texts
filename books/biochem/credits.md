@@ -7,13 +7,14 @@ search:
 
 # Credits and licenses
 
-See the collected credits below for sources and reuse terms by page.
+Find the authors and reuse terms for each lesson under [Sources by page](#sources-by-page).
 
 ## Original material
 
-Original text, figures, and other non-code material use
+Neil Voss wrote the new teaching material and edited this edition.
+His original text, figures, and other non-code material use
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
-Identify any changes when reusing this material.
+Credit Neil Voss and identify any changes when reusing this material.
 
 The source code uses the
 [GNU Affero General Public License, version 3](https://www.gnu.org/licenses/agpl-3.0.html).
@@ -93,27 +94,17 @@ and are based on [PDB 1MBN](https://www.rcsb.org/structure/1MBN). The source pro
 [protein-structure-animator](https://github.com/vosslab/protein-structure-animator). Both files are
 shared unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Imported textbook material
+## Adapted material
 
-This textbook includes material adapted from multiple source books and some page summaries from
-Neil Voss's earlier LibreTexts edition at Roosevelt University. See the
-[original table of contents](front/contents.md) for the scope and numbering of that edition.
-Contributors include Kevin Ahern, Indira Rajagopal, Taralyn Tan, Henry Jakubowski, and Patricia Flatt.
+The credits below name the authors of source works and give the terms for each cited section.
+A figure, model, or other item may have its own reuse terms. Licenses with a NonCommercial
+condition restrict reuse to noncommercial purposes. For material marked "license not stated,"
+ask the rights holder about reuse.
 
-A source page and the material it incorporates can carry different licenses. For example,
-the collected credits for [*pH and Buffers*](ch02/02.03.md) record CC BY-SA 4.0 for the page and
-CC BY-NC-SA 4.0 for material it incorporates. If reuse terms are unclear or missing,
-consult the historical licensing reports and the rights holder.
-
-## Historical records
-
-- [Original cover](front/cover.md)
-- [Historical publisher information](front/info.md)
-- [Original table of contents](front/contents.md)
-- [First historical licensing page](front/licensing_1.md)
-- [Second historical licensing page](front/licensing_2.md)
-- [First detailed licensing report](back/licensing_1.md)
-- [Second detailed licensing report](back/licensing_2.md)
+Thirteen cited adaptations of Kevin Ahern and Indira Rajagopal's *Biochemistry Free and Easy*,
+including [Ion Exchange Chromatography](ch05/05.07.md), carry reported CC BY-NC-SA 4.0 notices.
+Ahern's PDF states "All rights reserved." Permission from the original rights holders remains
+unresolved. [Kevin Ahern's biochemistry resources](https://kevingahern.com/biochemistry-resources/).
 
 </div>
 

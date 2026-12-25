@@ -1,0 +1,26 @@
+set mode all
+set annotation cdd
+view annotations
+hide annotation cdd
+set view detailed view
+set view detailed view
+pickatom 6579
+select .A:1
+select .A:1 | name LIG_sucrose
+display interaction 3d | selected non-selected | hbonds,salt bridge,pi-cation,pi-stacking | false | threshold 3.8 6 4 3.8 6 5.5
+select sets LIG_sucrose
+select sets LIG_sucrose or hbonds_auto
+select sets LIG_sucrose or hbonds_auto or interface_all
+select sets LIG_sucrose or hbonds_auto or interface_all or pi-cation_auto
+select sets LIG_sucrose or hbonds_auto or interface_all or pi-cation_auto or pi-stacking_auto
+select sets LIG_sucrose or hbonds_auto or interface_all or pi-cation_auto or pi-stacking_auto or saltbridge_auto
+show selection
+style proteins stick
+style proteins stick
+color atom
+color atom
+add residue number labels
+add residue number labels
+set label scale 0.6
+set background transparent
+set background transparent|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"-0.7268","_y":"0.6355","_z":"0.2077","_w":"-0.1573"}}

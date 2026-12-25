@@ -3,16 +3,9 @@ short_title: Proteins
 hide: [toc]
 thumbnail: thumbnails/folded_protein.svg
 description: >-
-  From amino acid side chains to folded proteins, molecular structure helps explain what
-  proteins do in water. Those same properties also let us separate proteins by size,
-  charge, or affinity for a binding partner.
+  Protein structure starts with amino acid sequence and depends on interactions in water.
+  Connect those interactions to protein folding, and compare purification methods that
+  separate proteins by size, charge, or binding affinity.
 ---
 
 # Unit 1. Proteins
-
-## Chapters
-
-<!-- credit
-*Upper-Level Introductory Biochemistry*, original LibreTexts edition, "Unit 1 - Proteins"
-(section 01).
--->

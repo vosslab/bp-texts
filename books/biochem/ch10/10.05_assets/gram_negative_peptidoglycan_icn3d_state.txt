@@ -1,0 +1,6 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.1
+view annotations
+set view detailed view
+set background transparent
+style chemicals ball and stick
+style chemicals stick|||{"factor":"0.4664","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"0.2808","_y":"-0.2695","_z":"-0.6607","_w":"0.6419"}}

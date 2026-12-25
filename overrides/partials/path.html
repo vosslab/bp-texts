@@ -1,60 +1,15 @@
-{% macro crumb(item, current=false) -%}
-  {% set title = item.title %}
-  {% set label = title %}
-  {% set icon = "format-paragraph" %}
-  {% set short_title = item.meta.short_title if item.meta else none %}
-  {% set prefix = none %}
-  {% if item == nav.homepage %}
-    {% set label = "Books" %}
-    {% set icon = "bookshelf" %}
-  {% elif title.startswith("Unit ") %}
-    {% set unit_number = title.split(" ")[1].rstrip(".") %}
-    {% set prefix = "Unit " ~ unit_number %}
-    {% set icon = "layers" %}
-  {% else %}
-    {% set code = title.split(" ") | first %}
-    {% set parts = code.split(".") %}
-    {% if code.replace(".", "").isdigit() %}
-      {% if parts | length == 2 %}
-        {% set prefix = "Ch " ~ parts[1] %}
-        {% set icon = "book-open-variant" %}
-      {% elif parts | length == 3 %}
-        {% set prefix = code %}
-        {% set icon = "file-document" %}
-      {% elif parts | length == 4 %}
-        {% set prefix = code %}
-      {% endif %}
-    {% elif short_title %}
-      {% set icon = "book" %}
-    {% endif %}
-  {% endif %}
-  {% if short_title and item != nav.homepage %}
-    {% set label = prefix ~ ": " ~ short_title if prefix else short_title %}
-  {% endif %}
-  <li>
-    <a href="{{ item.url | url | e }}"{% if current %} aria-current="page"{% endif %} title="{{ title | e }}">
-      <span aria-hidden="true">{% include ".icons/material/" ~ icon ~ ".svg" %}</span>{{ label | e }}
-    </a>
-  </li>
+{% macro crumb_label(link) -%}
+  <span class="bp-path__icon" aria-hidden="true">{% include ".icons/material/" ~ link.icon ~ ".svg" %}</span>
+  {{ link.label | e }}
 {%- endmacro %}
-{% if page and page.url and not page.is_404 and page != nav.homepage %}
-  {% set hidden = "hidden" if page.meta and page.meta.hide and "path" in page.meta.hide %}
-  {% set depth = page.ancestors | length %}
-  {% if nav.homepage %}
-    {% set depth = depth + 1 %}
-  {% endif %}
-  {% if depth > 1 %}
-    <nav class="bp-path" aria-label="Breadcrumbs" {{ hidden }}>
-      <ol>
-        {% if nav.homepage %}{{ crumb(nav.homepage) }}{% endif %}
-        {% for nav_item in page.ancestors | reverse %}
-          {% set first = nav_item.children | first if nav_item.children else nav_item %}
-          {% if first != page and (first.is_index or first.title == nav_item.title) %}
-            {{ crumb(first) }}
-          {% endif %}
-        {% endfor %}
-        {{ crumb(page, true) }}
-      </ol>
-    </nav>
-  {% endif %}
+
+{% if textbook and textbook.trail %}
+  <nav class="bp-path" aria-label="Breadcrumbs" data-book="{{ textbook.book | e }}" data-unit="{{ textbook.unit }}">
+    <ol>
+      {% for link in textbook.trail %}
+        <li><a href="{{ link.url | url | e }}">{{ crumb_label(link) }}</a></li>
+      {% endfor %}
+      <li><span aria-current="page">{{ crumb_label(textbook.link) }}</span></li>
+    </ol>
+  </nav>
 {% endif %}

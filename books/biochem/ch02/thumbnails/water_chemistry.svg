@@ -2,16 +2,16 @@
   <title id="title">Falling water drop and ripples</title>
   <desc id="desc">A falling water drop above widening surface ripples introduces the chemistry of water.</desc>
   <defs>
-<linearGradient id="drop" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#ddf6ee"/><stop offset="55%" stop-color="#9ddbd0"/><stop offset="100%" stop-color="#258d88"/></linearGradient>  </defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+<linearGradient id="drop" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#eaefff"/><stop offset="55%" stop-color="#c1caf7"/><stop offset="100%" stop-color="#7275b0"/></linearGradient>  </defs>
+  <rect width="160" height="160" fill="#ebefff"/>
 <g id="water-drop">
-<ellipse cx="78" cy="129" rx="62" ry="19" fill="#c0e6dc" stroke="none" stroke-width="2"/>
-<path d="M17 126 C31 139 55 142 79 142 C102 143 134 135 143 124" fill="none" stroke="#258d88" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M26 127 Q50 117 68 119 M104 120 Q128 118 134 125" fill="none" stroke="#f9fffc" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M81 17 C75 38 50 55 48 80 C44 104 63 116 82 116 C101 116 118 101 117 81 C117 57 91 34 81 17 Z" fill="url(#drop)" stroke="#15465a" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M73 49 C65 58 59 69 59 79 M61 92 C63 98 66 101 69 104" fill="none" stroke="#f9fffc" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M78 111 Q102 115 111 93" fill="none" stroke="#176b70" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M33 68 C31 78 24 80 24 87 C24 95 37 96 38 88 C39 80 34 75 33 68 Z" fill="#9ddbd0" stroke="#15465a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M125 54 C126 61 119 65 119 70 C118 77 130 79 132 72 C133 65 126 60 125 54 Z" fill="#9ddbd0" stroke="#15465a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="78" cy="129" rx="62" ry="19" fill="#d3dbf9" stroke="none" stroke-width="2"/>
+<path d="M17 126 C31 139 55 142 79 142 C102 143 134 135 143 124" fill="none" stroke="#7275b0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26 127 Q50 117 68 119 M104 120 Q128 118 134 125" fill="none" stroke="#fcfdff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M81 17 C75 38 50 55 48 80 C44 104 63 116 82 116 C101 116 118 101 117 81 C117 57 91 34 81 17 Z" fill="url(#drop)" stroke="#403a5e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M73 49 C65 58 59 69 59 79 M61 92 C63 98 66 101 69 104" fill="none" stroke="#fcfdff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M78 111 Q102 115 111 93" fill="none" stroke="#595987" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M33 68 C31 78 24 80 24 87 C24 95 37 96 38 88 C39 80 34 75 33 68 Z" fill="#c1caf7" stroke="#403a5e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M125 54 C126 61 119 65 119 70 C118 77 130 79 132 72 C133 65 126 60 125 54 Z" fill="#c1caf7" stroke="#403a5e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 </svg>

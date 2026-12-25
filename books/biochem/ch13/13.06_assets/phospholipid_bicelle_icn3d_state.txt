@@ -1,0 +1,89 @@
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.4 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.2
+set mode all
+view annotations
+view annotations
+select chain stru_C
+select .C:1-84 | name DMPC
+select chain stru_H
+select .H:85-168 | name C6DH
+style chemicals lines
+style chemicals lines
+color 0FF
+select chain stru_C
+style chemicals lines
+style chemicals lines
+color 000000
+clear all
+set background transparent
+set background transparent
+select sets DMPC
+select sets C6DH
+color F0F
+clear all
+select $stru:chemicals@P,N,O11,O12,O13,O14,O21,O22,O31,O32 | name POLARS
+style chemicals stick
+style chemicals stick
+color atom
+color atom
+clear all
+defined sets
+select sets POLARS
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.4 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.1
+set glycan 0
+set membrane 1
+set cmdwindow 0
+set cmdwindow 0
+style chemicals sphere
+style chemicals sphere
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.4 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.05
+set glycan 0
+set membrane 1
+set cmdwindow 0
+set cmdwindow 0
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.4 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.05
+set glycan 0
+set membrane 1
+set cmdwindow 0
+set cmdwindow 0
+clear all
+defined sets
+select sets POLARS
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.6 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.05
+set glycan 0
+set membrane 1
+set cmdwindow 0
+set cmdwindow 0
+style chemicals stick
+style chemicals stick
+style chemicals ball and stick
+style chemicals ball and stick
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.6 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.2
+set glycan 0
+set membrane 1
+set cmdwindow 0
+set cmdwindow 0
+set thickness | linerad 0.2 | coilrad 0.3 | stickrad 0.6 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.3
+set glycan 0
+set membrane 1
+set cmdwindow 0
+set cmdwindow 0
+clear all
+select sets DMPC
+select sets C6DH
+color 0FF
+clear all
+select sets POLARS
+color atom
+color atom
+clear all
+select sets C6DH
+style chemicals stick
+style chemicals stick
+style chemicals stick
+style chemicals stick
+clear all
+select sets C6DH
+style chemicals ball and stick
+style chemicals ball and stick
+select sets POLARS
+clear all|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"-0.7666","_y":"-0.3505","_z":"0.2066","_w":"0.4967"}}

@@ -3,12 +3,12 @@
 <desc id="desc">A schematic free energy profile rises to a transition state and falls to products below the reactants. Original simplified conceptual illustration.</desc>
 <rect width="160" height="160" fill="#e5efff"/>
 <g id="axes">
-<path d="M27 128 L27 23" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M27 128 L139 128" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L27 23" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L139 128" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </g><g id="free-energy-profile">
-<path d="M28 88 L37 88 C56 88 62 44 83 44 C103 44 109 108 128 108 H134 V128 H28 Z" fill="#92d2cc" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M28 88 H37 C56 88 62 44 83 44 C103 44 109 108 128 108 H134" fill="none" stroke="#197f84" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 88 L37 88 C56 88 62 44 83 44 C103 44 109 108 128 108 H134 V128 H28 Z" fill="#c4bee4" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 88 H37 C56 88 62 44 83 44 C103 44 109 108 128 108 H134" fill="none" stroke="#746894" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M27 44 H83" fill="none" stroke="#5b799a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
-<circle cx="83" cy="44" r="5.5" fill="#f1bd54" stroke="#163f59" stroke-width="2.4"/>
+<circle cx="83" cy="44" r="5.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
 </g>
 </svg>

@@ -12,23 +12,24 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   improved SVG artwork and animations. BPW is a separate homework collection. Course slides tell
   students what to read, and the textbook does not direct them through BCHM 355/455 lectures.
 - I want `/bp-texts/` to be the catalog, with the book at `/bp-texts/biochem/`.
-- I want the textbook to be CC BY 4.0 as much as possible, and I want the source of material to be clear.
-- I want to publish with MkDocs Material on GitHub Pages, then transition to Zensical after Spring semester.
+- I want the textbook to be CC BY 4.0 as much as possible. Credit the authors who wrote the
+  material, with the license they gave for that section or edition. Keep unstated terms visible.
+- I want to publish with MkDocs Material on GitHub Pages.
 - I prefer the MkDocs site to build with Python tooling alone.
 - The base setup in `~/nsh/PROBLEMS/biology-problems-website/` and `~/nsh/LEGO/nilbc-web/` is a good example.
-- I want editable Markdown and teaching references near their scientific discussion. Keep each
-  external author's name, source details, and license terms in a standalone multiline `<!-- credit`
-  block ending in `-->` beside the Markdown content.
-- The build collects credit comments on the book's Credits and licenses page. Do not credit the
-  project or agents. Original summaries and answers need no self-credit or narration about their
-  creation, conversion, or adaptation.
-- I edit the book directly in Markdown as a full local fork. Keep LibreTexts source titles and
-  attribution in the local records, and remove outbound links to LibreTexts source pages.
+- I want editable Markdown and teaching references near their scientific discussion. List each
+  source work once per book and cite its section in the page's front matter. Keep figure and
+  other item credits in multiline `<!-- credit` blocks beside each item.
+- Collect those credits on each book's Credits and licenses page. Credit the people who did the
+  original work. Leave original summaries and answers free of narration about their creation.
+- I edit this independent book directly in Markdown. Keep links to local lessons and original
+  sources. Keep the book's molecular model files with their lessons.
+- I use WebP at `-q 95` or `-q 90` for local raster images. I don't need lossless encoding.
+  Keep PNG and JPEG files out of `books/`.
 - I keep the Pages workflow seed inactive at the repository root throughout site work. Agents edit only that root seed, and I manually install it at `.github/workflows/deploy-pages.yml`.
 - Before pushing, I run all release gates locally, including type checks, lint, unit and browser
   tests, font checks, audits, and dependency updates. After workflow installation, GitHub Actions
   builds and publishes Pages on pushes to `main`. Pushed content should already compile and work.
-- I want PDF imports to convert content into editable text. Keep genuine figures and equations as artwork with descriptive names, and convert number images to text.
 - I handle Git and staging, and agents edit files directly on disk. Pad numeric components in page
   and asset paths to two digits, including chapter folders, as in `ch07/07.02.03.md` and
   `ch07/07.02.03_assets/`. Leave displayed labels unpadded.
@@ -48,12 +49,17 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want the textbook and BPW chapters matched as follows: chapters 1-5 cover Proteins, 6-9 cover
   Enzymes, and 10-13 cover Macromolecules. Enzymes includes 2.8 Enzyme Inhibition and 2.9 Enzyme
   Allostery. Keep paths padded to two digits and displayed labels unpadded.
-- I want the biochemistry book navigation to use breadcrumbs from unit to chapter to section to
-  subsection, with an icon at each level.
-- I want the student edition to have square images for units, chapters, and sections, with
-  short summaries that help students find information down to the subsection level.
+- I want breadcrumbs to start at the unit and show the path to the chapter, section, or
+  subsection, with an icon at each level. Use numbers and short topic titles such as
+  `Ch 5: Protein Purification`.
+- I want cards with square images and short summaries for units and chapters, plus every
+  chapter or section link below each card heading. Use compact text cards in chapter and
+  subsection lists, keep section images on their lesson pages, and use one column on phones.
+- I want students to see what a page covers and what they can learn from it before they open it.
+  Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
+- Use my Biochemistry Lecture purple `#6B638F` as the base, with bright `#A719DB` for small
+  highlights and a distinct shade for each unit. Keep unit numbers and names visible.
 - Students use this textbook as a reference to look up specific information. Make navigation
   reference-first and show where topics fit by unit, chapter, section, and subsection, without
   requiring students to follow a lesson sequence.
-- I want breadcrumbs to show numbers with short topic titles such as `Ch 5: Protein Purification`.
 

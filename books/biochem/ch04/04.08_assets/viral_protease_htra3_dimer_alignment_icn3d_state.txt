@@ -1,0 +1,20 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.4
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+select chain stru_A
+color ADD8E6
+select chain stru_B
+color 00F
+select chain stru_A
+color 00BFFF
+set view detailed view
+hide annotation cdd
+select chain stru2_B
+color FFA500
+select chain stru2_A
+color FF8C00
+set background transparent
+set background transparent
+clear all|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"0.08791","_y":"0.05370","_z":"0.5090","_w":"0.8546"}}

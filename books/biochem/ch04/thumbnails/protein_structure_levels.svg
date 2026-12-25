@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
   <title id="title">Levels of protein structure</title>
   <desc id="desc">A residue sequence, alpha helix, folded chain, and four-part assembly show the four levels. Original illustration.</desc>
-  <defs><linearGradient id="coil-face" x2="100%" y2="0%"><stop offset="0%" stop-color="#98d5bb"/><stop offset="48%" stop-color="#3b9d8a"/><stop offset="100%" stop-color="#217b77"/></linearGradient><linearGradient id="coil-back" x2="100%" y2="0%"><stop offset="0%" stop-color="#449384"/><stop offset="100%" stop-color="#236676"/></linearGradient></defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <defs><linearGradient id="coil-face" x2="100%" y2="0%"><stop offset="0%" stop-color="#b2c4f5"/><stop offset="48%" stop-color="#7b85c3"/><stop offset="100%" stop-color="#64669a"/></linearGradient><linearGradient id="coil-back" x2="100%" y2="0%"><stop offset="0%" stop-color="#767fb3"/><stop offset="100%" stop-color="#5a5681"/></linearGradient></defs>
+  <rect width="160" height="160" fill="#ebefff"/>
   <g id="illustration">
 <g id="primary-structure">
-  <path d="M17 38 L31 31 45 38 59 31" fill="none" stroke="#164454" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="17" cy="38" r="5" fill="#80c0ad" stroke="#164454" stroke-width="3"/>
-  <circle cx="31" cy="31" r="5" fill="#ef806d" stroke="#164454" stroke-width="3"/>
-  <circle cx="45" cy="38" r="5" fill="#edbd59" stroke="#164454" stroke-width="3"/>
-  <circle cx="59" cy="31" r="5" fill="#80c0ad" stroke="#164454" stroke-width="3"/>
+  <path d="M17 38 L31 31 45 38 59 31" fill="none" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="17" cy="38" r="5" fill="#a2aede" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="31" cy="31" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="45" cy="38" r="5" fill="#edbd59" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="59" cy="31" r="5" fill="#a2aede" stroke="#3e3959" stroke-width="3"/>
 </g>
 <g id="secondary-structure">
-  <g transform="translate(102 18) rotate(-12) scale(.56)" stroke="#164454" stroke-width="2.4" stroke-linejoin="round">
+  <g transform="translate(102 18) rotate(-12) scale(.56)" stroke="#3e3959" stroke-width="2.4" stroke-linejoin="round">
 <path d="M0 0 C0 10 33 11 42 18 v-10 C31 1 0 0 0 -10 Z" fill="url(#coil-back)"/>
 <path d="M0 30 C0 40 33 41 42 48 v-10 C31 31 0 30 0 20 Z" fill="url(#coil-back)"/>
 <path d="M0 60 C0 70 33 71 42 78 v-10 C31 61 0 60 0 50 Z" fill="url(#coil-back)"/>
@@ -22,15 +22,15 @@
 </g>
 </g>
 <g id="tertiary-structure">
-  <path d="M21 128 C10 114 19 95 31 94 C41 94 25 124 42 128 C53 129 54 103 46 98 C39 93 29 108 25 115" fill="none" stroke="#164454" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M21 128 C10 114 19 95 31 94 C41 94 25 124 42 128 C53 129 54 103 46 98 C39 93 29 108 25 115" fill="none" stroke="#61b0a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 128 C10 114 19 95 31 94 C41 94 25 124 42 128 C53 129 54 103 46 98 C39 93 29 108 25 115" fill="none" stroke="#3e3959" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 128 C10 114 19 95 31 94 C41 94 25 124 42 128 C53 129 54 103 46 98 C39 93 29 108 25 115" fill="none" stroke="#919bd2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="quaternary-structure">
   <path d="M113 88 C96 79 85 95 95 108 C84 122 100 135 113 125
-    C127 137 144 124 133 108 C144 95 127 83 113 88Z" fill="#7cbfaf" stroke="#164454" stroke-width="3"/>
-  <path d="M113 88 C105 98 123 106 113 113 C107 118 109 123 113 125" fill="none" stroke="#164454" stroke-width="3"/>
-  <path d="M95 108 C108 101 119 118 133 108" fill="none" stroke="#164454" stroke-width="3"/>
-  <path d="M99 98 C102 92 107 94 109 98 M120 117 C126 120 128 117 128 114" fill="none" stroke="#c7e8d6" stroke-width="3" stroke-linecap="round"/>
+    C127 137 144 124 133 108 C144 95 127 83 113 88Z" fill="#a2addd" stroke="#3e3959" stroke-width="3"/>
+  <path d="M113 88 C105 98 123 106 113 113 C107 118 109 123 113 125" fill="none" stroke="#3e3959" stroke-width="3"/>
+  <path d="M95 108 C108 101 119 118 133 108" fill="none" stroke="#3e3959" stroke-width="3"/>
+  <path d="M99 98 C102 92 107 94 109 98 M120 117 C126 120 128 117 128 114" fill="none" stroke="#d1dffb" stroke-width="3" stroke-linecap="round"/>
 </g>
   </g>
 </svg>

@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
   <title id="title">Six essential elements in the periodic table</title>
   <desc id="desc">A cropped periodic-table schematic highlights hydrogen, carbon, nitrogen, oxygen, phosphorus, and sulfur in their relative table positions.</desc>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <rect width="160" height="160" fill="#ebefff"/>
 <g id="periodic-table-crop" transform="translate(-7 -33) scale(1.085 1.4)">
-<rect x="46" y="76" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<rect x="61" y="76" width="13" height="17" rx="2.1" fill="#258d88" stroke="#15465a" stroke-width="1.5"/>
-<line x1="64" y1="80" x2="70" y2="80" stroke="#f9fffc" stroke-width="1.5" stroke-linecap="round" />
-<rect x="76" y="76" width="13" height="17" rx="2.1" fill="#258d88" stroke="#15465a" stroke-width="1.5"/>
-<line x1="79" y1="80" x2="85" y2="80" stroke="#f9fffc" stroke-width="1.5" stroke-linecap="round" />
-<rect x="91" y="76" width="13" height="17" rx="2.1" fill="#ee7968" stroke="#15465a" stroke-width="1.5"/>
-<line x1="94" y1="80" x2="100" y2="80" stroke="#f9fffc" stroke-width="1.5" stroke-linecap="round" />
-<rect x="106" y="76" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<rect x="121" y="76" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<rect x="46" y="96" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<rect x="61" y="96" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<rect x="76" y="96" width="13" height="17" rx="2.1" fill="#e9b64f" stroke="#15465a" stroke-width="1.5"/>
-<line x1="79" y1="100" x2="85" y2="100" stroke="#f9fffc" stroke-width="1.5" stroke-linecap="round" />
-<rect x="91" y="96" width="13" height="17" rx="2.1" fill="#e9b64f" stroke="#15465a" stroke-width="1.5"/>
-<line x1="94" y1="100" x2="100" y2="100" stroke="#f9fffc" stroke-width="1.5" stroke-linecap="round" />
-<rect x="106" y="96" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<rect x="121" y="96" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<rect x="20" y="56" width="13" height="17" rx="2.1" fill="#ee7968" stroke="#15465a" stroke-width="1.5"/>
-<line x1="23" y1="60" x2="29" y2="60" stroke="#f9fffc" stroke-width="1.5" stroke-linecap="round" />
-<rect x="121" y="56" width="13" height="17" rx="2.1" fill="#c4e7df" stroke="#98cbbf" stroke-width="1.5"/>
-<path d="M20 79 H33 M20 88 H33 M20 99 H33 M20 108 H33" fill="none" stroke="#afd9d0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="46" y="76" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<rect x="61" y="76" width="13" height="17" rx="2.1" fill="#258d88" stroke="#403a5e" stroke-width="1.5"/>
+<line x1="64" y1="80" x2="70" y2="80" stroke="#fcfdff" stroke-width="1.5" stroke-linecap="round" />
+<rect x="76" y="76" width="13" height="17" rx="2.1" fill="#258d88" stroke="#403a5e" stroke-width="1.5"/>
+<line x1="79" y1="80" x2="85" y2="80" stroke="#fcfdff" stroke-width="1.5" stroke-linecap="round" />
+<rect x="91" y="76" width="13" height="17" rx="2.1" fill="#ee7968" stroke="#403a5e" stroke-width="1.5"/>
+<line x1="94" y1="80" x2="100" y2="80" stroke="#fcfdff" stroke-width="1.5" stroke-linecap="round" />
+<rect x="106" y="76" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<rect x="121" y="76" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<rect x="46" y="96" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<rect x="61" y="96" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<rect x="76" y="96" width="13" height="17" rx="2.1" fill="#e9b64f" stroke="#403a5e" stroke-width="1.5"/>
+<line x1="79" y1="100" x2="85" y2="100" stroke="#fcfdff" stroke-width="1.5" stroke-linecap="round" />
+<rect x="91" y="96" width="13" height="17" rx="2.1" fill="#e9b64f" stroke="#403a5e" stroke-width="1.5"/>
+<line x1="94" y1="100" x2="100" y2="100" stroke="#fcfdff" stroke-width="1.5" stroke-linecap="round" />
+<rect x="106" y="96" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<rect x="121" y="96" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<rect x="20" y="56" width="13" height="17" rx="2.1" fill="#ee7968" stroke="#403a5e" stroke-width="1.5"/>
+<line x1="23" y1="60" x2="29" y2="60" stroke="#fcfdff" stroke-width="1.5" stroke-linecap="round" />
+<rect x="121" y="56" width="13" height="17" rx="2.1" fill="#d6ddf8" stroke="#b4bde3" stroke-width="1.5"/>
+<path d="M20 79 H33 M20 88 H33 M20 99 H33 M20 108 H33" fill="none" stroke="#c6cded" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 </svg>

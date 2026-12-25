@@ -1,0 +1,38 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.4
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+hide annotation cdd
+select chain stru_A
+select $stru.A:1-157 | name Prot
+select :3LIG
+select $stru3.A:1 | name PLP
+set surface Van der Waals surface with context
+set surface Van der Waals surface with context
+set surface nothing
+style chemicals ball and stick
+style chemicals ball and stick
+clear all
+select $stru.A:12-18 | name seq_5
+select $stru.A:12-18 | name pLOOP
+select $stru.A:49 | name seq_7
+select $stru.A:49 or $stru.A:131-132 | name seq_8
+select $stru.A:49 or $stru.A:131-132 | name Aros
+select sets Prot
+color D3D3D3
+select sets pLOOP
+select sets Aros or pLOOP
+style sidec stick2
+style sidec stick2
+color atom
+color atom
+add residue number labels
+add residue number labels
+set label scale 3.0
+set background transparent
+set background transparent
+set surface opacity 0.6
+set surface molecular surface
+set surface molecular surface
+clear all|||{"factor":"0.7837","mouseChange":{"x":"-0.006596","y":"0.1715"},"quaternion":{"_x":"-0.2142","_y":"-0.9374","_z":"0.1773","_w":"0.2096"}}

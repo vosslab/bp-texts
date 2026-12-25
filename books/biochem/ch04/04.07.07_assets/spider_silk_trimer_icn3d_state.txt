@@ -1,0 +1,106 @@
+set light | light1 0.8 | light2 0.4 | light3 0.2
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.4 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.6 | proteinwidth 1 | nucleotidewidth 0.4 | ballscale 0.2
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+hide annotation cdd
+select .A:19 | name seq_1
+select .A:19 or .A:21 | name seq_2
+select .A:19 or .A:21 or .B:19 | name seq_3
+select .A:19 or .A:21 or .B:19 or .B:21 | name seq_4
+select .A:19 or .A:21 or .B:19 or .B:21 or .C:19 | name seq_5
+select .A:19 or .A:21 or .B:19 or .B:21 or .C:19 or .C:21 | name seq_6
+select .A:19 or .A:21 or .A:24 or .B:19 or .B:21 or .C:19 or .C:21 | name seq_7
+select .A:19 or .A:21 or .A:24 or .B:19 or .B:21 or .B:24 or .C:19 or .C:21 | name seq_8
+select .A:19 or .A:21 or .A:24 or .B:19 or .B:21 or .B:24 or .C:19 or .C:21 or .C:24 | name seq_9
+select .A:19 or .A:21 or .A:24 or .B:19 or .B:21 or .B:24 or .C:19 or .C:21 or .C:24 | name Rand2Y
+style sidec stick2
+style sidec stick2
+color atom
+color atom
+add residue number labels
+add residue number labels
+set label scale 3.0
+set background transparent
+set background transparent
+clear all
+display interaction 3d | Rand2Y Rand2Y | salt bridge,pi-cation | false | threshold 3.8 6 4 3.8 6 5.5
+pickatom 586
+select .C:21
+pickatom 351
+select .B:21
+pickatom 116
+select .A:21 or .B:21
+clear all
+pickatom 586
+select .C:21
+pickatom 351
+select .B:21 or .C:21
+pickatom 116
+select .A:21 or .B:21 or .C:21
+select .A:21 or .B:21 or .C:21 | name args
+pickatom 570
+select .C:19
+pickatom 335
+select .B:19 or .C:19
+pickatom 100
+select .A:19 or .B:19 or .C:19
+select .A:19 or .B:19 or .C:19 | name Tyrs
+display interaction 3d | args Tyrs | salt bridge,pi-cation | false | threshold 3.8 6 4 3.8 6 5.5
+pickatom 116
+select .A:21
+select .A:21 | name onearg
+pickatom 375
+select .B:25
+clear all
+pickatom 93
+select .A:19
+select .A:19 | name oneY
+display interaction 3d | onearg oneY | salt bridge,pi-cation | false | threshold 3.8 6 4 3.8 6 5.5
+pickatom 117
+select .:undefined-0
+pickatom 97
+select .:undefined-0
+add line | x1 -2.469 y1 -13.19 z1 -26.00 | x2 -4.077 y2 -8.426 z2 -19.45 | color #ffff00 | dashed true | type distance
+add label 8.2 A | x -3.273 y -10.81 z -22.73 | color undefined | type distance
+set labels off
+set labels off
+pickatom 586
+select .:undefined-0
+pickatom 571
+select .:undefined-0
+pickatom 585
+select .:undefined-0
+pickatom 575
+select .C:20
+pickatom 586
+select .:undefined-0
+pickatom 337
+select .:undefined-0
+add line | x1 -8.389 y1 -19.38 z1 -20.30 | x2 -6.191 y2 -14.02 z2 -15.63 | color #ffff00 | dashed true | type distance
+add label 7.4 A | x -7.290 y -16.70 z -17.97 | color undefined | type distance
+set labels off
+set labels off
+display interaction 3d | Tyrs args | salt bridge,pi-cation | false | threshold 3.8 6 4 3.8 8 5.5
+pickatom 572
+select .:undefined-0
+clear all
+set pk residue
+set pk residue
+pickatom 570
+select .C:19
+pickatom 572
+select .C:19
+pickatom 570
+select .C:19
+pickatom 333
+select .B:19 or .C:19
+display interaction 3d | selected selected | pi-stacking | false | threshold 3.8 6 4 3.8 8 5.5
+defined sets
+defined sets
+select sets Tyrs
+select sets Tyrs or args
+add residue number labels
+add residue number labels
+clear all|||pos:151.8,6.988,-94.58|dir:-0.8481,-0.03904,0.5285|up:0.2654,-0.8945,0.3598|fov:20.00

@@ -1,0 +1,31 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.1
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+color D3D3D3
+select .A:25-146 or .A:185-319 | name 3821cdffdba212bc_A_Capsid_N
+color 0FF
+select .A:326-515 | name 3821cdffdba212bc_A_Capsid_NCLDV
+color F0F
+select .A:25-146 or .A:185-319 | name 3821cdffdba212bc_A_Capsid_N
+select sets 3821cdffdba212bc_A_Capsid_NCLDV or 3821cdffdba212bc_A_Capsid_N
+select .A:326-515 | name 3821cdffdba212bc_A_Capsid_NCLDV
+select .A:25-146 or .A:185-319 | name 3821cdffdba212bc_A_Capsid_N
+set background transparent
+set background transparent
+select .A:25-146 or .A:185-319 | name domainCapsidN
+select .A:326-515 | name 3821cdffdba212bc_A_Capsid_NCLDV
+select .A:326-515 | name domainCapsidNCLDV
+select sets domainCapsidN
+select sets domainCapsidN or domainCapsidNCLDV
+set labels off
+set labels off
+select sets domainCapsidN
+select sets domainCapsidN or domainCapsidNCLDV
+select sets domainCapsidN
+add label Capsin Domain N | x -12.83 y 1.247 z -3.906 | size 10 | color #ffff00 | background undefined | type custom
+add label Capsid Domain N | x -12.83 y 1.247 z -3.906 | size 10 | color #00FFFF | background undefined | type custom
+select sets domainCapsidNCLDV
+add label Capsid NCLDV | x 17.94 y 5.511 z -7.443 | size 10 | color #FF00FF | background undefined | type custom
+clear all|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"-0.2738","_y":"-0.2134","_z":"0.3043","_w":"0.8871"}}

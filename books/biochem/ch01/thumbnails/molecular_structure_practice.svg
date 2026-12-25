@@ -2,25 +2,25 @@
   <title id="title">Magnified zingerone structure</title>
   <desc id="desc">A magnifier frames the carbon skeleton and oxygen positions in zingerone, a compound in the chapter questions. Hydrogens are omitted.</desc>
   <defs>
-<linearGradient id="lens-handle" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#e9b64f"/><stop offset="55%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b55350"/></linearGradient><linearGradient id="glass" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="100%" stop-color="#b8e9dd"/></linearGradient><radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<linearGradient id="lens-handle" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#e9b64f"/><stop offset="55%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b55350"/></linearGradient><linearGradient id="glass" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#fcfdff"/><stop offset="100%" stop-color="#d3dbfe"/></linearGradient><radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <rect width="160" height="160" fill="#ebefff"/>
 <g id="magnifier">
-<path d="M103 105 L136 138 Q142 144 148 138 Q154 132 148 126 L117 94 Z" fill="url(#lens-handle)" stroke="#15465a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="65" cy="62" r="50" fill="url(#glass)" stroke="#15465a" stroke-width="3.5"/>
-<circle cx="65" cy="62" r="44" fill="none" stroke="#258d88" stroke-width="2.1"/>
-<path d="M27 52 Q33 32 51 26" fill="none" stroke="#f9fffc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M103 105 L136 138 Q142 144 148 138 Q154 132 148 126 L117 94 Z" fill="url(#lens-handle)" stroke="#403a5e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="65" cy="62" r="50" fill="url(#glass)" stroke="#403a5e" stroke-width="3.5"/>
+<circle cx="65" cy="62" r="44" fill="none" stroke="#7275b0" stroke-width="2.1"/>
+<path d="M27 52 Q33 32 51 26" fill="none" stroke="#fcfdff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 <g id="zingerone">
-<polygon points="74,65 66,78.856 50,78.856 42,65 50,51.144 66,51.144" fill="none" stroke="#15465a" stroke-linejoin="round" stroke-width="3"/>
-<line x1="69.36" y1="65" x2="63.68" y2="74.838" stroke="#15465a" stroke-width="1.6" stroke-linecap="round" />
-<line x1="52.32" y1="74.838" x2="46.64" y2="65" stroke="#15465a" stroke-width="1.6" stroke-linecap="round" />
-<line x1="52.32" y1="55.162" x2="63.68" y2="55.162" stroke="#15465a" stroke-width="1.6" stroke-linecap="round" />
-<path d="M74 65 L82 72 L91 68 L99 74 L106 69 M42 65 L36 66 M50 51 L47 45 L42 43" fill="none" stroke="#15465a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-<line x1="98" y1="75" x2="98" y2="84" stroke="#15465a" stroke-width="1.55" stroke-linecap="round" />
-<line x1="101" y1="75" x2="101" y2="84" stroke="#15465a" stroke-width="1.55" stroke-linecap="round" />
-<circle cx="99.5" cy="86" r="3.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.2"/>
-<circle cx="34" cy="66" r="3.8" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.25"/>
-<circle cx="47" cy="45" r="3.8" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.25"/>
+<polygon points="74,65 66,78.856 50,78.856 42,65 50,51.144 66,51.144" fill="none" stroke="#403a5e" stroke-linejoin="round" stroke-width="3"/>
+<line x1="69.36" y1="65" x2="63.68" y2="74.838" stroke="#403a5e" stroke-width="1.6" stroke-linecap="round" />
+<line x1="52.32" y1="74.838" x2="46.64" y2="65" stroke="#403a5e" stroke-width="1.6" stroke-linecap="round" />
+<line x1="52.32" y1="55.162" x2="63.68" y2="55.162" stroke="#403a5e" stroke-width="1.6" stroke-linecap="round" />
+<path d="M74 65 L82 72 L91 68 L99 74 L106 69 M42 65 L36 66 M50 51 L47 45 L42 43" fill="none" stroke="#403a5e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="98" y1="75" x2="98" y2="84" stroke="#403a5e" stroke-width="1.55" stroke-linecap="round" />
+<line x1="101" y1="75" x2="101" y2="84" stroke="#403a5e" stroke-width="1.55" stroke-linecap="round" />
+<circle cx="99.5" cy="86" r="3.5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.2"/>
+<circle cx="34" cy="66" r="3.8" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.25"/>
+<circle cx="47" cy="45" r="3.8" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.25"/>
 </g>
 </svg>

@@ -2,44 +2,48 @@
 
 MkDocs Material builds the catalog and *Upper-Level Introductory Biochemistry* from
 [books/](../books/) into `dist/`. [FILE_STRUCTURE.md](FILE_STRUCTURE.md) maps the source
-directories. [USAGE.md](USAGE.md) shows how to preview edits.
+folders. [USAGE.md](USAGE.md) shows how to preview edits.
 
-## Textbook pages
+## Structure and rendering
 
-- [mkdocs.yml](../mkdocs.yml) sets the source and output directories, defines the navigation tree,
-  and configures the theme, Markdown extensions, and shared assets.
-- [overrides/main.html](../overrides/main.html) renders introductions for the biochemistry book
-  index and pages under `biochem/unit*` and `biochem/ch*`. It uses the page's `description` and
-  `thumbnail` front matter. Thumbnail paths resolve relative to the page.
-- [overrides/partials/path.html](../overrides/partials/path.html) renders breadcrumbs from the
-  navigation tree and the page's topic-only `short_title` metadata.
-- [books/assets/textbook.css](../books/assets/textbook.css) styles the lessons.
+[mkdocs.yml](../mkdocs.yml) defines the navigation tree, theme, Markdown extensions, and shared
+assets. At `on_env`, after MkDocs reads the page metadata, the structure hook classifies pages by
+their source paths and walks the navigation tree in order. It combines the unit from navigation
+with the chapter, section, and subsection numbers from the path. It validates that each numbered
+page is in the correct branch and reports the source path when required metadata is missing.
+[devel/textbook_structure.py](../devel/textbook_structure.py).
 
-## Navigation and contents
+The hook passes each page's book, level, number, unit, breadcrumb trail, children, and presentation
+metadata to the templates in `textbook_pages`, keyed by source path.
 
-The book's [subject_index.md](../books/biochem/back/subject_index.md) links to individual pages
-and headings. The sidebar follows the navigation tree in [mkdocs.yml](../mkdocs.yml).
+- [overrides/main.html](../overrides/main.html) uses the record to render the introduction and
+  provide the current book and unit to the stylesheet. Within a book, the header logo returns
+  to its home. The catalog remains in the sidebar.
+- [overrides/partials/textbook-cards.html](../overrides/partials/textbook-cards.html) renders
+  direct children in navigation order. Unit and chapter cards include images and links to
+  every child of the card's page. Section and subsection cards use titles and descriptions.
+- [overrides/partials/path.html](../overrides/partials/path.html) renders the unit-first trail
+  for chapter, section, and subsection pages.
+- [books/assets/textbook.css](../books/assets/textbook.css) controls the card layout, the
+  unit accents, and the light and dark presentation. [REPO_COLOR_PALETTE.md](REPO_COLOR_PALETTE.md).
 
-On pages handled by the biochemistry template, the first heading under the title can generate
-a contents list. It must be an H2 named `Units`, `Chapters`, `Sections`, or `Subsections`. The
-page must be the first child of its navigation branch, and the branch must have at least one
-more child. The list appears after the H2 and links to the other children, using the first page
-of a nested branch as its link. The book index lists units with their chapters. The Material
-table of contents links to headings within the current page.
-[overrides/main.html](../overrides/main.html)
+The sidebar uses the same navigation tree. Material's page table of contents links to headings on
+the current page. The [subject_index.md](../books/biochem/back/subject_index.md) offers another
+route to pages and headings.
 
-## Credits
+## Works and credits
 
-At build time, [devel/textbook_credits.py](../devel/textbook_credits.py) collects standalone
-credit comments from local Markdown. The opening `<!-- credit` and closing `-->` each go on their
-own line. It follows the biochemistry navigation tree and inserts the records at
-`<!-- page-credits -->` in the rendered [books/biochem/credits.md](../books/biochem/credits.md),
-where each page's records appear with a link to that page. The comments stay hidden in lessons.
-Historical source and license records also live in the book.
+[devel/textbook_credits.py](../devel/textbook_credits.py) reads each book's `sources.yml` at `on_nav`
+and matches `sources` entries in page front matter to the work keys. It combines each work's
+authors, title, and URL with the cited section and applicable license, then adds the page's
+multiline item credit comments. The hook follows the book's navigation order and inserts the
+result at `<!-- page-credits -->` in [books/biochem/credits.md](../books/biochem/credits.md).
+The registry is a build input.
+[FILE_FORMATS.md](FILE_FORMATS.md).
 
 ## Build and preview
 
-[devel/build_github_pages.sh](../devel/build_github_pages.sh) runs MkDocs and writes
-`dist/.nojekyll` after a successful build. [devel/run_web_server.sh](../devel/run_web_server.sh)
-builds once and serves the same output directory. The installed Pages workflow uses the build
-script to publish that output. Its seed is [deploy-pages.yml](../deploy-pages.yml).
+[devel/build_github_pages.sh](../devel/build_github_pages.sh) runs MkDocs and writes `dist/.nojekyll`
+after a successful build. [devel/run_web_server.sh](../devel/run_web_server.sh) builds once and serves
+that output. When installed, the Pages workflow runs the same build script and publishes `dist/`.
+The inactive seed stays at the root. [deploy-pages.yml](../deploy-pages.yml).

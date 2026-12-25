@@ -5,15 +5,15 @@
 <g id="feedback-inhibition">
 <path d="M132 91 C143 51 120 37 95 37 H62 C48 37 45 45 47 58" fill="none" stroke="#ac4d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M40 59 L54 56" fill="none" stroke="#ac4d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M33 85 C31 71 39 63 50 67 C56 70 55 76 60 78 C64 80 65 84 64 90 C63 101 51 108 42 102 C36 98 36 93 33 85 Z" fill="#197f84" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M38 83 C37 75 43 72 47 72" fill="none" stroke="#92d2cc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33 85 C31 71 39 63 50 67 C56 70 55 76 60 78 C64 80 65 84 64 90 C63 101 51 108 42 102 C36 98 36 93 33 85 Z" fill="#746894" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 83 C37 75 43 72 47 72" fill="none" stroke="#c4bee4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M44 112 Q83 123 125 111" fill="none" stroke="#d5e5f5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M26.00 88.00 L22.00 94.93 L14.00 94.93 L10.00 88.00 L14.00 81.07 L22.00 81.07 Z" fill="#f1bd54" stroke="#163f59" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M29 89 L36 89" fill="none" stroke="#163f59" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M31.82 91.74 L36 89 L31.82 86.26" fill="none" stroke="#163f59" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M67 89 L78 89" fill="none" stroke="#163f59" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M73.40 92.01 L78 89 L73.40 85.99" fill="none" stroke="#163f59" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="87" cy="89" r="7.5" fill="#92d2cc" stroke="#163f59" stroke-width="2.4"/>
-<path d="M98 89 L114 89" fill="none" stroke="#163f59" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M109.40 92.01 L114 89 L109.40 85.99" fill="none" stroke="#163f59" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M118 89 L128 77 L138 89 L128 101 Z" fill="#f17a68" stroke="#163f59" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.00 88.00 L22.00 94.93 L14.00 94.93 L10.00 88.00 L14.00 81.07 L22.00 81.07 Z" fill="#f1bd54" stroke="#423450" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 89 L36 89" fill="none" stroke="#423450" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M31.82 91.74 L36 89 L31.82 86.26" fill="none" stroke="#423450" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 89 L78 89" fill="none" stroke="#423450" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M73.40 92.01 L78 89 L73.40 85.99" fill="none" stroke="#423450" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="87" cy="89" r="7.5" fill="#c4bee4" stroke="#423450" stroke-width="2.4"/>
+<path d="M98 89 L114 89" fill="none" stroke="#423450" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M109.40 92.01 L114 89 L109.40 85.99" fill="none" stroke="#423450" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 89 L128 77 L138 89 L128 101 Z" fill="#f17a68" stroke="#423450" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M124 88 L128 84" fill="none" stroke="#f8fbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </svg>

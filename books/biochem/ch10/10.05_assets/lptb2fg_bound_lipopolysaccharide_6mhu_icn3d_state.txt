@@ -1,0 +1,105 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.1
+view annotations
+set pk atom
+set pk atom
+pickatom 10
+select .A:1
+pickatom 143
+select .A:1
+pickatom 10
+select .A:1
+pickatom 12
+select .A:1
+pickatom 133
+select .A:1
+pickatom 14
+select .A:1
+pickatom 8
+select .A:1
+pickatom 9
+select .A:1
+pickatom 6
+select .A:1
+pickatom 7
+select .A:1
+pickatom 1
+select .A:1
+pickatom 2
+select .A:1
+pickatom 137
+select .A:1
+pickatom 142
+select .A:1
+select @C4 or @C5 or @N2 or @C3 or @C1 or @C2 or @CAL or @CAP or @CAT or @NAO or @O5 or @OAS or @OAU | name GlcNAc
+add label GlcNAc | x 113.3 y 110.9 z 106.9 | size 8 | color #ffff00 | background undefined | type custom
+clear all
+select sets GlcNAc
+pickatom 20
+select .A:1
+pickatom 21
+select .A:1
+pickatom 148
+select .A:1
+pickatom 17
+select .A:1
+pickatom 18
+select .A:1
+pickatom 19
+select .A:1
+pickatom 26
+select .A:1
+pickatom 25
+select .A:1
+pickatom 155
+select .A:1
+pickatom 29
+select .A:1
+pickatom 28
+select .A:1
+select @CBA or @CBB or @CBC or @CBE or @CBG or @CBP or @CBQ or @CBT or @CBV or @OBH or @OBW | name KDOs
+add label KDO | x 114.6 y 108.9 z 99.95 | size 8 | color #ffff00 | background undefined | type custom
+clear all
+pickatom 35
+select .A:1
+pickatom 36
+select .A:1
+pickatom 161
+select .A:1
+pickatom 32
+select .A:1
+pickatom 33
+select .A:1
+pickatom 34
+select .A:1
+pickatom 167
+select .A:1
+pickatom 42
+select .A:1
+pickatom 41
+select .A:1
+pickatom 43
+select .A:1
+pickatom 39
+select .A:1
+pickatom 40
+select .A:1
+pickatom 46
+select .A:1
+pickatom 47
+select .A:1
+pickatom 173
+select .A:1
+pickatom 50
+select .A:1
+pickatom 48
+select .A:1
+pickatom 49
+select .A:1
+select @CCB or @CCC or @CCD or @CCE or @CCF or @CCO or @CCP or @CCQ or @CCR or @CCS or @CDB or @CDC or @CDD or @CDE or @CDF or @OCL or @OCY or @ODL | name HEP
+clear all
+defined sets
+select sets HEP
+add label HEP | x 115.8 y 105.2 z 95.88 | size 8 | color #ffff00 | background undefined | type custom
+clear all
+center selection
+set background transparent|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"-0.7959","_y":"0.1042","_z":"-0.1122","_w":"0.5857"}}

@@ -1,0 +1,26 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.1
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+hide annotation cdd
+select chain stru2_B
+select $stru2.B:1-226 | name target
+color FFD700
+select chain stru_A
+select $stru.A:1-253 | name Query
+color 00F
+clear all
+set background transparent
+set background transparent
+defined sets
+select sets target
+color FFA500
+clear all
+select sets Query
+color 1E90FF
+color 4169E1
+clear all
+select sets Query
+color 0000CD
+clear all|||{"factor":"0.8974","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"0.08750","_y":"-0.7781","_z":"0.09082","_w":"0.6153"}}

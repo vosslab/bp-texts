@@ -3,16 +3,8 @@ site_url: https://vosslab.github.io/bp-texts/
 docs_dir: books
 site_dir: dist
 
-not_in_nav: |
-  /biochem/front/cover.md
-  /biochem/front/info.md
-  /biochem/front/contents.md
-  /biochem/front/licensing_1.md
-  /biochem/front/licensing_2.md
-  /biochem/back/licensing_1.md
-  /biochem/back/licensing_2.md
-
 hooks:
+  - devel/textbook_structure.py
   - devel/textbook_credits.py
 
 theme:

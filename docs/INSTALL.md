@@ -12,8 +12,8 @@ Biochemistry* from the Markdown under [books/biochem/](../books/biochem/).
 
 ## Install site dependencies
 
-From the repository root, use the pinned MkDocs, MkDocs Material, and Markdown extension
-versions in [pip_requirements.txt](../pip_requirements.txt).
+From the repository root, install MkDocs, MkDocs Material, and the dependencies in
+[pip_requirements.txt](../pip_requirements.txt).
 
 ```bash
 source source_me.sh && python3 -m pip install -r pip_requirements.txt
@@ -29,9 +29,3 @@ source source_me.sh && python3 -m mkdocs --version
 
 See [USAGE.md](USAGE.md) to build or preview the book with the configured theme and extensions.
 
-## Optional PDF import dependencies
-
-Install the PDF packages from [pip_requirements-dev.txt](../pip_requirements-dev.txt) if you
-plan to run the importer. [devel/import_libretexts.py](../devel/import_libretexts.py) imports
-PyMuPDF. Full conversion also uses Pillow for WebP encoding through
-[devel/libretexts_pdf.py](../devel/libretexts_pdf.py).

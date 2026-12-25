@@ -16,6 +16,9 @@
   installation, editing, file formats, and troubleshooting. Added an instructor FAQ and unreleased
   drafts for news and release history.
 - Added subject index and buffer example WebP screenshots to the instructor adoption guide.
+- Added a structure hook that builds illustrated unit and chapter cards, section and subsection
+  cards, and 141 breadcrumb trails starting at the unit. The book logo opens the book home.
+- Refreshed the README WebP screenshots of the subject index and buffer example for the purple theme.
 
 ### Behavior or Interface Changes
 - Clarified the biology books README description, fixed the biochemistry cover contents link and chapter 9 overview, and consolidated the DNA packing figure credit with its complete source, author, license, and WebP conversion note.
@@ -44,8 +47,18 @@
 - Made the Markdown edition a full local fork. Redirected references to the Roosevelt University
   LibreTexts course to their local textbook destinations where available. Local source comments
   preserve upstream titles, available page IDs, source authorship, and applicable license terms.
+- Applied the Biochemistry Lecture purple in light and dark modes, gave each of the four units its
+  own accent, and recolored the 115 navigation thumbnails.
+- Moved lesson sources to a book-level works registry with per-section license overrides. The
+  Credits and licenses page names the authors, shows the terms for each source, and includes
+  figure and item credits collected from their original locations.
+- Reviewed all 145 numbered page descriptions against the lessons and revised 121 to help
+  students choose what to read. Added the biochemistry summary writing guide.
 
 ### Fixes and Maintenance
+- Converted 20 PNGs and two single-frame GIFs to WebP at quality 95. Preserved the coordinates
+  and saved views of 19 iCn3D models in separate PDB and text downloads. Updated the lessons
+  and added a WebP check for local raster artwork.
 - Reworded six subject-index labels with slashes so they pass the Markdown link path check.
 - Refined subject-index links for protein structure, epitopes, matter, and the periodic table so
   they open the relevant discussion, exercise, or figure.
@@ -82,6 +95,10 @@
 - Restored the instruction to record edits in the changelog. The owner handles Git and staging,
   including commands that use Git indirectly.
 - Split long bullets in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) to fit the guidance format.
+- Updated the editing and adoption guides to explain the student navigation, theme, and source
+  records. Recorded unresolved authorship and license evidence for owner review.
+- Added a reuse note to citations for 13 sections adapted from *Biochemistry Free and Easy*.
+  The note records the conflict between the section license notices and the author's PDF.
 
 ### Removals and Deprecations
 - Removed 15 broken Biology Problems HTML embeds, their question snippets, and the JavaScript and
@@ -92,6 +109,9 @@
   `books/assets/textbook.css`.
 - Removed project and agent self-credit from the textbook. Source authors and reuse terms appear
   in the book's credits.
+- Replaced lesson links to the former host and moved 25 supplemental assets into the book,
+  including 21 iCn3D models. Excluded seven historical pages from the student build and backed
+  up the two retired PDF importer scripts for the owner.
 
 ### Developer Tests and Notes
 
@@ -103,6 +123,11 @@
   In desktop Chromium, two sample bookmarks highlighted their corresponding topic links.
 - Before the local-fork cleanup, filesystem-discovery pytest reported 4,063 passed and one
   skipped, with no warnings.
+- Added tests for the textbook structure and a browser smoke test for opening a unit, chapter,
+  and section and returning through the breadcrumb trail. Extended the textbook link guard to
+  cover references to the former host.
+- Hardened the local filesystem test runner to block subprocesses that can invoke Git during
+  test discovery and execution.
 
 ## 2026-12-24
 

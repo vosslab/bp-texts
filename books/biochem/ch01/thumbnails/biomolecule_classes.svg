@@ -2,35 +2,35 @@
   <title id="title">Four classes of biomolecules</title>
   <desc id="desc">Four schematic motifs represent a sugar ring, a two-tailed phospholipid, a folded chain, and a single nucleic acid strand.</desc>
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#dce4fe"/><stop offset="56%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></radialGradient>
 <radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <rect width="160" height="160" fill="#ebefff"/>
 <g id="carbohydrate">
-<polygon points="20,51 35,31 54,35 66,54 51,66 30,63" fill="#9ddbd0" stroke="#15465a" stroke-linejoin="round" stroke-width="2.6"/>
-<path d="M20 51 L14 39 M51 66 L56 75 M54 35 L57 24" fill="none" stroke="#15465a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="54" cy="35" r="5.2" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.6"/>
-<path d="M30 62 L51 66 L66 54" fill="none" stroke="#258d88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="20,51 35,31 54,35 66,54 51,66 30,63" fill="#c1caf7" stroke="#403a5e" stroke-linejoin="round" stroke-width="2.6"/>
+<path d="M20 51 L14 39 M51 66 L56 75 M54 35 L57 24" fill="none" stroke="#403a5e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="54" cy="35" r="5.2" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.6"/>
+<path d="M30 62 L51 66 L66 54" fill="none" stroke="#7275b0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 <g id="lipid">
-<path d="M107 44 C108 52 105 54 110 61 L120 73 L119 84 M121 37 C122 49 130 51 129 62 L137 70 L140 79" fill="none" stroke="#15465a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M107 44 C108 52 105 54 110 61 L120 73 L119 84 M121 37 C122 49 130 51 129 62 L137 70 L140 79" fill="none" stroke="#403a5e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M107 44 C108 52 105 54 110 61 L120 73 L119 84 M121 37 C122 49 130 51 129 62 L137 70 L140 79" fill="none" stroke="#e9b64f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="112" cy="36" r="11.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="112" cy="36" r="11.5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="2"/>
 </g>
 <g id="polypeptide">
-<path d="M20 115 C35 94 52 137 68 108" fill="none" stroke="#15465a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 115 C35 94 52 137 68 108" fill="none" stroke="#403a5e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M20 115 C35 94 52 137 68 108" fill="none" stroke="#ee7968" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M22 110 C36 101 51 127 65 109" fill="none" stroke="#ffb79c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 <g id="nucleic-acid">
-<path d="M95 122 L111 103 L127 106 L142 88" fill="none" stroke="#15465a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95 122 L111 103 L127 106 L142 88" fill="none" stroke="#403a5e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
 <line x1="96" y1="121" x2="91" y2="106" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
 <line x1="113" y1="103" x2="109" y2="88" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
 <line x1="129" y1="105" x2="124" y2="90" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
 <line x1="142" y1="92" x2="135" y2="79" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
-<circle cx="95" cy="122" r="4.4" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.4"/>
-<circle cx="111" cy="103" r="4.4" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.4"/>
-<circle cx="127" cy="106" r="4.4" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.4"/>
-<circle cx="142" cy="88" r="4.4" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.4"/>
+<circle cx="95" cy="122" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
+<circle cx="111" cy="103" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
+<circle cx="127" cy="106" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
+<circle cx="142" cy="88" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
 </g>
 </svg>

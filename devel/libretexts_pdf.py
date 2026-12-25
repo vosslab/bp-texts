@@ -1,4 +1,4 @@
-"""Recover editable text and illustrations from the LibreTexts PDF export."""
+"""Recover editable text and illustrations from a textbook PDF export."""
 
 import collections
 import collections.abc
@@ -14,11 +14,11 @@ import pymupdf
 from PIL import Image
 
 
-# These are the positions of the LibreTexts running furniture in letter-size exports.
+# These are the positions of the running furniture in the supported letter-size exports.
 HEADER_BOTTOM = 47
 FOOTER_TOP = 749
 
-# Verified MathJax path signatures from the LibreTexts PDF export.
+# Verified MathJax path signatures from the source PDF exports.
 OUTLINE_DIGITS = {
 	'clclccllccllcclc': '1',
 	'ccccccccclclllccllccc': '2',
@@ -558,7 +558,7 @@ def _vector_regions(
 
 def _asset(
 	page: pymupdf.Page, directory: pathlib.Path, rect: pymupdf.Rect,
-	description: str, inline: bool,
+	description: str, inline: bool, quality: int,
 ) -> str:
 	directory.mkdir(parents=True, exist_ok=True)
 	padding = 0.6 if inline else 1.25
@@ -571,7 +571,7 @@ def _asset(
 		content = hashlib.sha256(picture.tobytes()).hexdigest()[:8]
 		path = directory / f'{name}_{content}.webp'
 	if not path.exists():
-		picture.save(path, 'WEBP', quality=90)
+		picture.save(path, 'WEBP', quality=quality)
 	name = path.name
 	return f'{directory.name}/{name}'
 
@@ -723,7 +723,7 @@ def _classify(rows: list[Row]) -> None:
 
 def _page_markdown(
 	page: pymupdf.Page, asset_dir: pathlib.Path, name: str, has_title: bool,
-	font_scale: float = 1.0,
+	font_scale: float = 1.0, quality: int = 95,
 ) -> tuple[str, bool]:
 	operations = page.get_drawings(extended=True)
 	drawings = [path for path in operations if path['type'] in {'f', 's', 'fs'}]
@@ -751,7 +751,7 @@ def _page_markdown(
 			row.rect |= rect
 			continue
 		description = _row_text(row) or 'Inline notation'
-		source = _asset(page, asset_dir, rect, description, inline=True)
+		source = _asset(page, asset_dir, rect, description, inline=True, quality=quality)
 		width = round((rect.width + 1.2) * 1.6)
 		description = _markdown(description)
 		if description:
@@ -765,7 +765,7 @@ def _page_markdown(
 		if region.text:
 			continue
 		description = _illustration_description(region, rows)
-		source = _asset(page, asset_dir, region.rect, description, inline=False)
+		source = _asset(page, asset_dir, region.rect, description, inline=False, quality=quality)
 		region.text = f'![{figure_alt(_markdown(description))}]({source})'
 	has_title = has_title or any(row.role == 'heading' and row.size > 12.5 for row in rows)
 	layout = ''
@@ -777,14 +777,24 @@ def _page_markdown(
 	return body, has_title
 
 
-def convert(pdf_path: pathlib.Path, asset_dir: pathlib.Path) -> str:
-	"""Convert a source PDF to a Markdown body and write its illustrations."""
+def convert(pdf_path: pathlib.Path, asset_dir: pathlib.Path, *, quality: int = 95) -> str:
+	"""Convert a source PDF to Markdown and WebP illustrations.
+
+	Args:
+		pdf_path: PDF source file to recover.
+		asset_dir: Directory for extracted illustration files.
+		quality: WebP encoding quality. Use 95 for teaching figures or 90 for smaller files.
+	"""
+	if quality not in {90, 95}:
+		raise ValueError("WebP quality must be 90 or 95")
 	with pymupdf.open(pdf_path) as document:
 		pages = []
 		has_title = False
 		font_scale = _body_font_scale(document)
 		for page in document:
-			body, has_title = _page_markdown(page, asset_dir, pdf_path.stem, has_title, font_scale)
+			body, has_title = _page_markdown(
+				page, asset_dir, pdf_path.stem, has_title, font_scale, quality,
+			)
 			if body:
 				pages.append(body)
 	return '\n\n'.join(pages) + '\n'

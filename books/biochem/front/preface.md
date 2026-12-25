@@ -1,3 +1,9 @@
+---
+sources:
+  - work: jakubowski_flatt_fundamentals
+    section: Preface from the Authors
+---
+
 # Preface from the original authors
 
 The following preface is preserved from the original authors of *Fundamentals of Biochemistry*.
@@ -28,7 +34,7 @@ This book, as with any first edition text, will contain many mistakes. We hope t
 
 ## Key Features
 
-This text covers a full year sequence of biochemistry. The book could serve traditional and ACS-certified majors, traditional and ASBMB-certified majors, as well as students taking a one-semester course. Characteristic of all LibreText books, Fundamentals of Biochemistry will be open to everyone via the internet and completely free, as all should have access to knowledge. It is comprehensive and topical, as new materials are easily added. The text is divided into five"books" and given the number of image and interactive models, it is best used online. Each chapter and section can be printed as a PDF file if needed. The LibreText collections of books have served 223 million students and saved them $31 million, an undue burden for our students and society.
+This text covers a full year sequence of biochemistry. The book could serve traditional and ACS-certified majors, traditional and ASBMB-certified majors, as well as students taking a one-semester course. Fundamentals of Biochemistry will be open to everyone via the internet and completely free, as all should have access to knowledge. It is comprehensive and topical, as new materials are easily added. The text is divided into five"books" and given the number of image and interactive models, it is best used online. Each chapter and section can be printed as a PDF file if needed.
 
 An online text has some advantages in addition to cost over hardback textbooks. Chief among these are embedded interactivity and ease of updating. Here are some of the differentiating features of Fundamentals of Biochemistry:
 
@@ -40,7 +46,9 @@ An online text has some advantages in addition to cost over hardback textbooks. 
 - Constant addition of new materials such as RNA glycans, SARS-CoV-2 structures, etc.
 - Literature-based guided assessments (described below)
 
-[Volume 4 contains two chapter not found in traditional biochemistry text books.  This include chapter on the Abiotic Origins of](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/30%3A_Abiotic_Origins_of_Life) [Life and Biochemistry and Climate Change.  It also contains an extensive chapter on Biosignaling - Capstone for Volume I](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/30%3A_Abiotic_Origins_of_Life)
+Volume 4 contains two chapters uncommon in traditional biochemistry textbooks, on the abiotic
+origins of life and on biochemistry and climate change. It also contains an extensive chapter on
+biosignaling, the capstone for Volume I.
 
 ## Interactive mathematical graphs
 
@@ -73,8 +81,7 @@ Explore the model of the nucleosome below. This structure shows how doubled-stra
 iCn3D Figure 10: Human nucleosome (3afa).
 
 <!-- credit
-Figure 10. The original LibreTexts preface (front matter 05) marks the figure as copyrighted and
-refers to the source for the author. [NCBI iCn3D model](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6).
+Figure 10. Copyright credited to the source author. [NCBI iCn3D model](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6).
 -->
 
 [Open the human nucleosome model in iCn3D](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6)
@@ -141,12 +148,3 @@ We greatly appreciate the help of Leslie Loew, Ion Moreau, Jonathan Karr, Bilal 
 [4. iCn3D: Wang J, Youkharibache P, Zhang D, Lanczycki CJ, Geer RC, Madej T, Phan L, Ward M, Lu S, Marchler GH, Wang Y,](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [Bryant SH, Geer LY, Marchler-Bauer A. iCn3D, a Web-based 3D Viewer for Sharing 1D/2D/3D Representations of Biomolecular](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [Structures.](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [<strong><em>Bioinformatics.</em></strong>](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [<strong>2020</strong>](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [Jan 1;36(1):131-135. (Epub 2019 June 20.) doi: 10.1093/bioinformatics/btz502. \[PubMed PMID:](https://www.ncbi.nlm.nih.gov/pubmed/31218344) [31218344\]](https://www.ncbi.nlm.nih.gov/pubmed/31218344)
 
 5\. The PyMOL Molecular Graphics System, Version 2.0 Schr&#246;dinger, LLC.
-
-<!-- credit
-**Source** "Preface from the Authors" (front matter 05), *Upper-Level Introductory Biochemistry*,
-original LibreTexts edition.
-
-**Source credit** The export does not identify a page author.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
--->

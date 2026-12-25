@@ -1,0 +1,40 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.4
+set mode all
+set mode all
+set annotation cdd
+view annotations
+set view detailed view
+hide annotation cdd
+select chain 5JNR_A
+select $5JNR.A:4-157 | name protein
+select $5JNR.A:12-18 | name seq_3
+select $5JNR.A:12-18 or $5JNR.A:49 | name seq_4
+select $5JNR.A:12-18 or $5JNR.A:49 or $5JNR.A:131-132 | name seq_5
+select $5JNR.A:12-18 or $5JNR.A:49 or $5JNR.A:129 or $5JNR.A:131-132 | name seq_6
+select $5JNR.A:12-18 or $5JNR.A:49 or $5JNR.A:129 or $5JNR.A:131-132 | name KeySideChains
+select sets protein
+color D3D3D3
+select sets KeySideChains
+style sidec stick2
+style sidec stick2
+color atom
+color atom
+set mode all
+set mode selection
+select $1.A:1 | name seq_8
+select $1.A:1 | name PLP
+style chemicals ball and stick
+style chemicals ball and stick
+clear all
+defined sets
+select sets PLP
+style chemicals sphere
+style chemicals sphere
+select sets KeySideChains
+add residue number labels
+add residue number labels
+set label scale 3.0
+set label scale 4.0
+clear all
+set background transparent
+set background transparent|||{"factor":"1.000","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"0.1325","_y":"0.5741","_z":"0.3988","_w":"0.7027"}}

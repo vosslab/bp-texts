@@ -4,27 +4,24 @@
 - Watch the [myoglobin animation](../ch04/04.06_assets/myoglobin_heme_animation.webp), then compare [oxygen binding in myoglobin and hemoglobin](../ch04/04.06.md#oxygen-binding-in-myoglobin-and-hemoglobin).
 - Compare sodium and potassium permeability with membrane voltage during an [action potential](../ch14/14.06.md#41463-neurotransmitter-activation-of-neurons).
 
-## Optional models in *Fundamentals of Biochemistry*
+## Open a saved model
 
-These links open examples in Henry Jakubowski and Patricia Flatt's textbook.
+Choose the WebP image to see a still view. To rotate a model or inspect its structure, download
+the coordinates (PDB) and the saved view (TXT) from the same figure.
 
-- [Binding](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/05%3A_Protein_Function/5.01%3A__Binding_-_The_First_Step_Toward_Protein_Function) (non-kinetic graphs)
-- [Oxygen binding proteins and allosterism](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/05%3A_Protein_Function/5.03%3A_Oxygen-Binding_Proteins_and_Allosterism) (non-kinetic graphs)
-- [ELISAs](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/05%3A_Protein_Function/5.07%3A__Binding_-_Enzyme_Linked_Immunosorbant_Assays_%28ELISAs%29) (non-kinetic graphs)
-- [Kinetics without enzymes](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.02%3A_Kinetics_without_Enzymes)
-- [Kinetics with enzymes](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.03%3A_Kinetics_with_Enzymes)
-- [Enzyme inhibition](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition)
-- [Basic principles of metabolic control analysis](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/02%3A_Unit_II-_Bioenergetics_and_Metabolism/14%3A_Principles_of_Metabolic_Regulation/14.02%3A_Basic_Principles_of_Metabolic_Control_Analysis_%28MCA%29)
-- [Metabolism and signaling](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/02%3A_Unit_II-_Bioenergetics_and_Metabolism/14%3A_Principles_of_Metabolic_Regulation/14.5%3A_Metabolism_and_Signaling%3A__The_Steady_State_Adaptation_and_Homeostasis)
-- [Downstream intracellular signaling](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.04%3A__The_next_step_-_Downsteam_intracellular_signaling)
-- [Calcium signaling](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.07%3A_Calcium_Signaling)
-- [Regulation of the cell cycle by protein kinases](https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29/Unit_IV_-_Special_Topics/28%3A_Biosignaling_-_Capstone_Volume_I/28.13%3A_Regulation_of_the_Cell_Cycle_by_Protein_Kinases)
+1. Open [iCn3D](https://www.ncbi.nlm.nih.gov/Structure/icn3d/full.html) in a fresh tab.
+2. Choose **File > Open File > PDB Files (appendable)**. Select the PDB file and click **Append**.
+3. Once the model appears, choose **File > Open File > State/Script File**. Select the matching
+   `_state.txt` file and click **Load** to restore the view.
 
-<!-- credit
-**Source** "Embedded Interactive Mathematical Graphs and Models (Vcell and Minisidewider)" (page 158531), *Upper-Level Introductory Biochemistry*,
-original LibreTexts edition.
+If **State/Script File** is hidden, choose **File > Customize Menus > All Menus**.
+For a model with coordinates alone, stop after step 2.
 
-**Source credit** The export does not identify a page author.
+## More models and simulations
 
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
--->
+- Compare the [competitive inhibition progress curves](../ch08/08.02.md#progress-curves-for-competitive-inhibition)
+  to see how the inhibitor changes product formation over time.
+- Rotate the [human nucleosome model](preface.md#use-of-icn3d) in iCn3D and trace how DNA wraps
+  around the histones.
+- Compare the [bicelle and nanodisc models](../ch13/13.06.md#studying-membrane-proteins-in-lipid-aggregates-nmr-applications)
+  to see how each covers the exposed edges of a lipid bilayer.

@@ -627,12 +627,3 @@
 
 - **zymogens**
     - [2.9.2 Zymogen Activation](../ch09/09.02.md#zymogen-activation)
-
-<!-- credit
-**Source** "Index" (back matter 10), *Upper-Level Introductory Biochemistry*,
-original LibreTexts edition.
-
-**Source credit** The export does not identify a page author.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
--->

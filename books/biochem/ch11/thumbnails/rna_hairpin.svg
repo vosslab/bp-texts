@@ -5,10 +5,10 @@
   <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
     <g id="hairpin-stem-and-loop">
       <path d="M66 71 H93 M65 83 H94 M62 96 H97 M60 109 H99" fill="none" stroke="#e7b34d" stroke-width="5.3"/>
-      <path d="M36 136 C44 126 54 122 60 109 C66 96 70 73 63 65 C57 59 50 52 50 42 C50 27 63 20 77 20 C94 20 110 30 110 44 C110 55 103 59 97 65 C90 73 92 96 99 109 C104 120 112 123 125 126" fill="none" stroke="#153f4a" stroke-width="10"/>
-      <path d="M36 136 C44 126 54 122 60 109 C66 96 70 73 63 65 C57 59 50 52 50 42 C50 27 63 20 77 20 C94 20 110 30 110 44 C110 55 103 59 97 65 C90 73 92 96 99 109 C104 120 112 123 125 126" fill="none" stroke="#268d88" stroke-width="6.4"/>
-      <circle cx="36" cy="136" r="4.5" fill="#e97d69" stroke="#153f4a" stroke-width="2.4"/>
-      <circle cx="125" cy="126" r="4.5" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.4"/>
+      <path d="M36 136 C44 126 54 122 60 109 C66 96 70 73 63 65 C57 59 50 52 50 42 C50 27 63 20 77 20 C94 20 110 30 110 44 C110 55 103 59 97 65 C90 73 92 96 99 109 C104 120 112 123 125 126" fill="none" stroke="#472f48" stroke-width="10"/>
+      <path d="M36 136 C44 126 54 122 60 109 C66 96 70 73 63 65 C57 59 50 52 50 42 C50 27 63 20 77 20 C94 20 110 30 110 44 C110 55 103 59 97 65 C90 73 92 96 99 109 C104 120 112 123 125 126" fill="none" stroke="#9469a1" stroke-width="6.4"/>
+      <circle cx="36" cy="136" r="4.5" fill="#e97d69" stroke="#472f48" stroke-width="2.4"/>
+      <circle cx="125" cy="126" r="4.5" fill="#d5c1e6" stroke="#472f48" stroke-width="2.4"/>
       <path d="M75 22 L77 34 M98 28 L91 38 M51 42 L63 44" fill="none" stroke="#e7b34d" stroke-width="3.6"/>
     </g>
   </g>

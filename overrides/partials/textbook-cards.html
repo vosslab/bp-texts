@@ -1,0 +1,25 @@
+{% set labels = {"book": "Units", "unit": "Chapters", "chapter": "Sections", "section": "Subsections"} %}
+{% set illustrated = textbook.level in ("book", "unit") %}
+<nav class="bp-cards" aria-label="{{ labels[textbook.level] }}">
+  {% for child in textbook.children %}
+    <article class="bp-card{% if illustrated %} bp-card--illustrated{% endif %}" data-unit="{{ child.unit }}">
+      <h2>
+        <a href="{{ child.link.url | url | e }}">
+          <span class="bp-card__icon" aria-hidden="true">{% include ".icons/material/" ~ child.link.icon ~ ".svg" %}</span>
+          {{ child.title | e }}
+        </a>
+      </h2>
+      {% if illustrated %}
+        <img class="bp-card__image" src="{{ child.thumbnail | url | e }}" alt="" width="160" height="160">
+      {% endif %}
+      <p class="bp-card__description">{{ child.description | e }}</p>
+      {% if illustrated and child.children %}
+        <ul class="bp-card__children">
+          {% for descendant in child.children %}
+            <li><a href="{{ descendant.link.url | url | e }}">{{ descendant.title | e }}</a></li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </article>
+  {% endfor %}
+</nav>

@@ -2,14 +2,14 @@
   <title id="title">Nuclear hormone receptor</title>
   <desc id="desc">A ligand enters the cell and binds a receptor that acts at a DNA target in the nucleus.</desc>
   <rect width="160" height="160" fill="#f1eafd"/>
-<ellipse cx="85" cy="85" rx="56" ry="52" fill="#dceee8" stroke="#183c50" stroke-width="3"/>
-<ellipse cx="100" cy="91" rx="31" ry="31" fill="#d7c5ef" stroke="#183c50" stroke-width="3"/>
+<ellipse cx="85" cy="85" rx="56" ry="52" fill="#f1e5f0" stroke="#4c2c3b" stroke-width="3"/>
+<ellipse cx="100" cy="91" rx="31" ry="31" fill="#d7c5ef" stroke="#4c2c3b" stroke-width="3"/>
 <g id="target-dna">
-<path d="M84 75 C112 71 90 106 115 106 M83 88 C112 86 96 111 113 114" fill="none" stroke="#218d87" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M86 81 L91 85 M96 87 L100 90 M98 99 L104 101 M105 105 L111 108" fill="none" stroke="#218d87" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M99 82 Q104 74 110 78 Q115 82 111 88 L107 96 Q101 100 97 96 Q91 91 99 82 Z" fill="#e4ad48" stroke="#183c50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M84 75 C112 71 90 106 115 106 M83 88 C112 86 96 111 113 114" fill="none" stroke="#9e678d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 81 L91 85 M96 87 L100 90 M98 99 L104 101 M105 105 L111 108" fill="none" stroke="#9e678d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99 82 Q104 74 110 78 Q115 82 111 88 L107 96 Q101 100 97 96 Q91 91 99 82 Z" fill="#e4ad48" stroke="#4c2c3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<path d="M18 52 l5 -7 h7 l5 7 -8 10 z" fill="#ee816d" stroke="#183c50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 52 l5 -7 h7 l5 7 -8 10 z" fill="#ee816d" stroke="#4c2c3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M35 63 Q57 66 70 82 m-7 0 l7 0 -2 -7" fill="none" stroke="#a74a4e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="49" cy="98" r="4" fill="#91d4c5" stroke="#183c50" stroke-width="1.5"/>
+<circle cx="49" cy="98" r="4" fill="#e0b5d7" stroke="#4c2c3b" stroke-width="1.5"/>
 </svg>

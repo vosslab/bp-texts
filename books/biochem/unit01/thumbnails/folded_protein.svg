@@ -2,28 +2,28 @@
   <title id="title">Folded protein ribbon</title>
   <desc id="desc">A schematic folded protein with arrow-shaped beta strands, a coral alpha helix, and connecting loops.</desc>
   <defs>
-<linearGradient id="beta" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#9ddbd0"/><stop offset="47%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></linearGradient><linearGradient id="helix-ribbon" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#ffb295"/><stop offset="46%" stop-color="#ee7968"/><stop offset="100%" stop-color="#d35b55"/></linearGradient>  </defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
-<ellipse cx="79" cy="142" rx="48" ry="6" fill="#c6e8e0" stroke="none" stroke-width="2"/>
+<linearGradient id="beta" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#c1caf7"/><stop offset="47%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></linearGradient><linearGradient id="helix-ribbon" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#ffb295"/><stop offset="46%" stop-color="#ee7968"/><stop offset="100%" stop-color="#d35b55"/></linearGradient>  </defs>
+  <rect width="160" height="160" fill="#ebefff"/>
+<ellipse cx="79" cy="142" rx="48" ry="6" fill="#d8def8" stroke="none" stroke-width="2"/>
 <g id="backbone-loops">
-<path d="M39 66 C20 57 19 32 39 25 C54 20 65 31 68 44" fill="none" stroke="#15465a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M39 66 C20 57 19 32 39 25 C54 20 65 31 68 44" fill="none" stroke="#9ddbd0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M48 115 C33 125 38 144 59 140" fill="none" stroke="#15465a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M48 115 C33 125 38 144 59 140" fill="none" stroke="#258d88" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M91 119 C112 136 120 113 89 111" fill="none" stroke="#15465a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M91 119 C112 136 120 113 89 111" fill="none" stroke="#9ddbd0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M88 36 C95 20 113 18 126 25" fill="none" stroke="#15465a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 66 C20 57 19 32 39 25 C54 20 65 31 68 44" fill="none" stroke="#403a5e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 66 C20 57 19 32 39 25 C54 20 65 31 68 44" fill="none" stroke="#c1caf7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48 115 C33 125 38 144 59 140" fill="none" stroke="#403a5e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48 115 C33 125 38 144 59 140" fill="none" stroke="#7275b0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M91 119 C112 136 120 113 89 111" fill="none" stroke="#403a5e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M91 119 C112 136 120 113 89 111" fill="none" stroke="#c1caf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M88 36 C95 20 113 18 126 25" fill="none" stroke="#403a5e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M88 36 C95 20 113 18 126 25" fill="none" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 <g id="beta-strands">
-<path d="M58 43 L72 37 L98 99 L105 96 L93 123 L70 109 L78 106 Z" fill="url(#beta)" stroke="#15465a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M51 117 L37 120 L32 77 L23 79 L36 56 L55 75 L46 75 Z" fill="url(#beta)" stroke="#15465a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M62 47 L82 99 M39 81 L43 110" fill="none" stroke="#c5f0e3" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M58 43 L72 37 L98 99 L105 96 L93 123 L70 109 L78 106 Z" fill="url(#beta)" stroke="#403a5e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M51 117 L37 120 L32 77 L23 79 L36 56 L55 75 L46 75 Z" fill="url(#beta)" stroke="#403a5e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 47 L82 99 M39 81 L43 110" fill="none" stroke="#dce4fe" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 <g id="alpha-helix">
-<path d="M84 111 C98 109 114 101 123 91 C137 75 124 73 104 77 C83 81 67 88 65 81 C61 66 129 50 124 36 C120 27 101 32 88 36" fill="none" stroke="#15465a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M84 111 C98 109 114 101 123 91 C137 75 124 73 104 77 C83 81 67 88 65 81 C61 66 129 50 124 36 C120 27 101 32 88 36" fill="none" stroke="#403a5e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M84 111 C98 109 114 101 123 91 C137 75 124 73 104 77 C83 81 67 88 65 81 C61 66 129 50 124 36 C120 27 101 32 88 36" fill="none" stroke="#bc544f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M88 111 C102 110 131 100 131 90 C130 80 98 90 74 91 C54 93 57 79 73 73 C99 62 127 70 133 56 C138 44 118 42 95 47 C79 50 75 44 88 36" fill="none" stroke="#15465a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M88 111 C102 110 131 100 131 90 C130 80 98 90 74 91 C54 93 57 79 73 73 C99 62 127 70 133 56 C138 44 118 42 95 47 C79 50 75 44 88 36" fill="none" stroke="#403a5e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M88 111 C102 110 131 100 131 90 C130 80 98 90 74 91 C54 93 57 79 73 73 C99 62 127 70 133 56 C138 44 118 42 95 47 C79 50 75 44 88 36" fill="none" stroke="url(#helix-ribbon)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M74 87 C92 85 111 78 124 81 M82 70 C106 63 124 63 128 56" fill="none" stroke="#ffc4a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
 </g>

@@ -1,3 +1,9 @@
+---
+sources:
+  - work: jakubowski_flatt_fundamentals
+    section: Biochemistry Foundation Concepts and Learning Goals and Objectives
+---
+
 # Biochemistry foundation concepts and learning goals and objectives
 
 
@@ -15,6 +21,10 @@ These strongly emphasize scientific inquiry and reasoning skills, which are perh
 
 Figure adapted from [Expert Learning](https://expertlearn.com/blooms-taxonomy/).
 
+<!-- credit
+**Bloom's taxonomy pyramid.** Adapted from the figure credited to [Expert Learning](https://expertlearn.com/blooms-taxonomy/). License not stated.
+-->
+
 The ability to apply, analyze, and evaluate information and concepts are at the heart of scientific inquiry and reasoning skills which are central to the competency standards.
 
 The concepts and objectives below provide professional context for this textbook's local learning
@@ -27,6 +37,10 @@ We will present the biochemistry foundational concepts and learning goals/object
 ### American Chemical Society (ACS)
 
 The American Chemical Society does not describe learning goals and objectives, but rather suggest concepts in [three general areas](https://www.acs.org/content/dam/acsorg/about/governance/committees/training/acsapproved/degreeprogram/biochemistry-supplement.pdf) that should be covered in a biochemistry course. These include:
+
+<!-- credit
+**ACS conceptual topics.** Excerpt from the [Biochemistry Supplement](https://www.acs.org/content/dam/acsorg/about/governance/committees/training/acsapproved/degreeprogram/biochemistry-supplement.pdf) by the American Chemical Society Committee on Professional Training. License not stated.
+-->
 
 <strong>Biological Structures and Interactions</strong>
 
@@ -53,6 +67,10 @@ The American Chemical Society does not describe learning goals and objectives, b
 ## American Society for Biochemistry and Molecular Biology
 
 Of the three professional organizations, the ASBMB is the only one that offers both [core concepts and learning objectives](https://www.asbmb.org/education/core-concept-teaching-strategies/foundational-concepts).
+
+<!-- credit
+**ASBMB core concepts and learning objectives.** Historical excerpts attributed to the American Society for Biochemistry and Molecular Biology. [ASBMB foundational concepts](https://www.asbmb.org/education/core-concept-teaching-strategies/foundational-concepts/). License not stated.
+-->
 
 <strong>Core Concept 1:</strong> Energy is required by and transformed in biological systems.
 
@@ -101,6 +119,10 @@ Learning Objectives:
 ## American Association for Medical Colleges (AAMC) - MCAT
 
 The AAMC has defined the [core concepts and content areas](https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam) covered in their latest version (2015) of the MCAT. These are listed below.
+
+<!-- credit
+**MCAT foundational concepts and content categories.** Historical excerpts attributed to the Association of American Medical Colleges. [AAMC MCAT exam content outline](https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam-pdf-outline). License not stated.
+-->
 
 <strong>Biological and Biochemical Foundations of Living Systems</strong>
 
@@ -153,12 +175,3 @@ The AAMC has defined the [core concepts and content areas](https://students-resi
 5D. Structure, function, and reactivity of biologically relevant molecules.
 
 5E. Principles of chemical thermodynamics and kinetics.
-
-<!-- credit
-**Source** "Biochemistry Foundation Concepts and Learning Goals and Objectives" (front matter 07), *Upper-Level Introductory Biochemistry*,
-original LibreTexts edition.
-
-**Source credit** The export does not identify a page author.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
--->

@@ -3,13 +3,13 @@
 <desc id="desc">Catalyzed and uncatalyzed free energy profiles share identical reactant and product energies. The catalyzed path has the lower barrier. Original simplified conceptual illustration.</desc>
 <rect width="160" height="160" fill="#e5efff"/>
 <g id="axes">
-<path d="M27 128 L27 23" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M27 128 L139 128" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L27 23" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L139 128" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </g><g id="activation-barriers">
 <path d="M28 99 H39 C57 99 62 38 82 38 C102 38 106 108 124 108 H134" fill="none" stroke="#ac4d4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M28 99 H39 C58 99 64 69 82 69 C102 69 110 108 124 108 H134" fill="none" stroke="#197f84" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 99 H39 C58 99 64 69 82 69 C102 69 110 108 124 108 H134" fill="none" stroke="#746894" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M82 38 L82 69" fill="none" stroke="#5b799a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
-<circle cx="82" cy="38" r="4.5" fill="#f17a68" stroke="#163f59" stroke-width="2.4"/>
-<circle cx="82" cy="69" r="4.5" fill="#92d2cc" stroke="#163f59" stroke-width="2.4"/>
+<circle cx="82" cy="38" r="4.5" fill="#f17a68" stroke="#423450" stroke-width="2.4"/>
+<circle cx="82" cy="69" r="4.5" fill="#c4bee4" stroke="#423450" stroke-width="2.4"/>
 </g>
 </svg>

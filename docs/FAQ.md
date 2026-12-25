@@ -4,9 +4,10 @@ Use these answers when assigning or adapting a section of Upper-Level Introducto
 
 ## Links for students
 
-- **Which section link should I assign?** Find the concept in the subject index, then copy the
-  published URL of the section or heading you want students to read. For buffer capacity, link
-  directly to the worked example that explains the titration curve.
+- **Which section link should I assign?** Read the unit and chapter cards to browse topics, or
+  find a concept in the subject index. Copy the published URL of the section or heading you want
+  students to read. For buffer capacity, link to the worked example that explains the titration
+  curve.
   [Subject index](https://vosslab.github.io/bp-texts/biochem/back/subject_index/),
   [How a buffer responds](https://vosslab.github.io/bp-texts/biochem/ch02/02.04.04/#how-a-buffer-responds)
 - **When should I link to Biology Problems?** For a separate homework assignment, choose questions
@@ -22,6 +23,8 @@ Use these answers when assigning or adapting a section of Upper-Level Introducto
   section's entry on the credits page to identify the original figure.
   [Affinity chromatography](https://vosslab.github.io/bp-texts/biochem/ch05/05.08/)
 - **Where do I check the terms for a figure or exercise?** Open Credits and licenses and look
-  under Sources by page for the chapter or section. Look for the specific figure or exercise
-  because an item can carry its own license. The credits also list terms for original
-  material and thumbnail artwork. [Credits and licenses](https://vosslab.github.io/bp-texts/biochem/credits/)
+  under Sources by page for the chapter or section. Check the item credit for terms that can
+  differ from the lesson text. Some sources carry noncommercial terms specific to a section or
+  edition. `license not stated` marks terms that remain unresolved. The credits also list terms
+  for original material and thumbnail artwork.
+  [Credits and licenses](https://vosslab.github.io/bp-texts/biochem/credits/)

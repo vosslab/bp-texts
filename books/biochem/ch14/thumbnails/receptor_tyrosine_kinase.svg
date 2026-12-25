@@ -6,7 +6,7 @@
 <defs>
 <g id="bilayer-lipid">
 <path d="M-1 3 Q-3 9 -4 12 M1 3 Q3 9 4 12" fill="none" stroke="#b37d58" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="0" cy="0" r="3.8" fill="#f5d189" stroke="#183c50" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.8" fill="#f5d189" stroke="#4c2c3b" stroke-width="1.5"/>
 </g>
 </defs>
 <rect x="17" y="66" width="127" height="26" rx="5" fill="#f7d5a9" stroke="none" stroke-width="2"/>
@@ -32,11 +32,11 @@
 <use href="#bilayer-lipid" transform="translate(139 93) scale(1 -1)"/>
 </g>
 <g id="paired-receptor">
-<path d="M48 33 Q43 26 51 22 Q64 17 72 28 L67 51 L67 96 Q81 99 78 113 Q76 127 59 129 Q47 126 49 115 Q49 106 58 100 L58 60 Z" fill="#218d87" stroke="#183c50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112 33 Q117 26 109 22 Q96 17 88 28 L93 51 L93 96 Q79 99 82 113 Q84 127 101 129 Q113 126 111 115 Q111 106 102 100 L102 60 Z" fill="#218d87" stroke="#183c50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="80" cy="37" rx="18" ry="9" fill="#ee816d" stroke="#183c50" stroke-width="3"/>
-<path d="M59 112 q5 -4 10 0 M91 112 q5 -4 10 0" fill="none" stroke="#91d4c5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="64" cy="134" r="5" fill="#e4ad48" stroke="#183c50" stroke-width="2"/>
-<circle cx="96" cy="134" r="5" fill="#e4ad48" stroke="#183c50" stroke-width="2"/>
+<path d="M48 33 Q43 26 51 22 Q64 17 72 28 L67 51 L67 96 Q81 99 78 113 Q76 127 59 129 Q47 126 49 115 Q49 106 58 100 L58 60 Z" fill="#9e678d" stroke="#4c2c3b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 33 Q117 26 109 22 Q96 17 88 28 L93 51 L93 96 Q79 99 82 113 Q84 127 101 129 Q113 126 111 115 Q111 106 102 100 L102 60 Z" fill="#9e678d" stroke="#4c2c3b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="80" cy="37" rx="18" ry="9" fill="#ee816d" stroke="#4c2c3b" stroke-width="3"/>
+<path d="M59 112 q5 -4 10 0 M91 112 q5 -4 10 0" fill="none" stroke="#e0b5d7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="134" r="5" fill="#e4ad48" stroke="#4c2c3b" stroke-width="2"/>
+<circle cx="96" cy="134" r="5" fill="#e4ad48" stroke="#4c2c3b" stroke-width="2"/>
 </g>
 </svg>

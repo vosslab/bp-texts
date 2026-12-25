@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
   <title id="title">Protein folding</title>
   <desc id="desc">Several trajectories on a schematic free-energy landscape converge on a low-energy fold. Original illustration.</desc>
-  <defs><linearGradient id="funnel-side" x2="30%" y2="100%"><stop offset="0%" stop-color="#5eb8a0"/><stop offset="54%" stop-color="#238c83"/><stop offset="100%" stop-color="#0e5264"/></linearGradient><linearGradient id="funnel-well" x2="0%" y2="100%"><stop offset="0%" stop-color="#cae7cc"/><stop offset="100%" stop-color="#3d9c8e"/></linearGradient></defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <defs><linearGradient id="funnel-side" x2="30%" y2="100%"><stop offset="0%" stop-color="#92a1df"/><stop offset="54%" stop-color="#6f74b0"/><stop offset="100%" stop-color="#48436c"/></linearGradient><linearGradient id="funnel-well" x2="0%" y2="100%"><stop offset="0%" stop-color="#cae7cc"/><stop offset="100%" stop-color="#7d85c0"/></linearGradient></defs>
+  <rect width="160" height="160" fill="#ebefff"/>
   <g id="illustration">
 <g id="free-energy-landscape">
   <path d="M17 53 C17 34 45 23 80 23 C115 23 143 34 143 53
     C143 69 118 82 105 97 C93 109 94 127 80 131 C66 127 67 109 55 97 C42 82 17 69 17 53 Z"
-    fill="url(#funnel-side)" stroke="#164454" stroke-width="3" stroke-linejoin="round"/>
+    fill="url(#funnel-side)" stroke="#3e3959" stroke-width="3" stroke-linejoin="round"/>
   <path d="M18 52 C18 36 46 25 80 25 C114 25 142 36 142 52 C142 69 114 78 80 78
-    C46 78 18 69 18 52Z" fill="url(#funnel-well)" stroke="#164454" stroke-width="2.7"/>
+    C46 78 18 69 18 52Z" fill="url(#funnel-well)" stroke="#3e3959" stroke-width="2.7"/>
   <path d="M31 61 C31 49 54 41 80 41 C106 41 129 49 129 61
     M46 69 C46 60 62 54 80 54 C98 54 114 60 114 69
     M62 75 C62 68 70 64 80 64 C90 64 98 68 98 75
@@ -20,10 +20,10 @@
   stroke-linecap="round" stroke-linejoin="round">
   <path d="M32 47 Q44 42 50 55 T78 112 M121 45 Q100 51 106 65 T82 112 M76 34 Q71 44 80 59 T78 108"
     stroke-dasharray="1 6"/>
-  <circle cx="32" cy="47" r="4" fill="#ef806d" stroke="#164454" stroke-width="2"/>
-  <circle cx="121" cy="45" r="4" fill="#ef806d" stroke="#164454" stroke-width="2"/>
-  <circle cx="76" cy="34" r="4" fill="#ef806d" stroke="#164454" stroke-width="2"/>
-  <circle cx="80" cy="117" r="6" fill="#f7ca66" stroke="#164454" stroke-width="2"/>
+  <circle cx="32" cy="47" r="4" fill="#ef806d" stroke="#3e3959" stroke-width="2"/>
+  <circle cx="121" cy="45" r="4" fill="#ef806d" stroke="#3e3959" stroke-width="2"/>
+  <circle cx="76" cy="34" r="4" fill="#ef806d" stroke="#3e3959" stroke-width="2"/>
+  <circle cx="80" cy="117" r="6" fill="#f7ca66" stroke="#3e3959" stroke-width="2"/>
 </g>
   </g>
 </svg>

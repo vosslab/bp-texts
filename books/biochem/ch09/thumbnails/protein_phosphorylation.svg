@@ -4,15 +4,15 @@
 <rect width="160" height="160" fill="#e5efff"/>
 <g id="phosphoprotein">
 <ellipse cx="65" cy="131" rx="41" ry="6" fill="#d5e5f5"/>
-<path d="M34 109 C16 96 30 60 51 52 C76 41 82 76 61 87 C46 96 33 84 39 68 C44 53 76 45 89 57 C103 70 80 99 64 108 C49 118 62 132 80 117 C92 107 92 91 88 85" fill="none" stroke="#163f59" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M34 109 C16 96 30 60 51 52 C76 41 82 76 61 87 C46 96 33 84 39 68 C44 53 76 45 89 57 C103 70 80 99 64 108 C49 118 62 132 80 117 C92 107 92 91 88 85" fill="none" stroke="#197f84" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M31 103 C24 91 34 69 44 62 M48 60 C60 51 77 51 85 59 M71 105 C79 100 83 95 85 92" fill="none" stroke="#92d2cc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M86 57 L97 49 L104 58 L116 56 M116 56 L125 35 M116 56 L139 53 M116 56 L125 75" fill="none" stroke="#163f59" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="104" cy="58" r="5.7" fill="#f8fbff" stroke="#163f59" stroke-width="2.4"/>
-<circle cx="125" cy="35" r="5.8" fill="#f8fbff" stroke="#163f59" stroke-width="2.4"/>
-<circle cx="139" cy="53" r="5.8" fill="#f8fbff" stroke="#163f59" stroke-width="2.4"/>
-<circle cx="125" cy="75" r="5.8" fill="#f8fbff" stroke="#163f59" stroke-width="2.4"/>
-<circle cx="116" cy="56" r="8.8" fill="#f1bd54" stroke="#163f59" stroke-width="2.4"/>
+<path d="M34 109 C16 96 30 60 51 52 C76 41 82 76 61 87 C46 96 33 84 39 68 C44 53 76 45 89 57 C103 70 80 99 64 108 C49 118 62 132 80 117 C92 107 92 91 88 85" fill="none" stroke="#423450" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 109 C16 96 30 60 51 52 C76 41 82 76 61 87 C46 96 33 84 39 68 C44 53 76 45 89 57 C103 70 80 99 64 108 C49 118 62 132 80 117 C92 107 92 91 88 85" fill="none" stroke="#746894" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31 103 C24 91 34 69 44 62 M48 60 C60 51 77 51 85 59 M71 105 C79 100 83 95 85 92" fill="none" stroke="#c4bee4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 57 L97 49 L104 58 L116 56 M116 56 L125 35 M116 56 L139 53 M116 56 L125 75" fill="none" stroke="#423450" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="104" cy="58" r="5.7" fill="#f8fbff" stroke="#423450" stroke-width="2.4"/>
+<circle cx="125" cy="35" r="5.8" fill="#f8fbff" stroke="#423450" stroke-width="2.4"/>
+<circle cx="139" cy="53" r="5.8" fill="#f8fbff" stroke="#423450" stroke-width="2.4"/>
+<circle cx="125" cy="75" r="5.8" fill="#f8fbff" stroke="#423450" stroke-width="2.4"/>
+<circle cx="116" cy="56" r="8.8" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
 <path d="M112 54 Q114 51 118 51" fill="none" stroke="#f8fbff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </svg>

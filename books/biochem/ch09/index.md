@@ -1,11 +1,10 @@
 ---
+hide: [toc]
 short_title: Enzyme Allostery
 thumbnail: thumbnails/allosteric_protein_switch.svg
 description: >-
-  Binding at one site can change a protein's activity or its affinity at another site. Hemoglobin
-  illustrates this coupling as each bound oxygen molecule makes further binding easier.
+  Allostery links events at different sites on a protein. Compare allosteric regulation with
+  covalent modification and enzyme cleavage, and use hemoglobin to explain cooperative binding.
 ---
 
 # 2.9 Enzyme Allostery
-
-## Sections

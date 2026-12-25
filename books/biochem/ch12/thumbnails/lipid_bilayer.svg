@@ -7,71 +7,71 @@
       <path d="M17 47 H121 L144 67 H35Z" fill="#c8dfca" stroke="none" stroke-width="0"/>
       <path d="M17 47 L35 67 V109 L17 89Z" fill="#e7bd79" stroke="none" stroke-width="0"/>
       <path d="M35 67 H144 V109 H35Z" fill="#f6dbac" stroke="none" stroke-width="0"/>
-      <circle cx="21" cy="47" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="37" cy="47" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="53" cy="47" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="69" cy="47" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="85" cy="47" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="101" cy="47" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="117" cy="47" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="29" cy="57" r="6.0" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="21" cy="89" r="5.8" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
-      <circle cx="29" cy="99" r="6.0" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.3"/>
+      <circle cx="21" cy="47" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="37" cy="47" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="53" cy="47" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="69" cy="47" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="85" cy="47" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="101" cy="47" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="117" cy="47" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="29" cy="57" r="6.0" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="21" cy="89" r="5.8" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
+      <circle cx="29" cy="99" r="6.0" fill="#d5c1e6" stroke="#472f48" stroke-width="2.3"/>
       <g transform="translate(38 67) rotate(0) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(54 67) rotate(0) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(70 67) rotate(0) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(86 67) rotate(0) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(102 67) rotate(0) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(118 67) rotate(0) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(134 67) rotate(0) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(38 109) rotate(180) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(54 109) rotate(180) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(70 109) rotate(180) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(86 109) rotate(180) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(102 109) rotate(180) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(118 109) rotate(180) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
       </g>
       <g transform="translate(134 109) rotate(180) scale(1.04)">
-        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#1c696b" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+        <path d="M-2 3 Q-7 10 -5 19 M2 3 Q7 10 5 17" fill="none" stroke="#704e77" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
       </g>
     </g>
   </g>

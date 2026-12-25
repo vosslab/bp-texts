@@ -28,11 +28,12 @@ syllabus includes a unit on metabolic pathways, plan to supplement the book for 
 
 ## Find and assign a topic
 
-1. Find **buffers** in the subject index and choose **1.2.4.4 How a buffer responds**. The titration
-   curve shows where an acetate buffer works best.
+1. Browse the unit cards on the book home, then use the chapter and section cards to find a
+   topic. For a direct route, look up **buffers** in the subject index and choose
+   **1.2.4.4 How a buffer responds**.
    [Subject index](https://vosslab.github.io/bp-texts/biochem/back/subject_index/#b)
-2. Follow the breadcrumbs from the subsection to Weak Acids and Bases, Chapter 2 (Chemistry of
-   Water), and Unit 1 (Proteins). To assign the full subsection, copy its URL into your slides,
+2. Use the breadcrumbs to jump to Unit 1 (Proteins), Chapter 2 (Chemistry of Water), or
+   Weak Acids and Bases. To assign the full subsection, copy its URL into your slides,
    syllabus, or course site.
    [Worked examples on pH and buffers](https://vosslab.github.io/bp-texts/biochem/ch02/02.04.04/)
 3. Ask students how to make 100 mL of 0.12 M acetate buffer at pH 5.06. Have them compare
@@ -58,13 +59,18 @@ Explore companion resources in [docs/RELATED_PROJECTS.md](docs/RELATED_PROJECTS.
 
 ## Reuse and adaptation
 
-Original textbook material uses the [CC BY 4.0 license](LICENSE.CC-BY-4.0). Adapted material can
-carry different terms. Check the source records and applicable licenses in the book's credits
-before adapting material. [Credits and licenses](https://vosslab.github.io/bp-texts/biochem/credits/)
+Neil Voss's original textbook material uses the [CC BY 4.0 license](LICENSE.CC-BY-4.0). Credits
+list terms by page and item, including CC BY-NC-SA 3.0 for E. V. Wong's *Cells: Molecules and
+Mechanisms*. Thirteen cited adaptations of Kevin Ahern and Indira Rajagopal's *Biochemistry Free
+and Easy*, including ion exchange chromatography, carry reported CC BY-NC-SA 4.0 notices.
+Ahern's PDF states "All rights reserved." Permission from the original rights holders remains
+unresolved. Check the credit for the passage, figure, or exercise you plan to reuse, including
+entries marked `license not stated`.
+[Credits and licenses](https://vosslab.github.io/bp-texts/biochem/credits/)
 
 ## Work with the source
 
-- The textbook is an independent local fork maintained in Markdown. Set up a copy with
+- The independent textbook is maintained in Markdown. Set up a copy with
   [docs/INSTALL.md](docs/INSTALL.md) and edit or preview the book with
   [docs/USAGE.md](docs/USAGE.md).
 - Find examples of lesson Markdown, figures, and source records in

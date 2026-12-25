@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
   <title id="title">Protein structure overview</title>
   <desc id="desc">A schematic peptide backbone shows carbonyl groups and branching side chains. Original illustration.</desc>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <rect width="160" height="160" fill="#ebefff"/>
   <g id="illustration">
 <g id="peptide-bonds">
-  <path d="M18 110 L39 86 62 97 80 73 99 81 121 60 142 68" fill="none" stroke="#164454" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M39 86 L29 56 M99 81 L101 107 118 121" fill="none" stroke="#164454" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M60 101 L61 120 M67 101 L68 120 M118 61 L116 40 M124 60 L122 40" fill="none" stroke="#164454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 110 L39 86 62 97 80 73 99 81 121 60 142 68" fill="none" stroke="#3e3959" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 86 L29 56 M99 81 L101 107 118 121" fill="none" stroke="#3e3959" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 101 L61 120 M67 101 L68 120 M118 61 L116 40 M124 60 L122 40" fill="none" stroke="#3e3959" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="backbone-atoms">
-  <circle cx="18" cy="110" r="7" fill="#54a5a6" stroke="#164454" stroke-width="3"/>
-  <circle cx="39" cy="86" r="8" fill="#d9e9dc" stroke="#164454" stroke-width="3"/>
-  <circle cx="62" cy="97" r="8" fill="#d9e9dc" stroke="#164454" stroke-width="3"/>
-  <circle cx="80" cy="73" r="7" fill="#54a5a6" stroke="#164454" stroke-width="3"/>
-  <circle cx="99" cy="81" r="8" fill="#d9e9dc" stroke="#164454" stroke-width="3"/>
-  <circle cx="121" cy="60" r="8" fill="#d9e9dc" stroke="#164454" stroke-width="3"/>
-  <circle cx="142" cy="68" r="7" fill="#54a5a6" stroke="#164454" stroke-width="3"/>
-  <circle cx="64" cy="126" r="8" fill="#ef806d" stroke="#164454" stroke-width="3"/>
-  <circle cx="118" cy="34" r="8" fill="#ef806d" stroke="#164454" stroke-width="3"/>
+  <circle cx="18" cy="110" r="7" fill="#54a5a6" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="39" cy="86" r="8" fill="#d9e9dc" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="62" cy="97" r="8" fill="#d9e9dc" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="80" cy="73" r="7" fill="#54a5a6" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="99" cy="81" r="8" fill="#d9e9dc" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="121" cy="60" r="8" fill="#d9e9dc" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="142" cy="68" r="7" fill="#54a5a6" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="64" cy="126" r="8" fill="#ef806d" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="118" cy="34" r="8" fill="#ef806d" stroke="#3e3959" stroke-width="3"/>
 </g>
 <g id="side-chain-atoms">
-  <circle cx="29" cy="56" r="8" fill="#edbd59" stroke="#164454" stroke-width="3"/>
-  <circle cx="101" cy="107" r="7" fill="#edbd59" stroke="#164454" stroke-width="3"/>
-  <circle cx="118" cy="121" r="8" fill="#ef806d" stroke="#164454" stroke-width="3"/>
+  <circle cx="29" cy="56" r="8" fill="#edbd59" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="101" cy="107" r="7" fill="#edbd59" stroke="#3e3959" stroke-width="3"/>
+  <circle cx="118" cy="121" r="8" fill="#ef806d" stroke="#3e3959" stroke-width="3"/>
 </g>
   </g>
 </svg>

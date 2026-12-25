@@ -2,101 +2,101 @@
   <title id="title">Amphiphiles assembling into a micelle</title>
   <desc id="desc">Single-tailed amphiphiles assemble into a micelle. Their polar heads face the surrounding water and their tails point into an internal hydrophobic core.</desc>
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#dce4fe"/><stop offset="56%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></radialGradient>
 <radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
 <radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <rect width="160" height="160" fill="#ebefff"/>
 <g id="free-amphiphiles-and-water">
 <g transform="translate(28 46) rotate(15) scale(0.98)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(21 98) rotate(25) scale(0.9)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
-<line x1="39" y1="75" x2="58" y2="77" stroke="#176b70" stroke-width="2.4" stroke-linecap="round" />
-<path d="M 53.907 71.944 L 58 77 L 52.944 81.093" fill="none" stroke="#176b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="39" y1="75" x2="58" y2="77" stroke="#595987" stroke-width="2.4" stroke-linecap="round" />
+<path d="M 53.907 71.944 L 58 77 L 52.944 81.093" fill="none" stroke="#595987" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
 <g transform="translate(43 128) scale(0.46) rotate(12)">
-<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
-<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
-<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
-<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
-<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
 </g>
 <g transform="translate(124 22) scale(0.46) rotate(-3)">
-<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
-<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
-<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
-<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
-<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
 </g>
 </g>
 <g id="micelle-cutaway">
-<ellipse cx="104" cy="83" rx="34" ry="39" fill="#f5d796" stroke="#15465a" stroke-width="2.3"/>
+<ellipse cx="104" cy="83" rx="34" ry="39" fill="#f5d796" stroke="#403a5e" stroke-width="2.3"/>
 <ellipse cx="102" cy="78" rx="22" ry="24" fill="#ffe8af" stroke="none" stroke-width="2"/>
 <g transform="translate(104 42) rotate(0) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(122 47.359) rotate(30) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(135.177 62) rotate(60) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(140 82) rotate(90) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(135.177 102) rotate(120) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(122 116.641) rotate(150) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(104 122) rotate(180) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(86 116.641) rotate(210) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(72.823 102) rotate(240) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(68 82) rotate(270) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(72.823 62) rotate(300) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 <g transform="translate(86 47.359) rotate(330) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
 </g>
 </g>
 </svg>

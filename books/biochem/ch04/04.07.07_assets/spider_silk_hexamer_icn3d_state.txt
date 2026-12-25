@@ -1,0 +1,76 @@
+set light | light1 0.8 | light2 0.4 | light3 0.2
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.4 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.6 | proteinwidth 1 | nucleotidewidth 0.4 | ballscale 0.2
+set mode all
+set annotation cdd
+view annotations
+select chain 6392fbbfe377b823_C
+select .C:1-116 | name CCh
+select chain 6392fbbfe377b823_D
+select .D:1-116 | name DCh
+select sets CCh
+select sets CCh or DCh
+style proteins stick
+style proteins stick
+color atom
+color atom
+display interaction 3d | CCh DCh | hbonds,salt bridge,pi-cation | false | threshold 3.8 6 4 3.8 6 5.5
+clear all
+set background transparent
+set background transparent
+set annotation cdd
+view annotations
+defined sets
+hide annotation cdd
+set view detailed view
+select .A:19 | name seq_17
+select .A:19 or .A:24 | name seq_18
+select .A:19 or .A:24 or .A:49 | name seq_19
+select .A:19 or .A:24 or .A:49 or .A:51 | name seq_20
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 | name seq_21
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 | name seq_22
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 | name seq_23
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .B:19 | name seq_24
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .B:19 or .B:24 | name seq_25
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .B:19 or .B:24 or .B:49 | name seq_26
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .B:19 or .B:24 or .B:49 or .B:51 | name seq_27
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 | name seq_28
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 | name seq_29
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 | name seq_30
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 | name seq_31
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 | name seq_32
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 | name seq_33
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 | name seq_34
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 | name seq_35
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 | name seq_36
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 | name seq_37
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 | name seq_38
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 | name seq_39
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 | name seq_40
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 | name seq_41
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 | name seq_42
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 | name seq_43
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 | name seq_44
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 | name seq_45
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 | name seq_46
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 | name seq_47
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 | name seq_48
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 | name seq_49
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 | name seq_50
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 | name seq_51
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 | name seq_52
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 | name seq_53
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 | name seq_54
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 | name seq_55
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 | name seq_56
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 | name seq_57
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 | name seq_58
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 or .F:49 | name seq_59
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 or .F:49 or .F:51 | name seq_60
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 or .F:49 or .F:51 or .F:70 | name seq_61
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 or .F:49 or .F:51 or .F:70 or .F:100 | name seq_62
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 or .F:49 or .F:51 or .F:70 or .F:100 or .F:102 | name seq_63
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 or .F:49 or .F:51 or .F:70 or .F:100 or .F:102 or .F:105 | name seq_64
+select .A:19 or .A:24 or .A:49 or .A:51 or .A:70 or .A:100 or .A:102 or .A:105 or .B:19 or .B:24 or .B:49 or .B:51 or .B:70 or .B:100 or .B:102 or .B:105 or .C:19 or .C:24 or .C:49 or .C:51 or .C:70 or .C:100 or .C:102 or .C:105 or .D:19 or .D:24 or .D:49 or .D:51 or .D:70 or .D:100 or .D:102 or .D:105 or .E:19 or .E:24 or .E:49 or .E:51 or .E:70 or .E:100 or .E:102 or .E:105 or .F:19 or .F:24 or .F:49 or .F:51 or .F:70 or .F:100 or .F:102 or .F:105 | name YsandRs
+style sidec stick2
+style sidec stick2
+color 0FF|||pos:-166.5,40.81,-112.5|dir:0.8120,-0.1991,0.5486|up:-0.08904,0.8868,0.4535|fov:20.00

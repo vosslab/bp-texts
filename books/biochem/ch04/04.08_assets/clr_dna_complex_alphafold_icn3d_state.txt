@@ -1,0 +1,26 @@
+set thickness | linerad 0.1 | coilrad 0.3 | stickrad 0.3 | crosslinkrad 0.4 | tracerad 0.4 | ribbonthick 0.2 | proteinwidth 1.3 | nucleotidewidth 0.8 | ballscale 0.1
+set mode all
+set annotation cdd
+view annotations
+style nucleotides stick
+style nucleotides stick
+display interaction 3d | nucleotides proteins | hbonds,salt bridge,pi-cation,pi-stacking | false | threshold 3.8 6 4 3.8 6 5.5
+select .A:71 or .A:152 or .A:155 or .A:184 or .A:194-195 or .A:197 or .A:213 or .B:71 or .B:152 or .B:155 or .B:184 or .B:194-195 or .B:197 or .B:200 or .B:213 or .C:3-5 or .D:3-5 or .E:9-10 or .F:9-10 or .F:12 | name Inter_DNA_Prot
+color atom
+color atom
+add residue number labels
+add residue number labels
+set label scale 3.0
+clear all
+display interaction 3d | 43222c9311513e7d_A 43222c9311513e7d_B | hbonds,salt bridge,pi-cation,pi-stacking | false | threshold 3.8 6 4 3.8 6 5.5
+select .A:46 or .A:91 or .A:138 or .A:142 or .A:145 or .B:46 or .B:91 or .B:138 or .B:142 or .B:145 | name InterProtProt
+color atom
+color atom
+display interaction 3d | nucleotides proteins | hbonds,salt bridge,pi-cation,pi-stacking | false | threshold 3.8 6 4 3.8 6 5.5
+defined sets
+select sets InterProtProt
+add residue number labels
+add residue number labels
+set background transparent
+set background transparent
+clear all|||{"factor":"0.7168","mouseChange":{"x":"0.000","y":"0.000"},"quaternion":{"_x":"-0.2893","_y":"-0.7401","_z":"0.2705","_w":"0.5435"}}

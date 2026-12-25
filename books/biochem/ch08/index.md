@@ -1,18 +1,10 @@
 ---
+hide: [toc]
 short_title: Enzyme Inhibition
 thumbnail: thumbnails/inhibitor_blocks_enzyme.svg
 description: >-
-  The active site of a protease shows how enzymes make specific bonds easier to break. Inhibitors
-  interfere with catalysis, and their effects on reaction rates provide clues about how they bind.
+  Proteases illustrate the molecular steps that inhibitors can disrupt. Compare reversible and
+  irreversible inhibition, and use rate changes to distinguish how reversible inhibitors bind.
 ---
 
 # 2.8 Enzyme Inhibition
-
-
-## Sections
-
-<!-- credit
-**Earlier edition chapter** 08: Enzyme Regulation.
-
-**Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (page attribution).
--->

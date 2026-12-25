@@ -1,43 +1,46 @@
 # Textbook file formats
 
-Edit textbook pages directly in Markdown under `books/biochem/`.
+Edit textbook pages directly in Markdown under [books/biochem/](../books/biochem/).
 
 ## Paths and displayed numbers
 
-Pad every numeric component of chapter folders, page filenames, and asset directories to two
-digits. Display unit, chapter, section, and subsection numbers without padding.
+Pad every numeric component of unit and chapter folders, page filenames, and asset directories
+with two digits. Display unit, chapter, section, and subsection numbers without padding.
+The first numeric component in a section or subsection filename matches its chapter folder.
 
 | Item | Path relative to `books/biochem/` | Displayed number |
 | --- | --- | --- |
+| Unit | `unit01/index.md` | 1 |
 | Chapter | `ch02/index.md` | 1.2 |
 | Section | `ch02/02.04.md` | 1.2.4 |
 | Standalone subsection | `ch02/02.04.04.md` | 1.2.4.4 |
 | Subsection illustration | `ch02/02.04.04_assets/titration.svg` | |
 
-Name artwork for its subject. Chapter and section paths stay stable when a chapter moves between
-units. [Chemistry of Water](https://vosslab.github.io/bp-texts/biochem/ch02/).
+Chapter and section paths stay stable when a chapter moves between units. The unit comes from the
+page's position in [mkdocs.yml](../mkdocs.yml). Put each overview page first in its navigation
+branch, followed by its children. The build uses those children for cards. Use H2 headings for
+lesson content and the native page table of contents.
 
 ## Page titles and summaries
 
 - Put YAML front matter at the top of the file between two lines containing `---`. Keep the
   numbered page heading as a Markdown H1 below it.
-- Use a topic-only `short_title` for the breadcrumb. The theme adds the displayed number, so the
-  breadcrumb for the example below reads `1.2.4: Weak Acids and Bases`.
-- Use `description: >-` with indented text for the summary displayed below the heading.
-- Set `thumbnail` to a square SVG for unit, chapter, and section introductions. Resolve the path
-  from the Markdown file's own directory. Standalone subsections use a shared icon with their
-  summaries. [Worked Examples on pH and Buffers](https://vosslab.github.io/bp-texts/biochem/ch02/02.04.04/).
+- Use a topic-only `short_title`. The breadcrumb combines it with the displayed number, as in
+  `1.2.4: Weak Acids and Bases`.
+- Use `description: >-` with indented text for the preview below the heading and on cards.
+  Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
+- Set `thumbnail` to a square SVG on unit, chapter, and section pages. The path is relative to
+  the Markdown file. Section thumbnails appear on the lesson itself.
 
-The section on weak acids and bases starts this way.
-[Weak Acids and Bases, pH and pKa](https://vosslab.github.io/bp-texts/biochem/ch02/02.04/).
+The [weak acids and bases lesson](../books/biochem/ch02/02.04.md) starts with metadata like this.
 
 ```markdown
 ---
 short_title: Weak Acids and Bases
 thumbnail: thumbnails/weak_acid_titration.svg
 description: >-
-  A weak acid loses or gains protons as pH changes. Its pKa marks the pH where its
-  protonated and deprotonated forms are equally abundant.
+  Weak acids and bases change protonation as pH changes. Use pH and pKa to
+  compare the amounts of the protonated and deprotonated forms.
 ---
 
 # 1.2.4 Weak Acids and Bases, pH and pKa
@@ -46,51 +49,75 @@ description: >-
 ## Headings and assets
 
 - Keep inline subsections in the section's Markdown file. Put a short summary below the subsection
-  heading and place `{: .bp-subsummary }` on the line immediately after the summary paragraph.
-  [Weak Acids and Bases, pH and pKa](https://vosslab.github.io/bp-texts/biochem/ch02/02.04/).
-- For a contents page, put the relevant heading first among H2s. The book, unit, chapter, and
-  section branches use `Units`, `Chapters`, `Sections`, and `Subsections`, respectively. Put
-  the contents page first within its navigation branch to generate a list from that branch's
-  children. See [mkdocs.yml](../mkdocs.yml).
-- Add the optional `previous_anchors` YAML list only when a new standalone subsection absorbs
-  existing headings from its parent page. List their old heading IDs without the `#`. The theme
-  puts those IDs on the subsection link in the parent contents list, so saved chapter or section
-  URLs with those fragments still locate the link.
-  [Introduction to Protein Analysis source](../books/biochem/ch04/04.05.01.md).
-- Use paths relative to the Markdown file for ordinary page links and figures. The pH worked
-  examples link to their titration illustration at `02.04.04_assets/titration.svg`. Give figures
-  descriptive filenames and useful alt text.
-  [How a buffer responds](https://vosslab.github.io/bp-texts/biochem/ch02/02.04.04/#how-a-buffer-responds).
+  heading and place `{: .bp-subsummary }` immediately after the summary paragraph.
+- Use paths relative to the Markdown file for page links and figures. Give figures descriptive
+  filenames and useful alt text. Preserve heading IDs where inbound links target those headings.
+  [Worked examples on pH and buffers](../books/biochem/ch02/02.04.04.md).
+- Use WebP at quality 95 or 90 for local raster illustrations and animations in `books/`.
+  Encode still images from their originals with `cwebp -q 95` or `cwebp -q 90`. Use SVG for
+  vector artwork.
+- In the lesson's `_assets/` directory, keep a saved iCn3D model's picture, coordinates and
+  view together as `subject_icn3d.webp`, `subject_icn3d.pdb` and `subject_icn3d_state.txt`.
+  A standalone PDB download needs only the coordinates.
 
-## Source records and licenses
+## Works and page sources
 
-Keep each external credit near its material in the Markdown page. Start the comment with
-`<!-- credit` on its own line and close it with `-->` on its own line. Leave a blank line before
-and after the comment. Identify the item, author, and applicable license. Preserve LibreTexts
-source titles and available identifiers as plain text. Use absolute URLs for license links.
+Record each source work once in the book's [sources.yml](../books/biochem/sources.yml). Use a
+stable key and provide a `title`, `authors`, `url`, and `license`. The title, authors, and license
+are nonempty single-line strings. The URL uses HTTP(S) and points to the work or its author.
+Use `url: null` when a work has no suitable link. Add an optional nonempty, single-line
+`license_note` to explain reuse terms that need context. The note appears with each citation
+to the work, including citations that give a section-level license.
 
-```markdown
-
-<!-- credit
-**Source** pH and Buffers, earlier edition page 154179. Adapted from
-[*Biochemistry Free and Easy*](https://biochem.oregonstate.edu/undergraduate/educational-resources)
-by Kevin Ahern, Indira Rajagopal, and Taralyn Tan.
-
-**Upstream sections** Introduction - Water and Buffers (edition page 7803) and
-pH and Buffers (edition page 65980), each licensed under
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-
-**Earlier edition page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-The material adapted from the two sections above retains its CC BY-NC-SA 4.0 terms.
--->
-
+```yaml
+ahern_rajagopal_free_and_easy:
+  title: Biochemistry Free and Easy
+  authors: Kevin Ahern and Indira Rajagopal
+  url: https://kevingahern.com/wp-content/uploads/2022/09/Biochemistry-Free-and-Easy.zip
+  license: All rights reserved
+  license_note: The author's PDF reserves all rights. Reuse permission remains unconfirmed.
 ```
 
-The MkDocs hook collects these blocks under Sources by page on the book's credits page.
+Cite each source in a `sources` list in the adapted page's YAML front matter. `work` matches a
+key in the registry and `section` names the passage the page draws from. Both are required.
+Use the optional `license` field when the specific source section documents different terms.
+An unknown work key fails the build with the page path.
+
+The registry example records the "All rights reserved" notice in Kevin Ahern's PDF. The cited
+ion exchange section is one of 13 adaptations of *Biochemistry Free and Easy* with a reported
+CC BY-NC-SA 4.0 notice. Permission from the original rights holders remains unresolved.
+[Ion exchange chromatography](../books/biochem/ch05/05.07.md).
+
+```yaml
+sources:
+  - work: ahern_rajagopal_free_and_easy
+    section: Ion Exchange Chromatography
+    license: CC BY-NC-SA 4.0
+```
+
+Check the terms for the section and edition used. If the section has no explicit terms, use the
+verified terms of that edition. If research leaves the terms unresolved, record
+`license not stated` and flag the page for review. If known notices conflict, retain both and
+describe the unresolved permission in the work's `license_note`. Keep noncommercial labels and
+version numbers as supplied.
+
+## Item credits
+
+Keep each external figure, exercise, or other item credit next to its material. Start the comment
+with `<!-- credit` on its own line and close it with `-->` on its own line. Leave a blank line
+before and after the comment. Identify the item, its author, and its applicable license. Use
+absolute URLs for license links.
+
+This example records the figure author when its credit gives no separate terms.
+[Gel electrophoresis and SDS-PAGE](../books/biochem/ch05/05.04.md).
+
+```markdown
+<!-- credit
+**Figure 8.19.** Two-dimensional gel workflow by Aleia Kim. License not stated.
+-->
+```
+
+Retain the credits for material kept in a revision, including figures and exercises whose
+surrounding text changes. The build collects work citations and item credits under Sources by page.
 [Credits and licenses](https://vosslab.github.io/bp-texts/biochem/credits/).
 [devel/textbook_credits.py](../devel/textbook_credits.py).
-
-When revising a chapter in stages, remove a record only after you fully replace the material it
-covers. Keep credits for retained figures and other sourced items
-independently, even when you replace the surrounding text. Reserve these records for external
-sources and their reuse terms.

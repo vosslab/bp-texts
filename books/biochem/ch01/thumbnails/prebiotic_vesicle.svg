@@ -2,66 +2,66 @@
   <title id="title">Cutaway of a prebiotic vesicle</title>
   <desc id="desc">A membrane vesicle encloses water and solutes. At the cut surface, two leaflet rows surround the aqueous lumen.</desc>
   <defs>
-<linearGradient id="vesicle-shell" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#9ddbd0"/><stop offset="64%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></linearGradient><linearGradient id="lumen" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#b7e8dc"/><stop offset="100%" stop-color="#258d88"/></linearGradient><radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<linearGradient id="vesicle-shell" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#c1caf7"/><stop offset="64%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></linearGradient><linearGradient id="lumen" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#d1dafe"/><stop offset="100%" stop-color="#7275b0"/></linearGradient><radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
 <radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#e2f5ef"/>
+  <rect width="160" height="160" fill="#ebefff"/>
 <g id="cutaway-shell">
-<ellipse cx="82" cy="135" rx="48" ry="7" fill="#c0e4dc" stroke="none" stroke-width="2"/>
-<path d="M28 70 C37 26 96 21 126 53 C151 81 125 130 83 138 C52 142 20 109 28 70 Z" fill="url(#vesicle-shell)" stroke="#15465a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M35 60 Q48 38 72 34" fill="none" stroke="#d9f6ed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<ellipse cx="70" cy="83" rx="39" ry="49" fill="#206f76" stroke="#15465a" stroke-width="2.7"/>
-<ellipse cx="67" cy="81" rx="30" ry="39" fill="url(#lumen)" stroke="#15465a" stroke-width="2.4"/>
-<ellipse cx="67" cy="81" rx="34" ry="44" fill="none" stroke="#9ddbd0" stroke-width="1.5"/>
+<ellipse cx="82" cy="135" rx="48" ry="7" fill="#d3daf5" stroke="none" stroke-width="2"/>
+<path d="M28 70 C37 26 96 21 126 53 C151 81 125 130 83 138 C52 142 20 109 28 70 Z" fill="url(#vesicle-shell)" stroke="#403a5e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M35 60 Q48 38 72 34" fill="none" stroke="#e9eeff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="70" cy="83" rx="39" ry="49" fill="#5e5d8b" stroke="#403a5e" stroke-width="2.7"/>
+<ellipse cx="67" cy="81" rx="30" ry="39" fill="url(#lumen)" stroke="#403a5e" stroke-width="2.4"/>
+<ellipse cx="67" cy="81" rx="34" ry="44" fill="none" stroke="#c1caf7" stroke-width="1.5"/>
 </g>
 <g id="paired-leaflets">
 <line x1="107.423" y1="91.509" x2="100.999" y2="89.467" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="94.575" y1="87.425" x2="100.999" y2="89.467" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="107.423" cy="91.509" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="94.575" cy="87.425" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="94.575" y1="87.425" x2="100.999" y2="89.467" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="107.423" cy="91.509" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="94.575" cy="87.425" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="97.335" y1="117.038" x2="92.238" y2="111.87" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="87.142" y1="106.702" x2="92.238" y2="111.87" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="97.335" cy="117.038" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="87.142" cy="106.702" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="87.142" y1="106.702" x2="92.238" y2="111.87" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="97.335" cy="117.038" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="87.142" cy="106.702" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="77.901" y1="130.929" x2="75.361" y2="124.06" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="72.822" y1="117.191" x2="75.361" y2="124.06" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="77.901" cy="130.929" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="72.822" cy="117.191" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="72.822" y1="117.191" x2="75.361" y2="124.06" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="77.901" cy="130.929" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="72.822" cy="117.191" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="55.765" y1="128.432" x2="56.138" y2="121.869" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="56.511" y1="115.306" x2="56.138" y2="121.869" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="55.765" cy="128.432" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="56.511" cy="115.306" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="56.511" y1="115.306" x2="56.138" y2="121.869" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="55.765" cy="128.432" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="56.511" cy="115.306" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="38.497" y1="110.4" x2="41.142" y2="106.045" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="43.787" y1="101.69" x2="41.142" y2="106.045" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="38.497" cy="110.4" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="43.787" cy="101.69" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="43.787" y1="101.69" x2="41.142" y2="106.045" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="38.497" cy="110.4" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="43.787" cy="101.69" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="32" y1="83" x2="35.5" y2="82" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="39" y1="81" x2="35.5" y2="82" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="32" cy="83" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="39" cy="81" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="39" y1="81" x2="35.5" y2="82" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="32" cy="83" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="39" cy="81" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="38.497" y1="55.6" x2="41.142" y2="57.955" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="43.787" y1="60.31" x2="41.142" y2="57.955" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="38.497" cy="55.6" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="43.787" cy="60.31" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="43.787" y1="60.31" x2="41.142" y2="57.955" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="38.497" cy="55.6" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="43.787" cy="60.31" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="55.765" y1="37.568" x2="56.138" y2="42.131" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="56.511" y1="46.694" x2="56.138" y2="42.131" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="55.765" cy="37.568" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="56.511" cy="46.694" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="56.511" y1="46.694" x2="56.138" y2="42.131" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="55.765" cy="37.568" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="56.511" cy="46.694" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="77.901" y1="35.071" x2="75.361" y2="39.94" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="72.822" y1="44.809" x2="75.361" y2="39.94" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="77.901" cy="35.071" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="72.822" cy="44.809" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="72.822" y1="44.809" x2="75.361" y2="39.94" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="77.901" cy="35.071" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="72.822" cy="44.809" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="97.335" y1="48.962" x2="92.238" y2="52.13" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="87.142" y1="55.298" x2="92.238" y2="52.13" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="97.335" cy="48.962" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="87.142" cy="55.298" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="87.142" y1="55.298" x2="92.238" y2="52.13" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="97.335" cy="48.962" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="87.142" cy="55.298" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 <line x1="107.423" y1="74.491" x2="100.999" y2="74.533" stroke="#e9b64f" stroke-width="1.7" stroke-linecap="round" />
-<line x1="94.575" y1="74.575" x2="100.999" y2="74.533" stroke="#9ddbd0" stroke-width="1.7" stroke-linecap="round" />
-<circle cx="107.423" cy="74.491" r="3.5" fill="#e9b64f" stroke="#15465a" stroke-width="1"/>
-<circle cx="94.575" cy="74.575" r="3" fill="#9ddbd0" stroke="#15465a" stroke-width="1"/>
+<line x1="94.575" y1="74.575" x2="100.999" y2="74.533" stroke="#c1caf7" stroke-width="1.7" stroke-linecap="round" />
+<circle cx="107.423" cy="74.491" r="3.5" fill="#e9b64f" stroke="#403a5e" stroke-width="1"/>
+<circle cx="94.575" cy="74.575" r="3" fill="#c1caf7" stroke="#403a5e" stroke-width="1"/>
 </g>
 <g id="aqueous-interior">
-<circle cx="59" cy="70" r="5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.2"/>
-<circle cx="78" cy="93" r="4" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="1.2"/>
+<circle cx="59" cy="70" r="5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.2"/>
+<circle cx="78" cy="93" r="4" fill="url(#gold-sphere)" stroke="#403a5e" stroke-width="1.2"/>
 </g>
 </svg>

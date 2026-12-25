@@ -1,31 +1,21 @@
 {% extends "base.html" %}
+{% set textbook = textbook_pages.get(page.file.src_uri) if page and page.file else none %}
 
-{% macro contents(branch, units_only=false) %}
-  <ul>
-    {% for node in branch.children[1:] %}
-      {% set entry = node.children[0] if node.is_section else node %}
-      {% if entry.is_page and (not units_only or entry.file.src_uri.startswith("biochem/unit")) %}
-        <li>
-          <a{% if entry.meta.previous_anchors %} class="bp-contents-anchor"{% endif %}
-            href="{{ entry.url | url | e }}">
-            {%- for anchor in entry.meta.previous_anchors -%}
-              <span id="{{ anchor | e }}"></span>
-            {%- endfor -%}
-            {{ entry.title | striptags | e }}</a>
-          {% if units_only %}{{ contents(node) }}{% endif %}
-        </li>
-      {% endif %}
-    {% endfor %}
-  </ul>
-{% endmacro %}
+{% block header %}
+  {% if textbook %}
+    {% with config = dict(config, extra=dict(config.extra, homepage=textbook.home.url), site_name=textbook.home.label) %}
+      {% include "partials/header.html" %}
+    {% endwith %}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
 
 {% block content %}
-  {% set source = page.file.src_uri if page and page.file else "" %}
-  {% set is_book = source == "biochem/index.md" %}
-  {% if is_book or source.startswith(("biochem/unit", "biochem/ch")) %}
+  {% if textbook %}
     {% include "partials/tags.html" %}
     {% include "partials/actions.html" %}
-    <div class="bp-textbook">
+    <div class="bp-textbook" data-book="{{ textbook.book | e }}"{% if textbook.unit %} data-unit="{{ textbook.unit }}"{% endif %}>
       {% set title, title_end, body = page.content.partition("</h1>") %}
       {% if title_end %}
         {{ (title ~ title_end) | safe }}
@@ -33,31 +23,19 @@
         <h1>{{ page.title | e }}</h1>
         {% set body = title %}
       {% endif %}
-      {% if page.meta.description or page.meta.thumbnail %}
+      {% if textbook.description or textbook.thumbnail %}
         <div class="bp-intro">
-          {% if page.meta.thumbnail %}
-            {% set thumbnail = source.rsplit("/", 1)[0] ~ "/" ~ page.meta.thumbnail %}
-            <img class="bp-thumbnail" src="{{ thumbnail | url | e }}" alt="" width="160" height="160">
-          {% elif source.rsplit("/", 1)[1].count(".") == 3 %}
+          {% if textbook.thumbnail %}
+            <img class="bp-thumbnail" src="{{ textbook.thumbnail | url | e }}" alt="" width="160" height="160">
+          {% elif textbook.level == "subsection" %}
             <span class="bp-subsection-icon" aria-hidden="true"></span>
           {% endif %}
-          {% if page.meta.description %}<p>{{ page.meta.description | e }}</p>{% endif %}
+          {% if textbook.description %}<p>{{ textbook.description | e }}</p>{% endif %}
         </div>
       {% endif %}
-      {# Contents headings are the first H2 on their pages. Use the nav branch for the list. #}
-      {% set title_anchor = page.toc | first %}
-      {% set heading = title_anchor.children | first if title_anchor else none %}
-      {% if heading and heading.level == 2 and heading.title in ("Units", "Chapters", "Sections", "Subsections")
-            and page.parent and page.parent.children[0] == page and page.parent.children | length > 1 %}
-        {% set before, heading_end, after = body.partition("</h2>") %}
-        {{ (before ~ heading_end) | safe }}
-        {% if heading_end %}
-          {{ contents(page.parent, is_book) }}
-          {{ after | safe }}
-        {% endif %}
-      {% else %}
-        {{ body | safe }}
-      {% endif %}
+      {% if textbook.level == "book" %}{{ body | safe }}{% endif %}
+      {% if textbook.children %}{% include "partials/textbook-cards.html" %}{% endif %}
+      {% if textbook.level != "book" %}{{ body | safe }}{% endif %}
     </div>
     {% include "partials/source-file.html" %}
     {% include "partials/feedback.html" %}

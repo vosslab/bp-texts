@@ -4,14 +4,14 @@
   <rect width="160" height="160" fill="#fff1da"/>
   <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
     <g id="glycerol-and-three-chains">
-      <path d="M33 44 V108 M35 44 H56 L68 36 L80 44 L92 36 L104 44 L116 36 L128 44 M35 76 H56 L68 68 L80 76 L92 68 L104 76 L116 68 L128 76 M35 108 H56 L68 100 L81 106 L91 119 L104 112 L120 125 L132 120" fill="none" stroke="#153f4a" stroke-width="4.8"/>
-      <circle cx="33" cy="44" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.8"/>
-      <circle cx="33" cy="76" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.8"/>
-      <circle cx="33" cy="108" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.8"/>
-      <circle cx="53" cy="44" r="5.2" fill="#e97d69" stroke="#153f4a" stroke-width="2.5"/>
-      <circle cx="53" cy="76" r="5.2" fill="#e97d69" stroke="#153f4a" stroke-width="2.5"/>
-      <circle cx="53" cy="108" r="5.2" fill="#e97d69" stroke="#153f4a" stroke-width="2.5"/>
-      <path d="M85 101 L95 114" fill="none" stroke="#1c696b" stroke-width="2.4"/>
+      <path d="M33 44 V108 M35 44 H56 L68 36 L80 44 L92 36 L104 44 L116 36 L128 44 M35 76 H56 L68 68 L80 76 L92 68 L104 76 L116 68 L128 76 M35 108 H56 L68 100 L81 106 L91 119 L104 112 L120 125 L132 120" fill="none" stroke="#472f48" stroke-width="4.8"/>
+      <circle cx="33" cy="44" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.8"/>
+      <circle cx="33" cy="76" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.8"/>
+      <circle cx="33" cy="108" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.8"/>
+      <circle cx="53" cy="44" r="5.2" fill="#e97d69" stroke="#472f48" stroke-width="2.5"/>
+      <circle cx="53" cy="76" r="5.2" fill="#e97d69" stroke="#472f48" stroke-width="2.5"/>
+      <circle cx="53" cy="108" r="5.2" fill="#e97d69" stroke="#472f48" stroke-width="2.5"/>
+      <path d="M85 101 L95 114" fill="none" stroke="#704e77" stroke-width="2.4"/>
     </g>
   </g>
 </svg>

@@ -4,8 +4,8 @@
 
 ### Highlights
 
-- Find biochemistry topics through linked breadcrumbs, short summaries, and a subject index
-  with 213 terms.
+- Browse biochemistry topics on cards with short previews, jump back to the unit from the
+  breadcrumbs, or look up a concept in the subject index with 213 terms.
 - Assign two new lessons and seven worked problems. The adoption guide shows
   how to assign a section and pair it with optional Biology Problems homework.
   [../README.md](../README.md)
