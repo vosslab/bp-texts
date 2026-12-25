@@ -14,4 +14,5 @@
 
 ## BCHM 355/455: Biochemistry
 
-Neil Voss | Roosevelt University
+Neil Voss  
+Roosevelt University

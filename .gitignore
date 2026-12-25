@@ -20,6 +20,9 @@ sdist/
 *.egg-info/
 site/
 
+# === ZENSICAL === [PROPAGATED - LOCAL EDITS OVERWRITTEN]
+/site/
+
 # -------------------- LOCAL REPOSITORY RULES --------------------
 # ADD YOUR CUSTOM IGNORES BELOW
 # Propagation preserves this section.

@@ -18,4 +18,6 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Before pushing, I run all release gates locally, including type checks, lint, unit and browser tests, font checks, audits, and dependency updates. After I install the workflow, GitHub Actions automatically builds and publishes Pages on pushes to `main`; no release gates run in Actions, and pushed content should already compile and work.
 - I want PDF imports to convert content rather than copy PDF formatting. Keep genuine figures and equations as artwork with descriptive names, and convert number images to text.
 - I test content locally and publish working content in the editable textbook.
+- I use short book paths such as `/bp-texts/biochem/` and `/bp-texts/genetics/`. Chapter numbers
+  continue across units, and section and subsection numbering restarts within each chapter.
 

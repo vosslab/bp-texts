@@ -51,8 +51,8 @@ textbook.
 ### Book URL structure
 
 **Decision.** Give each book one short directory directly under `books/`. The biochemistry book
-uses `books/biochem/`, which publishes at `/biochem/`; a future genetics book can use
-`books/genetics/` and publish at `/genetics/`.
+uses `books/biochem/`, which publishes at `/bp-texts/biochem/`; a future genetics book can use
+`books/genetics/` and publish at `/bp-texts/genetics/`.
 
 **Why.** Short, stable paths make each book easy to share and let its real contents serve as its
 landing page.
@@ -60,4 +60,34 @@ landing page.
 **Consequence.** Keep book pages, assets, and generated contents together in the short directory.
 Add a directory only when the book has real content.
 
-**Owner.** [mkdocs.yml](../mkdocs.yml) and the per-book Markdown files under [books/](../books/)
+**Owner.** [mkdocs.yml](../mkdocs.yml), [books/biochem/index.md](../books/biochem/index.md), and
+the per-book Markdown files under [books/](../books/)
+
+### Biochemistry unit and chapter numbering
+
+**Decision.** Use continuous chapter numbers across four units: Unit 1, Proteins, has chapters
+1-5; Unit 2, Enzymes, has chapters 6-8; Unit 3, Macromolecules, has chapters 9-12; and Unit 4,
+Other, temporarily contains chapter 13, Biochemistry of Our Senses. Display local references as
+unit.chapter.section.subsection, omitting trailing levels when a reference points to a chapter or
+section.
+
+**Why.** Continuous chapter numbers preserve the source edition's organization while unit numbers
+make the course's four broader groups clear.
+
+**Consequence.** Use the unit and chapter numbers in chapter labels and include the unit prefix in
+section and subsection references.
+
+**Owner.** [books/biochem/reading_map.md](../books/biochem/reading_map.md) and
+[books/biochem/index.md](../books/biochem/index.md)
+
+### Imported source names
+
+**Decision.** Keep each imported reading's original PDF filename and source figure names in its
+source references.
+
+**Why.** The original names connect the editable Markdown to its source PDF and identify artwork
+without relying on local file order.
+
+**Consequence.** Retain source filenames and figure identifiers when editing converted readings.
+
+**Owner.** Imported reading source references under [books/biochem/](../books/biochem/)

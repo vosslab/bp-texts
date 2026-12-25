@@ -1,12 +1,14 @@
-# Keep this inactive seed at the repository root throughout site work.
-# Agents edit only this root copy. A human manually installs it at
-# .github/workflows/deploy-pages.yml.
-# Run type checks, lint, unit and browser tests, font checks, audits, and
-# dependency updates locally BEFORE pushing.
-# After installation, GitHub Actions automatically builds and publishes
-# GitHub Pages on every push to main.
-# All release gates are local only. GitHub Actions runs no release gates.
-# Pushed content should already compile and work.
+# MkDocs Material site with REPO_TYPE=zensical,githubpages.
+# Manager: keep deploy-pages.yml inactive at the repository root throughout site work.
+# A human manually copies it to .github/workflows/deploy-pages.yml for activation
+# and keeps the root seed in place. See docs/GITHUB_PAGES_STYLE.md.
+# Always use the latest stable major tag for every action. Check upstream releases
+# locally before pushing. When v6 ships, advance actions/deploy-pages@v5 to @v6.
+# Update this seed and have a human sync the installed workflow.
+# All gates run locally BEFORE pushing: type checks, lint, unit and browser tests,
+# font checks, audits, and dependency updates. Verify the production build locally.
+# Every push to main automatically updates GitHub Pages. Actions and its build
+# scripts only install committed dependencies, build, upload, and publish the site.
 name: Deploy GitHub Pages
 
 on:
@@ -30,24 +32,21 @@ jobs:
       pages: read
     steps:
       - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: pip_requirements.txt
-      - run: source source_me.sh && python3 -m pip install --requirement pip_requirements.txt
-      - run: ./build_github_pages.sh
+      - run: source source_me.sh && python3 -m pip install --disable-pip-version-check -r pip_requirements.txt
+      - run: source source_me.sh && python3 -m mkdocs build --site-dir site
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: dist
+          path: site
 
   deploy:
     name: Publish Pages artifact
     needs: build
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       pages: write

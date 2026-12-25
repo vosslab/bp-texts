@@ -110,6 +110,8 @@ def number_key(number: str) -> tuple[int, ...]:
 
 def display_title(page: SourcePage) -> str:
 	"""Render the source title with book numbering and the requested display names."""
+	if not page.path.parent.name.isdigit():
+		return page.title
 	chapter = page.order[0]
 	unit = 1 if chapter <= 5 else 2 if chapter <= 8 else 3 if chapter <= 12 else 4
 	source_number = ".".join(str(part) for part in page.order)

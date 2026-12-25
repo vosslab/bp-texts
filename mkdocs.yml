@@ -169,11 +169,12 @@ nav:
       - "biochem/13/13.8.md"
       - "biochem/13/13.9.md"
       - "biochem/13/13.10.md"
-    - Back matter:
-      - "biochem/back/subject_index.md"
-      - "biochem/back/glossary.md"
-      - "biochem/back/licensing_1.md"
-      - "biochem/back/licensing_2.md"
+  - Back matter:
+    - "biochem/back/subject_index.md"
+    - "biochem/back/glossary.md"
+    - "biochem/back/licensing_1.md"
+    - "biochem/back/licensing_2.md"
+  - Credits: credits.md
 
 extra_css:
   - reading.css

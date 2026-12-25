@@ -10,4 +10,4 @@
 
 **Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
-<strong>Sample Word 1</strong> | Sample Definition 1
+The source glossary contains only a sample placeholder and no biochemistry terms. Use the [subject index](subject_index.md) to find topics and their textbook sections.

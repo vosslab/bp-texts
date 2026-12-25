@@ -11,7 +11,7 @@ to proteins, enzymes, membranes, and the biochemistry of the senses.
 
 ## [Textbook contents](biochem/index.md)
 
-Browse the 13 chapters and their sections.
+Browse the 13 chapters, organized across four units with continuous chapter numbering.
 
 </div>
 

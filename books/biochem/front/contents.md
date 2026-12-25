@@ -10,6 +10,8 @@
 
 **Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
 
+This is the source table of contents, so it keeps the original chapter and section numbers. For the current unit-numbered contents, see [Textbook contents](../index.md).
+
 ## Front matter
 
 - [Licensing](licensing_1.md)

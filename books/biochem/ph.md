@@ -91,7 +91,7 @@ convert to acetate?
    one mole of acid. Bring the solution to its final volume and verify the pH at the assay
    temperature.
 
---8<-- "biochemistry/practice.html"
+--8<-- "biochem/practice.html"
 
 ## Sources and further reading
 
@@ -99,9 +99,9 @@ This lesson follows Neil Voss's BCHM 355/455 lectures 02C (pH) and 02D (Buffers)
 worked examples, and calculated figure are original BP Texts material released under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Read the locally available [section 2.3: pH and Buffers](text/02/2.3.md),
-[section 2.4: Weak Acids and Bases, pH and pKa](text/02/2.4.md), and
-[section 2.5: Buffering against pH Changes in Biological Systems](text/02/2.5.md)
+Read the locally available [section 1.2.3: pH and Buffers](02/2.3.md),
+[section 1.2.4: Weak Acids and Bases, pH and pKa](02/2.4.md), and
+[section 1.2.5: Buffering against pH Changes in Biological Systems](02/2.5.md)
 alongside this lesson.
 
 - Kevin Ahern, Indira Rajagopal, and Taralyn Tan review water ionization, pH, and buffer behavior
