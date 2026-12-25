@@ -108,6 +108,20 @@ def number_key(number: str) -> tuple[int, ...]:
 	return key
 
 
+def display_title(page: SourcePage) -> str:
+	"""Render the source title with book numbering and the requested display names."""
+	chapter = page.order[0]
+	unit = 1 if chapter <= 5 else 2 if chapter <= 8 else 3 if chapter <= 12 else 4
+	source_number = ".".join(str(part) for part in page.order)
+	number = ".".join(str(part) for part in (unit, *page.order))
+	title = re.sub(rf"^{re.escape(source_number)}:\s*", "", page.title)
+	if page.order == (4,):
+		title = "Proteins: Structure and Folding"
+	elif page.order == (13,):
+		title = "Cell Signaling and the Senses"
+	return f"{number} {title}"
+
+
 def get_catalog(catalog_pdf: pathlib.Path) -> dict[tuple[str, str], tuple[str, str]]:
 	"""Read the original export's page URL and license list from its annotations."""
 	entries = {}
@@ -233,12 +247,12 @@ def page_link(title: str, path: pathlib.Path, origin: pathlib.Path) -> str:
 def section_links(pages: list[SourcePage], overview: SourcePage) -> str:
 	"""Render the overview's source section list as links to the local readings."""
 	depth = len(overview.order)
-	lines = ["## Sections", ""]
+	lines = ["## Sections" if depth == 1 else "## Subsections", ""]
 	for section in pages:
 		if section.order[:depth] != overview.order or len(section.order) == depth:
 			continue
 		indent = "    " * (len(section.order) - depth - 1)
-		link = page_link(section.title, section.path, overview.path)
+		link = page_link(display_title(section), section.path, overview.path)
 		lines.append(f"{indent}- {link}")
 	content = "\n".join(lines)
 	return content
@@ -257,7 +271,7 @@ def source_contents(page: SourcePage, pages: list[SourcePage]) -> str:
 					continue
 				label = " ".join(pdf_page.get_textbox(annotation["from"]).split())
 				if target.path.parent.name.isdigit():
-					label = target.title
+					label = display_title(target)
 				link = page_link(label, target.path, page.path)
 				if target.path.name == "subject_index.md":
 					lines.extend(("", "## Back matter", ""))
@@ -279,8 +293,9 @@ def index_text(pages: list[SourcePage]) -> str:
 		"and license. Some figures and passages have separate terms.", "",
 		"## Front matter", "",
 	]
+	units = {1: "Proteins", 2: "Enzymes", 3: "Macromolecules", 4: "Other"}
 	for page in pages:
-		link = page_link(page.title, page.path, index)
+		link = page_link(display_title(page), page.path, index)
 		if page.path.parent.name == "front":
 			lines.append(f"- {link}")
 		elif page.path.parent.name == "back":
@@ -288,7 +303,11 @@ def index_text(pages: list[SourcePage]) -> str:
 				lines.extend(("", "## Back matter", ""))
 			lines.append(f"- {link}")
 		elif len(page.order) == 1:
-			lines.extend(("", f"## {link}", ""))
+			chapter = page.order[0]
+			unit = 1 if chapter <= 5 else 2 if chapter <= 8 else 3 if chapter <= 12 else 4
+			if chapter in (1, 6, 9, 13):
+				lines.extend(("", f"## Unit {unit}. {units[unit]}", ""))
+			lines.extend((f"### {link}", ""))
 		else:
 			indent = "    " if len(page.order) == 3 else ""
 			lines.append(f"{indent}- {link}")
@@ -328,7 +347,9 @@ def source_note(page: SourcePage) -> str:
 	return content
 
 
-def localize_links(body: str, page: SourcePage, destinations: dict[str, pathlib.Path]) -> str:
+def localize_links(
+	body: str, page: SourcePage, destinations: dict[str, pathlib.Path], titles: dict[pathlib.Path, str],
+) -> str:
 	"""Point links among the imported chapters to their local copies."""
 	def replace_link(match: re.Match[str]) -> str:
 		url = html.unescape(match[2])
@@ -338,7 +359,7 @@ def localize_links(body: str, page: SourcePage, destinations: dict[str, pathlib.
 		target = destinations.get(url_key(url))
 		if target is None or target == page.path:
 			return match[0]
-		label = local_link_label(match[1])
+		label = local_link_label(markdown_text(titles[target]))
 		return f"[{label}]({os.path.relpath(target, page.path.parent)})"
 	content = MARKDOWN_LINK.sub(replace_link, body)
 	return content
@@ -369,18 +390,20 @@ def render_page(pages, index, body, destinations) -> str:
 	if len(page.order) > 1 and page.path.parent.name.isdigit():
 		links.append("[Chapter overview](index.md)")
 	if len(page.order) == 3:
-		parent = ".".join(str(part) for part in page.order[:2])
-		links.append(f"[Section {parent}]({parent}.md)")
+		parent_order = page.order[:2]
+		parent = ".".join(str(part) for part in parent_order)
+		parent_page = next(entry for entry in pages if entry.order == parent_order)
+		links.append(f"[{display_title(parent_page)}]({parent}.md)")
 	if index:
 		previous = pages[index - 1]
-		links.append(page_link(f"Previous: {previous.title}", previous.path, page.path))
+		links.append(page_link(f"Previous: {display_title(previous)}", previous.path, page.path))
 	if index + 1 < len(pages):
 		following = pages[index + 1]
-		links.append(page_link(f"Next: {following.title}", following.path, page.path))
-	blocks = [f"# {markdown_text(page.title)}", " &middot; ".join(links), source_note(page)]
+		links.append(page_link(f"Next: {display_title(following)}", following.path, page.path))
+	blocks = [f"# {markdown_text(display_title(page))}", " &middot; ".join(links), source_note(page)]
 	if page.order in ((2, 3), (2, 4), (2, 5)):
 		blocks.append("See also the course lesson on [pH and buffers](../ph.md).")
-	body = localize_links(body.strip(), page, destinations)
+	body = localize_links(body.strip(), page, destinations, {entry.path: display_title(entry) for entry in pages})
 	first, _, rest = body.partition("\n")
 	first = re.sub(r"^#+\s+", "", first)
 	first = re.sub(r"^\[([^\]]+)\]\(.+\)$", r"\1", first)
