@@ -1,0 +1,29 @@
+# Changelog
+
+## 2026-12-24
+
+### Additions and New Features
+- Imported the complete LibreTexts PDF export as editable Markdown with page-level source and license evidence, and added a 12-lecture map for the 13-chapter edition.
+- Added the pH and buffers lesson with an animated titration SVG and embedded BPW practice questions; recorded caption source URLs and license exceptions for the import.
+- Added GitHub Pages build and deployment workflow for the site.
+
+### Behavior or Interface Changes
+- Updated `README.md` with direct editing, optional PDF import to a review directory, local preview, publication, source-credit, and license guidance.
+- Updated the Pages build script to require a nonempty biochemistry text index and initialize the project Python environment before enabling unset-variable checks.
+
+### Fixes and Maintenance
+- Updated `docs/HUMAN_GUIDANCE.md` with the user's base-setup examples and source-import priority.
+- Updated `run_web_server.sh` to use the project Python environment and removed starter npm setup.
+- Recovered the table-layout conversion after its initial process crashed by extracting source lines directly; a second conversion restored missing inline math and diagrams, corrected clipping and small image-based text, and repaired links.
+- Completed editorial repairs for sections 4.5, 7.2.6, 7.2.8, 13.6, and 13.8, including tables, equations, diagrams, and assembled fragmented figures such as the preface charts.
+- Added source links for the missing heme and section 12.3 apparatus, and checked multiple-choice options against the question bank.
+- Replaced inline HTML in the figure alt text for section 4.7.10 with plain text.
+
+### Removals and Deprecations
+
+### Decisions and Failures
+
+### Developer Tests and Notes
+- Added a workstream ledger at `docs/active_plans/workstreams/bp_texts.md`.
+- Reviewed all 144 source PDFs (1,348 pages) and built 150 HTML files. Verification reported 1,034 passed and 1 skipped, with no `__init__` files. The standalone book-to-markdown validator reports only HTML, image, and filename findings by design. No live browser review or deployment was performed.
+- Structural QA found 42 of 1,332 pages with at least 12 source phrases have under 75% phrase matches in editable Markdown; treat this as a proofreading advisory because tables and other content are often rendered as images.

@@ -1,0 +1,67 @@
+site_name: BP Texts
+site_url: https://vosslab.github.io/bp-texts/
+docs_dir: books
+site_dir: dist
+
+validation:
+  nav:
+    omitted_files: ignore
+
+exclude_docs: |
+  /biochemistry/practice.html
+
+theme:
+  name: material
+  font: false
+  features:
+    - navigation.path
+    - navigation.indexes
+    - navigation.top
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Biochemistry:
+      - Overview: biochemistry/index.md
+      - pH: biochemistry/ph.md
+      - Book contents: biochemistry/text/index.md
+      - 1. Molecules of Life: biochemistry/text/01/index.md
+      - 2. Chemistry of Water: biochemistry/text/02/index.md
+      - 3. Amino Acids and Peptides: biochemistry/text/03/index.md
+      - "4. Proteins: Structure and Folding": biochemistry/text/04/index.md
+      - 5. Protein Purification: biochemistry/text/05/index.md
+      - 6. Enzyme Thermodynamics: biochemistry/text/06/index.md
+      - 7. Enzyme Kinetics: biochemistry/text/07/index.md
+      - 8. Enzyme Regulation: biochemistry/text/08/index.md
+      - 9. Carbohydrates: biochemistry/text/09/index.md
+      - 10. Nucleic Acids: biochemistry/text/10/index.md
+      - 11. Lipids: biochemistry/text/11/index.md
+      - 12. Membranes and Membrane Proteins: biochemistry/text/12/index.md
+      - 13. Biochemistry of Our Senses: biochemistry/text/13/index.md
+  - Credits: credits.md
+
+extra_css:
+  - reading.css
+extra_javascript:
+  - main.js
+
+markdown_extensions:
+  - tables
+  - md_in_html
+  - attr_list
+  - pymdownx.snippets:
+      base_path: books
+      check_paths: true

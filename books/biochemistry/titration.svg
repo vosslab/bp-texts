@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 365" width="540" height="365"
+     role="img" aria-labelledby="titration-title titration-description">
+  <title id="titration-title">Acetic acid titration</title>
+  <desc id="titration-description">
+    Calculated pH as hydroxide is added to acetic acid. The curve rises gradually through
+    the buffer band from pH 3.76 to 5.76 and passes through pH 4.76 at 0.50 equivalents.
+    It rises steeply around equivalence at 1.00 equivalent, where the pH is about 8.7.
+  </desc>
+  <metadata>Original BP Texts illustration. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</metadata>
+  <style>
+    text {
+      fill: #22352e;
+      font-family: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, sans-serif;
+      font-size: 17px;
+    }
+    .heading { font-size: 22px; font-weight: 700; }
+    .axis-label { font-size: 19px; font-weight: 600; }
+    .trace { display: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace {
+        display: inline;
+        opacity: 0;
+        stroke-dasharray: 1;
+        animation: titration-trace 3.6s linear;
+      }
+    }
+    @keyframes titration-trace {
+      0% { opacity: 0; stroke-dashoffset: 1; }
+      8% { opacity: 1; }
+      81% { opacity: 1; }
+      90%, 100% { stroke-dashoffset: 0; }
+      100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Ideal charge balance for 0.100 M acetic acid with 0.100 M NaOH at 25 C.
+       For dose f and h = [H+], solve h + 0.100 f/(1+f) = Kw/h + CT Ka/(Ka+h),
+       with CT = 0.100/(1+f), Ka = 10^-4.76, and Kw = 10^-14. -->
+  <defs>
+    <path id="titration-curve" pathLength="1"
+          d="M58.00 283.22 L58.37 282.79 L58.74 282.35 L59.85 281.05 L61.69 278.96
+             L65.38 275.17 L72.77 269.30 L80.15 265.09 L87.53 261.84 L91.56 260.34
+             L94.92 259.20 L102.30 256.97 L109.68 255.02 L117.07 253.28 L124.45 251.71
+             L131.83 250.27 L139.22 248.92 L146.60 247.67 L153.98 246.48 L161.37 245.34
+             L168.75 244.26 L176.13 243.21 L183.52 242.20 L190.90 241.22 L198.28 240.26
+             L205.67 239.32 L213.05 238.39 L220.43 237.48 L227.82 236.58 L235.20 235.68
+             L242.58 234.78 L249.97 233.88 L257.35 232.99 L264.73 232.08 L272.12 231.17
+             L279.50 230.24 L286.88 229.30 L294.27 228.34 L301.65 227.35 L309.03 226.34
+             L316.42 225.29 L323.80 224.20 L331.18 223.07 L338.57 221.87 L345.95 220.60
+             L353.33 219.25 L360.72 217.80 L368.10 216.21 L375.48 214.45 L382.87 212.46
+             L390.25 210.17 L393.61 208.99 L397.63 207.42 L405.02 203.96 L412.40 199.18
+             L419.78 191.18 L423.48 183.30 L425.32 175.48 L426.43 165.21 L426.80 157.53
+             L426.98 150.11 L427.0928 141.71 L427.1297 137.43 L427.1482 134.97 L427.1593 133.42
+             L427.1630 132.90 L427.1667 132.38 L427.1703 131.86 L427.1740 131.34 L427.1851 129.79
+             L427.2036 127.33 L427.2405 123.05 L427.35 114.65 L427.54 107.25 L427.91 99.58
+             L429.01 89.36 L430.86 81.62 L434.55 73.91 L441.93 66.26 L449.32 61.82
+             L456.70 58.71 L464.08 56.31 L471.47 54.38 L478.85 52.75 L486.23 51.36
+             L493.62 50.15 L501.00 49.07"/>
+  </defs>
+
+  <rect width="540" height="365" rx="16" fill="#fafaf5"/>
+  <text class="heading" x="270" y="31" text-anchor="middle">Acetic acid titration</text>
+
+  <g id="plot-guides" fill="none">
+    <rect x="90.86" y="208.99" width="302.73" height="51.60" fill="#e1ece1"/>
+    <path d="M58 48 H501 M58 99.6 H501 M58 151.2 H501 M58 202.8 H501 M58 254.4 H501"
+          stroke="#d5ded7"/>
+    <path d="M58 48 V306 H501 M242.58 306 v5 M427.17 306 v5"
+          stroke="#53675d" stroke-width="1.5"/>
+    <path d="M242.58 234.78 V305 M427.17 132.38 V305"
+          stroke="#798b81" stroke-dasharray="4 4"/>
+  </g>
+
+  <g id="axis-text">
+    <text class="axis-label" x="22" y="28">pH</text>
+    <g text-anchor="end">
+      <text x="48" y="54">12</text>
+      <text x="48" y="105.6">10</text>
+      <text x="48" y="157.2">8</text>
+      <text x="48" y="208.8">6</text>
+      <text x="48" y="260.4">4</text>
+      <text x="48" y="312">2</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="58" y="331">0</text>
+      <text x="242.58" y="331">0.50</text>
+      <text x="427.17" y="331">1.00</text>
+      <text class="axis-label" x="279.5" y="354">Equivalents of OH&#x207B; added</text>
+    </g>
+  </g>
+
+  <g id="titration-marks" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <use href="#titration-curve" stroke="#176151"/>
+    <use class="trace" href="#titration-curve" stroke="#af5116"/>
+  </g>
+
+  <g id="annotations">
+    <text x="108" y="228">Buffering range</text>
+    <path d="M230 187 L242.58 210 V228.8 M403 132.38 H421"
+          fill="none" stroke="#53675d" stroke-width="1.25"/>
+    <circle cx="242.58" cy="234.78" r="5.5" fill="#fafaf5" stroke="#176151" stroke-width="2.5"/>
+    <rect x="422.17" y="127.38" width="10" height="10" rx="1"
+          fill="#fafaf5" stroke="#176151" stroke-width="2.5"/>
+    <text x="225" y="166" text-anchor="end">Half-equivalence</text>
+    <text x="225" y="188" text-anchor="end">pH 4.76</text>
+    <text x="397" y="113" text-anchor="end">Equivalence</text>
+    <text x="397" y="135" text-anchor="end">pH 8.7</text>
+  </g>
+</svg>
