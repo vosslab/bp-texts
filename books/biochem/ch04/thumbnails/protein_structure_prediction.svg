@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
+  <title id="title">Protein structure prediction</title>
+  <desc id="desc">A model viewer displays a schematic protein prediction with colors suggesting local confidence. Original illustration.</desc>
+  <defs><linearGradient id="viewer-surface" x2="100%" y2="100%"><stop offset="0%" stop-color="#e0f6ea"/><stop offset="100%" stop-color="#b5dbd4"/></linearGradient></defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+  <g id="illustration">
+<g id="model-viewer">
+  <path d="M70 116 V133 H90 V116" fill="#7db9ad" stroke="#164454" stroke-width="3"/>
+  <path d="M54 135 H106" fill="none" stroke="#164454" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="14" y="25" width="132" height="93" rx="9" fill="#164454"/>
+  <rect x="21" y="32" width="118" height="77" rx="4" fill="url(#viewer-surface)"/>
+  <path d="M29 48 V40 H39 M121 40 H131 V48 M29 91 V101 H39 M121 101 H131 V91" fill="none"
+    stroke="#79a9a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="predicted-ribbon">
+  <path d="M41 79 C27 58 56 45 65 57 C76 72 46 90 58 94 C70 98 85 89 83 71" fill="none" stroke="#164454" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41 79 C27 58 56 45 65 57 C76 72 46 90 58 94 C70 98 85 89 83 71" fill="none" stroke="#4e909b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M83 71 C80 48 93 41 104 50 C119 62 89 83 98 90 C107 96 120 88 125 72" fill="none" stroke="#164454" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M83 71 C80 48 93 41 104 50 C119 62 89 83 98 90 C107 96 120 88 125 72" fill="none" stroke="#ecc467" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45 48 C55 41 72 38 81 50 S97 66 110 64" fill="none" stroke="#164454" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45 48 C55 41 72 38 81 50 S97 66 110 64" fill="none" stroke="#65bcb1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 64 C116 63 123 59 125 53" fill="none" stroke="#164454" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 64 C116 63 123 59 125 53" fill="none" stroke="#ef806d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+</svg>

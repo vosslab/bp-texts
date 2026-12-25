@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">DNA paired strands</title>
+  <desc id="desc">The top adenine&#8211;thymine pair has two hydrogen bonds. The lower guanine&#8211;cytosine pair has three. Dots represent the bonds, and arrows show the opposite directions of the two DNA backbones.</desc>
+  <rect width="160" height="160" fill="#fff1da"/>
+  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
+    <g id="complementary-base-pairs">
+      <path d="M31 124 V39 M31 39 L24 49 M31 39 L38 49" fill="none" stroke="#1c696b" stroke-width="6"/>
+      <path d="M129 36 V121 M129 121 L122 111 M129 121 L136 111" fill="none" stroke="#ab5d4e" stroke-width="6"/>
+      <path d="M31 63 H41 M119 63 H129 M31 98 H41 M119 98 H129" fill="none" stroke="#153f4a" stroke-width="4"/>
+      <path d="M43 53 H66 L72 58 V68 L66 73 H43 Q39 73 39 69 V57 Q39 53 43 53Z" fill="#e7b34d" stroke="#153f4a" stroke-width="3.5"/>
+      <path d="M117 53 H94 L88 58 V68 L94 73 H117 Q121 73 121 69 V57 Q121 53 117 53Z" fill="#a9d6c7" stroke="#153f4a" stroke-width="3.5"/>
+      <path d="M43 88 H62 L72 94 V102 L62 108 H43 Q39 108 39 104 V92 Q39 88 43 88Z" fill="#268d88" stroke="#153f4a" stroke-width="3.5"/>
+      <path d="M117 88 H98 L88 94 V102 L98 108 H117 Q121 108 121 104 V92 Q121 88 117 88Z" fill="#e97d69" stroke="#153f4a" stroke-width="3.5"/>
+      <circle cx="80" cy="60" r="1.9" fill="#153f4a" stroke="none" stroke-width="0"/>
+      <circle cx="80" cy="66" r="1.9" fill="#153f4a" stroke="none" stroke-width="0"/>
+      <circle cx="80" cy="92" r="1.9" fill="#153f4a" stroke="none" stroke-width="0"/>
+      <circle cx="80" cy="98" r="1.9" fill="#153f4a" stroke="none" stroke-width="0"/>
+      <circle cx="80" cy="104" r="1.9" fill="#153f4a" stroke="none" stroke-width="0"/>
+    </g>
+  </g>
+</svg>

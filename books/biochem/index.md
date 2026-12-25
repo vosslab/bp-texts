@@ -1,16 +1,20 @@
 ---
 hide: [toc]
 short_title: Biochemistry
+description: >-
+  Explore how water, proteins, and enzymes shape the chemistry of life. See how these
+  chemical principles explain energy flow, the structures of DNA and membranes, and the
+  signals cells use to respond to their surroundings.
 ---
 
 # Upper-Level Introductory Biochemistry
 
-<nav class="bp-choices bp-units" aria-label="Units" markdown="1">
-- [**Unit 1. Proteins** *Water, amino acids, protein structure and purification*](unit01/index.md){ .bp-proteins }
-- [**Unit 2. Enzymes** *Thermodynamics, kinetics and regulation*](unit02/index.md){ .bp-enzymes }
-- [**Unit 3. Macromolecules** *Carbohydrates, nucleic acids, lipids and membranes*](unit03/index.md){ .bp-macromolecules }
-- [**Unit 4. Other** *Cell signaling and the senses*](unit04/index.md){ .bp-signaling }
+**[Subject index](back/subject_index.md)**
 
-</nav>
+## Units
 
-[Preface](front/preface.md) &middot; [Subject index](back/subject_index.md) &middot; [Credits and licenses](credits.md)
+[Preface](front/preface.md) &middot; [Credits and licenses](credits.md)
+
+BP Texts adapted this overview from the
+[LibreTexts book page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)),
+which credits Neil Voss (Roosevelt University) and lists multiple licenses.

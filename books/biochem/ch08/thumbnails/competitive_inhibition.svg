@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
+<title id="title">Competitive inhibition</title>
+<desc id="desc">Uninhibited and competitively inhibited initial-velocity curves approach the same Vmax. The inhibited curve is shifted to higher substrate concentration. Original simplified conceptual illustration.</desc>
+<rect width="160" height="160" fill="#e5efff"/>
+<g id="axes">
+<path d="M27 128 L27 23" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L139 128" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="competitive-inhibition-curves">
+<path d="M27 32 H134" fill="none" stroke="#5b799a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M27 128.000 L29 115.200 L31 105.412 L33 97.684 L35 91.429 L37 86.261 L39 81.920 L40 80.000 L41 78.222 L43 75.034 L45 72.258 L47 69.818 L49 67.657 L51 65.730 L53 64.000 L55 62.439 L57 61.023 L59 59.733 L61 58.553 L63 57.469 L65 56.471 L67 55.547 L69 54.691 L71 53.895 L73 53.153 L75 52.459 L77 51.810 L79 51.200 L81 50.627 L83 50.087 L85 49.577 L87 49.096 L89 48.640 L91 48.208 L93 47.797 L95 47.407 L97 47.036 L99 46.682 L101 46.345 L103 46.022 L105 45.714 L107 45.419 L109 45.137 L111 44.866 L113 44.606 L115 44.356 L117 44.117 L119 43.886 L121 43.664 L123 43.450 L125 43.243 L127 43.044 L129 42.852 L131 42.667 L133 42.487" fill="none" stroke="#197f84" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128.000 L29 122.514 L31 117.622 L33 113.231 L35 109.268 L37 105.674 L39 102.400 L41 99.404 L43 96.653 L45 94.118 L47 91.774 L49 89.600 L51 87.579 L53 85.695 L55 83.934 L57 82.286 L59 80.738 L60 80.000 L61 79.284 L63 77.913 L65 76.620 L67 75.397 L69 74.240 L71 73.143 L73 72.101 L75 71.111 L77 70.169 L79 69.271 L81 68.414 L83 67.596 L85 66.813 L87 66.065 L89 65.347 L91 64.660 L93 64.000 L95 63.366 L97 62.757 L99 62.171 L101 61.607 L103 61.064 L105 60.541 L107 60.035 L109 59.548 L111 59.077 L113 58.622 L115 58.182 L117 57.756 L119 57.344 L121 56.945 L123 56.558 L125 56.183 L127 55.820 L129 55.467 L131 55.124 L133 54.791" fill="none" stroke="#ac4d4f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+</g><g id="inhibitor-symbol">
+<path d="M101 104 L112 92 L123 104 L112 116 Z" fill="#f17a68" stroke="#163f59" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 105 L112 100" fill="none" stroke="#f8fbff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,15 +1,15 @@
+---
+thumbnail: thumbnails/lipid_bilayer.svg
+description: >-
+  Lipids can pack energy into fat droplets, form the bilayers around cells, or act as signals.
+  Their behavior in water depends on the balance between water-attracting groups and hydrophobic
+  regions.
+---
+
 # 3.12 Lipids
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [3.12.1 Introduction to lipids](12.01.md)
-- [3.12.2 Lipid Aggregates in Water - Micelles and Liposomes](12.02.md)
-- [3.12.3 Structure and Function - Lipids and Membranes](12.03.md)
-
-</nav>
 
 ## Practice problems
 

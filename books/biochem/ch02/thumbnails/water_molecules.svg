@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Hydrogen bonds between water molecules</title>
+  <desc id="desc">Solid lines show O&#8211;H covalent bonds within each water molecule. Each dotted hydrogen bond runs from a white donor hydrogen toward a coral acceptor oxygen on another water molecule.</desc>
+  <defs>
+<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="hydrogen-bonds">
+<line x1="63.826" y1="56.274" x2="110.3" y2="50.656" stroke="#176b70" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 4.5"/>
+<line x1="109.258" y1="76.327" x2="89.552" y2="112.855" stroke="#176b70" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 4.5"/>
+</g>
+<g id="water-molecules">
+<g transform="translate(33 60) scale(1.15) rotate(-59.14242312248514)">
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+</g>
+<g transform="translate(124 49) scale(1.15) rotate(66.09569362307667)">
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+</g>
+<g transform="translate(83 125) scale(1.15) rotate(87)">
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+</g>
+</g>
+</svg>

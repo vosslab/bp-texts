@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
+<title id="title">Control of enzymatic activity</title>
+<desc id="desc">A gold substrate approaches the active pocket at the top of the enzyme. A coral allosteric regulator approaches a different pocket on the right face. Original simplified conceptual illustration.</desc>
+<rect width="160" height="160" fill="#e5efff"/>
+<g id="distinct-binding-sites">
+<ellipse cx="76" cy="133" rx="49" ry="6" fill="#d5e5f5"/>
+<path d="M25 67 C32 50 49 51 55 59 L61 70 H72 L82 58 C95 55 110 60 119 70 C124 76 125 81 120 87 Q108 89 108 100 Q109 111 122 111 C115 130 91 136 65 133 C42 130 19 126 19 103 C19 90 20 79 25 67 Z" fill="#19656f" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 63 C30 46 48 45 54 53 L60 66 H72 L81 53 C95 49 111 55 119 66 C122 71 123 78 118 83 Q106 86 106 97 Q107 107 120 107 C113 123 90 130 65 128 C42 125 17 122 17 99 C17 86 18 75 23 63 Z" fill="#197f84" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 94 C22 79 29 62 42 57 M31 111 C42 119 55 120 67 120" fill="none" stroke="#92d2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76.00 27.00 L71.00 35.66 L61.00 35.66 L56.00 27.00 L61.00 18.34 L71.00 18.34 Z" fill="#f1bd54" stroke="#163f59" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61 26 L64 22 H69" fill="none" stroke="#f8fbff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66 41 L66 57" fill="none" stroke="#163f59" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M62.16 51.14 L66 57 L69.84 51.14" fill="none" stroke="#163f59" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="140" cy="97" r="8.5" fill="#f17a68" stroke="#163f59" stroke-width="2.4"/>
+<path d="M136 96 Q138 93 141 93" fill="none" stroke="#f8fbff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 97 L116 97" fill="none" stroke="#163f59" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M121.44 93.44 L116 97 L121.44 100.56" fill="none" stroke="#163f59" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

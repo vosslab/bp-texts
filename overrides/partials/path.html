@@ -15,13 +15,9 @@
     {% set code = title.split(" ") | first %}
     {% set parts = code.split(".") %}
     {% if code.replace(".", "").isdigit() and parts | length == 2 %}
-      {% set label = "Chapter " ~ parts[1] %}
       {% set icon = "book-open-variant" %}
     {% elif code.replace(".", "").isdigit() and parts | length == 3 %}
-      {% set label = "Section " ~ code %}
       {% set icon = "file-document" %}
-    {% elif code.replace(".", "").isdigit() and parts | length == 4 %}
-      {% set label = code %}
     {% endif %}
   {% endif %}
   <li>

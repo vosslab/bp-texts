@@ -1,20 +1,15 @@
+---
+thumbnail: thumbnails/protein_folding.svg
+description: >-
+  Amino acid sequence sets the possibilities for how proteins fold, assemble, and work.
+  Experiments and computational models reveal different aspects of protein structure, from
+  flexible loops to the organization of entire complexes.
+---
+
 # 1.4 Proteins: Structure and Folding
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [1.4.1 Overview of Protein Structure](04.01.md)
-- [1.4.2 Levels of Protein Structure](04.02.md)
-- [1.4.3 Secondary Structure](04.03.md)
-- [1.4.4 Protein folding](04.04.md)
-- [1.4.5 Analyses of Protein Structure](04.05.md)
-- [1.4.6 Protein function, domains and cooperativity](04.06.md)
-- [1.4.7 The Three-Dimensional Structure of Proteins](04.07.md)
-- [1.4.8 Problems - Predicting Protein Structure and Function Using Machine Learning and AI Programs](04.08.md)
-
-</nav>
 
 ## Practice problems
 

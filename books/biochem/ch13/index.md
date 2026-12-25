@@ -1,22 +1,15 @@
+---
+thumbnail: thumbnails/membrane_protein_overview.svg
+description: >-
+  Lipid bilayers form dynamic barriers that separate cells and their compartments. Pumps,
+  carriers, channels, and pores control what crosses these barriers, helping cells take up
+  nutrients, balance water, and store energy in ion gradients.
+---
+
 # 3.13 Membranes and Membrane Proteins
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [3.13.1 Basic Concepts in Membranes](13.01.md)
-- [3.13.2 Membrane Bilayer and Monolayer Assemblies - Structures and Dynamics](13.02.md)
-- [3.13.3 Working with Lipids](13.03.md)
-- [3.13.4 Transport in Membranes](13.04.md)
-- [3.13.5 Problems](13.05.md)
-- [3.13.6 Membranes and Membrane Proteins](13.06.md)
-- [3.13.7 Diffusion Across a Membrane - Passive and Facilitated Diffusion](13.07.md)
-- [3.13.8 Diffusion Across a Membrane - Channels](13.08.md)
-- [3.13.9 Diffusion Across a Membrane - Pores](13.09.md)
-- [3.13.10 Active Transport](13.10.md)
-
-</nav>
 
 ## Practice problems
 

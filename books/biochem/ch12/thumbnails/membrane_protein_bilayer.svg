@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Lipids and membrane structure</title>
+  <desc id="desc">A membrane protein spans both phospholipid leaflets. Schematic. Protein contour scaled and recolored from Servier Medical Art, protein-1.svg, via Bioicons (https://bioicons.com/), https://smart.servier.com/. Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).</desc>
+  <rect width="160" height="160" fill="#fff1da"/>
+  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
+    <g id="transmembrane-protein">
+      <path d="M17 61 H143 V101 H17Z" fill="#f6dbac" stroke="none" stroke-width="0"/>
+      <g transform="translate(21 61) rotate(0) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(38 61) rotate(0) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(55 61) rotate(0) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(105 61) rotate(0) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(122 61) rotate(0) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(139 61) rotate(0) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#268d88" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(21 101) rotate(180) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(38 101) rotate(180) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(55 101) rotate(180) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(105 101) rotate(180) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(122 101) rotate(180) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(139 101) rotate(180) scale(1)">
+        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#1c696b" stroke-width="2.8"/>
+        <circle cx="0" cy="0" r="6.2" fill="#a9d6c7" stroke="#153f4a" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(58 26) rotate(0) scale(0.5) translate(-3.873 -9.026)">
+        <path d="M 43.973,11.913 C 22.147,22.546 25.465,47.89 24.505,58.025 22.606,78.792 9.315,94.483 5.517,114.25 c -4.757,27.363 5.216,41.035 11.393,65.34 2.858,10.654 5.696,23.826 13.771,32.44 7.136,7.596 18.05,11.633 36.099,8.096 20.407,-3.538 28.962,-32.42 30.86,-51.67 3.799,-41.554 -4.756,-64.84 -0.959,-94.222 C 102.378,28.123 65.821,0.76 43.973,11.913 Z" fill="#a9d6c7" stroke="#153f4a" stroke-width="7"/>
+      </g>
+    </g>
+  </g>
+</svg>

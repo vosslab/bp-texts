@@ -81,23 +81,30 @@ catalog to link to books. Add a directory only when the book has real content.
 
 ### Biochemistry chapter structure
 
-**Decision.** Group the book into four units with icons. Each unit page, such as
-[`books/biochem/unit01/index.md`](../books/biochem/unit01/index.md), is an independent entry point.
-Chapter directories remain siblings of unit directories so chapter URLs stay stable.
+**Decision.** Organize biochemistry references as unit, chapter, section, and subsection. Link
+units to their chapters, chapters to their sections, and sections with separate subsection pages
+to those pages. Use simple numbered links at authored contents headings, full breadcrumbs on every
+page, and the existing MkDocs table of contents for subsections within a section. Link the subject
+index prominently from the book and sidebar, and link directly from it to subject headings. Show
+each destination's thumbnail and summary. Keep chapter directories alongside unit directories.
 
-**Why.** Unit pages provide clear navigation entry points while sibling chapter directories keep
-chapter links stable as navigation changes.
+**Why.** Students look up specific textbook information and need to know where a topic lives.
+Numbered links and full breadcrumbs expose its place in the hierarchy, while the subject index
+provides direct routes to topics.
 
-**Consequence.** Keep chapter directories outside unit directories. Breadcrumbs follow the navigation
-in [mkdocs.yml](../mkdocs.yml) through [overrides/partials/path.html](../overrides/partials/path.html).
-Each list shows direct children. Numbered four-part H2 headings in a section supply its collapsible
-Subsections menu through [overrides/main.html](../overrides/main.html). When a section mixes in-page
-and standalone subsections, one explicit `.bp-subsections` list replaces that automatic menu, as in
-[section 1.2.4](../books/biochem/ch02/02.04.md). Do not duplicate lists.
+**Consequence.** Keep chapter URLs stable and show full named breadcrumbs from unit through the
+current page. Contents links use the book's displayed numbering, including context-specific
+numbering such as `02.04` linking to `1.2.4.4`. Keep summaries in each destination's YAML front
+matter under `description: >-` and square thumbnails on unit, chapter, and section destinations
+with `thumbnail: thumbnails/subject.svg`, relative to the Markdown file. Use the existing MkDocs
+table of contents for inline subsections. Keep page credits and licensing visible in the lesson.
+For long learning goal lists, use a `<details class="bp-goals" markdown="1">` block with
+`<summary>Learning goals</summary>` and include any goal-specific attribution inside.
 
-**Owner.** [mkdocs.yml](../mkdocs.yml), [overrides/main.html](../overrides/main.html),
-[overrides/partials/path.html](../overrides/partials/path.html), and the unit and chapter files
-under [books/biochem/](../books/biochem/)
+**Owner.** [mkdocs.yml](../mkdocs.yml), [devel/reading_layout.py](../devel/reading_layout.py),
+[overrides/partials/reading.html](../overrides/partials/reading.html),
+[overrides/partials/path.html](../overrides/partials/path.html), and the Markdown sources
+under [books/biochem/](../books/biochem/), including [02.04.md](../books/biochem/ch02/02.04.md).
 
 ### Chapter-local homework HTML
 

@@ -29,10 +29,14 @@ theme:
 plugins:
   - search
 
+hooks:
+  - devel/reading_layout.py
+
 nav:
   - Home: index.md
   - Upper-Level Introductory Biochemistry:
     - "biochem/index.md"
+    - Subject index: "biochem/back/subject_index.md"
     - "Unit 1. Proteins":
       - "biochem/unit01/index.md"
       - "1.1 Molecules of Life":
@@ -197,7 +201,6 @@ nav:
       - Learning goals: "biochem/front/learning_goals.md"
       - Interactive models: "biochem/front/interactive_models.md"
     - Back matter:
-      - Subject index: "biochem/back/subject_index.md"
       - Glossary: "biochem/back/glossary.md"
       - Credits: "biochem/credits.md"
     - LibreTexts source records:

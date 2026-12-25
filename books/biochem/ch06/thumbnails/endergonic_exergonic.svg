@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
+<title id="title">Endergonic and exergonic reactions</title>
+<desc id="desc">Two free energy profiles start at the same reactant energy. The endergonic reaction ends above it and the exergonic reaction ends below it. Original simplified conceptual illustration.</desc>
+<rect width="160" height="160" fill="#e5efff"/>
+<g id="axes">
+<path d="M27 128 L27 23" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L139 128" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="reaction-profiles">
+<path d="M28 83 L135 83" fill="none" stroke="#5b799a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M29 83 H42 C62 83 66 43 85 42 C98 41 100 57 117 57 H133" fill="none" stroke="#ac4d4f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 83 H42 C60 83 63 67 76 67 C92 67 96 110 114 110 H133" fill="none" stroke="#197f84" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="133" cy="57" r="5" fill="#f17a68" stroke="#163f59" stroke-width="2.4"/>
+<circle cx="133" cy="110" r="5" fill="#92d2cc" stroke="#163f59" stroke-width="2.4"/>
+</g>
+</svg>

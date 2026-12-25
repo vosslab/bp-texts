@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Peptide bond joining two residues</title>
+  <desc id="desc">The central highlighted C&#8211;N bond links the carbonyl carbon of one residue to the amide nitrogen of the next. Both neighboring alpha carbons and the carbonyl oxygen and amide hydrogen are shown.</desc>
+  <defs>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
+<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+<radialGradient id="nitrogen-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#caecef"/><stop offset="56%" stop-color="#70afbe"/><stop offset="100%" stop-color="#32768e"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="peptide-backbone-and-amide-plane">
+<path d="M94 37 Q102 33 108 40 L122 64 Q124 74 115 83 L81 131 Q74 138 65 135 L46 126 Q36 122 41 111 L62 75 Z" fill="#ffedb5" stroke="#ddb666" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M18 98 L38 78 L66 89 M99 72 L126 85 L145 65" fill="none" stroke="#15465a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="66" y1="89" x2="99" y2="72" stroke="#15465a" stroke-width="7.4" stroke-linecap="round" />
+<line x1="66" y1="89" x2="99" y2="72" stroke="#e9b64f" stroke-width="3.1" stroke-linecap="round" />
+<line x1="63" y1="90" x2="65" y2="119" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" />
+<line x1="69" y1="90" x2="71" y2="119" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" />
+<line x1="99" y1="72" x2="100" y2="45" stroke="#15465a" stroke-width="3.5" stroke-linecap="round" />
+<circle cx="18" cy="98" r="6" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="145" cy="65" r="5.5" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="38" cy="78" r="8.2" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.7"/>
+<circle cx="126" cy="85" r="8.2" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.7"/>
+<circle cx="66" cy="89" r="9.4" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.9"/>
+<circle cx="99" cy="72" r="9.4" fill="url(#nitrogen-sphere)" stroke="#15465a" stroke-width="1.9"/>
+<circle cx="68" cy="119" r="8.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="100" cy="45" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<polygon points="38,75 26,53 35,51" fill="#258d88" stroke="#15465a" stroke-linejoin="round" stroke-width="1.9"/>
+<polygon points="126,86 140,107 132,112" fill="#258d88" stroke="#15465a" stroke-linejoin="round" stroke-width="1.9"/>
+<circle cx="30" cy="51" r="6.6" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="137" cy="109" r="6.6" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="1.6"/>
+</g>
+</svg>

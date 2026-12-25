@@ -1,19 +1,15 @@
+---
+thumbnail: thumbnails/dna_double_helix.svg
+description: >-
+  The chemistry of DNA supports stable information storage, while RNA folds into shapes suited
+  to a range of cellular tasks. Their shared nucleotide chemistry makes it possible to sequence,
+  compare, and manipulate genetic material.
+---
+
 # 3.11 Nucleic Acids
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [3.11.1 Structure and Function - Nucleic Acids](11.01.md)
-- [3.11.2 Nucleic Acids - Structure and Function](11.02.md)
-- [3.11.3 Nucleic Acids - RNA Structure and Function](11.03.md)
-- [3.11.4 Nucleic Acids - Comparison of DNA and RNA](11.04.md)
-- [3.11.5 Enzymes for Genetic modifications](11.05.md)
-- [3.11.6 DNA Isolation, Sequencing, and Synthesis](11.06.md)
-- [3.11.7 Bioinformatics](11.07.md)
-
-</nav>
 
 ## Practice problems
 

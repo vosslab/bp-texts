@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Comparing aqueous samples</title>
+  <desc id="desc">A dropper adds indicator to one of three solution samples, suggesting the chapter&#8217;s questions about pH and buffering.</desc>
+  <defs>
+<linearGradient id="rack" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#9ddbd0"/><stop offset="100%" stop-color="#258d88"/></linearGradient>  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="samples-in-test-tube-rack">
+<ellipse cx="77" cy="137" rx="47" ry="6" fill="#c1e5db" stroke="none" stroke-width="2"/>
+<g transform="translate(38 58)">
+<path d="M0 0 H20 V64 A10 10 0 0 1 0 64 Z" fill="#f9fffc" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M2 34 Q10 39 18 34 V64 A8 8 0 0 1 2 64 Z" fill="#ee7968" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3 0 H23 M5 20 V45" fill="none" stroke="#15465a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="6" y1="51" x2="6" y2="62" stroke="#f9fffc" stroke-width="2" stroke-linecap="round" />
+</g>
+<g transform="translate(66 58)">
+<path d="M0 0 H20 V64 A10 10 0 0 1 0 64 Z" fill="#f9fffc" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M2 34 Q10 39 18 34 V64 A8 8 0 0 1 2 64 Z" fill="#e9b64f" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3 0 H23 M5 20 V45" fill="none" stroke="#15465a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="6" y1="51" x2="6" y2="62" stroke="#f9fffc" stroke-width="2" stroke-linecap="round" />
+</g>
+<g transform="translate(94 58)">
+<path d="M0 0 H20 V64 A10 10 0 0 1 0 64 Z" fill="#f9fffc" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M2 34 Q10 39 18 34 V64 A8 8 0 0 1 2 64 Z" fill="#258d88" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3 0 H23 M5 20 V45" fill="none" stroke="#15465a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="6" y1="51" x2="6" y2="62" stroke="#f9fffc" stroke-width="2" stroke-linecap="round" />
+</g>
+<path d="M29 101 H123 L121 116 H31 Z" fill="url(#rack)" stroke="#15465a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M31 104 H119" fill="none" stroke="#f9fffc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="dropper">
+<path d="M145 18 L150 24 Q151 29 146 33 L125 52 L116 56 L120 47 L139 22 Q141 17 145 18 Z" fill="url(#rack)" stroke="#15465a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M136 26 L142 32 M115 56 L111 61" fill="none" stroke="#15465a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M107 63 C106 67 102 69 102 72 C102 78 112 78 112 72 C112 69 108 67 107 63 Z" fill="#258d88" stroke="#15465a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

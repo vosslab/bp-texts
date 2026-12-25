@@ -1,17 +1,15 @@
+---
+thumbnail: thumbnails/enzyme_reaction_rate.svg
+description: >-
+  An enzyme's reaction rate reflects how it binds substrate and how quickly it completes the
+  catalytic cycle. The Michaelis-Menten model connects initial reaction rates to substrate
+  concentration, and binding curves describe how much ligand a protein binds.
+---
+
 # 2.7 Enzyme Kinetics
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [2.7.1 Enzyme Kinetics](07.01.md)
-- [2.7.2 Enzyme Activity](07.02.md)
-- [2.7.3 Basic Principles of Catalysis](07.03.md)
-- [2.7.4 Derivation of Michaelis-Menten equation](07.04.md)
-- [2.7.5 Binding - The First Step Towards Protein Function](07.05.md)
-
-</nav>
 
 ## Practice problems
 

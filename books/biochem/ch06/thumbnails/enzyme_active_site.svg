@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
+<title id="title">Enzymes</title>
+<desc id="desc">The shape of a substrate matches a recessed active site, shown as a simplified cutaway. Original simplified conceptual illustration.</desc>
+<rect width="160" height="160" fill="#e5efff"/>
+<g id="substrate-binding">
+<ellipse cx="81" cy="126" rx="49" ry="7" fill="#d5e5f5"/>
+<path d="M34 82 C41 63 58 57 69 63 L83 81 L94 81 L105 61 C123 64 136 75 138 94 C141 126 112 133 81 131 C51 130 23 121 25 99 C26 93 29 87 34 82 Z" fill="#19656f" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 76 C41 57 58 51 69 57 L83 75 H94 L106 55 C124 58 135 71 136 89 C137 113 114 124 80 123 C49 122 23 113 24 93 C25 87 28 81 32 76 Z" fill="#197f84" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 85 C38 70 50 63 60 63 M31 100 C38 110 54 114 68 114" fill="none" stroke="#92d2cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 54 L80 46 L93 45 L104 54 L95 70 L83 70 Z" fill="#f1bd54" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M79 53 L85 50 H91" fill="none" stroke="#f8fbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 24 L88 39" fill="none" stroke="#163f59" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.16 33.14 L88 39 L91.84 33.14" fill="none" stroke="#163f59" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

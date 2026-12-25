@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Water molecules hydrate a cation</title>
+  <desc id="desc">Four schematic waters surround a positive ion. The partially negative oxygen of each water points toward the cation, while the hydrogens point away. The picture shows polarity, rather than a fixed hydration number.</desc>
+  <defs>
+<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
+<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="ion-dipole-guides">
+<circle cx="80" cy="80" r="41" fill="none" stroke="#bedfd7" stroke-width="1.8"/>
+<line x1="97.619" y1="94.784" x2="107.578" y2="103.14" stroke="#176b70" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="62.381" y1="94.784" x2="52.422" y2="103.14" stroke="#176b70" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="62.381" y1="65.216" x2="52.422" y2="56.86" stroke="#176b70" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="97.619" y1="65.216" x2="107.578" y2="56.86" stroke="#176b70" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 4"/>
+</g>
+<g id="hydrating-waters">
+<g transform="translate(116.77 110.854) scale(0.96) rotate(40)">
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+</g>
+<g transform="translate(43.23 110.854) scale(0.96) rotate(140)">
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+</g>
+<g transform="translate(43.23 49.146) scale(0.96) rotate(220)">
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+</g>
+<g transform="translate(116.77 49.146) scale(0.96) rotate(320)">
+<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#15465a" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.55"/>
+</g>
+</g>
+<g id="cation">
+<circle cx="80" cy="80" r="19" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="2.8"/>
+<line x1="74" y1="80" x2="86" y2="80" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" />
+<line x1="80" y1="74" x2="80" y2="86" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" />
+</g>
+</svg>

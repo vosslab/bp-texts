@@ -1,24 +1,15 @@
+---
+thumbnail: thumbnails/protein_purification.svg
+description: >-
+  Isolating a protein begins with a mixture of cellular material and proceeds through
+  separations based on properties such as size, charge, and binding. Gel band patterns help
+  assess purity, and assays estimate how much protein was recovered.
+---
+
 # 1.5 Protein Purification
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [1.5.1 Protein Purification](05.01.md)
-- [1.5.2 Cell Disruption](05.02.md)
-- [1.5.3 Fractionation](05.03.md)
-- [1.5.4 Electrophoresis](05.04.md)
-- [1.5.5 Electrophoresis](05.05.md)
-- [1.5.6 Gel Exclusion Chromatography](05.06.md)
-- [1.5.7 Ion Exchange Chromatography](05.07.md)
-- [1.5.8 Affinity Chromatography](05.08.md)
-- [1.5.9 High Performance Liquid Chromatography (HPLC)](05.09.md)
-- [1.5.10 Histidine Tagging](05.10.md)
-- [1.5.11 Quantification of Protein Concentration](05.11.md)
-- [1.5.12 Binding in Enzyme-Linked Immunosorbent Assays (ELISAs)](05.12.md)
-
-</nav>
 
 ## Practice problems
 

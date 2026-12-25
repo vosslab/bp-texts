@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
+<title id="title">Enzyme kinetics</title>
+<desc id="desc">A product progress curve rises with elapsed time. The dashed tangent at the origin shows the initial reaction rate. Original simplified conceptual illustration.</desc>
+<rect width="160" height="160" fill="#e5efff"/>
+<g id="axes">
+<path d="M27 128 L27 23" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L139 128" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#163f59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="reaction-progress">
+<path d="M27 128.000 L29 122.752 L31 117.831 L33 113.219 L35 108.894 L37 104.839 L39 101.038 L41 97.474 L43 94.133 L45 91.001 L47 88.065 L49 85.311 L51 82.730 L53 80.311 L55 78.042 L57 75.915 L59 73.921 L61 72.052 L63 70.299 L65 68.656 L67 67.115 L69 65.671 L71 64.317 L73 63.048 L75 61.858 L77 60.742 L79 59.696 L81 58.715 L83 57.796 L85 56.934 L87 56.126 L89 55.368 L91 54.658 L93 53.992 L95 53.368 L97 52.782 L99 52.234 L101 51.719 L103 51.237 L105 50.785 L107 50.361 L109 49.963 L111 49.591 L113 49.242 L115 48.914 L117 48.607 L119 48.319 L121 48.049 L123 47.796 L125 47.559 L127 47.337 L129 47.128 L131 46.933 L133 46.750 L135 46.578 V128 Z" fill="#bde5e1" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 128 L60 38.58" fill="none" stroke="#ac4d4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M27 128.000 L29 122.752 L31 117.831 L33 113.219 L35 108.894 L37 104.839 L39 101.038 L41 97.474 L43 94.133 L45 91.001 L47 88.065 L49 85.311 L51 82.730 L53 80.311 L55 78.042 L57 75.915 L59 73.921 L61 72.052 L63 70.299 L65 68.656 L67 67.115 L69 65.671 L71 64.317 L73 63.048 L75 61.858 L77 60.742 L79 59.696 L81 58.715 L83 57.796 L85 56.934 L87 56.126 L89 55.368 L91 54.658 L93 53.992 L95 53.368 L97 52.782 L99 52.234 L101 51.719 L103 51.237 L105 50.785 L107 50.361 L109 49.963 L111 49.591 L113 49.242 L115 48.914 L117 48.607 L119 48.319 L121 48.049 L123 47.796 L125 47.559 L127 47.337 L129 47.128 L131 46.933 L133 46.750 L135 46.578" fill="none" stroke="#197f84" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="27" cy="128" r="4.5" fill="#f1bd54" stroke="#163f59" stroke-width="2.4"/>
+</g>
+</svg>

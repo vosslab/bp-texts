@@ -1,17 +1,16 @@
 ---
 hide: [toc]
+thumbnail: thumbnails/folded_protein.svg
+description: >-
+  From amino acid side chains to folded proteins, molecular structure helps explain what
+  proteins do in water. Those same properties also let us separate proteins by size,
+  charge, or affinity for a binding partner.
 ---
 
 # Unit 1. Proteins
 
 ## Chapters
 
-<nav class="bp-choices bp-chapters" aria-label="Chapters" markdown="1">
-
-- [1.1 Molecules of Life](../ch01/index.md)
-- [1.2 Chemistry of Water](../ch02/index.md)
-- [1.3 Amino Acids and Peptides](../ch03/index.md)
-- [1.4 Proteins: Structure and Folding](../ch04/index.md)
-- [1.5 Protein Purification](../ch05/index.md)
-
-</nav>
+BP Texts wrote this summary from the readings in this unit. See the
+[LibreTexts unit listing](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/01%3A_Unit_1_-_Proteins)
+and [credits and licenses](../credits.md).

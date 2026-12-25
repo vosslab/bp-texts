@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Three distinct amino-acid side chains</title>
+  <desc id="desc">Valine&#8217;s forked hydrocarbon, phenylalanine&#8217;s benzyl ring, and serine&#8217;s hydroxymethyl group extend from separate alpha-carbon anchors.</desc>
+  <defs>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="valine-phenylalanine-and-serine">
+<path d="M15 90 H145" fill="none" stroke="#adcec5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<ellipse cx="31" cy="99" rx="19" ry="18" fill="#c6e9de" stroke="none" stroke-width="2"/>
+<ellipse cx="79" cy="99" rx="19" ry="18" fill="#c6e9de" stroke="none" stroke-width="2"/>
+<ellipse cx="129" cy="99" rx="19" ry="18" fill="#c6e9de" stroke="none" stroke-width="2"/>
+<path d="M31 94 L31 72 L20 59 M31 72 L43 58" fill="none" stroke="#15465a" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M79 93 L79 76 L86 67" fill="none" stroke="#15465a" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(86 54) rotate(90)">
+<polygon points="13,0 6.5,11.258 -6.5,11.258 -13,0 -6.5,-11.258 6.5,-11.258" fill="none" stroke="#15465a" stroke-linejoin="round" stroke-width="3"/>
+<line x1="9.23" y1="0" x2="4.615" y2="7.993" stroke="#15465a" stroke-width="1.6" stroke-linecap="round" />
+<line x1="-4.615" y1="7.993" x2="-9.23" y2="0" stroke="#15465a" stroke-width="1.6" stroke-linecap="round" />
+<line x1="-4.615" y1="-7.993" x2="4.615" y2="-7.993" stroke="#15465a" stroke-width="1.6" stroke-linecap="round" />
+</g>
+<path d="M129 94 L129 73 L138 61" fill="none" stroke="#15465a" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="31" cy="94" r="8.5" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="79" cy="94" r="8.5" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="129" cy="94" r="8.5" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.8"/>
+<circle cx="138" cy="61" r="6" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.5"/>
+<line x1="141" y1="56" x2="145" y2="51" stroke="#15465a" stroke-width="2" stroke-linecap="round" />
+<circle cx="146" cy="50" r="3.5" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.2"/>
+</g>
+</svg>

@@ -1,16 +1,16 @@
 ---
 hide: [toc]
+thumbnail: thumbnails/macromolecular_collection.svg
+description: >-
+  Sugar chains store fuel and build tough materials, while DNA stores genetic information and
+  RNA helps put it to use. Lipids build membranes, and membrane proteins carry molecules and
+  signals across them.
 ---
 
 # Unit 3. Macromolecules
 
 ## Chapters
 
-<nav class="bp-choices bp-chapters" aria-label="Chapters" markdown="1">
-
-- [3.10 Carbohydrates](../ch10/index.md)
-- [3.11 Nucleic Acids](../ch11/index.md)
-- [3.12 Lipids](../ch12/index.md)
-- [3.13 Membranes and Membrane Proteins](../ch13/index.md)
-
-</nav>
+BP Texts wrote this summary from the readings in this unit. See the
+[LibreTexts unit listing](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/03%3A_Unit_3_-_Macromolecules)
+and [credits and licenses](../credits.md).

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Lectin recognizes a glycan</title>
+  <desc id="desc">A lectin binds a terminal sugar on a branched glycan. Schematic. Protein contour scaled and recolored from Servier Medical Art, protein-1.svg, via Bioicons (https://bioicons.com/), https://smart.servier.com/. Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).</desc>
+  <rect width="160" height="160" fill="#fff1da"/>
+  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
+    <g id="lectin-and-glycan">
+      <g transform="translate(27 36) rotate(0) scale(0.48) translate(-3.873 -9.026)">
+        <path d="M 43.973,11.913 C 22.147,22.546 25.465,47.89 24.505,58.025 22.606,78.792 9.315,94.483 5.517,114.25 c -4.757,27.363 5.216,41.035 11.393,65.34 2.858,10.654 5.696,23.826 13.771,32.44 7.136,7.596 18.05,11.633 36.099,8.096 20.407,-3.538 28.962,-32.42 30.86,-51.67 3.799,-41.554 -4.756,-64.84 -0.959,-94.222 C 102.378,28.123 65.821,0.76 43.973,11.913 Z" fill="#a9d6c7" stroke="#153f4a" stroke-width="7"/>
+      </g>
+      <path d="M115 125 L115 106 L93 83 L82 61 M115 106 L137 88" fill="none" stroke="#153f4a" stroke-width="4.5"/>
+      <circle cx="115" cy="106" r="8" fill="#e7b34d" stroke="#153f4a" stroke-width="3"/>
+      <circle cx="93" cy="83" r="8" fill="#e97d69" stroke="#153f4a" stroke-width="3"/>
+      <circle cx="82" cy="61" r="9.5" fill="#e7b34d" stroke="#153f4a" stroke-width="3"/>
+      <circle cx="137" cy="88" r="8" fill="#a9d6c7" stroke="#153f4a" stroke-width="3"/>
+      <path d="M66 53 Q61 61 65 70" fill="none" stroke="#268d88" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

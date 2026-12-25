@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Attraction between opposite charges</title>
+  <desc id="desc">A dotted line joins a positive and a negative site on two molecular surfaces, showing a noncovalent electrostatic interaction.</desc>
+  <defs>
+<linearGradient id="teal-surface" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#9ddbd0"/><stop offset="100%" stop-color="#258d88"/></linearGradient><linearGradient id="gold-surface" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#ffedb3"/><stop offset="100%" stop-color="#e9b64f"/></linearGradient>  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="oppositely-charged-surfaces">
+<path d="M12 82 C13 50 37 27 65 34 C80 38 85 54 78 68 C73 80 56 77 52 90 C47 106 55 121 40 126 C25 131 12 104 12 82 Z" fill="url(#teal-surface)" stroke="#15465a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M148 81 C149 52 124 33 102 42 C92 47 89 62 97 73 C104 83 117 79 121 89 C126 103 108 115 117 126 C130 139 147 109 148 81 Z" fill="url(#gold-surface)" stroke="#15465a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M24 74 Q30 52 50 46 M126 55 Q140 64 139 81" fill="none" stroke="#f9fffc" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="68" y1="68" x2="111" y2="72" stroke="#176b70" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="64" cy="68" r="10" fill="#f9fffc" stroke="#15465a" stroke-width="2.1"/>
+<line x1="60.6" y1="68" x2="67.4" y2="68" stroke="#15465a" stroke-width="2" stroke-linecap="round" />
+<line x1="64" y1="64.6" x2="64" y2="71.4" stroke="#15465a" stroke-width="2" stroke-linecap="round" />
+<circle cx="111" cy="72" r="10" fill="#f9fffc" stroke="#15465a" stroke-width="2.1"/>
+<line x1="107.6" y1="72" x2="114.4" y2="72" stroke="#15465a" stroke-width="2" stroke-linecap="round" />
+</g>
+</svg>

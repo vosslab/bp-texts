@@ -1,20 +1,15 @@
+---
+thumbnail: thumbnails/water_chemistry.svg
+description: >-
+  Water's polarity shapes the way ions, polar molecules, and nonpolar molecules behave in
+  solution. Proton exchange sets pH, buffers resist changes to it, and the hydrophobic
+  effect helps explain how proteins fold and membranes assemble.
+---
+
 # 1.2 Chemistry of Water
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [1.2.1 Water](02.01.md)
-- [1.2.2 The multiple roles of water](02.02.md)
-- [1.2.3 pH and Buffers](02.03.md)
-- [1.2.4 Weak Acids and Bases, pH and pKa](02.04.md)
-- [1.2.5 Buffering against pH Changes in Biological Systems](02.05.md)
-- [1.2.6 Solubility in an aqueous world - noncovalent interactions in depth](02.06.md)
-- [1.2.7 Solubility in an aqueous world - The Hydrophobic Effect](02.07.md)
-- [1.2.8 Chapter 2 Questions](02.08.md)
-
-</nav>
 
 ## Practice problems
 

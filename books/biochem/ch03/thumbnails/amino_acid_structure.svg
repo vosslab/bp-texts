@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Structure of an alpha amino acid</title>
+  <desc id="desc">The tetrahedral alpha carbon carries a positively charged amino group, a negatively charged carboxylate, a hydrogen, and a gold marker for the variable side chain. The carboxylate bonds are shown as resonance equivalents.</desc>
+  <defs>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
+<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+<radialGradient id="nitrogen-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#caecef"/><stop offset="56%" stop-color="#70afbe"/><stop offset="100%" stop-color="#32768e"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="alpha-amino-acid">
+<line x1="76" y1="76" x2="45" y2="51" stroke="#15465a" stroke-width="5.5" stroke-linecap="round" />
+<line x1="76" y1="76" x2="112" y2="56" stroke="#15465a" stroke-width="5.5" stroke-linecap="round" />
+<polygon points="76,77 81,125 63,119" fill="#258d88" stroke="#15465a" stroke-linejoin="round" stroke-width="2.4"/>
+<path d="M75 79 L79 82 M80 87 L85 92 M84 95 L92 102 M90 104 L99 113" fill="none" stroke="#15465a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="45" y1="51" x2="28" y2="58" stroke="#15465a" stroke-width="3" stroke-linecap="round" />
+<line x1="45" y1="51" x2="42" y2="30" stroke="#15465a" stroke-width="3" stroke-linecap="round" />
+<line x1="45" y1="51" x2="61" y2="36" stroke="#15465a" stroke-width="3" stroke-linecap="round" />
+<line x1="112" y1="56" x2="106" y2="31" stroke="#15465a" stroke-width="4" stroke-linecap="round" />
+<line x1="112" y1="56" x2="134" y2="68" stroke="#15465a" stroke-width="4" stroke-linecap="round" />
+<line x1="117" y1="51" x2="112" y2="33" stroke="#15465a" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="2 3"/>
+<line x1="117" y1="53" x2="133" y2="61" stroke="#15465a" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="2 3"/>
+<circle cx="76" cy="76" r="11.5" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="112" cy="56" r="9.5" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="69" cy="125" r="13" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="101" cy="116" r="6" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="45" cy="51" r="10" fill="url(#nitrogen-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="28" cy="58" r="5.1" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.35"/>
+<circle cx="42" cy="30" r="5.1" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.35"/>
+<circle cx="61" cy="36" r="5.1" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.35"/>
+<circle cx="106" cy="30" r="7" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.7"/>
+<circle cx="134" cy="68" r="7" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.7"/>
+<line x1="23.5" y1="38" x2="30.5" y2="38" stroke="#15465a" stroke-width="1.9" stroke-linecap="round" />
+<line x1="27" y1="34.5" x2="27" y2="41.5" stroke="#15465a" stroke-width="1.9" stroke-linecap="round" />
+<line x1="132.5" y1="52" x2="139.5" y2="52" stroke="#15465a" stroke-width="1.9" stroke-linecap="round" />
+</g>
+</svg>

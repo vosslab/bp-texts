@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Two sugar building blocks linked by oxygen</title>
+  <desc id="desc">The coral oxygen between two schematic sugar rings marks a glycosidic linkage. Ring substituents are simplified.</desc>
+  <defs>
+<linearGradient id="sugar" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="100%" stop-color="#9ddbd0"/></linearGradient><radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="linked-sugar-rings">
+<path d="M18 87 L35 70 L56 73 L69 98 L51 109 L27 106 Z" fill="url(#sugar)" stroke="#15465a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M93 64 L110 48 L131 51 L145 75 L127 87 L102 84 Z" fill="url(#sugar)" stroke="#15465a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M18 87 L13 71 M35 70 L40 54 M51 109 L58 125 M93 64 L88 48 M110 48 L115 32 M127 87 L134 103 M69 98 L81 88 L102 84" fill="none" stroke="#15465a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="81" cy="88" r="8.8" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="56" cy="73" r="6.2" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="131" cy="51" r="6.2" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<path d="M27 105 L51 109 L69 98 M102 84 L127 87 L145 75" fill="none" stroke="#258d88" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="13" cy="70" r="4.2" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.3"/>
+<circle cx="58" cy="125" r="4.2" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.3"/>
+<circle cx="88" cy="48" r="4.2" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.3"/>
+<circle cx="134" cy="103" r="4.2" fill="url(#ivory-sphere)" stroke="#15465a" stroke-width="1.3"/>
+</g>
+</svg>

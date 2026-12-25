@@ -1,16 +1,13 @@
+---
+thumbnail: thumbnails/allosteric_protein_switch.svg
+description: >-
+  Binding at one site can change a protein's activity or its affinity at another site. Hemoglobin
+  illustrates this coupling as each bound oxygen molecule makes further binding easier.
+---
+
 # 2.9 Enzyme Allostery
 
-Allostery occurs when a molecule binds away from a protein's active site and changes its activity. Oxygen-binding proteins show how binding at one site can affect binding at another.
-
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [2.9.1 Control of Enzymatic Activity](09.01.md)
-- [2.9.2 Enzymes and Protein Regulation](09.02.md)
-- [2.9.3 Oxygen-Binding Proteins and Allosterism](09.03.md)
-
-</nav>
 
 ## Practice problems
 

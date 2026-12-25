@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">A curved chain of amino-acid residues</title>
+  <desc id="desc">Colored beads represent amino-acid residues joined along a single flexible peptide chain.</desc>
+  <defs>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="chain-backbone">
+<path d="M25 110 C40 113 54 105 60 86 C65 70 60 55 72 45 C84 32 98 40 101 53 C105 69 88 86 97 99 C111 118 134 98 136 73" fill="none" stroke="#15465a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 110 C40 113 54 105 60 86 C65 70 60 55 72 45 C84 32 98 40 101 53 C105 69 88 86 97 99 C111 118 134 98 136 73" fill="none" stroke="#258d88" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 110 C49 106 55 100 58 90 M109 106 Q125 105 131 92" fill="none" stroke="#9ddbd0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="amino-acid-residues">
+<circle cx="25" cy="110" r="12" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="2.25"/>
+<circle cx="49" cy="101" r="10" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2.25"/>
+<circle cx="62" cy="76" r="11" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="2.25"/>
+<circle cx="76" cy="41" r="12" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2.25"/>
+<circle cx="100" cy="53" r="11" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="2.25"/>
+<circle cx="95" cy="86" r="11" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2.25"/>
+<circle cx="114" cy="106" r="12" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="2.25"/>
+<circle cx="136" cy="76" r="12" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2.25"/>
+</g>
+</svg>

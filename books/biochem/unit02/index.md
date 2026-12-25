@@ -1,16 +1,16 @@
 ---
 hide: [toc]
+thumbnail: thumbnails/enzyme_catalysis.svg
+description: >-
+  Cells use enzymes to speed up chemical reactions and regulate how quickly pathways run. Free
+  energy predicts which direction a reaction favors, while kinetics shows how rates respond to
+  substrate concentration, inhibitors, and allosteric signals.
 ---
 
 # Unit 2. Enzymes
 
 ## Chapters
 
-<nav class="bp-choices bp-chapters" aria-label="Chapters" markdown="1">
-
-- [2.6 Enzyme Thermodynamics](../ch06/index.md)
-- [2.7 Enzyme Kinetics](../ch07/index.md)
-- [2.8 Enzyme Inhibition](../ch08/index.md)
-- [2.9 Enzyme Allostery](../ch09/index.md)
-
-</nav>
+BP Texts wrote this summary from the readings in this unit. See the
+[LibreTexts unit listing](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/02%3A_Unit_2_-_Enzymes)
+and [credits and licenses](../credits.md).

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Covalent sulfur&#8211;sulfur bond between cysteine residues</title>
+  <desc id="desc">A solid bond between two gold sulfur atoms links two cysteine side chains. Each sulfur attaches to its peptide backbone through a methylene group.</desc>
+  <defs>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="adjacent-peptide-backbones">
+<path d="M18 68 Q27 51 44 48 T67 23 M143 101 Q130 122 110 119 T92 141" fill="none" stroke="#15465a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M18 68 Q27 51 44 48 T67 23" fill="none" stroke="#258d88" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 101 Q130 122 110 119 T92 141" fill="none" stroke="#ee7968" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 63 Q33 49 44 47 M140 105 Q131 116 123 116" fill="none" stroke="#f9fffc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="covalent-disulfide">
+<line x1="44" y1="48" x2="50" y2="73" stroke="#15465a" stroke-width="5.7" stroke-linecap="round" />
+<line x1="50" y1="73" x2="68" y2="90" stroke="#15465a" stroke-width="5.7" stroke-linecap="round" />
+<line x1="68" y1="90" x2="96" y2="68" stroke="#15465a" stroke-width="7.2" stroke-linecap="round" />
+<line x1="68" y1="90" x2="96" y2="68" stroke="#e9b64f" stroke-width="3.4" stroke-linecap="round" />
+<line x1="96" y1="68" x2="110" y2="87" stroke="#15465a" stroke-width="5.7" stroke-linecap="round" />
+<line x1="110" y1="87" x2="110" y2="119" stroke="#15465a" stroke-width="5.7" stroke-linecap="round" />
+<circle cx="44" cy="48" r="7.3" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="50" cy="73" r="7.4" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="110" cy="87" r="7.4" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="110" cy="119" r="7.3" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="2"/>
+<circle cx="68" cy="90" r="11.6" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="2.4"/>
+<circle cx="96" cy="68" r="11.6" fill="url(#gold-sphere)" stroke="#15465a" stroke-width="2.4"/>
+</g>
+</svg>

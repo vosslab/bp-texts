@@ -4,10 +4,15 @@
 
 ### Additions and New Features
 - Made the collection home separate from `/biochem/` and kept credits with the book.
-- Added icons, linked breadcrumbs and a subsection menu so readers can browse one level at a time.
+- Added icons and linked breadcrumbs to show where readings sit in the book hierarchy.
 - Added `tests/test_embedded_html.py` to report missing HTML includes with their source lines.
 - Replaced number-only images with text and gave figures and equations descriptive filenames.
 - Replaced four link-only sections and an empty problem page with two biochemistry lessons and seven practice problems with answers.
+- Added student summaries for the biochemistry book and its 137 unit, chapter, section, and
+  standalone-subsection pages. Added summaries for 483 subsection headings within
+  sections, including 289 numbered and 194 unnumbered headings.
+- Added 115 square SVG thumbnails for units, chapters, and sections. The reading pages reuse
+  the same artwork in their parent menus and use a shared icon for subsections.
 
 ### Behavior or Interface Changes
 - Clarified the biology books README description, fixed the biochemistry cover contents link and chapter 9 overview, and consolidated the DNA packing figure credit with its complete source, author, license, and WebP conversion note.
@@ -18,6 +23,15 @@
 - Split enzyme regulation into chapter 8 on inhibition and chapter 9 on allostery to match Biology Problems. Renumbered the remaining chapters through 14 and padded page and asset paths to two digits.
 - Revised the README for professors adopting the texts, pointing to examples and optional homework. Kept PDF import optional and for review only.
 - Moved setup details to `docs/DESIGN_DECISIONS.md` and removed the lecture map.
+- Replaced reading-menu navigation with a unit, chapter, section, and subsection reference
+  hierarchy. Authored contents headings use numbered links, and inline subsections use the MkDocs
+  table of contents. Subject links, full breadcrumbs, destination summaries, and thumbnails guide
+  students to specific information.
+- Added `.bp-subsummary` paragraphs for every four-part numbered H2 on section pages, including
+  seven References and one Additional Resources heading. Unmarked credits, labels, and answer keys
+  stay outside the menus.
+- Put 60 long learning goal lists in expandable panels with any goal-specific attributions.
+  Page credits and licensing remain visible.
 
 ### Fixes and Maintenance
 - Corrected the salting-out explanation in section 1.4.7.9, updated the review ledger and saved a local proofreading list.
@@ -28,6 +42,20 @@
 - Removed LibreTexts PDF prompts and copied search controls from lessons, consolidated source credits, and corrected references to the old chapter numbers.
 - Restored missing equations for catalysis, enzyme kinetics and binding as editable text. Replaced instructions for unavailable simulation controls with questions about the graphs.
 - Corrected the micelle and partitioning exercises, completed the truncated solvent-mixing question and labeled the external model files as supplements.
+- Clarified ion gradients and transport answers in chapter 1 and corrected the apple-ripening
+  example to name ethene. Repaired incomplete protein practice in chapter 4 and corrected
+  electrophoresis titles and ELISA explanations in chapter 5.
+- Corrected thermodynamics and enzyme terminology in chapters 6 through 8, clarified lipid
+  headings in chapter 12, and corrected membrane transport and sensory receptor explanations in
+  chapters 13 and 14.
+- Credited LibreTexts summary adaptations on their pages. Recorded thumbnail licenses in the book
+  credits and identified Servier Medical Art sources via Bioicons in the adapted SVGs.
+- Added hidden answers to Chapter 1 practice and repaired Chapter 2 Exercise 2.6.1 using its
+  existing figures.
+- Rewrote nine figure alt descriptions and preserved scientific notation in reading previews.
+- Corrected reading headings while preserving their link fragments, and clarified reversible
+  binding in the Chapter 9 summaries.
+- Added an accessible credits list documenting the sources and changes for 25 adapted thumbnails.
 
 ## 2026-12-24
 

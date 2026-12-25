@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Nuclease cleaves DNA</title>
+  <desc id="desc">An enzyme beside a DNA duplex with staggered breaks in its two backbones. Schematic. Protein contour scaled, rotated, and recolored from Servier Medical Art, protein-1.svg, via Bioicons (https://bioicons.com/), https://smart.servier.com/. Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).</desc>
+  <rect width="160" height="160" fill="#fff1da"/>
+  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
+    <g id="cleavage-site">
+      <g id="nuclease">
+        <g transform="translate(34 80) rotate(-22) scale(0.37) translate(-3.873 -9.026)">
+          <path d="M 43.973,11.913 C 22.147,22.546 25.465,47.89 24.505,58.025 22.606,78.792 9.315,94.483 5.517,114.25 c -4.757,27.363 5.216,41.035 11.393,65.34 2.858,10.654 5.696,23.826 13.771,32.44 7.136,7.596 18.05,11.633 36.099,8.096 20.407,-3.538 28.962,-32.42 30.86,-51.67 3.799,-41.554 -4.756,-64.84 -0.959,-94.222 C 102.378,28.123 65.821,0.76 43.973,11.913 Z" fill="#a9d6c7" stroke="#153f4a" stroke-width="7"/>
+        </g>
+      </g>
+      <path d="M23 58 H66 M91 58 H137 M23 88 H79 M104 88 H137" fill="none" stroke="#153f4a" stroke-width="8"/>
+      <path d="M23 58 H66 M91 58 H137" fill="none" stroke="#268d88" stroke-width="5.1"/>
+      <path d="M23 88 H79 M104 88 H137" fill="none" stroke="#e97d69" stroke-width="5.1"/>
+      <path d="M31 61 V85 M47 61 V85 M63 61 V85 M113 61 V85 M129 61 V85" fill="none" stroke="#e7b34d" stroke-width="5"/>
+      <path d="M79 52 L75 62 L84 65 M91 80 L86 90 L94 95" fill="none" stroke="#ab5d4e" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>

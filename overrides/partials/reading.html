@@ -1,0 +1,40 @@
+{% include "partials/tags.html" %}
+{% include "partials/actions.html" %}
+<div class="bp-textbook">
+  {% if bp_reading.title_html %}
+    {{ bp_reading.title_html | safe }}
+  {% else %}
+    <h1>{{ page.title | e }}</h1>
+  {% endif %}
+  {% if bp_reading.description or bp_reading.thumbnail %}
+    <div class="bp-intro">
+      {% if bp_reading.thumbnail %}
+        <img class="bp-thumbnail" src="{{ bp_reading.thumbnail | url | e }}" alt="" width="160" height="160">
+      {% elif bp_reading.kind == "subsection" %}
+        <span class="bp-subsection-icon" aria-hidden="true"></span>
+      {% endif %}
+      {% if bp_reading.description %}<p>{{ bp_reading.description | e }}</p>{% endif %}
+    </div>
+  {% endif %}
+  {{ bp_reading.before_contents | safe }}
+  {% if bp_reading.entries %}
+    <ul>
+      {% for entry in bp_reading.entries %}
+        <li>
+          <a href="{{ entry.page.url | url | e }}">{{ entry.page.title | striptags | e }}</a>
+          {% if entry.chapters %}
+            <ul>
+              {% for chapter in entry.chapters %}
+                <li><a href="{{ chapter.url | url | e }}">{{ chapter.title | striptags | e }}</a></li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  {{ bp_reading.after_contents | safe }}
+</div>
+{% include "partials/source-file.html" %}
+{% include "partials/feedback.html" %}
+{% include "partials/comments.html" %}

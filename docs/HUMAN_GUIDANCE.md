@@ -39,5 +39,10 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   Allostery. Keep paths padded to two digits and displayed labels unpadded.
 - I want the biochemistry book navigation to use breadcrumbs from unit to chapter to section to
   subsection, with an icon at each level.
+- I want the student edition to have square images for units, chapters, and sections, with
+  short summaries that help students find the right reading down to the subsection level.
+- Reading menus feel strange to me and do not help students find what they need. Students usually
+  look for specific textbook information, so I want the book organized as unit, chapter, section,
+  and subsection, with clear directions showing where each topic lives.
 - I check embedded HTML snippet paths locally with `pytest` before publishing textbook changes.
 

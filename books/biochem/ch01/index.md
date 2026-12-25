@@ -1,21 +1,15 @@
+---
+thumbnail: thumbnails/molecules_of_life.svg
+description: >-
+  Carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur make up much of the molecular
+  machinery of cells. The structures of carbohydrates, lipids, proteins, and nucleic acids
+  help explain how cells store information, build membranes, and use energy.
+---
+
 # 1.1 Molecules of Life
 
 
 ## Sections
-
-<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
-
-- [1.1.1 Cellular Foundations of Biochemistry](01.01.md)
-- [1.1.2 Chemical Foundations](01.02.md)
-- [1.1.3 Physical-Chemical Foundations](01.03.md)
-- [1.1.4 Genetic Foundations](01.04.md)
-- [1.1.5 Essential elements for life](01.05.md)
-- [1.1.6 The Building Blocks of Molecules](01.06.md)
-- [1.1.7 Types of Biological Molecules](01.07.md)
-- [1.1.8 Chapter 1 Questions](01.08.md)
-- [1.1.9 Abiotic Origins of Life](01.09.md)
-
-</nav>
 
 ## Practice problems
 

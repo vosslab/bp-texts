@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Passive and facilitated diffusion</title>
+  <desc id="desc">Particles move down a concentration gradient directly through the lipid bilayer or through a protein passage.</desc>
+  <rect width="160" height="160" fill="#fff1da"/>
+<g id="bilayer">
+<defs>
+<g id="bilayer-lipid">
+<path d="M-1 3 Q-3 9 -4 12 M1 3 Q3 9 4 12" fill="none" stroke="#b37d58" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="0" r="3.8" fill="#f5d189" stroke="#183c50" stroke-width="1.5"/>
+</g>
+</defs>
+<rect x="17" y="70" width="127" height="26" rx="5" fill="#f7d5a9" stroke="none" stroke-width="2"/>
+<use href="#bilayer-lipid" transform="translate(22 69)"/>
+<use href="#bilayer-lipid" transform="translate(22 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(35 69)"/>
+<use href="#bilayer-lipid" transform="translate(35 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(48 69)"/>
+<use href="#bilayer-lipid" transform="translate(48 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(61 69)"/>
+<use href="#bilayer-lipid" transform="translate(61 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(74 69)"/>
+<use href="#bilayer-lipid" transform="translate(74 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(87 69)"/>
+<use href="#bilayer-lipid" transform="translate(87 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(100 69)"/>
+<use href="#bilayer-lipid" transform="translate(100 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(113 69)"/>
+<use href="#bilayer-lipid" transform="translate(113 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(126 69)"/>
+<use href="#bilayer-lipid" transform="translate(126 97) scale(1 -1)"/>
+<use href="#bilayer-lipid" transform="translate(139 69)"/>
+<use href="#bilayer-lipid" transform="translate(139 97) scale(1 -1)"/>
+</g>
+<path d="M100 60 Q92 75 101 86 Q105 95 101 107 L111 107 Q117 99 110 87 Q102 74 111 60 Z" fill="#218d87" stroke="#183c50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 60 Q117 75 126 86 Q130 95 126 107 L136 107 Q142 99 135 87 Q127 74 136 60 Z" fill="#218d87" stroke="#183c50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="34" cy="52" r="4.2" fill="#ee816d" stroke="#183c50" stroke-width="2"/>
+<circle cx="47" cy="31" r="4.2" fill="#ee816d" stroke="#183c50" stroke-width="2"/>
+<circle cx="62" cy="45" r="4.2" fill="#ee816d" stroke="#183c50" stroke-width="2"/>
+<circle cx="100" cy="34" r="4.2" fill="#e4ad48" stroke="#183c50" stroke-width="2"/>
+<circle cx="117" cy="50" r="4.2" fill="#e4ad48" stroke="#183c50" stroke-width="2"/>
+<circle cx="134" cy="38" r="4.2" fill="#e4ad48" stroke="#183c50" stroke-width="2"/>
+<path d="M48 54 V115 m-5 -6 l5 6 5 -6 M117 60 V116 m-5 -6 l5 6 5 -6" fill="none" stroke="#183c50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="129" r="4.2" fill="#ee816d" stroke="#183c50" stroke-width="2"/>
+<circle cx="117" cy="129" r="4.2" fill="#e4ad48" stroke="#183c50" stroke-width="2"/>
+</svg>

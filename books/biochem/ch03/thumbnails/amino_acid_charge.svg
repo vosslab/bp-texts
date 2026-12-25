@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Three charge states of glycine</title>
+  <desc id="desc">As pH increases from left to right, glycine goes from net positive to a zwitterion to net negative. Plus and minus marks indicate the group charges on the amino and carboxyl ends, respectively.</desc>
+  <defs>
+<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
+<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+<radialGradient id="nitrogen-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#caecef"/><stop offset="56%" stop-color="#70afbe"/><stop offset="100%" stop-color="#32768e"/></radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#e2f5ef"/>
+<g id="glycine-charge-states">
+<rect x="11" y="49" width="43" height="62" rx="10" fill="#ffebd9" stroke="none" stroke-width="2"/>
+<g transform="translate(32 76)">
+<path d="M-15 0 L0 11 L15 0" fill="none" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-15" cy="0" r="7" fill="url(#nitrogen-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="0" cy="11" r="6.3" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="15" cy="0" r="7" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<line x1="-18.3" y1="-13" x2="-11.7" y2="-13" stroke="#15465a" stroke-width="1.5" stroke-linecap="round" />
+<line x1="-15" y1="-16.3" x2="-15" y2="-9.7" stroke="#15465a" stroke-width="1.5" stroke-linecap="round" />
+</g>
+<rect x="59" y="49" width="43" height="62" rx="10" fill="#c9ebe1" stroke="none" stroke-width="2"/>
+<g transform="translate(80 76)">
+<path d="M-15 0 L0 11 L15 0" fill="none" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-15" cy="0" r="7" fill="url(#nitrogen-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="0" cy="11" r="6.3" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="15" cy="0" r="7" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<line x1="-18.3" y1="-13" x2="-11.7" y2="-13" stroke="#15465a" stroke-width="1.5" stroke-linecap="round" />
+<line x1="-15" y1="-16.3" x2="-15" y2="-9.7" stroke="#15465a" stroke-width="1.5" stroke-linecap="round" />
+<line x1="11.7" y1="-13" x2="18.3" y2="-13" stroke="#15465a" stroke-width="1.5" stroke-linecap="round" />
+</g>
+<rect x="107" y="49" width="43" height="62" rx="10" fill="#ffefc3" stroke="none" stroke-width="2"/>
+<g transform="translate(128 76)">
+<path d="M-15 0 L0 11 L15 0" fill="none" stroke="#15465a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-15" cy="0" r="7" fill="url(#nitrogen-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="0" cy="11" r="6.3" fill="url(#teal-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<circle cx="15" cy="0" r="7" fill="url(#coral-sphere)" stroke="#15465a" stroke-width="1.6"/>
+<line x1="11.7" y1="-13" x2="18.3" y2="-13" stroke="#15465a" stroke-width="1.5" stroke-linecap="round" />
+</g>
+<line x1="20" y1="127" x2="143" y2="127" stroke="#176b70" stroke-width="3" stroke-linecap="round" />
+<path d="M 137.5 121.5 L 143 127 L 137.5 132.5" fill="none" stroke="#176b70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

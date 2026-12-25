@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Lipid vesicle and micelle</title>
+  <desc id="desc">The vesicle has two leaflets and an aqueous center. The micelle has one leaflet enclosing lipid tails.</desc>
+  <rect width="160" height="160" fill="#fff1da"/>
+<defs><g id="short-lipid">
+<path d="M-1 2 L-2 6 M1 2 L2 6" fill="none" stroke="#946d58" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="0" r="2.8" fill="#f5d189" stroke="#183c50" stroke-width="1.4"/>
+</g></defs>
+<g id="bilayer-vesicle">
+<ellipse cx="58" cy="80" rx="44" ry="44" fill="#f8d6a9" stroke="#183c50" stroke-width="2.5"/>
+<ellipse cx="58" cy="80" rx="25" ry="25" fill="#e0f1e9" stroke="#183c50" stroke-width="2"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(0.00) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(16.36) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(32.73) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(49.09) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(65.45) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(81.82) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(98.18) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(114.55) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(130.91) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(147.27) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(163.64) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(180.00) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(196.36) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(212.73) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(229.09) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(245.45) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(261.82) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(278.18) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(294.55) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(310.91) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(327.27) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(343.64) translate(0 -40) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(0.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(22.50) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(45.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(67.50) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(90.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(112.50) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(135.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(157.50) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(180.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(202.50) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(225.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(247.50) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(270.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(292.50) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(315.00) translate(0 -27) scale(1 -1)"/>
+<use href="#short-lipid" transform="translate(58 80) rotate(337.50) translate(0 -27) scale(1 -1)"/>
+</g>
+<g id="monolayer-micelle">
+<circle cx="122" cy="105" r="23" fill="#f8d6a9" stroke="#183c50" stroke-width="2.5"/>
+<circle cx="122" cy="105" r="8" fill="#e4ad48" stroke="#183c50" stroke-width="0"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(0.00) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(27.69) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(55.38) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(83.08) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(110.77) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(138.46) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(166.15) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(193.85) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(221.54) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(249.23) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(276.92) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(304.62) translate(0 -19) scale(1 1)"/>
+<use href="#short-lipid" transform="translate(122 105) rotate(332.31) translate(0 -19) scale(1 1)"/>
+</g>
+</svg>
