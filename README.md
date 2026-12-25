@@ -1,6 +1,6 @@
 # BP Texts
 
-These open biology books pair scientific explanations with figures, worked examples, and practice questions, helping students check concepts as editors revise chapters in Markdown.
+Open biology textbooks pair scientific explanations with figures, worked examples, and practice questions. Readers can check answers as they go. Editors can revise chapters in Markdown.
 
 ## Explore the books
 
@@ -9,7 +9,7 @@ These open biology books pair scientific explanations with figures, worked examp
 - [Work through pH and buffer examples](books/biochem/ch02/02.04.04.md): pH 5.2 has about 32 times as much hydronium as pH 6.7.
 - [View the myoglobin heme animation](books/biochem/ch04/04.06_assets/myoglobin_heme_animation.webp) from the protein chapter.
 
-Biology Problems is a separate homework collection, with questions embedded in their corresponding textbook chapters. For example, the [hydrophobic molecules question](books/biochem/ch01/bpw/hydrophobic_molecules.html) appears with the first chapter.
+Biology Problems is a separate homework collection with questions embedded in their corresponding textbook chapters. For example, the [hydrophobic molecules question](books/biochem/ch01/bpw/hydrophobic_molecules.html) appears with the first chapter.
 
 ## Build and preview
 

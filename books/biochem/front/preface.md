@@ -59,11 +59,11 @@ Now if a reader who had fully explored this interactive graph conducted an actua
 
 ## Use of iCn3D
 
-iCn3D interactive molecular models are found in most chapters and sections. These models have been rendered to illustrate key points related to structure/function and are not presented just as attractive images. Users must interact with each model to enhance their understanding of the structure and function. Users can either click on the image and see an interactive popup model of the structure or use a link to go to a larger model in a separate window. Mouse instructions are given on each page of the popup window.
+iCn3D molecular models appear in most chapters and sections. They illustrate key points about structure and function, and readers can use the linked interactive models to explore those features. Mouse instructions are available on the iCn3D page.
 
-An example of an interactive iCn3D model presented in the book is the human nucleosome (3afa). Each iCn3D structure includes a Protein Data Bank (PDB) 4-digit alphanumeric code. We choose not to directly include iCn3D interactive models directly on the page. The size of the structure and the script necessary to produce the desired rendering make the load time for the page too long (especially when more than one model is present on a given page. Instead, users can click on the image and a popup of the fully rendered model will appear. The user can modify the rendered model by clicking the top menu bar icon (=) and selecting from the
+An example is the human nucleosome (3afa). Each iCn3D structure includes a four-character Protein Data Bank (PDB) code. We do not embed interactive models directly in the page because the structure and rendering script can make pages slow to load, especially when a page contains several models. Readers can open the linked model in the iCn3D webpage and modify its rendering by clicking the top menu bar icon (=) and selecting from the
 
-dropdown menu. This requires some knowledge of the iCn3D GUI. Alternatively, the user can click the link in the legend underneath the image to get an expanded new window of the model directly through the full iCn3D user webpage.
+dropdown menu. This requires some knowledge of the iCn3D interface. The link in the figure caption opens the model in the iCn3D webpage.
 
 Explore the model of the nucleosome below. This structure shows how doubled-stranded DNA is packed around an octamer of pairs of 4 basic proteins called histones that are found in the eukaryotic nucleus. One member of each pair of histones is shown in cartoon rendering, while the other member of the pair is shown in the same color but in spacefill rendering. Each strand of DNA is shown in a different shade of gray.
 
@@ -71,9 +71,7 @@ Explore the model of the nucleosome below. This structure shows how doubled-stra
 
 iCn3D Figure 10: Human nucleosome (3afa). (Copyright; author via source.)
 
-NCBI
-
-Click the image for a popup or use this external link: [https://structure.ncbi.nlm.nih.gov/i...B2SwQHYDLj4BJ6](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6)
+[Open the human nucleosome model in iCn3D](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6)
 
 Simply viewing the image will not lead to enhanced insight into the structure. Users should hover over key groups and rotate the model to help identify interactions. Labeled and interactive computer models offer key advantages over static 2D images. Using additional menu items to further interrogate the structure over and above the rendered image offered will lead to increased insight.
 

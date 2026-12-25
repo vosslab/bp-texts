@@ -1,6 +1,6 @@
 # 2.9 Enzyme Allostery
 
-Allostery lets cells adjust enzyme activity when regulatory molecules bind away from an enzyme’s active site. This chapter brings together enzyme regulation and oxygen-binding proteins to show how those binding events change protein function.
+Allostery occurs when a molecule binds away from a protein's active site and changes its activity. Oxygen-binding proteins show how binding at one site can affect binding at another.
 
 ## Sections
 
