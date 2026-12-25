@@ -7,6 +7,7 @@
 - Added icons, linked breadcrumbs and a subsection menu so readers can browse one level at a time.
 - Added `tests/test_embedded_html.py` to report missing HTML includes with their source lines.
 - Replaced number-only images with text and gave figures and equations descriptive filenames.
+- Replaced four link-only sections and an empty problem page with two biochemistry lessons and seven practice problems with answers.
 
 ### Behavior or Interface Changes
 - Clarified the biology books README description, fixed the biochemistry cover contents link and chapter 9 overview, and consolidated the DNA packing figure credit with its complete source, author, license, and WebP conversion note.
@@ -24,6 +25,9 @@
 - Restored the sequencing exercise, the enzyme class table and the Hofmeister comparison as editable text.
 - Reassembled protein figure captions and fatty acid labels, and replaced a clipped lipid panel with the original molecular models.
 - Cleaned up source links and stray PDF references, and corrected the display of scientific symbols in subsection menus.
+- Removed LibreTexts PDF prompts and copied search controls from lessons, consolidated source credits, and corrected references to the old chapter numbers.
+- Restored missing equations for catalysis, enzyme kinetics and binding as editable text. Replaced instructions for unavailable simulation controls with questions about the graphs.
+- Corrected the micelle and partitioning exercises, completed the truncated solvent-mixing question and labeled the external model files as supplements.
 
 ## 2026-12-24
 

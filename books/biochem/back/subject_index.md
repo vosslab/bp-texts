@@ -436,4 +436,4 @@
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
 
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
+**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.

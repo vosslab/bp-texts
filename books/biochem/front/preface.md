@@ -1,5 +1,8 @@
-# Preface from the authors
+# Preface from the original authors
 
+The following preface is preserved from the original authors of *Fundamentals of Biochemistry*.
+Its discussion of that edition's features, organization, and planned content describes their work,
+not promises or content of this independent textbook.
 
 ## Philosophy
 
@@ -107,19 +110,6 @@ LGAs and those based on the world's greatest challenges (and problems). These in
 
 Much of the content covered in biochemistry classes is in service to the premedical curriculum, which focuses almost exclusively on human health as opposed to the emerging notion of &#8220;one health".  The LGAs linked to global challenges allow us to cover in an organized way the  &#8220;underserved&#8221; areas (based on traditional biochemistry courses) in biochemistry.
 
-## What is still needed
-
-We continually update the book. As it has five "volumes, we've added a search bar: [<strong>Search Fundamentals of Biochemistry</strong>](https://bio.libretexts.org/Special:Search?qid=&fpid=230&fpth=&q=&type=wiki&query=1NKP&path=Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_%28Jakubowski_and_Flatt%29). Input "<strong>Recent Updates"</strong> (with the quotes) to see relatively new materials and substantive changes.
-
-We still need help in writing, updating, and editing.  especially in these areas:
-
-- embedded and end-of-chapter problems (hopefully based on research literature)
-- mechanisms of your favorite enzymes or topics you feel are not presented well in other texts
-- inclusive and diverse content
-- new LGAs
-
-If you are interested in assisting in any of these areas, please contact Henry Jakubowski at [hjakubowski@csbsju.edu](mailto:hjakubowski@csbsju.edu)
-
 ## Acknowledgments
 
 We greatly appreciate the help of Leslie Loew, Ion Moreau, Jonathan Karr, Bilal Shaikh, and Henry Agnew in integrating Vcell into Fundamentals of Biochemistry. In addition we thank Bartholmew Jardine and Herbert Sauro for the development and use of the Minisidewider software for interactive mathematical simulations in the book.  Finally, we greatly appreciate the help of Hui Liu (Anne), Shraddha Nayak, and Janet Iwasa in creating the animations that accompany the VCell and other models.
@@ -149,4 +139,4 @@ We greatly appreciate the help of Leslie Loew, Ion Moreau, Jonathan Karr, Bilal 
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
 
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
+**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.

@@ -3,7 +3,11 @@
 
 ## Introduction
 
-Fundamentals of Biochemistry is designed to help readers understand many topics across a broad range of area. It covers the the biochemistry  foundational  concepts  recommended  by  the  American  Chemical  Society  (ACS),  the  American  Society  for Biochemistry and Molecular Biology (ASBMB) and for the Medical College Admissions Test (MCAT) written by the American Association of Medical Colleges (AAMC). The foundational concepts recommended by these organizations broadly overlap. The ASBMB is the only organization that has also defined specific learning objectives for each of the foundational concepts.
+This historical reference page summarizes biochemistry foundational concepts recommended by the
+American Chemical Society (ACS), the American Society for Biochemistry and Molecular Biology
+(ASBMB), and the Medical College Admissions Test (MCAT) of the American Association of Medical
+Colleges (AAMC). The concepts broadly overlap. The ASBMB is the only organization that also defines
+specific learning objectives for each foundational concept.
 
 These strongly emphasize scientific inquiry and reasoning skills, which are perhaps best assessed by open-ended questions derived from the literature in which students must employ higher level Bloom skills of application and analysis.
 
@@ -13,7 +17,8 @@ Figure adapted from [Expert Learning](https://expertlearn.com/blooms-taxonomy/).
 
 The ability to apply, analyze, and evaluate information and concepts are at the heart of scientific inquiry and reasoning skills which are central to the competency standards.
 
-Each chapter and chapter section will (by 2023) contain learning goals and objective and for each chapter, literature-based assessment question and answers that address the foundational concepts and learning goals.
+The concepts and objectives below provide professional context for this textbook's local learning
+goals and assessments.
 
 ## Biochemistry Foundational Concepts and Learning Goals/Objectives
 
@@ -47,7 +52,7 @@ The American Chemical Society does not describe learning goals and objectives, b
 
 ## American Society for Biochemistry and Molecular Biology
 
-Of the three professional organization, the ASBMB is the only one that offers both [core concepts and learning objectives](https://www.asbmb.org/education/core-concept-teaching-strategies/foundational-concepts). Applicable ASBMB learning objectives will be listed at the beginning of each chapter sections (in 2023).
+Of the three professional organizations, the ASBMB is the only one that offers both [core concepts and learning objectives](https://www.asbmb.org/education/core-concept-teaching-strategies/foundational-concepts).
 
 <strong>Core Concept 1:</strong> Energy is required by and transformed in biological systems.
 
@@ -157,4 +162,4 @@ The AAMC has defined the [core concepts and content areas](https://students-resi
 
 **Page license** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (detailed licensing report).
 
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
+**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.

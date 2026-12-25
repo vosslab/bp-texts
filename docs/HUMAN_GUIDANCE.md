@@ -17,7 +17,7 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I prefer the MkDocs site to build with Python tooling alone.
 - The base setup in `~/nsh/PROBLEMS/biology-problems-website/` and `~/nsh/LEGO/nilbc-web/` is a good example.
 - I want the source readings converted into fully editable Markdown, with provenance on every page. I edit the book directly in Markdown and keep each book usable independently of a course.
-- I want public credits to link to source pages and retain each source's license terms, without naming the source PDF files.
+- I want this independent textbook to stand on its own, with source links and licenses in its credits. Lessons should not include LibreTexts download prompts or copied site navigation.
 - I keep the Pages workflow seed inactive at the repository root throughout site work. Agents edit only that root seed, and I manually install it at `.github/workflows/deploy-pages.yml`.
 - Before pushing, I run all release gates locally, including type checks, lint, unit and browser tests, font checks, audits, and dependency updates. After I install the workflow, GitHub Actions automatically builds and publishes Pages on pushes to `main`; no release gates run in Actions, and pushed content should already compile and work.
 - I want PDF imports to convert content rather than copy PDF formatting. Keep genuine figures and equations as artwork with descriptive names, and convert number images to text.

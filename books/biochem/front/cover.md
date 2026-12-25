@@ -10,4 +10,4 @@
 
 **Page license** The export does not declare a license for this page.
 
-**Adaptation** Converted from PDF to Markdown. Individual items retain their source terms.
+**Adaptation** BP Texts adapted this page from the LibreTexts edition. Individual items retain their source terms.
