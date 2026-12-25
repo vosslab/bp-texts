@@ -25,13 +25,13 @@ Install the committed MkDocs packages from `pip_requirements.txt`, then build or
 
 ```sh
 source source_me.sh && python3 -m pip install -r pip_requirements.txt
-./build_github_pages.sh
+./devel/build_github_pages.sh
 ./run_web_server.sh
 ```
 
 Both scripts build the site into `dist/`; `run_web_server.sh` also serves it locally for preview. To check the content locally with strict MkDocs warnings, run `source source_me.sh && python3 -m mkdocs build --strict`.
 
-The [deploy-pages.yml](deploy-pages.yml) file is a workflow seed, not an active GitHub Actions workflow. After review, I manually place it at `.github/workflows/deploy-pages.yml`. Once installed, it builds on pushes to `main` and publishes only from `main`, including manual runs on that branch. Review the local build before pushing to `main` to publish.
+The [deploy-pages.yml](deploy-pages.yml) file is a workflow seed, not an active GitHub Actions workflow. After review, I manually place it at `.github/workflows/deploy-pages.yml`. Once installed, it builds on pushes to `main`; its `workflow_dispatch` trigger does not select a branch, so a manual run uses the branch selected in GitHub Actions. Review the local build before pushing to `main` to publish.
 
 ## Sources and credits
 

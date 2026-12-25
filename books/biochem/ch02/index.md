@@ -2,7 +2,7 @@
 
 [Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: 1.1.9 Abiotic Origins of Life](../ch01/1.9.md) &middot; [Next: 1.2.1 Water](2.1.md)
 
-**Source PDF** `2_Chemistry_of_Water.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/02%3A_Chemistry_of_Water)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/02%3A_Chemistry_of_Water)
 
 **Source credit** LibreTexts.
 

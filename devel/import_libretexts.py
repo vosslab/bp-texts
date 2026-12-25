@@ -179,7 +179,7 @@ def source_metadata(
 		candidate_urls = [entry for (folder, number), entry in catalog.items() if folder == group and number == code]
 	else:
 		order = number_key(prefix)
-		filename = f"{prefix}.md" if len(order) > 1 else "index.md"
+		filename = f"{'.'.join(f'{part:02}' for part in order)}.md" if len(order) > 1 else "index.md"
 		path = f"ch{order[0]:02}/{filename}"
 		title = ""
 		credit = ""
@@ -336,7 +336,7 @@ def source_note(page: SourcePage) -> str:
 		original = f"[LibreTexts source page]({source_url})"
 	else:
 		original = f"[LibreTexts course text]({BOOK_URL})"
-	notes = [f"**Source PDF** `{page.pdf.name}` &middot; {original}"]
+	notes = [f"**Source** {original}"]
 	if page.credit:
 		notes.append(f"**Source credit** {markdown_text(page.credit.rstrip('.'))}.")
 	else:
@@ -406,7 +406,7 @@ def render_page(
 		links.append("[Chapter overview](index.md)")
 	if len(page.order) == 3:
 		parent_order = page.order[:2]
-		parent = ".".join(str(part) for part in parent_order)
+		parent = ".".join(f"{part:02}" for part in parent_order)
 		parent_page = next(entry for entry in pages if entry.order == parent_order)
 		links.append(f"[{display_title(parent_page)}]({parent}.md)")
 	if index:

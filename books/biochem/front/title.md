@@ -2,7 +2,7 @@
 
 [Textbook contents](../index.md) &middot; [Previous: Cover](cover.md) &middot; [Next: Information page](info.md)
 
-**Source PDF** `00000_a_TitlePage.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/01%3A_TitlePage)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/01%3A_TitlePage)
 
 **Source credit** The export does not identify a page author.
 

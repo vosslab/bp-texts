@@ -2,7 +2,8 @@
 # Local preview for the GitHub Pages build.
 
 set -euo pipefail
-cd "$(git rev-parse --show-toplevel)"
+script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "${script_dir}"
 
 server_pid=""
 opener_pid=""
@@ -21,7 +22,7 @@ cleanup() {
 trap cleanup EXIT INT TERM HUP
 
 PORT="${PORT:-$((8000 + RANDOM % 1000))}"
-./build_github_pages.sh
+./devel/build_github_pages.sh
 
 if command -v open >/dev/null 2>&1 && [ -t 0 ]; then
 	(sleep 1 && open "http://localhost:${PORT}/") &

@@ -2,7 +2,7 @@
 
 [Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 3.11.3 Structure and Function - Lipids and Membranes](../ch11/11.3.md) &middot; [Next: 3.12.1 Basic Concepts in Membranes](12.1.md)
 
-**Source PDF** `12_Membranes_and_Membrane_Proteins.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/12%3A_Membranes_and_Membrane_Proteins)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/12%3A_Membranes_and_Membrane_Proteins)
 
 **Source credit** LibreTexts.
 

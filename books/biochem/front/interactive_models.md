@@ -2,7 +2,7 @@
 
 [Textbook contents](../index.md) &middot; [Previous: Biochemistry foundation concepts and learning goals and objectives](learning_goals.md) &middot; [Next: 1.1 Molecules of Life](../ch01/index.md)
 
-**Source PDF** `00000_H_Embedded_Interactive_Mathematical_Graphs_and_Models_Vcell_and_Minisidewider.pdf` &middot; [LibreTexts page 158531](https://bio.libretexts.org/@go/page/158531)
+**Source** [LibreTexts page 158531](https://bio.libretexts.org/@go/page/158531)
 
 **Source credit** The export does not identify a page author.
 

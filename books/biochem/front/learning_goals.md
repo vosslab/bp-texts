@@ -2,7 +2,7 @@
 
 [Textbook contents](../index.md) &middot; [Previous: Licensing (second page)](licensing_2.md) &middot; [Next: Embedded interactive mathematical graphs and models](interactive_models.md)
 
-**Source PDF** `00000_G_Biochemistry_Foundation_Concepts_and_Learning_Goals_and_Objectives.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/07%3A_Biochemistry_Foundation_Concepts_and_Learning_Goals_and_Objectives)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/07%3A_Biochemistry_Foundation_Concepts_and_Learning_Goals_and_Objectives)
 
 **Source credit** The export does not identify a page author.
 

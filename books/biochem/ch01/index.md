@@ -2,7 +2,7 @@
 
 [Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: Embedded interactive mathematical graphs and models](../front/interactive_models.md) &middot; [Next: 1.1.1 Cellular Foundations of Biochemistry](1.1.md)
 
-**Source PDF** `1_Molecules_of_Life.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/01%3A_Molecules_of_Life)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/01%3A_Molecules_of_Life)
 
 **Source credit** LibreTexts.
 

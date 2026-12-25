@@ -2,7 +2,7 @@
 
 [Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: 1.4.8 Problems - Predicting Protein Structure and Function Using Machine Learning and AI Programs](../ch04/4.8.md) &middot; [Next: 1.5.1 Protein Purification](5.1.md)
 
-**Source PDF** `5_Protein_Purification.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/05%3A_Protein_Purification)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/05%3A_Protein_Purification)
 
 **Source credit** LibreTexts.
 

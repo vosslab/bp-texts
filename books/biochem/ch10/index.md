@@ -2,7 +2,7 @@
 
 [Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 3.9.8 Chapter 7 Problems - Answer Key](../ch09/9.8.md) &middot; [Next: 3.10.1 Structure and Function - Nucleic Acids](10.1.md)
 
-**Source PDF** `10_Nucleic_Acids.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/10%3A_Nucleic_Acids)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/10%3A_Nucleic_Acids)
 
 **Source credit** LibreTexts.
 

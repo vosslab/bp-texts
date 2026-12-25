@@ -2,7 +2,7 @@
 
 [Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 3.10.7 Bioinformatics](../ch10/10.7.md) &middot; [Next: 3.11.1 Introduction to lipids](11.1.md)
 
-**Source PDF** `11_Lipids.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/11%3A_Lipids)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/11%3A_Lipids)
 
 **Source credit** LibreTexts.
 

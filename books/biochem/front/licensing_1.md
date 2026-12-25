@@ -2,7 +2,7 @@
 
 [Textbook contents](../index.md) &middot; [Previous: Table of contents](contents.md) &middot; [Next: Preface from the authors](preface.md)
 
-**Source PDF** `00000_D_Licensing.pdf` &middot; [LibreTexts page 158636](https://bio.libretexts.org/@go/page/158636)
+**Source** [LibreTexts page 158636](https://bio.libretexts.org/@go/page/158636)
 
 **Source credit** The export does not identify a page author.
 

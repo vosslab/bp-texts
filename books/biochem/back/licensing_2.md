@@ -2,7 +2,7 @@
 
 [Textbook contents](../index.md) &middot; [Previous: Detailed licensing](licensing_1.md)
 
-**Source PDF** `99999_D_Detailed_Licensing.pdf` &middot; [LibreTexts page 158637](https://bio.libretexts.org/@go/page/158637)
+**Source** [LibreTexts page 158637](https://bio.libretexts.org/@go/page/158637)
 
 **Source credit** The export does not identify a page author.
 

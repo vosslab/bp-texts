@@ -28,7 +28,8 @@ while [ "$#" -gt 0 ]; do
 	esac
 done
 
-cd "$(git rev-parse --show-toplevel)"
+script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "${script_dir}"
 if ! command -v node >/dev/null 2>&1; then
 	echo "ERROR: node not found on PATH. Install Node.js first." >&2
 	exit 1
@@ -51,10 +52,10 @@ fi
 
 if [ "$FORCE_BUILD" -eq 1 ]; then
 	echo "==> --build flag set: rebuilding dist/..."
-	bash build_github_pages.sh
+	bash devel/build_github_pages.sh
 elif [ ! -f dist/index.html ] || [ ! -f dist/main.js ]; then
-	echo "==> dist/index.html or dist/main.js missing: running build_github_pages.sh..."
-	bash build_github_pages.sh
+	echo "==> dist/index.html or dist/main.js missing: running devel/build_github_pages.sh..."
+	bash devel/build_github_pages.sh
 fi
 
 echo "==> npx playwright test ${PLAYWRIGHT_ARGS[*]+"${PLAYWRIGHT_ARGS[*]}"}"

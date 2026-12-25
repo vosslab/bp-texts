@@ -2,7 +2,7 @@
 
 [Unit 3. Macromolecules](../index.md#unit-3-macromolecules) &middot; [Previous: 2.8.4 Oxygen-Binding Proteins and Allosterism](../ch08/8.4.md) &middot; [Next: 3.9.1 Carbohydrates overview](9.1.md)
 
-**Source PDF** `9_Carbohydrates.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/09%3A_Carbohydrates)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/09%3A_Carbohydrates)
 
 **Source credit** LibreTexts.
 

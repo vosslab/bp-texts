@@ -2,7 +2,7 @@
 
 [Unit 1. Proteins](../index.md#unit-1-proteins) &middot; [Previous: 1.3.5 From Amino Acids to Peptides](../ch03/3.5.md) &middot; [Next: 1.4.1 The Structure of Proteins- An Overview](4.1.md)
 
-**Source PDF** `4_ProteinsStructure_and_Folding.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/04%3A_Proteins-_Structure_and_Folding)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/04%3A_Proteins-_Structure_and_Folding)
 
 **Source credit** LibreTexts.
 

@@ -2,7 +2,7 @@
 
 [Unit 2. Enzymes](../index.md#unit-2-enzymes) &middot; [Previous: 2.6.6 Energy in Metabolism](../ch06/6.6.md) &middot; [Next: 2.7.1 Enzyme Kinetics](7.1.md)
 
-**Source PDF** `7_Enzyme_Kinetics.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/07%3A_Enzyme_Kinetics)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/07%3A_Enzyme_Kinetics)
 
 **Source credit** LibreTexts.
 

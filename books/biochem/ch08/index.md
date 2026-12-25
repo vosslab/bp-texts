@@ -2,7 +2,7 @@
 
 [Unit 2. Enzymes](../index.md#unit-2-enzymes) &middot; [Previous: 2.7.5 Binding - The First Step Towards Protein Function](../ch07/7.5.md) &middot; [Next: 2.8.1 Regulation of Enzyme Activity](8.1.md)
 
-**Source PDF** `8_Enzyme_Regulation.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/08%3A_Enzyme_Regulation)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/08%3A_Enzyme_Regulation)
 
 **Source credit** LibreTexts.
 

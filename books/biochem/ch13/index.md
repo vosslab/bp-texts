@@ -2,7 +2,7 @@
 
 [Unit 4. Other](../index.md#unit-4-other) &middot; [Previous: 3.12.10 Active Transport](../ch12/12.10.md) &middot; [Next: 4.13.1 Cell Signaling](13.1.md)
 
-**Source PDF** `13_Biochemistry_of_Our_Senses.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/13%3A_Biochemistry_of_Our_Senses)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/13%3A_Biochemistry_of_Our_Senses)
 
 **Source credit** LibreTexts.
 

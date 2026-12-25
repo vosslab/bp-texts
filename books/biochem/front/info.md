@@ -2,7 +2,7 @@
 
 [Textbook contents](../index.md) &middot; [Previous: Title page](title.md) &middot; [Next: Table of contents](contents.md)
 
-**Source PDF** `00000_B_InfoPage.pdf` &middot; [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/02%3A_InfoPage)
+**Source** [LibreTexts source page](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29/00%3A_Front_Matter/02%3A_InfoPage)
 
 **Source credit** LibreTexts.
 
