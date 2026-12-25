@@ -3,9 +3,13 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [2.8.1 Mechanisms of Catalysis](08.01.md)
 - [2.8.2 Enzyme Inhibition](08.02.md)
 - [2.8.3 Regulation of Enzyme Activity](08.03.md)
+
+</nav>
 
 ## Practice problems
 

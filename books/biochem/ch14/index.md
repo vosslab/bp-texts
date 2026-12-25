@@ -3,6 +3,8 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [4.14.1 Cell Signaling](14.01.md)
 - [4.14.2 Ligand-gated Ion Channel Receptors](14.02.md)
 - [4.14.3 Nuclear Hormone Receptors](14.03.md)
@@ -13,6 +15,8 @@
 - [4.14.8 Signal Transduction - Taste (Gustation)](14.08.md)
 - [4.14.9 Signal Transduction - Temperature](14.09.md)
 - [4.14.10 Signal Transduction - Pressure](14.10.md)
+
+</nav>
 
 ## Practice problems
 

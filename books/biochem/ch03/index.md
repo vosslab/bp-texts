@@ -3,11 +3,15 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [1.3.1 Amino Acids and Peptides](03.01.md)
 - [1.3.2 Amino Acid Charges](03.02.md)
 - [1.3.3 Cysteine Chemistry](03.03.md)
-- [1.3.4 3.1-Structure and Property of the Naturally-Occurring Amino Acids](03.04.md)
+- [1.3.4 Structures and Properties of Naturally Occurring Amino Acids](03.04.md)
 - [1.3.5 From Amino Acids to Peptides](03.05.md)
+
+</nav>
 
 ## Practice problems
 

@@ -14,16 +14,17 @@ theme:
     - navigation.indexes
     - navigation.top
   palette:
-    - media: "(prefers-color-scheme: light)"
+    - media: '(prefers-color-scheme: light)'
       scheme: default
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
+    - media: '(prefers-color-scheme: dark)'
       scheme: slate
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
+  custom_dir: overrides
 
 plugins:
   - search
@@ -31,181 +32,188 @@ plugins:
 nav:
   - Home: index.md
   - Upper-Level Introductory Biochemistry:
-      - biochem/index.md
-      - Front matter:
-        - "Original cover": biochem/front/cover.md
-        - "Title page": biochem/front/title.md
-        - biochem/front/info.md
-        - "Original LibreTexts contents": biochem/front/contents.md
-        - biochem/front/licensing_1.md
-        - biochem/front/preface.md
-        - biochem/front/licensing_2.md
-        - biochem/front/learning_goals.md
-        - biochem/front/interactive_models.md
-      - "Unit 1. Proteins":
-        - "1.1 Molecules of Life":
-          - "biochem/ch01/index.md"
-          - "biochem/ch01/01.01.md"
-          - "biochem/ch01/01.02.md"
-          - "biochem/ch01/01.03.md"
-          - "biochem/ch01/01.04.md"
-          - "biochem/ch01/01.05.md"
-          - "biochem/ch01/01.06.md"
-          - "biochem/ch01/01.07.md"
-          - "biochem/ch01/01.08.md"
-          - "biochem/ch01/01.09.md"
-        - "1.2 Chemistry of Water":
-          - "biochem/ch02/index.md"
-          - "biochem/ch02/02.01.md"
-          - "biochem/ch02/02.02.md"
-          - "biochem/ch02/02.03.md"
+    - "biochem/index.md"
+    - "Unit 1. Proteins":
+      - "biochem/unit01/index.md"
+      - "1.1 Molecules of Life":
+        - "biochem/ch01/index.md"
+        - "biochem/ch01/01.01.md"
+        - "biochem/ch01/01.02.md"
+        - "biochem/ch01/01.03.md"
+        - "biochem/ch01/01.04.md"
+        - "biochem/ch01/01.05.md"
+        - "biochem/ch01/01.06.md"
+        - "biochem/ch01/01.07.md"
+        - "biochem/ch01/01.08.md"
+        - "biochem/ch01/01.09.md"
+      - "1.2 Chemistry of Water":
+        - "biochem/ch02/index.md"
+        - "biochem/ch02/02.01.md"
+        - "biochem/ch02/02.02.md"
+        - "biochem/ch02/02.03.md"
+        - "1.2.4 Weak Acids and Bases, pH and pKa":
           - "biochem/ch02/02.04.md"
-          - "1.2.4.4 Worked Examples on pH and Buffers": "biochem/ch02/02.04.04.md"
-          - "biochem/ch02/02.05.md"
-          - "biochem/ch02/02.06.md"
-          - "biochem/ch02/02.07.md"
-          - "biochem/ch02/02.08.md"
-        - "1.3 Amino Acids and Peptides":
-          - "biochem/ch03/index.md"
-          - "biochem/ch03/03.01.md"
-          - "biochem/ch03/03.02.md"
-          - "biochem/ch03/03.03.md"
-          - "biochem/ch03/03.04.md"
-          - "biochem/ch03/03.05.md"
-        - "1.4 Proteins: Structure and Folding":
-          - "biochem/ch04/index.md"
-          - "biochem/ch04/04.01.md"
-          - "biochem/ch04/04.02.md"
-          - "biochem/ch04/04.03.md"
-          - "biochem/ch04/04.04.md"
-          - "biochem/ch04/04.05.md"
-          - "biochem/ch04/04.06.md"
-          - "1.4.7 The Three-Dimensional Structure of Proteins":
-            - "biochem/ch04/04.07.md"
-            - "biochem/ch04/04.07.01.md"
-            - "biochem/ch04/04.07.02.md"
-            - "biochem/ch04/04.07.03.md"
-            - "biochem/ch04/04.07.04.md"
-            - "biochem/ch04/04.07.05.md"
-            - "biochem/ch04/04.07.06.md"
-            - "biochem/ch04/04.07.07.md"
-            - "biochem/ch04/04.07.08.md"
-            - "biochem/ch04/04.07.09.md"
-            - "biochem/ch04/04.07.10.md"
-            - "biochem/ch04/04.07.11.md"
-            - "biochem/ch04/04.07.12.md"
-            - "biochem/ch04/04.07.13.md"
-            - "biochem/ch04/04.07.14.md"
-            - "biochem/ch04/04.07.15.md"
-          - "biochem/ch04/04.08.md"
-        - "1.5 Protein Purification":
-          - "biochem/ch05/index.md"
-          - "biochem/ch05/05.01.md"
-          - "biochem/ch05/05.02.md"
-          - "biochem/ch05/05.03.md"
-          - "biochem/ch05/05.04.md"
-          - "biochem/ch05/05.05.md"
-          - "biochem/ch05/05.06.md"
-          - "biochem/ch05/05.07.md"
-          - "biochem/ch05/05.08.md"
-          - "biochem/ch05/05.09.md"
-          - "biochem/ch05/05.10.md"
-          - "biochem/ch05/05.11.md"
-          - "biochem/ch05/05.12.md"
-      - "Unit 2. Enzymes":
-        - "2.6 Enzyme Thermodynamics":
-          - "biochem/ch06/index.md"
-          - "biochem/ch06/06.01.md"
-          - "biochem/ch06/06.02.md"
-          - "biochem/ch06/06.03.md"
-          - "biochem/ch06/06.04.md"
-          - "biochem/ch06/06.05.md"
-          - "biochem/ch06/06.06.md"
-        - "2.7 Enzyme Kinetics":
-          - "biochem/ch07/index.md"
-          - "biochem/ch07/07.01.md"
-          - "2.7.2 Enzyme Activity":
-            - "biochem/ch07/07.02.md"
-            - "biochem/ch07/07.02.01.md"
-            - "biochem/ch07/07.02.02.md"
-            - "biochem/ch07/07.02.03.md"
-            - "biochem/ch07/07.02.04.md"
-            - "biochem/ch07/07.02.05.md"
-            - "biochem/ch07/07.02.06.md"
-          - "biochem/ch07/07.03.md"
-          - "biochem/ch07/07.04.md"
-          - "biochem/ch07/07.05.md"
-        - "2.8 Enzyme Inhibition":
-          - "biochem/ch08/index.md"
-          - "biochem/ch08/08.01.md"
-          - "biochem/ch08/08.02.md"
-          - "biochem/ch08/08.03.md"
-        - "2.9 Enzyme Allostery":
-          - "biochem/ch09/index.md"
-          - "biochem/ch09/09.01.md"
-          - "biochem/ch09/09.02.md"
-          - "biochem/ch09/09.03.md"
-      - "Unit 3. Macromolecules":
-        - "3.10 Carbohydrates":
-          - "biochem/ch10/index.md"
-          - "biochem/ch10/10.01.md"
-          - "biochem/ch10/10.02.md"
-          - "biochem/ch10/10.03.md"
-          - "biochem/ch10/10.04.md"
-          - "biochem/ch10/10.05.md"
-          - "biochem/ch10/10.06.md"
-          - "biochem/ch10/10.07.md"
-          - "biochem/ch10/10.08.md"
-        - "3.11 Nucleic Acids":
-          - "biochem/ch11/index.md"
-          - "biochem/ch11/11.01.md"
-          - "biochem/ch11/11.02.md"
-          - "biochem/ch11/11.03.md"
-          - "biochem/ch11/11.04.md"
-          - "biochem/ch11/11.05.md"
-          - "biochem/ch11/11.06.md"
-          - "biochem/ch11/11.07.md"
-        - "3.12 Lipids":
-          - "biochem/ch12/index.md"
-          - "biochem/ch12/12.01.md"
-          - "biochem/ch12/12.02.md"
-          - "biochem/ch12/12.03.md"
-        - "3.13 Membranes and Membrane Proteins":
-          - "biochem/ch13/index.md"
-          - "biochem/ch13/13.01.md"
-          - "biochem/ch13/13.02.md"
-          - "biochem/ch13/13.03.md"
-          - "biochem/ch13/13.04.md"
-          - "biochem/ch13/13.05.md"
-          - "biochem/ch13/13.06.md"
-          - "biochem/ch13/13.07.md"
-          - "biochem/ch13/13.08.md"
-          - "biochem/ch13/13.09.md"
-          - "biochem/ch13/13.10.md"
-      - "Unit 4. Other":
-        - "4.14 Cell Signaling and the Senses":
-          - "biochem/ch14/index.md"
-          - "biochem/ch14/14.01.md"
-          - "biochem/ch14/14.02.md"
-          - "biochem/ch14/14.03.md"
-          - "biochem/ch14/14.04.md"
-          - "biochem/ch14/14.05.md"
-          - "biochem/ch14/14.06.md"
-          - "biochem/ch14/14.07.md"
-          - "biochem/ch14/14.08.md"
-          - "biochem/ch14/14.09.md"
-          - "biochem/ch14/14.10.md"
-      - Back matter:
-        - "biochem/back/subject_index.md"
-        - "biochem/back/glossary.md"
-        - "biochem/back/licensing_1.md"
-        - "biochem/back/licensing_2.md"
-        - "biochem/credits.md"
+          - 1.2.4.4 Worked Examples on pH and Buffers: "biochem/ch02/02.04.04.md"
+        - "biochem/ch02/02.05.md"
+        - "biochem/ch02/02.06.md"
+        - "biochem/ch02/02.07.md"
+        - "biochem/ch02/02.08.md"
+      - "1.3 Amino Acids and Peptides":
+        - "biochem/ch03/index.md"
+        - "biochem/ch03/03.01.md"
+        - "biochem/ch03/03.02.md"
+        - "biochem/ch03/03.03.md"
+        - "biochem/ch03/03.04.md"
+        - "biochem/ch03/03.05.md"
+      - '1.4 Proteins: Structure and Folding':
+        - "biochem/ch04/index.md"
+        - "biochem/ch04/04.01.md"
+        - "biochem/ch04/04.02.md"
+        - "biochem/ch04/04.03.md"
+        - "biochem/ch04/04.04.md"
+        - "biochem/ch04/04.05.md"
+        - "biochem/ch04/04.06.md"
+        - "1.4.7 The Three-Dimensional Structure of Proteins":
+          - "biochem/ch04/04.07.md"
+          - "biochem/ch04/04.07.01.md"
+          - "biochem/ch04/04.07.02.md"
+          - "biochem/ch04/04.07.03.md"
+          - "biochem/ch04/04.07.04.md"
+          - "biochem/ch04/04.07.05.md"
+          - "biochem/ch04/04.07.06.md"
+          - "biochem/ch04/04.07.07.md"
+          - "biochem/ch04/04.07.08.md"
+          - "biochem/ch04/04.07.09.md"
+          - "biochem/ch04/04.07.10.md"
+          - "biochem/ch04/04.07.11.md"
+          - "biochem/ch04/04.07.12.md"
+          - "biochem/ch04/04.07.13.md"
+          - "biochem/ch04/04.07.14.md"
+          - "biochem/ch04/04.07.15.md"
+        - "biochem/ch04/04.08.md"
+      - "1.5 Protein Purification":
+        - "biochem/ch05/index.md"
+        - "biochem/ch05/05.01.md"
+        - "biochem/ch05/05.02.md"
+        - "biochem/ch05/05.03.md"
+        - "biochem/ch05/05.04.md"
+        - "biochem/ch05/05.05.md"
+        - "biochem/ch05/05.06.md"
+        - "biochem/ch05/05.07.md"
+        - "biochem/ch05/05.08.md"
+        - "biochem/ch05/05.09.md"
+        - "biochem/ch05/05.10.md"
+        - "biochem/ch05/05.11.md"
+        - "biochem/ch05/05.12.md"
+    - "Unit 2. Enzymes":
+      - "biochem/unit02/index.md"
+      - "2.6 Enzyme Thermodynamics":
+        - "biochem/ch06/index.md"
+        - "biochem/ch06/06.01.md"
+        - "biochem/ch06/06.02.md"
+        - "biochem/ch06/06.03.md"
+        - "biochem/ch06/06.04.md"
+        - "biochem/ch06/06.05.md"
+        - "biochem/ch06/06.06.md"
+      - "2.7 Enzyme Kinetics":
+        - "biochem/ch07/index.md"
+        - "biochem/ch07/07.01.md"
+        - "2.7.2 Enzyme Activity":
+          - "biochem/ch07/07.02.md"
+          - "biochem/ch07/07.02.01.md"
+          - "biochem/ch07/07.02.02.md"
+          - "biochem/ch07/07.02.03.md"
+          - "biochem/ch07/07.02.04.md"
+          - "biochem/ch07/07.02.05.md"
+          - "biochem/ch07/07.02.06.md"
+        - "biochem/ch07/07.03.md"
+        - "biochem/ch07/07.04.md"
+        - "biochem/ch07/07.05.md"
+      - "2.8 Enzyme Inhibition":
+        - "biochem/ch08/index.md"
+        - "biochem/ch08/08.01.md"
+        - "biochem/ch08/08.02.md"
+        - "biochem/ch08/08.03.md"
+      - "2.9 Enzyme Allostery":
+        - "biochem/ch09/index.md"
+        - "biochem/ch09/09.01.md"
+        - "biochem/ch09/09.02.md"
+        - "biochem/ch09/09.03.md"
+    - "Unit 3. Macromolecules":
+      - "biochem/unit03/index.md"
+      - "3.10 Carbohydrates":
+        - "biochem/ch10/index.md"
+        - "biochem/ch10/10.01.md"
+        - "biochem/ch10/10.02.md"
+        - "biochem/ch10/10.03.md"
+        - "biochem/ch10/10.04.md"
+        - "biochem/ch10/10.05.md"
+        - "biochem/ch10/10.06.md"
+        - "biochem/ch10/10.07.md"
+        - "biochem/ch10/10.08.md"
+      - "3.11 Nucleic Acids":
+        - "biochem/ch11/index.md"
+        - "biochem/ch11/11.01.md"
+        - "biochem/ch11/11.02.md"
+        - "biochem/ch11/11.03.md"
+        - "biochem/ch11/11.04.md"
+        - "biochem/ch11/11.05.md"
+        - "biochem/ch11/11.06.md"
+        - "biochem/ch11/11.07.md"
+      - "3.12 Lipids":
+        - "biochem/ch12/index.md"
+        - "biochem/ch12/12.01.md"
+        - "biochem/ch12/12.02.md"
+        - "biochem/ch12/12.03.md"
+      - "3.13 Membranes and Membrane Proteins":
+        - "biochem/ch13/index.md"
+        - "biochem/ch13/13.01.md"
+        - "biochem/ch13/13.02.md"
+        - "biochem/ch13/13.03.md"
+        - "biochem/ch13/13.04.md"
+        - "biochem/ch13/13.05.md"
+        - "biochem/ch13/13.06.md"
+        - "biochem/ch13/13.07.md"
+        - "biochem/ch13/13.08.md"
+        - "biochem/ch13/13.09.md"
+        - "biochem/ch13/13.10.md"
+    - "Unit 4. Other":
+      - "biochem/unit04/index.md"
+      - "4.14 Cell Signaling and the Senses":
+        - "biochem/ch14/index.md"
+        - "biochem/ch14/14.01.md"
+        - "biochem/ch14/14.02.md"
+        - "biochem/ch14/14.03.md"
+        - "biochem/ch14/14.04.md"
+        - "biochem/ch14/14.05.md"
+        - "biochem/ch14/14.06.md"
+        - "biochem/ch14/14.07.md"
+        - "biochem/ch14/14.08.md"
+        - "biochem/ch14/14.09.md"
+        - "biochem/ch14/14.10.md"
+    - Front matter:
+      - Title page: "biochem/front/title.md"
+      - Preface: "biochem/front/preface.md"
+      - Learning goals: "biochem/front/learning_goals.md"
+      - Interactive models: "biochem/front/interactive_models.md"
+    - Back matter:
+      - Subject index: "biochem/back/subject_index.md"
+      - Glossary: "biochem/back/glossary.md"
+      - Credits: "biochem/credits.md"
+    - LibreTexts source records:
+      - Original cover: "biochem/front/cover.md"
+      - Information page: "biochem/front/info.md"
+      - Original LibreTexts contents: "biochem/front/contents.md"
+      - Historical licensing record 1: "biochem/front/licensing_1.md"
+      - Historical licensing record 2: "biochem/front/licensing_2.md"
+      - Detailed licensing report 1: "biochem/back/licensing_1.md"
+      - Detailed licensing report 2: "biochem/back/licensing_2.md"
 
 extra_css:
-  - assets/reading.css
+  - "assets/reading.css"
+
 extra_javascript:
-  - assets/practice.js
+  - "assets/practice.js"
 
 markdown_extensions:
   - tables

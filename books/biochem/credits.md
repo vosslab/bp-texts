@@ -44,6 +44,6 @@ different terms for the page and upstream material. For example:
 - [1.2.4: Weak Acids and Bases, pH and pKa](ch02/02.04.md) lists an upstream section as CC BY 4.0.
 - [1.2.5: Buffering against pH Changes in Biological Systems](ch02/02.05.md) says no license is indicated for its upstream sections.
 
-The local [table of contents](front/contents.md) and [3.9.3: Disaccharides](ch10/10.03.md) have no declared page license. The [cover](front/cover.md) has no page-license evidence in the source.
+The local [table of contents](front/contents.md) and [3.10.3: Disaccharides](ch10/10.03.md) have no declared page license. The [cover](front/cover.md) has no page-license evidence in the source.
 
 </div>

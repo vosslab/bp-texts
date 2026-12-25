@@ -4,9 +4,13 @@ Allostery occurs when a molecule binds away from a protein's active site and cha
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [2.9.1 Control of Enzymatic Activity](09.01.md)
 - [2.9.2 Enzymes and Protein Regulation](09.02.md)
 - [2.9.3 Oxygen-Binding Proteins and Allosterism](09.03.md)
+
+</nav>
 
 ## Practice problems
 

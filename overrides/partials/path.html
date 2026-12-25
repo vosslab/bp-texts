@@ -1,0 +1,53 @@
+{#- Breadcrumb path for the BP Texts navigation tree. -#}
+{% macro crumb(item, current=false) -%}
+  {% set title = item.title %}
+  {% set label = title %}
+  {% set icon = "format-paragraph" %}
+  {% if item == nav.homepage %}
+    {% set label = "Books" %}
+    {% set icon = "bookshelf" %}
+  {% elif item.meta and item.meta.short_title %}
+    {% set label = item.meta.short_title %}
+    {% set icon = "book" %}
+  {% elif title.startswith("Unit ") %}
+    {% set icon = "layers" %}
+  {% else %}
+    {% set code = title.split(" ") | first %}
+    {% set parts = code.split(".") %}
+    {% if code.replace(".", "").isdigit() and parts | length == 2 %}
+      {% set label = "Chapter " ~ parts[1] %}
+      {% set icon = "book-open-variant" %}
+    {% elif code.replace(".", "").isdigit() and parts | length == 3 %}
+      {% set label = "Section " ~ code %}
+      {% set icon = "file-document" %}
+    {% elif code.replace(".", "").isdigit() and parts | length == 4 %}
+      {% set label = code %}
+    {% endif %}
+  {% endif %}
+  <li>
+    <a href="{{ item.url | url | e }}"{% if current %} aria-current="page"{% endif %} title="{{ title | e }}">
+      <span aria-hidden="true">{% include ".icons/material/" ~ icon ~ ".svg" %}</span>{{ label | e }}
+    </a>
+  </li>
+{%- endmacro %}
+{% if page and page.url and not page.is_404 and page != nav.homepage %}
+  {% set hidden = "hidden" if page.meta and page.meta.hide and "path" in page.meta.hide %}
+  {% set depth = page.ancestors | length %}
+  {% if nav.homepage %}
+    {% set depth = depth + 1 %}
+  {% endif %}
+  {% if depth > 1 %}
+    <nav class="bp-path" aria-label="Breadcrumbs" {{ hidden }}>
+      <ol>
+        {% if nav.homepage %}{{ crumb(nav.homepage) }}{% endif %}
+        {% for nav_item in page.ancestors | reverse %}
+          {% set first = nav_item.children | first if nav_item.children else nav_item %}
+          {% if first != page and (first.is_index or first.title == nav_item.title) %}
+            {{ crumb(first) }}
+          {% endif %}
+        {% endfor %}
+        {{ crumb(page, true) }}
+      </ol>
+    </nav>
+  {% endif %}
+{% endif %}

@@ -202,7 +202,7 @@
 - **hydrophobic**
     - [1.2.1 Water](../ch02/02.01.md)
 - **hydroxynitrile lyase**
-    - [1.4.1 The Structure of Proteins- An Overview](../ch04/04.01.md)
+    - [1.4.1 Overview of Protein Structure](../ch04/04.01.md)
 ## I
 
 - **induced fit model**

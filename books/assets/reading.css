@@ -105,6 +105,296 @@ body,
 	outline-offset: 3px;
 }
 
+.md-typeset .bp-choices {
+	margin-block: 1.25rem 1.75rem;
+}
+
+.md-typeset .bp-choices ul {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 0;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.md-typeset .bp-choices ul li {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border-block-end: 1px solid var(--bp-line);
+}
+
+.md-typeset .bp-choices ul li p {
+	min-width: 0;
+	margin: 0;
+}
+
+.md-typeset .bp-choices ul li a {
+	position: relative;
+	display: grid;
+	grid-template-columns: 1.25rem minmax(0, 1fr) 0.5rem;
+	grid-template-rows: auto auto;
+	align-items: center;
+	column-gap: 0.75rem;
+	row-gap: 0.15rem;
+	min-width: 0;
+	padding: 0.65rem 0.2rem;
+	color: var(--bp-accent-dark);
+	text-decoration: none;
+	text-underline-offset: 0.15em;
+}
+
+.md-typeset .bp-choices ul li a::before {
+	content: "";
+	grid-column: 1;
+	grid-row: 1 / 3;
+	width: 1.2rem;
+	aspect-ratio: 1;
+	background-color: var(--bp-accent);
+	mask: var(--bp-choice-icon) center / contain no-repeat;
+}
+
+.md-typeset .bp-choices ul li a::after {
+	content: "";
+	grid-column: 3;
+	grid-row: 1 / 3;
+	width: 0.45rem;
+	height: 0.45rem;
+	justify-self: end;
+	border-block-start: 1px solid var(--bp-accent);
+	border-inline-end: 1px solid var(--bp-accent);
+	transform: rotate(45deg);
+}
+
+.md-typeset .bp-choices ul li a:hover {
+	text-decoration: underline;
+}
+
+.md-typeset .bp-choices ul li a:hover::after {
+	border-color: var(--bp-accent-dark);
+}
+
+.md-typeset .bp-choices ul li a:focus-visible {
+	z-index: 1;
+	outline: 3px solid var(--bp-accent);
+	outline-offset: 2px;
+}
+
+.md-typeset .bp-choices ul li a strong {
+	grid-column: 2;
+	grid-row: 1;
+	min-width: 0;
+	overflow-wrap: anywhere;
+	font-weight: 700;
+}
+
+.md-typeset .bp-choices ul li a em {
+	grid-column: 2;
+	grid-row: 2;
+	min-width: 0;
+	color: var(--md-default-fg-color, #263238);
+	font-size: 0.9em;
+	font-style: normal;
+}
+
+.md-typeset .bp-units ul {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.75rem;
+}
+
+.md-typeset .bp-units ul li {
+	display: flex;
+	border: 0;
+}
+
+.md-typeset .bp-units ul li a {
+	flex: 1;
+	align-content: center;
+	padding: 0.85rem;
+	border: 1px solid var(--bp-line);
+	border-radius: 0.45rem;
+	background: var(--md-default-bg-color, #fff);
+}
+
+.md-typeset .bp-units ul li a::before {
+	width: 1.5rem;
+}
+
+.md-typeset .bp-units ul li a:hover {
+	background: var(--bp-wash);
+}
+
+@media (max-width: 36rem) {
+	.md-typeset .bp-units ul {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.bp-proteins {
+	--bp-choice-icon: url("icons/proteins.svg");
+}
+
+.bp-enzymes {
+	--bp-choice-icon: url("icons/enzymes.svg");
+}
+
+.bp-macromolecules {
+	--bp-choice-icon: url("icons/macromolecules.svg");
+}
+
+.bp-signaling {
+	--bp-choice-icon: url("icons/signaling.svg");
+}
+
+.bp-chapters {
+	--bp-choice-icon: url("icons/chapter.svg");
+}
+
+.bp-sections {
+	--bp-choice-icon: url("icons/section.svg");
+}
+
+.bp-subsections,
+.bp-jump {
+	--bp-choice-icon: url("icons/subsection.svg");
+}
+
+.md-typeset details.bp-jump {
+	margin-block: 0 1rem;
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+.md-typeset details.bp-jump > summary {
+	display: flex;
+	width: fit-content;
+	align-items: center;
+	gap: 0.55rem;
+	list-style: none;
+	padding: 0.35rem 0.15rem;
+	color: var(--bp-accent-dark);
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.md-typeset details.bp-jump > summary::before {
+	position: static;
+	content: "";
+	width: 0.4rem;
+	height: 0.4rem;
+	flex: 0 0 0.4rem;
+	margin: 0;
+	padding: 0;
+	background: none;
+	border-block-start: 1.5px solid var(--bp-accent);
+	border-inline-end: 1.5px solid var(--bp-accent);
+	transform: rotate(45deg);
+}
+
+.md-typeset details.bp-jump[open] > summary::before {
+	transform: rotate(135deg);
+}
+
+.md-typeset details.bp-jump > summary::after {
+	position: static;
+	content: "";
+	width: 1rem;
+	height: 1rem;
+	flex: 0 0 1rem;
+	margin: 0;
+	padding: 0;
+	background: var(--bp-accent);
+	mask: var(--bp-choice-icon) center / contain no-repeat;
+}
+
+.md-typeset details.bp-jump > summary:hover {
+	color: var(--bp-accent);
+}
+
+.md-typeset details.bp-jump > summary:focus-visible {
+	outline: 3px solid var(--bp-accent);
+	outline-offset: 2px;
+}
+
+.md-typeset details.bp-jump > .bp-choices {
+	margin-block: 0.35rem 0.75rem;
+}
+
+.bp-path {
+	max-width: 56rem;
+	margin: 0.5rem auto;
+	padding: 0 0.8rem;
+	color: var(--md-default-fg-color--light, #52635f);
+	font-size: 0.72rem;
+}
+
+.bp-path > ol {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.2rem 0.55rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.bp-path > ol > li {
+	min-width: 0;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.55rem;
+}
+
+.bp-path > ol > li + li::before {
+	content: "";
+	width: 0.35rem;
+	height: 0.35rem;
+	flex: 0 0 0.35rem;
+	border-block-start: 1px solid var(--bp-accent);
+	border-inline-end: 1px solid var(--bp-accent);
+	transform: rotate(45deg);
+}
+
+.bp-path > ol > li > a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	color: var(--bp-accent-dark);
+	text-decoration: underline;
+	text-underline-offset: 0.15em;
+}
+
+.bp-path > ol > li > a > span[aria-hidden="true"] {
+	display: inline-flex;
+	width: 1rem;
+	height: 1rem;
+	align-items: center;
+}
+
+.bp-path > ol > li > a > span[aria-hidden="true"] > svg {
+	width: 100%;
+	height: 100%;
+	fill: currentColor;
+}
+
+.bp-path > ol > li > a[aria-current="page"] {
+	color: var(--bp-accent-dark);
+	font-weight: 750;
+}
+
+.bp-path > ol > li > a:hover {
+	color: var(--bp-accent);
+}
+
+.bp-path > ol > li > a:focus-visible {
+	position: relative;
+	z-index: 1;
+	outline: 3px solid var(--bp-accent);
+	outline-offset: 2px;
+}
+
 .bpw-practice {
 	margin-block: 1.5rem;
 	padding: clamp(0.75rem, 3vw, 1.25rem);
@@ -222,6 +512,7 @@ body,
 	.md-search,
 	.md-content__button,
 	.md-source-file,
+	.md-typeset details.bp-jump,
 	.bpw-practice__check,
 	.bpw-practice__feedback {
 		display: none !important;
@@ -277,5 +568,29 @@ body,
 	.bp-reading a,
 	.bpw-practice a {
 		color: #000 !important;
+	}
+}
+
+@media (forced-colors: active) {
+	.md-typeset .bp-choices ul li {
+		border-color: CanvasText;
+	}
+
+	.md-typeset .bp-choices ul li a {
+		color: LinkText;
+	}
+
+	.md-typeset .bp-choices ul li a::before {
+		forced-color-adjust: none;
+		background-color: CanvasText;
+	}
+
+	.md-typeset .bp-choices ul li a::after {
+		border-color: CanvasText;
+	}
+
+	.md-typeset .bp-choices ul li a:focus-visible,
+	.bp-path > ol > li > a:focus-visible {
+		outline-color: Highlight;
 	}
 }

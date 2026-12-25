@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% set headings = (page.toc | first).children if page and page.toc else [] %}
+  {% set numbered_headings = namespace(items=[]) %}
+  {% for heading in headings %}
+    {% set number = heading.title.split(' ', 1)[0].split('.') %}
+    {% if number|length == 4 and number[0].isdigit() and number[1].isdigit() and number[2].isdigit() and number[3].isdigit() %}
+      {% set numbered_headings.items = numbered_headings.items + [heading] %}
+    {% endif %}
+  {% endfor %}
+  {% if numbered_headings.items and "bp-subsections" not in page.content %}
+    <details class="bp-jump">
+      <summary>Subsections</summary>
+      <nav class="bp-choices bp-subsections" aria-label="Subsections">
+        <ul>
+          {% for heading in numbered_headings.items %}
+            <li><a href="{{ heading.url | e }}">{{ heading.title | striptags | e }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </details>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

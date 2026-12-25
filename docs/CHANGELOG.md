@@ -2,12 +2,24 @@
 
 ## 2026-12-25
 
+### Additions and New Features
+- Made the collection home separate from `/biochem/` and kept credits with the book.
+- Added icons, linked breadcrumbs and a subsection menu so readers can browse one level at a time.
+- Added `tests/test_embedded_html.py` to report missing HTML includes with their source lines.
+- Replaced number-only images with text and gave figures and equations descriptive filenames.
+
 ### Behavior or Interface Changes
 - Clarified the biology books README description, fixed the biochemistry cover contents link and chapter 9 overview, and consolidated the DNA packing figure credit with its complete source, author, license, and WebP conversion note.
 - Moved biochemistry question HTML into chapter `bpw/` folders, updated chapter includes and the Pages exclusion pattern, and replaced the duplicate buffer-ratio overview question with the sourced water-versus-tomato pH comparison.
 - Kept the Pages release gates local, simplified the root build script to build `dist/`, and documented the inactive root workflow seed and manual installation process in `AGENTS.md` and `docs/HUMAN_GUIDANCE.md`.
 - Corrected human guidance to describe local testing and publishing working content without requiring personal approval of PDF drafts.
 - Updated published biochemistry chapter and section titles and local navigation labels, clarified the cover artwork alt text, and encoded reversible reaction arrows as HTML character references.
+- Split enzyme regulation into chapter 8 on inhibition and chapter 9 on allostery to match Biology Problems. Renumbered the remaining chapters through 14 and padded page and asset paths to two digits.
+- Revised the README for professors adopting the texts, pointing to examples and optional homework. Kept PDF import optional and for review only.
+- Moved setup details to `docs/DESIGN_DECISIONS.md` and removed the lecture map.
+
+### Fixes and Maintenance
+- Corrected the acid dissociation expression in section 1.2.4.
 
 ## 2026-12-24
 

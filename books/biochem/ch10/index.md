@@ -3,6 +3,8 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [3.10.1 Carbohydrates overview](10.01.md)
 - [3.10.2 Monosaccharides](10.02.md)
 - [3.10.3 Disaccharides](10.03.md)
@@ -11,6 +13,8 @@
 - [3.10.6 The Sugar Code and Lectin Decoding](10.06.md)
 - [3.10.7 Carbohydrate Problems](10.07.md)
 - [3.10.8 Carbohydrate Problems and Answers](10.08.md)
+
+</nav>
 
 ## Practice problems
 

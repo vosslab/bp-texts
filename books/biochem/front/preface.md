@@ -19,9 +19,7 @@ Fundamentals of Biochemistry is a classical textbook given its coverage and dept
 
 We have deliberately chosen to incorporate graphs and some text from published materials that can be shared through Creative Common licenses. It would not have been possible to create a text without using such materials, as we did not have a publishing company supporting our work. We have done our best to attribute materials not directly made by us to the original authors. We apologize if we neglected to give attribution to those who sources we have used. The complexities of writing a book over many years in what free time we could devote to the project increases the likelihood of such omissions. In reality, we view ourselves as authors (of original materials) and compilers (of materials licensed through Creative Commons) of this textbook.
 
-This book, as with any first edition text, will contain many mistakes. We hope these most are in the form of typos and grammatical errors. Given our backgrounds and the limitations of our own knowledge, there will also likely be conceptual mistakes. We ask for
-
-your forgiveness for these and ask you to help correct them.
+This book, as with any first edition text, will contain many mistakes. We hope these most are in the form of typos and grammatical errors. Given our backgrounds and the limitations of our own knowledge, there will also likely be conceptual mistakes. We ask for your forgiveness for these and ask you to help correct them.
 
 ## Key Features
 
@@ -61,9 +59,7 @@ Now if a reader who had fully explored this interactive graph conducted an actua
 
 iCn3D molecular models appear in most chapters and sections. They illustrate key points about structure and function, and readers can use the linked interactive models to explore those features. Mouse instructions are available on the iCn3D page.
 
-An example is the human nucleosome (3afa). Each iCn3D structure includes a four-character Protein Data Bank (PDB) code. We do not embed interactive models directly in the page because the structure and rendering script can make pages slow to load, especially when a page contains several models. Readers can open the linked model in the iCn3D webpage and modify its rendering by clicking the top menu bar icon (=) and selecting from the
-
-dropdown menu. This requires some knowledge of the iCn3D interface. The link in the figure caption opens the model in the iCn3D webpage.
+An example is the human nucleosome (3afa). Each iCn3D structure includes a four-character Protein Data Bank (PDB) code. We do not embed interactive models directly in the page because the structure and rendering script can make pages slow to load, especially when a page contains several models. Readers can open the linked model in the iCn3D webpage and modify its rendering by clicking the top menu bar icon (=) and selecting from the dropdown menu. This requires some knowledge of the iCn3D interface. The link in the figure caption opens the model in the iCn3D webpage.
 
 Explore the model of the nucleosome below. This structure shows how doubled-stranded DNA is packed around an octamer of pairs of 4 basic proteins called histones that are found in the eukaryotic nucleus. One member of each pair of histones is shown in cartoon rendering, while the other member of the pair is shown in the same color but in spacefill rendering. Each strand of DNA is shown in a different shade of gray.
 

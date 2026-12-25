@@ -3,6 +3,8 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [1.5.1 Protein Purification](05.01.md)
 - [1.5.2 Cell Disruption](05.02.md)
 - [1.5.3 Fractionation](05.03.md)
@@ -14,7 +16,9 @@
 - [1.5.9 High Performance Liquid Chromatography (HPLC)](05.09.md)
 - [1.5.10 Histidine Tagging](05.10.md)
 - [1.5.11 Quantification of Protein Concentration](05.11.md)
-- [1.5.12 Binding - Enzyme Linked Immunosorbant Assays (ELISAs)](05.12.md)
+- [1.5.12 Binding in Enzyme-Linked Immunosorbent Assays (ELISAs)](05.12.md)
+
+</nav>
 
 ## Practice problems
 

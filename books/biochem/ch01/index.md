@@ -3,6 +3,8 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [1.1.1 Cellular Foundations of Biochemistry](01.01.md)
 - [1.1.2 Chemical Foundations](01.02.md)
 - [1.1.3 Physical-Chemical Foundations](01.03.md)
@@ -12,6 +14,8 @@
 - [1.1.7 Types of Biological Molecules](01.07.md)
 - [1.1.8 Chapter 1 Questions](01.08.md)
 - [1.1.9 Abiotic Origins of Life](01.09.md)
+
+</nav>
 
 ## Practice problems
 

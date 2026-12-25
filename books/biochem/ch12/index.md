@@ -3,9 +3,13 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [3.12.1 Introduction to lipids](12.01.md)
-- [3.12.2 Lipids Aggregates in Water - Micelles and Liposomes](12.02.md)
+- [3.12.2 Lipid Aggregates in Water - Micelles and Liposomes](12.02.md)
 - [3.12.3 Structure and Function - Lipids and Membranes](12.03.md)
+
+</nav>
 
 ## Practice problems
 

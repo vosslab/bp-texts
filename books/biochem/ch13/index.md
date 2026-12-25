@@ -3,6 +3,8 @@
 
 ## Sections
 
+<nav class="bp-choices bp-sections" aria-label="Sections" markdown="1">
+
 - [3.13.1 Basic Concepts in Membranes](13.01.md)
 - [3.13.2 Membrane Bilayer and Monolayer Assemblies - Structures and Dynamics](13.02.md)
 - [3.13.3 Working with Lipids](13.03.md)
@@ -13,6 +15,8 @@
 - [3.13.8 Diffusion Across a Membrane - Channels](13.08.md)
 - [3.13.9 Diffusion Across a Membrane - Pores](13.09.md)
 - [3.13.10 Active Transport](13.10.md)
+
+</nav>
 
 ## Practice problems
 

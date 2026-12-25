@@ -25,8 +25,10 @@ authoritative code or contract document, rather than a person.
 ### Python Pages build
 
 **Decision.** Build the MkDocs site with the Python packages in
-[pip_requirements.txt](../pip_requirements.txt). The canonical build command is
-[devel/build_github_pages.sh](../devel/build_github_pages.sh); it writes the complete site to
+[pip_requirements.txt](../pip_requirements.txt). Install them with
+`source source_me.sh && python3 -m pip install -r pip_requirements.txt`. Run the local preview with
+[`devel/run_web_server.sh`](../devel/run_web_server.sh). The canonical build command is
+[`devel/build_github_pages.sh`](../devel/build_github_pages.sh); it writes the complete site to
 `dist/`. The inactive root workflow seed uploads that same directory. Preview and site tests use
 the built `dist/` output.
 
@@ -42,17 +44,17 @@ uploads, and publishes the site when a human installs it.
 [devel/run_playwright_tests.sh](../devel/run_playwright_tests.sh), [mkdocs.yml](../mkdocs.yml),
 and [deploy-pages.yml](../deploy-pages.yml)
 
-### Optional LibreTexts importer
+### Direct Markdown textbook editing
 
-**Decision.** Keep [devel/import_libretexts.py](../devel/import_libretexts.py) as an optional,
-one-time draft tool for the original import. The live textbook is edited in its Markdown source;
-building or publishing the site does not invoke the importer or regenerate textbook content.
+**Decision.** Treat the Markdown under [books/biochem/](../books/biochem/) as the live textbook
+source. Keep [devel/import_libretexts.py](../devel/import_libretexts.py) as an optional one-time
+draft tool; building or publishing the site does not invoke it or regenerate textbook content.
 
 **Why.** The importer helped create the initial editable conversion, while later textbook work
 needs direct editorial control over those source files.
 
-**Consequence.** Treat generated drafts as material for review and move accepted edits into the
-book's Markdown sources. Keep the importer out of the Pages build and routine content workflow.
+**Consequence.** Make textbook edits directly in Markdown and keep the importer out of the Pages
+build and routine content workflow.
 
 **Owner.** [devel/import_libretexts.py](../devel/import_libretexts.py) and the Markdown sources
 under [books/biochem/](../books/biochem/)
@@ -62,9 +64,10 @@ under [books/biochem/](../books/biochem/)
 **Decision.** Use `/bp-texts/` as the BP Texts catalog and give each book one short directory
 directly under `books/`. The independent biochemistry book is titled "Upper-Level Introductory
 Biochemistry" and uses `books/biochem/`, which publishes at `/bp-texts/biochem/`; a future genetics
-book can use `books/genetics/` and publish at `/bp-texts/genetics/`. Biology Problems is a separate
-homework collection, with each question stored alongside its corresponding chapter. Neither
-resource organizes its content by lecture order.
+book can use `books/genetics/` and publish at `/bp-texts/genetics/`. Keep each book's source credits
+and license terms with that book. Biology Problems is a separate homework collection, with each
+question stored alongside its corresponding chapter. Neither resource organizes its content by
+lecture order.
 
 **Why.** A catalog makes multiple books discoverable while short, stable book paths are easy to
 share. Keeping course scheduling outside the book leaves its content usable independently.
@@ -78,23 +81,38 @@ catalog to link to books. Add a directory only when the book has real content.
 
 ### Biochemistry chapter structure
 
-**Decision.** Match biochemistry textbook chapters with BPW chapters as follows: Unit 1, Proteins,
-has chapters 1-5; Unit 2, Enzymes, has chapters 6-9; Unit 3, Macromolecules, has chapters 10-13;
-and Unit 4, Other, includes chapter 14, Cell Signaling and the Senses. Enzymes includes 2.8 Enzyme
-Inhibition and 2.9 Enzyme Allostery. Display references as unit.chapter.section.subsection,
-omitting trailing levels when a reference points to a chapter or section; chapter 14 is displayed
-as `4.14`.
+**Decision.** Group the book into four units with icons. Each unit page, such as
+[`books/biochem/unit01/index.md`](../books/biochem/unit01/index.md), is an independent entry point.
+Chapter directories remain siblings of unit directories so chapter URLs stay stable.
 
-**Why.** Continuous chapter numbers and matched homework chapters make both independent resources
-easy to assign together while unit numbers make the four broader groups clear.
+**Why.** Unit pages provide clear navigation entry points while sibling chapter directories keep
+chapter links stable as navigation changes.
 
-**Consequence.** Keep chapter pages under stable `ch01` through `ch14` directories. Pad each
-numeric component in page and asset paths to two digits, such as `ch08/08.02.md`,
-`ch07/07.02.03.md`, and their matching `_assets/` directories; keep displayed labels unpadded.
-Unit membership stays in navigation and display labels rather than the URL path.
+**Consequence.** Keep chapter directories outside unit directories. Breadcrumbs follow the navigation
+in [mkdocs.yml](../mkdocs.yml) through [overrides/partials/path.html](../overrides/partials/path.html).
+Each list shows direct children. Numbered four-part H2 headings in a section supply its collapsible
+Subsections menu through [overrides/main.html](../overrides/main.html). When a section mixes in-page
+and standalone subsections, one explicit `.bp-subsections` list replaces that automatic menu, as in
+[section 1.2.4](../books/biochem/ch02/02.04.md). Do not duplicate lists.
 
-**Owner.** [devel/import_libretexts.py](../devel/import_libretexts.py),
-[books/biochem/index.md](../books/biochem/index.md)
+**Owner.** [mkdocs.yml](../mkdocs.yml), [overrides/main.html](../overrides/main.html),
+[overrides/partials/path.html](../overrides/partials/path.html), and the unit and chapter files
+under [books/biochem/](../books/biochem/)
+
+### Chapter-local homework HTML
+
+**Decision.** Store embedded BPW HTML in each chapter's `chNN/bpw/` directory. Reference each file
+from Markdown using its path relative to the `books/` include base, such as
+`biochem/ch07/bpw/michaelis_menten.html`.
+
+**Why.** Chapter-local paths keep each question with its corresponding chapter, while a shared
+include base lets the book's Markdown refer to the embedded files consistently.
+
+**Consequence.** Keep HTML paths valid and check them locally with
+[`tests/test_embedded_html.py`](../tests/test_embedded_html.py) using pytest.
+
+**Owner.** [`tests/test_embedded_html.py`](../tests/test_embedded_html.py), [mkdocs.yml](../mkdocs.yml),
+and the chapter Markdown and HTML files under [books/biochem/](../books/biochem/)
 
 ### Public source credits and artwork names
 
