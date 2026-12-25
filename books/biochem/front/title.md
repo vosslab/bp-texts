@@ -1,7 +1,6 @@
-# Title page
-
-
 # Upper-Level Introductory Biochemistry
+
+[Contents](contents.md) · [Credits and licenses](../credits.md)
 
 ## Source and licensing
 

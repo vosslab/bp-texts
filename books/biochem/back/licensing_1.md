@@ -1,5 +1,6 @@
 # Detailed licensing
 
+This report preserves the source records and their original numbering. For this edition, see [Credits and licenses](../credits.md).
 
 ## Overview
 

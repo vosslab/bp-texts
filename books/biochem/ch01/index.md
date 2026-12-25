@@ -17,7 +17,6 @@
 
 --8<-- "biochem/ch01/bpw/hydrophobic_molecules.html"
 
-[Topic 01](https://biologyproblems.org/biochemistry/topic01/)
 
 ## Source and licensing
 

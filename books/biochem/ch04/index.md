@@ -31,7 +31,6 @@
 
 --8<-- "biochem/ch04/bpw/protein_structure.html"
 
-[Topic 04](https://biologyproblems.org/biochemistry/topic04/)
 
 ## Source and licensing
 

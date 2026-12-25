@@ -3,19 +3,18 @@
 
 ## Sections
 
-- [3.10.1 Structure and Function - Nucleic Acids](11.01.md)
-- [3.10.2 Nucleic Acids - Structure and Function](11.02.md)
-- [3.10.3 Nucleic Acids - RNA Structure and Function](11.03.md)
-- [3.10.4 Nucleic Acids - Comparison of DNA and RNA](11.04.md)
-- [3.10.5 Enzymes for Genetic modifications](11.05.md)
-- [3.10.6 DNA Isolation, Sequencing, and Synthesis](11.06.md)
-- [3.10.7 Bioinformatics](11.07.md)
+- [3.11.1 Structure and Function - Nucleic Acids](11.01.md)
+- [3.11.2 Nucleic Acids - Structure and Function](11.02.md)
+- [3.11.3 Nucleic Acids - RNA Structure and Function](11.03.md)
+- [3.11.4 Nucleic Acids - Comparison of DNA and RNA](11.04.md)
+- [3.11.5 Enzymes for Genetic modifications](11.05.md)
+- [3.11.6 DNA Isolation, Sequencing, and Synthesis](11.06.md)
+- [3.11.7 Bioinformatics](11.07.md)
 
 ## Practice problems
 
 --8<-- "biochem/ch11/bpw/dna_structure.html"
 
-[Topic 11](https://biologyproblems.org/biochemistry/topic11/)
 
 ## Source and licensing
 

@@ -1,4 +1,4 @@
-# Table of contents
+# Original LibreTexts contents
 
 
 This is the source table of contents, so it keeps the original chapter and section numbers. For the current unit-numbered contents, see [Textbook contents](../index.md).

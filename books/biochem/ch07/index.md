@@ -8,11 +8,9 @@
     - [2.7.2.1 How Enzymes Work](07.02.01.md)
     - [2.7.2.2 Kinetics without Enzymes](07.02.02.md)
     - [2.7.2.3 Kinetics with Enzymes](07.02.03.md)
-    - [2.7.2.4 Enzyme Inhibition](../ch08/08.02.md)
-    - [2.7.2.5 Enzymatic Reaction Mechanisms](07.02.04.md)
-    - [2.7.2.6 Enzymes and Protein Regulation](../ch09/09.02.md)
-    - [2.7.2.7 Ribozymes - RNA Enzymes](07.02.05.md)
-    - [2.7.2.8 Cofactors and Catalysis - A Little Help From My Friends](07.02.06.md)
+    - [2.7.2.4 Enzymatic Reaction Mechanisms](07.02.04.md)
+    - [2.7.2.5 Ribozymes - RNA Enzymes](07.02.05.md)
+    - [2.7.2.6 Cofactors and Catalysis - A Little Help From My Friends](07.02.06.md)
 - [2.7.3 Basic Principles of Catalysis](07.03.md)
 - [2.7.4 Derivation of Michaelis-Menten equation](07.04.md)
 - [2.7.5 Binding - The First Step Towards Protein Function](07.05.md)
@@ -20,8 +18,6 @@
 ## Practice problems
 
 --8<-- "biochem/ch07/bpw/michaelis_menten.html"
-
-[Topic 07](https://biologyproblems.org/biochemistry/topic07/)
 
 ## Source and licensing
 

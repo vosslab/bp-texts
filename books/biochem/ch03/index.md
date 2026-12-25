@@ -13,7 +13,6 @@
 
 --8<-- "biochem/ch03/bpw/amino_acid_side_chains.html"
 
-[Topic 03](https://biologyproblems.org/biochemistry/topic03/)
 
 ## Source and licensing
 

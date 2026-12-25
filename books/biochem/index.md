@@ -1,21 +1,6 @@
 # Upper-Level Introductory Biochemistry
 
-This editable edition follows the LibreTexts PDF export. Each reading gives its source credit and license. Some figures and passages have separate terms.
-
-Numbers use unit.chapter.section.subsection order. Figure labels retain their source numbering, which can differ from the section numbers.
-
-## Front matter
-
-- [Cover](front/cover.md)
-- [Title page](front/title.md)
-- [Information page](front/info.md)
-- [Table of contents](front/contents.md)
-- [Licensing](front/licensing_1.md)
-- [Preface from the authors](front/preface.md)
-- [Licensing (second page)](front/licensing_2.md)
-- [Biochemistry foundation concepts and learning goals and objectives](front/learning_goals.md)
-- [Embedded interactive mathematical graphs and models](front/interactive_models.md)
-
+[Preface](front/preface.md) | [Subject index](back/subject_index.md) | [Credits and licenses](credits.md)
 
 ## Unit 1. Proteins
 
@@ -110,75 +95,92 @@ Numbers use unit.chapter.section.subsection order. Figure labels retain their so
     - [2.7.2.1 How Enzymes Work](ch07/07.02.01.md)
     - [2.7.2.2 Kinetics without Enzymes](ch07/07.02.02.md)
     - [2.7.2.3 Kinetics with Enzymes](ch07/07.02.03.md)
-    - [2.7.2.4 Enzyme Inhibition](ch08/08.02.md)
-    - [2.7.2.5 Enzymatic Reaction Mechanisms](ch07/07.02.04.md)
-    - [2.7.2.6 Enzymes and Protein Regulation](ch09/09.02.md)
-    - [2.7.2.7 Ribozymes - RNA Enzymes](ch07/07.02.05.md)
-    - [2.7.2.8 Cofactors and Catalysis - A Little Help From My Friends](ch07/07.02.06.md)
+    - [2.7.2.4 Enzymatic Reaction Mechanisms](ch07/07.02.04.md)
+    - [2.7.2.5 Ribozymes - RNA Enzymes](ch07/07.02.05.md)
+    - [2.7.2.6 Cofactors and Catalysis - A Little Help From My Friends](ch07/07.02.06.md)
 - [2.7.3 Basic Principles of Catalysis](ch07/07.03.md)
 - [2.7.4 Derivation of Michaelis-Menten equation](ch07/07.04.md)
 - [2.7.5 Binding - The First Step Towards Protein Function](ch07/07.05.md)
 
-### [2.8 Enzyme Regulation](ch08/index.md)
+### [2.8 Enzyme Inhibition](ch08/index.md)
 
-- [2.8.1 Regulation of Enzyme Activity](ch08/08.03.md)
-- [2.8.2 Mechanisms of Catalysis](ch08/08.01.md)
-- [2.8.3 Control of Enzymatic Activity](ch09/09.01.md)
-- [2.8.4 Oxygen-Binding Proteins and Allosterism](ch09/09.03.md)
+- [2.8.1 Mechanisms of Catalysis](ch08/08.01.md)
+- [2.8.2 Enzyme Inhibition](ch08/08.02.md)
+- [2.8.3 Regulation of Enzyme Activity](ch08/08.03.md)
+
+### [2.9 Enzyme Allostery](ch09/index.md)
+
+- [2.9.1 Control of Enzymatic Activity](ch09/09.01.md)
+- [2.9.2 Enzymes and Protein Regulation](ch09/09.02.md)
+- [2.9.3 Oxygen-Binding Proteins and Allosterism](ch09/09.03.md)
 
 ## Unit 3. Macromolecules
 
-### [3.9 Carbohydrates](ch10/index.md)
+### [3.10 Carbohydrates](ch10/index.md)
 
-- [3.9.1 Carbohydrates overview](ch10/10.01.md)
-- [3.9.2 Monosaccharides](ch10/10.02.md)
-- [3.9.3 Disaccharides](ch10/10.03.md)
-- [3.9.4 Polysaccharides](ch10/10.04.md)
-- [3.9.5 Glycoconjugates - Proteoglycans, Glycoproteins, Glycolipids and Cell Walls](ch10/10.05.md)
-- [3.9.6 The Sugar Code and Lectin Decoding](ch10/10.06.md)
-- [3.9.7 Chapter 7 Problems](ch10/10.07.md)
-- [3.9.8 Chapter 7 Problems - Answer Key](ch10/10.08.md)
+- [3.10.1 Carbohydrates overview](ch10/10.01.md)
+- [3.10.2 Monosaccharides](ch10/10.02.md)
+- [3.10.3 Disaccharides](ch10/10.03.md)
+- [3.10.4 Polysaccharides](ch10/10.04.md)
+- [3.10.5 Glycoconjugates - Proteoglycans, Glycoproteins, Glycolipids and Cell Walls](ch10/10.05.md)
+- [3.10.6 The Sugar Code and Lectin Decoding](ch10/10.06.md)
+- [3.10.7 Carbohydrate Problems](ch10/10.07.md)
+- [3.10.8 Carbohydrate Problems and Answers](ch10/10.08.md)
 
-### [3.10 Nucleic Acids](ch11/index.md)
+### [3.11 Nucleic Acids](ch11/index.md)
 
-- [3.10.1 Structure and Function - Nucleic Acids](ch11/11.01.md)
-- [3.10.2 Nucleic Acids - Structure and Function](ch11/11.02.md)
-- [3.10.3 Nucleic Acids - RNA Structure and Function](ch11/11.03.md)
-- [3.10.4 Nucleic Acids - Comparison of DNA and RNA](ch11/11.04.md)
-- [3.10.5 Enzymes for Genetic modifications](ch11/11.05.md)
-- [3.10.6 DNA Isolation, Sequencing, and Synthesis](ch11/11.06.md)
-- [3.10.7 Bioinformatics](ch11/11.07.md)
+- [3.11.1 Structure and Function - Nucleic Acids](ch11/11.01.md)
+- [3.11.2 Nucleic Acids - Structure and Function](ch11/11.02.md)
+- [3.11.3 Nucleic Acids - RNA Structure and Function](ch11/11.03.md)
+- [3.11.4 Nucleic Acids - Comparison of DNA and RNA](ch11/11.04.md)
+- [3.11.5 Enzymes for Genetic modifications](ch11/11.05.md)
+- [3.11.6 DNA Isolation, Sequencing, and Synthesis](ch11/11.06.md)
+- [3.11.7 Bioinformatics](ch11/11.07.md)
 
-### [3.11 Lipids](ch12/index.md)
+### [3.12 Lipids](ch12/index.md)
 
-- [3.11.1 Introduction to lipids](ch12/12.01.md)
-- [3.11.2 Lipids Aggregates in Water - Micelles and Liposomes](ch12/12.02.md)
-- [3.11.3 Structure and Function - Lipids and Membranes](ch12/12.03.md)
+- [3.12.1 Introduction to lipids](ch12/12.01.md)
+- [3.12.2 Lipids Aggregates in Water - Micelles and Liposomes](ch12/12.02.md)
+- [3.12.3 Structure and Function - Lipids and Membranes](ch12/12.03.md)
 
-### [3.12 Membranes and Membrane Proteins](ch13/index.md)
+### [3.13 Membranes and Membrane Proteins](ch13/index.md)
 
-- [3.12.1 Basic Concepts in Membranes](ch13/13.01.md)
-- [3.12.2 Membrane Bilayer and Monolayer Assemblies - Structures and Dynamics](ch13/13.02.md)
-- [3.12.3 Working with Lipids](ch13/13.03.md)
-- [3.12.4 Transport in Membranes](ch13/13.04.md)
-- [3.12.5 Problems](ch13/13.05.md)
-- [3.12.6 Membranes and Membrane Proteins](ch13/13.06.md)
-- [3.12.7 Diffusion Across a Membrane - Passive and Facilitated Diffusion](ch13/13.07.md)
-- [3.12.8 Diffusion Across a Membrane - Channels](ch13/13.08.md)
-- [3.12.9 Diffusion Across a Membrane - Pores](ch13/13.09.md)
-- [3.12.10 Active Transport](ch13/13.10.md)
+- [3.13.1 Basic Concepts in Membranes](ch13/13.01.md)
+- [3.13.2 Membrane Bilayer and Monolayer Assemblies - Structures and Dynamics](ch13/13.02.md)
+- [3.13.3 Working with Lipids](ch13/13.03.md)
+- [3.13.4 Transport in Membranes](ch13/13.04.md)
+- [3.13.5 Problems](ch13/13.05.md)
+- [3.13.6 Membranes and Membrane Proteins](ch13/13.06.md)
+- [3.13.7 Diffusion Across a Membrane - Passive and Facilitated Diffusion](ch13/13.07.md)
+- [3.13.8 Diffusion Across a Membrane - Channels](ch13/13.08.md)
+- [3.13.9 Diffusion Across a Membrane - Pores](ch13/13.09.md)
+- [3.13.10 Active Transport](ch13/13.10.md)
 
 ## Unit 4. Other
 
-### [4.13 Cell Signaling and the Senses](ch14/index.md)
+### [4.14 Cell Signaling and the Senses](ch14/index.md)
 
-- [4.13.1 Cell Signaling](ch14/14.01.md)
-- [4.13.2 Ligand-gated Ion Channel Receptors](ch14/14.02.md)
-- [4.13.3 Nuclear Hormone Receptors](ch14/14.03.md)
-- [4.13.4 G-protein Coupled Receptors (GPCRs)](ch14/14.04.md)
-- [4.13.5 Receptor Tyrosine Kinases (RTKs)](ch14/14.05.md)
-- [4.13.6 Gated Ion Channels - Neural Signaling](ch14/14.06.md)
-- [4.13.7 Signal Transduction - Vision and Olfaction](ch14/14.07.md)
-- [4.13.8 Signal Transduction - Taste (Gustation)](ch14/14.08.md)
-- [4.13.9 Signal Transduction - Temperature](ch14/14.09.md)
-- [4.13.10 Signal Transduction - Pressure](ch14/14.10.md)
+- [4.14.1 Cell Signaling](ch14/14.01.md)
+- [4.14.2 Ligand-gated Ion Channel Receptors](ch14/14.02.md)
+- [4.14.3 Nuclear Hormone Receptors](ch14/14.03.md)
+- [4.14.4 G-protein Coupled Receptors (GPCRs)](ch14/14.04.md)
+- [4.14.5 Receptor Tyrosine Kinases (RTKs)](ch14/14.05.md)
+- [4.14.6 Gated Ion Channels - Neural Signaling](ch14/14.06.md)
+- [4.14.7 Signal Transduction - Vision and Olfaction](ch14/14.07.md)
+- [4.14.8 Signal Transduction - Taste (Gustation)](ch14/14.08.md)
+- [4.14.9 Signal Transduction - Temperature](ch14/14.09.md)
+- [4.14.10 Signal Transduction - Pressure](ch14/14.10.md)
+
+## Front and back matter
+
+- [Original cover](front/cover.md)
+- [Title page](front/title.md)
+- [Information page](front/info.md)
+- [Original table of contents](front/contents.md)
+- [Historical licensing page](front/licensing_1.md)
+- [Biochemistry foundation concepts and learning goals and objectives](front/learning_goals.md)
+- [Embedded interactive mathematical graphs and models](front/interactive_models.md)
+- [Historical licensing page (second page)](front/licensing_2.md)
+- [Glossary](back/glossary.md)
+- [Detailed licensing](back/licensing_1.md)
+- [Detailed licensing (second page)](back/licensing_2.md)

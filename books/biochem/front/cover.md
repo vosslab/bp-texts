@@ -1,20 +1,10 @@
-# Cover
+# Original LibreTexts cover
 
-
-<details markdown='1'>
-<summary>Original LibreTexts course cover</summary>
-
-![Original LibreTexts cover created by Neil Voss for Roosevelt University](cover_assets/biochemistry_cover_artwork.webp)
-
-</details>
-
-Upper-Level Introductory Biochemistry
-
-Neil Voss
+![Original LibreTexts cover graphic, created by Neil Voss](cover_assets/biochemistry_cover_artwork.webp)
 
 ## Source and licensing
 
-**Source** [LibreTexts course text](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29)
+**Source** [LibreTexts source text](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29)
 
 **Source credit** Neil Voss.
 

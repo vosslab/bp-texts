@@ -3,15 +3,14 @@
 
 ## Sections
 
-- [3.11.1 Introduction to lipids](12.01.md)
-- [3.11.2 Lipids Aggregates in Water - Micelles and Liposomes](12.02.md)
-- [3.11.3 Structure and Function - Lipids and Membranes](12.03.md)
+- [3.12.1 Introduction to lipids](12.01.md)
+- [3.12.2 Lipids Aggregates in Water - Micelles and Liposomes](12.02.md)
+- [3.12.3 Structure and Function - Lipids and Membranes](12.03.md)
 
 ## Practice problems
 
 --8<-- "biochem/ch12/bpw/lipid_chemical_formula.html"
 
-[Topic 12](https://biologyproblems.org/biochemistry/topic12/)
 
 ## Source and licensing
 

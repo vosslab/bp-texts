@@ -14,7 +14,6 @@
 
 --8<-- "biochem/ch06/bpw/equilibrium_free_energy.html"
 
-[Topic 06](https://biologyproblems.org/biochemistry/topic06/)
 
 ## Source and licensing
 

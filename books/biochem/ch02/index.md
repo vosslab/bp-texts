@@ -17,7 +17,6 @@
 
 --8<-- "biochem/ch02/bpw/ph_comparison.html"
 
-[Topic 02](https://biologyproblems.org/biochemistry/topic02/)
 
 ## Source and licensing
 

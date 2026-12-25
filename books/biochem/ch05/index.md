@@ -20,7 +20,6 @@
 
 --8<-- "biochem/ch05/bpw/column_chromatography.html"
 
-[Topic 05](https://biologyproblems.org/biochemistry/topic05/)
 
 ## Source and licensing
 
