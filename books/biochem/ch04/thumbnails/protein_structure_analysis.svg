@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">Protein structure analysis</title><desc id="desc">A folded protein under a magnifying lens represents analysis. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><g transform="translate(66 70) scale(0.72)"><path d="M-44 4 C-50 -20 -31 -43 -12 -31 C4 -54 27 -41 29 -26 C50 -24 53 -1 37 9 C46 28 25 45 9 34 C-5 48 -29 39 -28 25 C-47 27 -52 15 -44 4 Z" fill="#c1ccf3" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-35 4 C-17 -21 -8 24 7 -5 S35 -20 31 9 M-24 27 C-11 8 -1 39 17 23" fill="none" stroke="#6970aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="69" cy="69" r="42" fill="none" stroke="#3e3959" stroke-width="6"/><path d="M100 101 l30 30" fill="none" stroke="#3e3959" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 101 l30 30" fill="none" stroke="#ef806d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Spectrophotometer sample cuvette</title>
+  <desc id="desc">Blue assay solution partly fills a square optical cuvette. Its open top, flat windows and level liquid surface are visible.</desc>
+  <!-- Idealized quartz cuvette containing a colorimetric protein-assay solution. Compare Bradford assay description in 04.05.md. Elevated parallel projection; all horizontal edges follow the cell axes. -->
+  <defs>
+    <linearGradient id="solution" x2="85%" y2="95%">
+      <stop offset="0.00" stop-color="#76c9df"/>
+      <stop offset="0.50" stop-color="#489fc2"/>
+      <stop offset="1.00" stop-color="#3781a8"/>
+    </linearGradient>
+    <linearGradient id="quartz" x2="85%" y2="95%">
+      <stop offset="0.00" stop-color="#f2fbfe"/>
+      <stop offset="0.50" stop-color="#d5e9ed"/>
+      <stop offset="1.00" stop-color="#b5d2dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="quartz-cell">
+    <path d="M42 39 L87 22 L117 37 L117 126 L71 144 L42 129 Z" fill="url(#quartz)" stroke="#374c60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M42 39 L71 55 L117 37 M71 55 V144" fill="none" stroke="#374c60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M48 40 L87 26 L109 37 L71 51 Z" fill="#91aeb9" stroke="#597786" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M54 40 L87 29 L104 37 L71 48 Z" fill="#d3e7ea" stroke="#b9d0d7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="blue-sample">
+    <path d="M47 77 L87 62 L112 75 L112 122 L71 138 L47 125 Z" fill="url(#solution)" stroke="#5790a7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M71 90 L112 75 V122 L71 138 Z" fill="#3883a5" stroke="#4c839a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M47 77 L87 62 L112 75 L71 90 Z" fill="#9edbea" stroke="#5998ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="polished-windows">
+    <path d="M48 51 V69 M49 84 V115" fill="none" stroke="#e3f6f9" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M107 48 V66" fill="none" stroke="#f7fdff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M72 56 V141" fill="none" stroke="#d9eff3" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

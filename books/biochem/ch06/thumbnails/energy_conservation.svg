@@ -1,6 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Laws of thermodynamics</title>
-<desc id="desc">Energy enters and leaves a bounded system in different forms. Original simplified conceptual illustration; shapes are schematic and not to molecular scale.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g><path d="M42 41 L117 41 L117 117 L42 117 Z" fill="#c1bbe5" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="79" cy="79" r="21" fill="#f2bd53" stroke="#423450" stroke-width="3"/><path d="M15 60 L39 60" fill="none" stroke="#f17a68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M31.3 64.7 L39 60 L31.3 55.3" fill="none" stroke="#f17a68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 95 L144 95" fill="none" stroke="#7f72a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M136.3 99.7 L144 95 L136.3 90.3" fill="none" stroke="#7f72a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 77 L80 64 L76 77 L87 77 L76 94 L79 81 Z" fill="#f17a68" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Heating a closed gas and lifting a piston</title>
+  <desc id="desc">An amber arrow enters the enclosed gas through the cylinder wall. A teal arrow above the piston shows mechanical work delivered during expansion.</desc>
+  <!-- Original vector construction. Source: ch06/06.04.md, sealed gas expansion. Idealized frictionless gas cylinder with moving gas boundary. Parallel view: all horizontal circular faces share vertical axis and opening ratio 0.23. Heat enters the gas and work leaves it. Piston drawn at one position. -->
+  <defs>
+    <linearGradient id="wall" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c1e3e8"/>
+      <stop offset="18%" stop-color="#eff8f8"/>
+      <stop offset="70%" stop-color="#d7eaec"/>
+      <stop offset="100%" stop-color="#84b7c4"/>
+    </linearGradient>
+    <linearGradient id="gas" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0cb"/>
+      <stop offset="100%" stop-color="#dfb579"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a2b7c2"/>
+      <stop offset="35%" stop-color="#eef4f5"/>
+      <stop offset="64%" stop-color="#9aacb4"/>
+      <stop offset="100%" stop-color="#698692"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="cylinder">
+    <path d="M45 61 C45 48 130 48 130 61 V124 C130 140 45 140 45 124 Z" fill="url(#wall)" stroke="#344f62" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="87.5" cy="61" rx="42.5" ry="9.8" fill="#7695a0" stroke="#344f62" stroke-width="1.6"/>
+  </g>
+  <g id="gas-space">
+    <path d="M51 79 Q86 92 124 79 V123 C124 135 51 135 51 123 Z" fill="url(#gas)" stroke="#a0805c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M53 122 C61 131 109 133 122 123" fill="none" stroke="#fff1ce" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="moving-piston">
+    <path d="M49 66 C49 54 126 54 126 66 V78 C126 90 49 90 49 78 Z" fill="url(#steel)" stroke="#344f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="87.5" cy="66" rx="38.5" ry="8.8" fill="#cbdce0" stroke="#344f62" stroke-width="1.7"/>
+    <path d="M51 75 C64 85 112 85 124 75" fill="none" stroke="#344f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80 28 H95 V64 C95 67 80 67 80 64 Z" fill="url(#steel)" stroke="#344f62" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="87.5" cy="28" rx="7.5" ry="1.8" fill="#d6e0e3" stroke="#344f62" stroke-width="1.4"/>
+  </g>
+  <g id="energy-crossing-boundary">
+    <path d="M13 99 H49 V92 L64 104 L49 116 V109 H13 Z" fill="#dd9c66" stroke="#b86235" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M108 44 V25 H101 L113 11 L125 25 H118 V44 Z" fill="#82c1c8" stroke="#328497" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
 </svg>

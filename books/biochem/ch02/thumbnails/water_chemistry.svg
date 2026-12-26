@@ -1,17 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Falling water drop and ripples</title>
-  <desc id="desc">A falling water drop above widening surface ripples introduces the chemistry of water.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 160 160" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A water drop above a ripple</title>
+  <desc id="desc">A falling blue drop is reflected in the curved ridges of a water surface.</desc>
+  <!-- Subject: books/biochem/ch02/index.md. Evidence: Conceptual macroscopic view of liquid water, surface tension and a disturbed free surface. Original vector construction. -->
   <defs>
-<linearGradient id="drop" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#eaefff"/><stop offset="55%" stop-color="#c1caf7"/><stop offset="100%" stop-color="#7275b0"/></linearGradient>  </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="water-drop">
-<ellipse cx="78" cy="129" rx="62" ry="19" fill="#d3dbf9" stroke="none" stroke-width="2"/>
-<path d="M17 126 C31 139 55 142 79 142 C102 143 134 135 143 124" fill="none" stroke="#7275b0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M26 127 Q50 117 68 119 M104 120 Q128 118 134 125" fill="none" stroke="#fcfdff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M81 17 C75 38 50 55 48 80 C44 104 63 116 82 116 C101 116 118 101 117 81 C117 57 91 34 81 17 Z" fill="url(#drop)" stroke="#403a5e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M73 49 C65 58 59 69 59 79 M61 92 C63 98 66 101 69 104" fill="none" stroke="#fcfdff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M78 111 Q102 115 111 93" fill="none" stroke="#595987" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M33 68 C31 78 24 80 24 87 C24 95 37 96 38 88 C39 80 34 75 33 68 Z" fill="#c1caf7" stroke="#403a5e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M125 54 C126 61 119 65 119 70 C118 77 130 79 132 72 C133 65 126 60 125 54 Z" fill="#c1caf7" stroke="#403a5e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-</g>
+    <radialGradient id="drop" cx="30%" cy="23%" r="83%">
+      <stop offset="0%" stop-color="#abdfe7"/>
+      <stop offset="33.3333%" stop-color="#78c4d3"/>
+      <stop offset="66.6667%" stop-color="#4192ab"/>
+      <stop offset="100%" stop-color="#2d6e89"/>
+    </radialGradient>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#c9ebef"/>
+      <stop offset="50%" stop-color="#8bcbd8"/>
+      <stop offset="100%" stop-color="#c5e8ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="water-surface">
+    <path d="M10 109 Q35 94 64 97 Q93 101 118 98 Q139 95 150 100 C147 117 128 137 82 140 C42 141 21 126 10 109Z" fill="url(#surface)" stroke="none" stroke-width="1.8"/>
+    <path d="M13 109 Q39 94 63 97 M112 99 Q137 95 148 100" fill="none" stroke="#87b8c5" stroke-width="1.4"/>
+    <path d="M23 109 C42 126 116 129 140 109 M35 106 C49 118 103 122 127 108" fill="none" stroke="#528fa2" stroke-width="2.0"/>
+    <path d="M42 111 C60 119 98 119 116 112 M57 104 C69 109 92 110 104 105" fill="none" stroke="#f0fcfc" stroke-width="2.0"/>
+    <ellipse cx="81" cy="103" rx="17" ry="3.4" fill="#67acbd" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g id="falling-drop">
+    <path d="M81 15 C79 34 57 53 57 69 C57 84 68 93 81 93 C96 93 106 82 105 69 C104 53 88 38 81 15Z" fill="url(#drop)" stroke="#355267" stroke-width="2.2"/>
+    <path d="M76 42 C70 54 62 63 64 72" fill="none" stroke="#d5f3f5" stroke-width="3.7"/>
+    <path d="M86 87 Q100 82 100 69" fill="none" stroke="#4a91a7" stroke-width="1.8"/>
+  </g>
 </svg>

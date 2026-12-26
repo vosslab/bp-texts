@@ -1,1 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">Protein purification workflow</title><desc id="desc">Mixture, separation and enriched sample show purification. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><rect x="14" y="45" width="35" height="66" rx="4" fill="#fff7e5" stroke="#3e3959" stroke-width="3"/><path d="M23 60 L37 67" fill="none" stroke="#3e3959" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 67 L26 83" fill="none" stroke="#3e3959" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 83 L39 97" fill="none" stroke="#3e3959" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="60" r="5" fill="#6970aa" stroke="#3e3959" stroke-width="2"/><circle cx="37" cy="67" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="2"/><circle cx="26" cy="83" r="5" fill="#edbd59" stroke="#3e3959" stroke-width="2"/><circle cx="39" cy="97" r="5" fill="#6970aa" stroke="#3e3959" stroke-width="2"/><path d="M52 79 h15 m-8 -7 l8 7 -8 7" fill="none" stroke="#ef806d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="72" y="42" width="20" height="71" rx="4" fill="#c1ccf3" stroke="#3e3959" stroke-width="3"/><path d="M98 79 h15 m-8 -7 l8 7 -8 7" fill="none" stroke="#ef806d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="119" y="45" width="28" height="66" rx="4" fill="#fff7e5" stroke="#3e3959" stroke-width="3"/><circle cx="132" cy="62" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="3"/><circle cx="132" cy="79" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="3"/><circle cx="132" cy="96" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="3"/></g></svg>
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Collecting eluted fractions</title>
+  <desc id="desc">A rack of successive collection tubes contains a colored peak, strongest in the middle tube.</desc>
+  <!--
+Subject: ch05/05.01.md; 05.01.03.md
+Evidence: Sequential column fractions; one idealized colored analyte. Parallel projection, depth vector (12,-7).
+Construction: Original editable schematic. Illustrative proportions. Servier Medical Art beaker used for finish reference only.
+-->
+  <defs>
+    <linearGradient id="glass">
+      <stop offset="0%" stop-color="#a1c7d2"/>
+      <stop offset="10%" stop-color="#eef8fa"/>
+      <stop offset="30%" stop-color="#e3f3f5"/>
+      <stop offset="77%" stop-color="#c5e4e9"/>
+      <stop offset="100%" stop-color="#85b4c2"/>
+    </linearGradient>
+    <linearGradient id="amber">
+      <stop offset="0%" stop-color="#df9960"/>
+      <stop offset="27%" stop-color="#f6c884"/>
+      <stop offset="72%" stop-color="#e8ad69"/>
+      <stop offset="100%" stop-color="#cf884f"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#f8fafc"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="rack-base">
+      <path d="M16 124l12-7h103l-12 7z" fill="#c8d8de" stroke="#385467" stroke-width="2"/>
+      <path d="M16 124h103v9H16z" fill="#8ca6b4" stroke="#385467" stroke-width="2"/>
+      <path d="M119 124l12-7v9l-12 7z" fill="#627f8f" stroke="#385467" stroke-width="2"/>
+      <path d="M21 75h6v47h-6z" fill="#acc1ca" stroke="#385467" stroke-width="2"/>
+      <path d="M122 69h6v51h-6z" fill="#acc1ca" stroke="#385467" stroke-width="2"/>
+    </g>
+    <g id="tubes">
+      <path d="M30 38v68a14 14 0 0 0 28 0v-68" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+      <path d="M33 61v45a11 11 0 0 0 22 0v-45" fill="#e9ca9b" stroke="none" stroke-width="2"/>
+      <ellipse cx="44" cy="61" rx="11" ry="2.8000000000000003" fill="#f6dec2" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="44" cy="38" rx="14" ry="3.5" fill="#cbe3e8" stroke="#385467" stroke-width="1.7"/>
+      <ellipse cx="44" cy="38" rx="11.5" ry="1.8900000000000001" fill="#81aab8" stroke="none" stroke-width="1.7"/>
+      <path d="M33.5 44v58" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <path d="M66 38v68a14 14 0 0 0 28 0v-68" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+      <path d="M69 61v45a11 11 0 0 0 22 0v-45" fill="url(#amber)" stroke="none" stroke-width="2"/>
+      <ellipse cx="80" cy="61" rx="11" ry="2.8000000000000003" fill="#f9cf89" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="80" cy="38" rx="14" ry="3.5" fill="#cbe3e8" stroke="#385467" stroke-width="1.7"/>
+      <ellipse cx="80" cy="38" rx="11.5" ry="1.8900000000000001" fill="#81aab8" stroke="none" stroke-width="1.7"/>
+      <path d="M69.5 44v58" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <path d="M102 38v68a14 14 0 0 0 28 0v-68" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+      <path d="M105 61v45a11 11 0 0 0 22 0v-45" fill="#d4e3dd" stroke="none" stroke-width="2"/>
+      <ellipse cx="116" cy="61" rx="11" ry="2.8000000000000003" fill="#e2eeea" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="116" cy="38" rx="14" ry="3.5" fill="#cbe3e8" stroke="#385467" stroke-width="1.7"/>
+      <ellipse cx="116" cy="38" rx="11.5" ry="1.8900000000000001" fill="#81aab8" stroke="none" stroke-width="1.7"/>
+      <path d="M105.5 44v58" fill="none" stroke="#fff" stroke-width="1.5"/>
+    </g>
+    <g id="slotted-rack">
+      <path d="M11 78l10-6 8 0q-1 7 15 7t15-7h6q-1 7 15 7t15-7h6q-1 7 15 7t15-7h11l-10 6-3 5H11z" fill="#c5d8df" stroke="#385467" stroke-width="2"/>
+      <path d="M11 83h118l3-5v10l-3 5H11z" fill="#829eac" stroke="#385467" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

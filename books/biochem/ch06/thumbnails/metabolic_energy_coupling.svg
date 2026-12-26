@@ -1,28 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Energy in metabolism</title>
-<desc id="desc">An ATP phosphoryl group is transferred to a substrate, making ADP and a phosphorylated product. The molecules are simplified. Original simplified conceptual illustration.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g id="phosphoryl-transfer">
-<path d="M17 67 H145 M17 111 H145" fill="none" stroke="#d5e5f5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<g id="atp-to-adp">
-<path d="M24 55 H63 M106 55 H136" fill="none" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M32.00 55.00 L27.50 62.79 L18.50 62.79 L14.00 55.00 L18.50 47.21 L27.50 47.21 Z" fill="#c4bee4" stroke="#423450" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="39" cy="55" r="5.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
-<circle cx="53" cy="55" r="5.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
-<circle cx="67" cy="55" r="6" fill="#f17a68" stroke="#423450" stroke-width="2.4"/>
-<path d="M77 55 L92 55" fill="none" stroke="#423450" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M86.98 58.29 L92 55 L86.98 51.71" fill="none" stroke="#423450" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M116.00 55.00 L111.50 62.79 L102.50 62.79 L98.00 55.00 L102.50 47.21 L111.50 47.21 Z" fill="#c4bee4" stroke="#423450" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="123" cy="55" r="5.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
-<circle cx="137" cy="55" r="5.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
-</g>
-<g id="substrate-to-product">
-<path d="M17 103 L29 90 L41 103 L29 116 Z" fill="#746894" stroke="#423450" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M49 103 L99 103" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M93.14 106.84 L99 103 L93.14 99.16" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M104 103 L116 90 L128 103 L116 116 Z" fill="#746894" stroke="#423450" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M127 103 L139 103" fill="none" stroke="#423450" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="139" cy="103" r="6" fill="#f17a68" stroke="#423450" stroke-width="2.4"/>
-</g>
-<path d="M68 65 C72 77 91 85 118 86 C131 87 137 90 138 94" fill="none" stroke="#ac4d4f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
-<path d="M133.87 89.37 L138 93 L139.67 87.76" fill="none" stroke="#ac4d4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Energy stored in a membrane gradient</title>
+  <desc id="desc">Amber solute particles are more concentrated above a curved membrane than below. Two layers of blue headgroups face the water and their hydrocarbon tails meet inside.</desc>
+  <!-- Original vector construction. Source: ch06/06.06.md, chemical gradient and electrochemical gradient discussion. Conceptual membrane cross-section. Equal-sized ions represent one species; counterions, voltage and transport proteins omitted. No transmembrane flux is shown. -->
+  <defs>
+    <linearGradient id="core" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ddbc87"/>
+      <stop offset="45%" stop-color="#f4deaf"/>
+      <stop offset="100%" stop-color="#d4b283"/>
+    </linearGradient>
+    <linearGradient id="head" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d2edeb"/>
+      <stop offset="50%" stop-color="#83bdc5"/>
+      <stop offset="100%" stop-color="#5794a7"/>
+    </linearGradient>
+    <linearGradient id="ion" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbe2bb"/>
+      <stop offset="60%" stop-color="#e4a67a"/>
+      <stop offset="100%" stop-color="#c6845d"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="hydrophobic-interior">
+    <path d="M0 79 Q78 56 160 82 V110 Q78 84 0 107 Z" fill="url(#core)" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M1.7 78.2 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5.7 78.2 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M1.7 106.2 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M5.7 106.2 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M13.4 75.7 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M17.4 75.7 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M13.4 103.7 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M17.4 103.7 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M25.1 73.4 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.1 73.4 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M25.1 101.4 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.1 101.4 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M36.8 71.4 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M40.8 71.4 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M36.8 99.4 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M40.8 99.4 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M48.5 69.9 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M52.5 69.9 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M48.5 97.9 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M52.5 97.9 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M60.2 68.9 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M64.2 68.9 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M60.2 96.9 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M64.2 96.9 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M71.9 68.5 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M75.9 68.5 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M71.9 96.5 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M75.9 96.5 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M83.6 68.7 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87.6 68.7 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M83.6 96.7 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87.6 96.7 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M95.3 69.5 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M99.3 69.5 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M95.3 97.5 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M99.3 97.5 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M107.0 70.9 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M111.0 70.9 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M107.0 98.9 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M111.0 98.9 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M118.7 72.9 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M122.7 72.9 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M118.7 100.9 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M122.7 100.9 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M130.4 75.3 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M134.4 75.3 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M130.4 103.3 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M134.4 103.3 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M142.1 78.0 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M146.1 78.0 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M142.1 106.0 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M146.1 106.0 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M153.8 80.9 l-0.6 5 l1.0 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M157.8 80.9 l-0.6 5 l2.3 3 l-1.1 5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M153.8 108.9 l-0.6 -5 l1.0 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M157.8 108.9 l-0.6 -5 l2.3 -3 l-1.1 -5" fill="none" stroke="#ab8b5d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="aqueous-facing-headgroups">
+    <ellipse cx="3.7" cy="78.2" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="3.7" cy="106.2" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="15.4" cy="75.7" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="15.4" cy="103.7" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="27.1" cy="73.4" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="27.1" cy="101.4" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="38.8" cy="71.4" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="38.8" cy="99.4" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="50.5" cy="69.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="50.5" cy="97.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="62.2" cy="68.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="62.2" cy="96.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="73.9" cy="68.5" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="73.9" cy="96.5" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="85.6" cy="68.7" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="85.6" cy="96.7" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="97.3" cy="69.5" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="97.3" cy="97.5" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="109.0" cy="70.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="109.0" cy="98.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="120.7" cy="72.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="120.7" cy="100.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="132.4" cy="75.3" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="132.4" cy="103.3" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="144.1" cy="78.0" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="144.1" cy="106.0" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="155.8" cy="80.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+    <ellipse cx="155.8" cy="108.9" rx="5.2" ry="4.6" fill="url(#head)" stroke="#467988" stroke-width="1.4"/>
+  </g>
+  <g id="concentration-difference">
+    <ellipse cx="17" cy="53" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="33" cy="32" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="45" cy="49" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="62" cy="24" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="75" cy="44" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="88" cy="19" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="108" cy="45" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="123" cy="28" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="141" cy="48" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="33" cy="131" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+    <ellipse cx="112" cy="124" rx="5.8" ry="5.8" fill="url(#ion)" stroke="#9b674a" stroke-width="1.5"/>
+  </g>
 </svg>

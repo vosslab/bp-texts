@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">Cell disruption</title><desc id="desc">A broken cell releases molecules into solution. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><path d="M37 100 C21 87 24 56 43 44 C59 32 89 39 96 55 L84 62 101 69 89 80 102 89 C94 110 62 120 37 100 Z" fill="#c1ccf3" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(61 75) scale(0.38)"><path d="M-44 4 C-50 -20 -31 -43 -12 -31 C4 -54 27 -41 29 -26 C50 -24 53 -1 37 9 C46 28 25 45 9 34 C-5 48 -29 39 -28 25 C-47 27 -52 15 -44 4 Z" fill="#c1ccf3" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-35 4 C-17 -21 -8 24 7 -5 S35 -20 31 9 M-24 27 C-11 8 -1 39 17 23" fill="none" stroke="#6970aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="118" cy="54" r="7" fill="#ef806d" stroke="#3e3959" stroke-width="3"/><circle cx="128" cy="76" r="7" fill="#edbd59" stroke="#3e3959" stroke-width="3"/><circle cx="119" cy="103" r="7" fill="#6970aa" stroke="#3e3959" stroke-width="3"/></g></svg>
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Sonicator probe in a sample beaker</title>
+  <desc id="desc">A stepped metal ultrasonic horn reaches below the liquid surface in an open beaker.</desc>
+  <!--
+Subject: ch05/05.02.md
+Evidence: Sonication with a probe immersed in the cell suspension. Simplified stationary view.
+Construction: Original editable schematic. Illustrative proportions. Servier Medical Art beaker used for finish reference only.
+-->
+  <defs>
+    <linearGradient id="glass">
+      <stop offset="0%" stop-color="#a1c7d2"/>
+      <stop offset="10%" stop-color="#eef8fa"/>
+      <stop offset="30%" stop-color="#e3f3f5"/>
+      <stop offset="77%" stop-color="#c5e4e9"/>
+      <stop offset="100%" stop-color="#85b4c2"/>
+    </linearGradient>
+    <linearGradient id="water">
+      <stop offset="0%" stop-color="#8cc9d5"/>
+      <stop offset="16%" stop-color="#b4e3e8"/>
+      <stop offset="74%" stop-color="#8ac3d2"/>
+      <stop offset="100%" stop-color="#5796aa"/>
+    </linearGradient>
+    <linearGradient id="steel">
+      <stop offset="0%" stop-color="#74909c"/>
+      <stop offset="17%" stop-color="#d4e0e5"/>
+      <stop offset="36%" stop-color="#f3f7f8"/>
+      <stop offset="60%" stop-color="#c0cfd5"/>
+      <stop offset="88%" stop-color="#8a9fa9"/>
+      <stop offset="100%" stop-color="#637d89"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#f8fafc"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="rear-wall">
+      <path d="M34 67v61q0 12 43 12t43-12V66q-31 12-86 1z" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+      <path d="M34 67l-8-6q6-12 55-11 32 0 39 11 3 5-3 7-34 12-83-1z" fill="#e4f2f4" stroke="#385467" stroke-width="2"/>
+      <ellipse cx="79" cy="60" rx="37" ry="6.5" fill="#a3c9d3" stroke="#85a9b7" stroke-width="1.2"/>
+    </g>
+    <g id="suspension">
+      <path d="M38 89v37q0 10 39 10t39-10V89z" fill="url(#water)" stroke="none" stroke-width="2"/>
+      <ellipse cx="77" cy="89" rx="39" ry="8" fill="#bbe5e7" stroke="#76b3c1" stroke-width="1.2"/>
+    </g>
+    <g id="ultrasonic-horn">
+      <path d="M65 12h27v20l-5 9-2 16h-4v39q-3 4-7 0V57h-4l-1-16-4-9z" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+      <ellipse cx="78.5" cy="12" rx="13.5" ry="3" fill="#ccdbe1" stroke="#385467" stroke-width="1.7"/>
+      <path d="M67 31q10 4 23 0 M71 43q7 2 15 0" fill="none" stroke="#627f8f" stroke-width="1.3"/>
+    </g>
+    <g id="glass-front">
+      <path d="M40 73v45q0 8 4 10" fill="none" stroke="#fff" stroke-width="2.7"/>
+      <path d="M34 67q39 17 83 1" fill="none" stroke="#385467" stroke-width="1.6"/>
+      <path d="M101 81q6-1 11-3" fill="none" stroke="#608b9a" stroke-width="1.6"/>
+      <path d="M101 93q6-1 11-3" fill="none" stroke="#608b9a" stroke-width="1.6"/>
+      <path d="M101 105q6-1 11-3" fill="none" stroke="#608b9a" stroke-width="1.6"/>
+      <path d="M101 117q6-1 11-3" fill="none" stroke="#608b9a" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>

@@ -1,1 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">High-performance liquid chromatography</title><desc id="desc">An instrument and peaks suggest chromatographic analysis. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><rect x="19" y="35" width="70" height="91" rx="8" fill="#fff7e5" stroke="#3e3959" stroke-width="3"/><rect x="30" y="46" width="48" height="31" rx="4" fill="#c1ccf3" stroke="#6970aa" stroke-width="3"/><path d="M31 95 h43" fill="none" stroke="#6970aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="111" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="3"/><path d="M88 80 C102 80 94 113 108 113 H141" fill="none" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 107 C104 107 105 89 109 89 S114 107 117 107 S120 72 125 72 S130 107 137 107" fill="none" stroke="#ef806d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">High-pressure chromatography column</title>
+  <desc id="desc">A stainless steel analytical column has faceted end fittings and narrow capillary lines entering and leaving its ends.</desc>
+  <!--
+Subject: ch05/05.09.md
+Evidence: Generic HPLC high-pressure packed analytical column, exterior only. Parallel projection around a common axis. This component is drawn separately from the pump.
+Construction: Original editable schematic. Illustrative proportions. Servier Medical Art beaker used for finish reference only.
+-->
+  <defs>
+    <linearGradient id="steel">
+      <stop offset="0%" stop-color="#74909c"/>
+      <stop offset="17%" stop-color="#d4e0e5"/>
+      <stop offset="36%" stop-color="#f3f7f8"/>
+      <stop offset="60%" stop-color="#c0cfd5"/>
+      <stop offset="88%" stop-color="#8a9fa9"/>
+      <stop offset="100%" stop-color="#637d89"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#f8fafc"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="column-assembly" transform="rotate(39 80 80)">
+      <g id="capillary-lines">
+        <path d="M80 23v-8q0-7 7-7h10 M80 137v8q0 7-7 7h-9" fill="none" stroke="#566e7e" stroke-width="4"/>
+        <path d="M80 23v-8q0-7 7-7h10 M80 137v8q0 7-7 7h-9" fill="none" stroke="#b4c9d1" stroke-width="1.8"/>
+      </g>
+      <g id="steel-column">
+        <path d="M69 39v80a11 3.08 0 0 0 22 0v-80" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+        <ellipse cx="80" cy="39" rx="11" ry="3.08" fill="#c7d5da" stroke="#385467" stroke-width="1.7"/>
+        <path d="M69 64q11 5 22 0v33q-11 5-22 0z" fill="#e7edea" stroke="#90a3a7" stroke-width="1.3"/>
+        <path d="M69 68q11 5 22 0v6q-11 5-22 0z" fill="#4b8694" stroke="none" stroke-width="2"/>
+      </g>
+      <g id="pressure-fittings">
+        <path d="M64 24l7-4h18l7 4v13l-7 4H71l-7-4z" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+        <path d="M64 24l7 3h18l7-3m-7 3v14m-18-14v14" fill="none" stroke="#788c97" stroke-width="1.4"/>
+        <path d="M64 116l7-4h18l7 4v13l-7 4H71l-7-4z" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+        <path d="M64 116l7 3h18l7-3m-7 3v14m-18-14v14" fill="none" stroke="#788c97" stroke-width="1.4"/>
+        <path d="M74 18v7a6 1.6800000000000002 0 0 0 12 0v-7" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+        <ellipse cx="80" cy="18" rx="6" ry="1.6800000000000002" fill="#d6e2e5" stroke="#385467" stroke-width="1.7"/>
+        <path d="M74 132v7a6 1.6800000000000002 0 0 0 12 0v-7" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+        <ellipse cx="80" cy="132" rx="6" ry="1.6800000000000002" fill="#d6e2e5" stroke="#385467" stroke-width="1.7"/>
+      </g>
+    </g>
+  </g>
+</svg>

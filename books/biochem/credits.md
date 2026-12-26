@@ -24,71 +24,97 @@ and uses the [SIL Open Font License 1.1](../assets/fonts/OFL.txt).
 
 ## Thumbnail artwork
 
-The B-DNA drawings in Unit 3, Chapter 11 and Sections 3.11.4 and 3.11.6 follow the sugar
-positions in [PDB 1BNA](https://www.rcsb.org/structure/1BNA), determined by
-[Drew and colleagues (1981)](https://doi.org/10.1073/pnas.78.4.2179). The colored curves trace
-the two backbones. Gold bars represent base pairs.
-
-Original thumbnails use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Other thumbnails adapt artwork from [Servier Medical Art](https://smart.servier.com/) via
-[Bioicons](https://bioicons.com/) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
-The adapted SVGs name the source artwork and describe changes such as cropping, recoloring, and
-combining elements.
+The 115 original unit, chapter, and section illustrations use
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Neil Voss and identify any
+changes when reusing an illustration. Each SVG includes a source note explaining how the
+structure, apparatus, or scientific relationship was drawn.
 
 <details markdown="1">
-<summary>Sources and changes for adapted thumbnails</summary>
+<summary>Scientific sources for the illustrations</summary>
 
-- [1.1.1 Cellular Foundations of Biochemistry](ch01/01.01.md). Recolored and centered
-  `normal-cell-1.svg` and added molecule accents.
-- [1.1.4 Genetic Foundations](ch01/01.04.md). Recolored, resized, and rotated
-  `dna-nucleotides-ribbon.svg`.
-- [1.2.5 Buffering against pH Changes](ch02/02.05.md). Recolored, resized, and tilted the
-  red blood cells from `erythrocyte-5.svg` and `erythrocyte-4.svg` and added molecular models.
-- [1.5.3 Fractionation](ch05/05.03.md). Enlarged and recolored the centrifuge in
-  `centrifuge.svg`.
-- [1.5.4 Gel Electrophoresis and SDS-PAGE](ch05/05.04.md). Enlarged and recolored
-  `electrophoresis-chamber.svg` and strengthened the chamber outlines.
-- [1.5.5 Reading Protein Gels](ch05/05.05.md). Enlarged and recolored
-  `gel-electrophoresis.svg` and strengthened the bands and gel edges.
-- [1.5.11 Quantification of Protein Concentration](ch05/05.11.md). Enlarged and recolored
-  `cuvette-pink.svg` and added a light beam.
-- [Unit 2 Enzymes](unit02/index.md). Recolored and outlined `enzyme-blue-3d.svg` and added
-  a substrate, products, and arrows.
-- [2.8 Enzyme Inhibition](ch08/index.md). Rotated, recolored, and outlined
-  `enzyme-orange-3d.svg` and added an inhibitor and substrate.
-- [2.9.3 Oxygen-Binding Proteins and Allosterism](ch09/09.03.md). Resized and outlined
-  `erythrocyte.svg` and added a magnified hemoglobin drawing.
-- [3.10.5 Glycoconjugates](ch10/10.05.md). Resized and recolored the shape from
-  `protein-1.svg` and added a glycan and membrane.
-- [3.10.6 The Sugar Code and Lectin Decoding](ch10/10.06.md). Resized and recolored the
-  shape from `protein-1.svg` and paired it with a branched glycan.
-- [3.11.1 Structure and Function of Nucleic Acids](ch11/11.01.md). Isolated, rotated,
-  outlined, and recolored the base silhouette from `adenosine-ribbon.svg`.
-- [3.11.4 Comparison of DNA and RNA](ch11/11.04.md). Isolated, rotated, outlined, and
-  recolored the base silhouettes from `uracile-ribbon.svg` and `cytosine-ribbon.svg`.
-- [3.11.5 Enzymes for Genetic Modifications](ch11/11.05.md). Resized, rotated, and
-  recolored the shape from `protein-1.svg` and paired it with cut DNA.
-- [3.12.3 Structure and Function of Lipids and Membranes](ch12/12.03.md). Resized and
-  recolored the shape from `protein-1.svg` and placed it in a bilayer drawing.
-- [3.13 Membranes and Membrane Proteins](ch13/index.md). Resized and recolored
-  `membrane-3d-orangeyellow.svg` and added protein drawings.
-- [3.13.1 Basic Concepts in Membranes](ch13/13.01.md). Recolored `lipid-bluelight.svg` and
-  placed it in an inset above a bilayer drawing.
-- [3.13.3 Working with Lipids](ch13/13.03.md). Resized `erlenmeyer-blue.svg` and combined
-  it with original lab artwork.
-- [3.13.10 Active Transport](ch13/13.10.md). Cropped and recolored
-  `sodium-potassium-pump-membrane-ions.svg`, removed labels, and added cycle arrows and ATP.
-- [Unit 4 Other](unit04/index.md). Cropped and recolored `eye.svg`, removed the
-  background, and added stimulus symbols.
-- [4.14.1 Cell Signaling](ch14/14.01.md). Cropped `transmembrane-receptor-ligand.svg` to
-  the first receptor and ligand, recolored them, and drew the steps inside the cell.
-- [4.14.4 G-protein Coupled Receptors](ch14/14.04.md). Cropped
-  `7helix-receptor-membrane.svg` to one receptor, recolored it, and added a G protein.
-- [4.14.7 Vision and Olfaction](ch14/14.07.md). Resized and recolored
-  `eye-crosssection.svg`, cropped `olfactory-bulb.svg` into an oval and recolored it,
-  and added odorant symbols.
-- [4.14.8 Taste](ch14/14.08.md). Resized and recolored `taste-buds.svg` for an inset
-  beside an original tongue drawing.
+Each Protein Data Bank (PDB) entry below identifies the scientists who deposited the structure
+and links to their publication. The coordinate data carry the
+[wwPDB CC0 public domain dedication](https://www.wwpdb.org/about/usage-policies).
+
+- **Unit introductions.** [Unit 1](unit01/index.md) shows the backbone fold of ubiquitin
+  ([1UBQ](https://www.rcsb.org/structure/1UBQ)). [Unit 2](unit02/index.md) shows a three-sugar
+  inhibitor in the cleft of hen egg-white lysozyme ([1HEW](https://www.rcsb.org/structure/1HEW)).
+  OpenStax's [cell membrane section](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane)
+  and the [glycoconjugate lesson](ch10/10.05.md) informed the [Unit 3](unit03/index.md)
+  glycoprotein diagram. OpenStax's
+  [vision section](https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception)
+  informed the [Unit 4](unit04/index.md) eye section.
+- **DNA in Chapters 1 and 11.** The B-DNA crystal structure determined by Drew and colleagues
+  supplies four views. [Genetic foundations](ch01/01.04.md) traces paired backbone sugar
+  positions. The [Chapter 11 introduction](ch11/index.md) shows the duplex as packed atoms.
+  [Nucleotide structure](ch11/11.01.md) isolates a guanine nucleotide, and
+  [base pairing](ch11/11.02.md) isolates one guanine-cytosine pair and its three hydrogen-bond
+  contacts. [PDB 1BNA](https://www.rcsb.org/structure/1BNA) and
+  [Drew et al. (1981)](https://doi.org/10.1073/pnas.78.4.2179).
+- **Chemistry in Chapters 1-3.** The [foundations](ch01/index.md) and [water](ch02/index.md)
+  diagrams illustrate the lesson examples. The [acid titration](ch02/02.04.md) uses a calculated
+  acetic acid equilibrium curve. The [amino acid and peptide](ch03/index.md) models use the lesson
+  structures and RDKit-generated conformations. The [glycine charge plot](ch03/03.02.md) uses
+  the two acid dissociation constants given in the chapter.
+- **Protein structure in Chapter 4.** [Crambin](ch04/index.md) uses
+  [1CRN](https://www.rcsb.org/structure/1CRN), the [lyase dimer](ch04/04.01.md) uses
+  [5Y02](https://www.rcsb.org/structure/5Y02), and the [insulin diagram](ch04/04.02.md)
+  maps the disulfide connections in [2HIU](https://www.rcsb.org/structure/2HIU).
+  The [myoglobin helix](ch04/04.03.md) and [collagen-like triple helix](ch04/04.07.md) follow
+  backbone coordinates from [1MBN](https://www.rcsb.org/structure/1MBN) and
+  [1CAG](https://www.rcsb.org/structure/1CAG). The [prediction lesson](ch04/04.08.md) maps
+  residue contacts calculated from the ESM Metagenomic Atlas prediction for
+  [MGYP001363004432](https://esmatlas.com/explore/detail/MGYP001363004432).
+  The [original Atlas dataset](https://registry.opendata.aws/biohub-esm-atlas/) uses CC BY 4.0.
+- **Purification and kinetics in Chapters 5-7.** The apparatus and sample illustrations depict
+  the methods in [Chapter 5](ch05/index.md). The [affinity bead](ch05/05.08.md) combines
+  ATP from [1ATP](https://www.rcsb.org/structure/1ATP) with a schematic
+  [ribose spacer and support](https://d1lqgfmy9cwjff.cloudfront.net/bio/literature/je03.pdf#page=15).
+  The [histidine tag](ch05/05.10.md) shows idealized nickel coordination based on
+  [QIAGEN's Ni-NTA handbook, Figure 1](https://www.qiagen.com/en-us/resources/download/kithandbook/en-ni-nta-superflow-biorobot-handbook#page=10).
+  The [trypsin pocket](ch06/06.01.md) shows Asp189
+  contacting bound benzamidine in [3PTB](https://www.rcsb.org/structure/3PTB). The
+  [energy](ch06/index.md) and [kinetics](ch07/index.md) graphics illustrate the chapters'
+  examples and equations. The [ligand binding cutaway](ch07/07.05.md) shows biotin in an
+  avidin pocket from [2AVI](https://www.rcsb.org/structure/2AVI).
+- **Inhibition and regulation in Chapters 8-9.** The [chymotrypsin complex](ch08/index.md)
+  shows bound ovomucoid inhibitor ([1CHO](https://www.rcsb.org/structure/1CHO)).
+  [Allosteric regulation](ch08/08.03.md) shows phosphoglycolate in a pocket between two
+  phosphofructokinase subunits ([6PFK](https://www.rcsb.org/structure/6PFK)).
+  [Chapter 9](ch09/index.md) shows the CTP-bound aspartate transcarbamoylase assembly
+  ([1ZA1](https://www.rcsb.org/structure/1ZA1)). The [phosphoserine formula](ch09/09.02.md)
+  follows Chemical Component Dictionary entry [SEP](https://www.rcsb.org/ligand/SEP).
+  The [oxygen-binding detail](ch09/09.03.md) uses heme, oxygen, and histidine coordinates
+  from oxyhemoglobin ([2DN1](https://www.rcsb.org/structure/2DN1)).
+- **Carbohydrates in Chapter 10.** The [glucose](ch10/10.02.md) and [maltose](ch10/10.03.md)
+  models use ideal coordinates from the wwPDB Chemical Component Dictionary entries
+  [BGC](https://www.rcsb.org/ligand/BGC) and [MAL](https://www.rcsb.org/ligand/MAL).
+  The [glycolipid diagram](ch10/10.05.md) uses a lactosylceramide example from
+  [ChEBI 84765](https://www.ebi.ac.uk/chebi/CHEBI%3A84765), with its fatty chains simplified.
+  [ChEBI data](https://www.ebi.ac.uk/chebi/about) use CC BY 4.0. The
+  [chapter introduction](ch10/index.md) and glycolipid diagram use
+  [Symbol Nomenclature for Glycans](https://trace.ncbi.nlm.nih.gov/glycans/snfg.html).
+  The [lectin complex](ch10/10.06.md) shows galectin-1 bound to a disaccharide
+  ([4XBL](https://www.rcsb.org/structure/4XBL)).
+- **Nucleic acids, lipids, and membranes in Chapters 11-13.** The remaining
+  [nucleic acid illustrations](ch11/index.md) depict sugar chemistry, stem-loop pairing, and
+  molecular biology examples from the lessons. The [lipid](ch12/index.md) and
+  [membrane](ch13/index.md) diagrams follow the chapter examples for connectivity, membrane
+  topology, and transport. The chapter introduction illustrates the two scaffold-protein belts
+  around the membrane in the [nanodisc model](ch13/13.06.md). The [channel](ch13/13.08.md)
+  shows opposing pore domains of Kv1.2 ([3LUT](https://www.rcsb.org/structure/3LUT)).
+  The [active transport](ch13/13.10.md) cutaway shows inward-open lactose permease bound
+  to a sugar analog ([1PV7](https://www.rcsb.org/structure/1PV7)).
+- **Signaling and the senses in Chapter 14.** The [growth factor receptor](ch14/14.01.md) uses
+  [1IVO](https://www.rcsb.org/structure/1IVO), the [nicotinic receptor](ch14/14.02.md) uses
+  [2BG9](https://www.rcsb.org/structure/2BG9), and the [estrogen receptor](ch14/14.03.md)
+  shows bound estradiol in [1A52](https://www.rcsb.org/structure/1A52).
+  The [adrenergic receptor](ch14/14.04.md) shows its G protein partner in
+  [3SN6](https://www.rcsb.org/structure/3SN6). The [warm TRPV1 channel](ch14/14.09.md)
+  depicts the capsaicin-bound structure at 48 &deg;C ([7LPE](https://www.rcsb.org/structure/7LPE)).
+  The [mechanosensory channel](ch14/14.10.md) shows the three curved blades of mouse Piezo1
+  ([5Z10](https://www.rcsb.org/structure/5Z10)). The [chapter introduction](ch14/index.md)
+  shows the seven membrane-spanning helices of rhodopsin ([1U19](https://www.rcsb.org/structure/1U19)).
 
 </details>
 

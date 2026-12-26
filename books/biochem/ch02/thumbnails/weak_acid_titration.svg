@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Burette beside a weak-acid titration curve</title>
-  <desc id="desc">A burette dispenses titrant. The schematic titration curve highlights the gradual pH change around half-equivalence and rises sharply near equivalence.</desc>
-  <defs>
-<linearGradient id="titrant" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#c1caf7"/><stop offset="100%" stop-color="#7275b0"/></linearGradient>  </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="burette">
-<rect x="28" y="21" width="15" height="78" rx="2" fill="#fcfdff" stroke="#403a5e" stroke-width="2.6"/>
-<path d="M31 46 H40 V97 H31 Z" fill="url(#titrant)" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M31 32 H37 M31 42 H35 M31 52 H37 M31 62 H35 M31 72 H37 M31 82 H35" fill="none" stroke="#403a5e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M30 21 H41 M35 100 V118 M35 106 H49 M49 103 V109" fill="none" stroke="#403a5e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="35" cy="106" r="4" fill="#e9b64f" stroke="#403a5e" stroke-width="1.6"/>
-<path d="M35 124 C34 128 30 131 30 134 C30 140 40 140 40 134 C40 131 36 128 35 124 Z" fill="#c1caf7" stroke="#403a5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-</g>
-<g id="weak-acid-titration-curve">
-<rect x="70" y="70" width="35" height="43" rx="2" fill="#ffe4ab" stroke="none" stroke-width="2"/>
-<path d="M59 45 V124 H143" fill="none" stroke="#403a5e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M63 115 Q68 99 79 94 C91 90 98 93 104 87 C111 78 106 56 117 52 Q129 48 140 47" fill="none" stroke="#595987" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="89" cy="92" r="4.7" fill="#ee7968" stroke="#403a5e" stroke-width="1.6"/>
-<path d="M59 91 H82 M89 98 V123" fill="none" stroke="#a7afd4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 3.5"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 160 160" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Titrating a weak acid</title>
+  <desc id="desc">The blue pH curve rises gently through its amber half-equivalence point and steeply near one equivalent of added base.</desc>
+  <!-- Subject: books/biochem/ch02/02.04.md. Evidence: Ideal 25 degrees C titration of 0.10 M acetic acid (pKa 4.76) with 0.10 M strong base. Charge balance includes dilution and water autoionization. x=31+92*base equivalents, y=127-8*pH. Cubic Hermite segments approximate base equivalents as a function of pH to within 0.025 SVG units horizontally. Exact half-equivalence and equivalence are segment endpoints. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="plot-axes">
+    <path d="M31 18v109h115" fill="none" stroke="#355267" stroke-width="2.2"/>
+    <text x="17" y="16" fill="#405a6a" font-family="Arial,sans-serif" font-size="12">pH</text>
+    <text x="142" y="144" text-anchor="end" fill="#405a6a" font-family="Arial,sans-serif" font-size="12">base added</text>
+  </g>
+  <g id="buffer-point">
+    <path d="M31 88.92H77V127" fill="none" stroke="#af8952" stroke-width="1.6" stroke-dasharray="3 4"/>
+  </g>
+  <g id="calculated-titration">
+    <path d="M31.0000 103.9371
+        C31.8513 102.6854 32.6935 101.4336 34.0402 100.1819
+        C35.3868 98.9302 37.2331 97.6785 40.3548 96.4267
+        C43.4765 95.1750 47.9762 93.9233 54.2673 92.6716
+        C57.4129 92.0457 60.9877 91.4198 64.8492 90.7940
+        C68.7107 90.1681 72.8532 89.5422 77.0000 88.9164
+        C81.3830 88.2549 85.7571 87.5934 89.7989 86.9318
+        C93.8407 86.2703 97.5436 85.6088 100.7556 84.9473
+        C107.1794 83.6243 111.5687 82.3012 114.5050 80.9782
+        C117.4414 79.6552 119.0412 78.3322 120.1079 77.0091
+        C121.1746 75.6861 121.7018 74.3631 122.0572 73.0400
+        C122.7680 70.3940 122.8297 67.7479 122.9041 65.1019
+        C122.9786 62.4558 122.9850 59.8098 123.0000 57.1637
+        C123.0122 55.0110 123.0216 52.8583 123.0618 50.7056
+        C123.1020 48.5528 123.1540 46.4001 123.4070 44.2474
+        C123.5335 43.1711 123.7125 42.0947 124.0350 41.0184
+        C124.3574 39.9420 124.8135 38.8656 125.6445 37.7893
+        C126.4756 36.7129 127.6486 35.6366 129.8496 34.5602
+        C130.9501 34.0220 132.3156 33.4839 134.1468 32.9457
+        C135.9781 32.4075 138.2648 31.8693 141.4000 31.3311" fill="none" stroke="#367c94" stroke-width="3.6"/>
+    <ellipse cx="77" cy="88.91638124790201" rx="5.3" ry="5.3" fill="#e8b155" stroke="#355267" stroke-width="1.5"/>
+  </g>
 </svg>

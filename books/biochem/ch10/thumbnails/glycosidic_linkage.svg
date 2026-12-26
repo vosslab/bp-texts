@@ -1,23 +1,95 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Disaccharide glycosidic linkage</title>
-  <desc id="desc">Two distinct sugar rings connected by one oxygen bridge, drawn as a schematic disaccharide.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="oxygen-bridge-between-rings">
-      <path d="M63 77 L80 88 L97 75" fill="none" stroke="#472f48" stroke-width="5"/>
-      <g transform="translate(41 83) scale(0.91)">
-        <path d="M-9 -21 L-12 -34 M-13 18 L-16 29 M12 15 L19 25" fill="none" stroke="#472f48" stroke-width="3.5"/>
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(119 83) scale(0.91)">
-        <path d="M-9 -21 L-12 -34 M-13 18 L-16 29 M12 15 L19 25" fill="none" stroke="#472f48" stroke-width="3.5"/>
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e97d69" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <circle cx="80" cy="88" r="7.3" fill="#d5c1e6" stroke="#472f48" stroke-width="3.3"/>
+  <title id="title">The oxygen bridge in maltose</title>
+  <desc id="desc">Two glucose chairs share a coral oxygen through the alpha(1 to 4) linkage. Hydrogens are omitted.</desc>
+  <!-- Original illustration. Evidence: wwPDB Chemical Component Dictionary MAL, https://files.rcsb.org/ligands/download/MAL_ideal.sdf ; ideal heavy-atom coordinates, hydrogen atoms omitted. View: right-handed rotation about x (4 degrees) then z (-8 degrees), y up, positive z near. -->
+  <defs>
+    <radialGradient id="carbon" cx="31%" cy="24%" r="80%">
+      <stop offset="0" stop-color="#c2d5dd"/>
+      <stop offset="0.45" stop-color="#87a4b2"/>
+      <stop offset="0.84" stop-color="#587684"/>
+      <stop offset="1" stop-color="#435964"/>
+    </radialGradient>
+    <radialGradient id="oxygen" cx="31%" cy="24%" r="80%">
+      <stop offset="0" stop-color="#ffd4bd"/>
+      <stop offset="0.45" stop-color="#e99279"/>
+      <stop offset="0.84" stop-color="#bc5e49"/>
+      <stop offset="1" stop-color="#954f46"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="ideal-heavy-atom-model">
+      <path d="M112.78 43.84L126.00 56.99" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M112.78 43.84L126.00 56.99" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M103.89 82.19L93.57 96.27" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M103.89 82.19L93.57 96.27" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M103.89 82.19L116.02 71.85" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M103.89 82.19L116.02 71.85" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M126.00 56.99L116.02 71.85" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M126.00 56.99L116.02 71.85" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M55.03 104.06L50.61 90.75" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M55.03 104.06L50.61 90.75" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M33.74 79.37L18.00 91.29" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M33.74 79.37L18.00 91.29" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M33.74 79.37L50.61 90.75" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M33.74 79.37L50.61 90.75" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M93.57 96.27L106.99 110.34" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M93.57 96.27L106.99 110.34" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M33.74 79.37L29.75 64.47" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M33.74 79.37L29.75 64.47" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M67.10 77.67L50.61 90.75" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M67.10 77.67L50.61 90.75" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M116.02 71.85L130.35 84.93" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M116.02 71.85L130.35 84.93" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M93.57 96.27L82.66 88.01" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M93.57 96.27L82.66 88.01" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M67.10 77.67L82.66 88.01" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M67.10 77.67L82.66 88.01" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <circle cx="112.78" cy="43.84" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <path d="M106.99 110.34L96.74 123.98" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M106.99 110.34L96.74 123.98" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M45.78 53.05L29.75 64.47" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M45.78 53.05L29.75 64.47" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M67.10 77.67L61.83 62.83" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M67.10 77.67L61.83 62.83" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M106.99 110.34L120.23 100.24" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M106.99 110.34L120.23 100.24" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M130.35 84.93L120.23 100.24" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M130.35 84.93L120.23 100.24" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M130.35 84.93L142.00 74.77" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M130.35 84.93L142.00 74.77" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <circle cx="103.89" cy="82.19" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="55.03" cy="104.06" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="126.00" cy="56.99" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <path d="M45.78 53.05L61.83 62.83" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M45.78 53.05L61.83 62.83" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M29.75 64.47L25.26 73.13" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M29.75 64.47L25.26 73.13" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <path d="M77.94 49.23L61.83 62.83" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M77.94 49.23L61.83 62.83" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <circle cx="18.00" cy="91.29" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <path d="M120.23 100.24L133.45 113.10" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M120.23 100.24L133.45 113.10" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <circle cx="33.74" cy="79.37" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="93.57" cy="96.27" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="116.02" cy="71.85" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <path d="M77.94 49.23L73.46 36.02" fill="none" stroke="#344958" stroke-width="4.992847180685632"/>
+      <path d="M77.94 49.23L73.46 36.02" fill="none" stroke="#a6b9be" stroke-width="2.9124941887332856"/>
+      <circle cx="50.61" cy="90.75" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="67.10" cy="77.67" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="106.99" cy="110.34" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="130.35" cy="84.93" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="29.75" cy="64.47" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="82.66" cy="88.01" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="45.78" cy="53.05" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="96.74" cy="123.98" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="120.23" cy="100.24" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="61.83" cy="62.83" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="142.00" cy="74.77" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="77.94" cy="49.23" r="4.99" fill="url(#carbon)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="133.45" cy="113.10" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="25.26" cy="73.13" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
+      <circle cx="73.46" cy="36.02" r="5.55" fill="url(#oxygen)" stroke="#344958" stroke-width="1.1"/>
     </g>
   </g>
 </svg>

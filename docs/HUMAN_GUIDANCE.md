@@ -61,6 +61,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want professional scientific illustrations for unit, chapter, and section thumbnails. Use
   [Servier Medical Art's beaker](https://smart.servier.com/smart_image/smart-beaker/) as a visual
   reference. Keep perspective consistent and biomolecular structures accurate.
+- For enzyme surfaces, use my Goodsell SVG generator and simplify the output for thumbnail
+  size. Keep the molecular shape and the binding interface visible.
+  [Enzyme thumbnail workflow](THUMBNAIL_ART.md#enzyme-surfaces)
 - I want students to see what a page covers and what they can learn from it before they open it.
   Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - Use my Biochemistry Lecture purple `#6B638F` as the base, with bright `#A719DB` for small

@@ -1,84 +1,128 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Micelle assembly in water</title>
-  <desc id="desc">Amphiphiles form a micelle, with head groups facing water and tails pointing into its core. Schematic.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="micelle-cross-section">
-      <circle cx="80" cy="80" r="34" fill="#f5d498" stroke="none" stroke-width="0"/>
-      <g transform="translate(80 34) rotate(0) scale(1)">
-        <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="rotate(30 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(60 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(90 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(120 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(150 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(180 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(210 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(240 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(270 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(300 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <g transform="rotate(330 80 80)">
-        <g transform="translate(80 34) rotate(0) scale(1)">
-          <path d="M0 4 Q-4 12 1 26" fill="none" stroke="#704e77" stroke-width="3.2"/>
-          <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-        </g>
-      </g>
-      <circle cx="24" cy="38" r="3" fill="#d5c1e6" stroke="#704e77" stroke-width="1.4"/>
-      <circle cx="132" cy="37" r="3" fill="#d5c1e6" stroke="#704e77" stroke-width="1.4"/>
-      <circle cx="20" cy="110" r="3" fill="#d5c1e6" stroke="#704e77" stroke-width="1.4"/>
-      <circle cx="123" cy="133" r="3" fill="#d5c1e6" stroke="#704e77" stroke-width="1.4"/>
+  <title id="title">A cylindrical micelle in section</title>
+  <desc id="desc">The exposed end of a rod-shaped micelle has one ring of polar heads and single chains that fill the core. The curved outside carries more polar heads.</desc>
+  <!-- Original illustration. Subject: ch12/12.02.md, spherical_micelle_to_cylinder.webp and single_chain_amphiphile_aggregates_in_water.webp. Idealized rod, transverse face in oblique view. Outer head-group spacing and tail lengths are schematic. No aqueous lumen. -->
+  <defs>
+    <radialGradient id="head" cx="34%" cy="23%" r="81%">
+      <stop offset="0" stop-color="#e1f7f4"/>
+      <stop offset="0.36" stop-color="#a9ddd9"/>
+      <stop offset="0.78" stop-color="#6ea9ad"/>
+      <stop offset="1" stop-color="#47818d"/>
+    </radialGradient>
+    <radialGradient id="core" cx="34%" cy="23%" r="81%">
+      <stop offset="0" stop-color="#fff0ce"/>
+      <stop offset="0.6" stop-color="#eed9ad"/>
+      <stop offset="1" stop-color="#c8a976"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80.93 131.88 L126.93 99.88 A38 46 0 0 0 89.07 20.12 L43.07 52.12 A38 46 0 0 0 80.93 131.88 Z" fill="url(#head)" stroke="#517a86" stroke-width="2"/>
+    <g id="hydrated-wall">
+      <circle cx="92.45" cy="18.03" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="106.90" cy="14.02" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="121.52" cy="17.01" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="134.08" cy="26.55" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="142.67" cy="41.18" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="145.98" cy="58.67" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="143.51" cy="76.37" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="135.63" cy="91.57" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="123.55" cy="101.97" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="79.87" cy="26.52" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="93.92" cy="20.78" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="108.71" cy="21.99" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="121.99" cy="29.96" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="131.75" cy="43.48" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="136.48" cy="60.49" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="135.49" cy="78.40" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="128.90" cy="94.48" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="117.73" cy="106.28" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="74.05" cy="30.83" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="88.50" cy="26.82" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="103.12" cy="29.81" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="115.68" cy="39.35" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="124.27" cy="53.98" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="127.58" cy="71.47" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="125.11" cy="89.17" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="117.23" cy="104.37" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="105.15" cy="114.77" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="61.47" cy="39.32" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="75.52" cy="33.58" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="90.31" cy="34.79" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="103.59" cy="42.76" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="113.35" cy="56.28" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="118.08" cy="73.29" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="117.09" cy="91.20" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="110.50" cy="107.28" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="99.33" cy="119.08" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="55.65" cy="43.63" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="70.10" cy="39.62" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="84.72" cy="42.61" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="97.28" cy="52.15" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="105.87" cy="66.78" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="109.18" cy="84.27" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="106.71" cy="101.97" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="98.83" cy="117.17" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+      <circle cx="86.75" cy="127.57" r="5.50" fill="url(#head)" stroke="#68949d" stroke-width="1.05"/>
+    </g>
+    <ellipse cx="62" cy="92" rx="38" ry="46" fill="url(#core)" stroke="#967d58" stroke-width="1.6"/>
+    <g id="single-chains-in-cross-section">
+      <path d="M100.00 92.00 Q84.26 88.75 62.75 92.17" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M100.00 92.00 Q84.26 88.75 62.75 92.17" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M97.71 107.73 Q83.83 98.16 69.17 97.19" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M97.71 107.73 Q83.83 98.16 69.17 97.19" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M91.11 121.57 Q80.78 106.83 70.87 105.21" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M91.11 121.57 Q80.78 106.83 70.87 105.21" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M81.00 131.84 Q75.45 113.71 63.87 98.52" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M81.00 131.84 Q75.45 113.71 63.87 98.52" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M68.60 137.30 Q68.51 117.97 61.81 106.72" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M68.60 137.30 Q68.51 117.97 61.81 106.72" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M55.40 137.30 Q60.78 119.10 60.65 96.30" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M55.40 137.30 Q60.78 119.10 60.65 96.30" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M43.00 131.84 Q53.19 116.96 61.50 92.70" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M43.00 131.84 Q53.19 116.96 61.50 92.70" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M32.89 121.57 Q46.67 111.81 54.70 96.92" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M32.89 121.57 Q46.67 111.81 54.70 96.92" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M26.29 107.73 Q42.00 104.27 48.12 94.70" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M26.29 107.73 Q42.00 104.27 48.12 94.70" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M24.00 92.00 Q39.74 95.25 56.40 90.70" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M24.00 92.00 Q39.74 95.25 56.40 90.70" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M26.29 76.27 Q40.17 85.84 51.56 84.44" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M26.29 76.27 Q40.17 85.84 51.56 84.44" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M32.89 62.43 Q43.22 77.17 59.60 88.43" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M32.89 62.43 Q43.22 77.17 59.60 88.43" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M43.00 52.16 Q48.55 70.29 61.75 91.13" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M43.00 52.16 Q48.55 70.29 61.75 91.13" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M55.40 46.70 Q55.49 66.03 62.13 81.88" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M55.40 46.70 Q55.49 66.03 62.13 81.88" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M68.60 46.70 Q63.22 64.90 67.01 76.10" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M68.60 46.70 Q63.22 64.90 67.01 76.10" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M81.00 52.16 Q70.81 67.04 65.73 86.78" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M81.00 52.16 Q70.81 67.04 65.73 86.78" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M91.11 62.43 Q77.33 72.19 72.62 84.84" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M91.11 62.43 Q77.33 72.19 72.62 84.84" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+      <path d="M97.71 76.27 Q82.00 79.73 65.75 91.27" fill="none" stroke="#9c7849" stroke-width="3.7"/>
+      <path d="M97.71 76.27 Q82.00 79.73 65.75 91.27" fill="none" stroke="#e4bd81" stroke-width="1.7"/>
+    </g>
+    <g id="cut-rim">
+      <circle cx="100.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="97.71" cy="107.73" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="91.11" cy="121.57" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="81.00" cy="131.84" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="68.60" cy="137.30" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="55.40" cy="137.30" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="43.00" cy="131.84" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="32.89" cy="121.57" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="26.29" cy="107.73" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="24.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="26.29" cy="76.27" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="32.89" cy="62.43" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="43.00" cy="52.16" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="55.40" cy="46.70" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="68.60" cy="46.70" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="81.00" cy="52.16" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="91.11" cy="62.43" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
+      <circle cx="97.71" cy="76.27" r="6.20" fill="url(#head)" stroke="#487683" stroke-width="1.25"/>
     </g>
   </g>
 </svg>

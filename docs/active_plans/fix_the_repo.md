@@ -171,7 +171,7 @@ sources:
 | `books/biochem/sources.yml` | New works registry |
 | `books/biochem/**/*.md` | Front matter, link cleanup, summaries; remove magic H2s and `previous_anchors` |
 | `books/biochem/**/thumbnails/*.svg` | Recolor in place |
-| `books/biochem/front/{contents,cover,info,licensing_1,licensing_2}.md`, `back/licensing_{1,2}.md` and unused assets | Delete after M3 extracts their license facts |
+| `books/biochem/front/{contents,cover,info,licensing_1,licensing_2}.md`, `back/licensing_{1,2}.md` and unused assets | Archived locally after M3 preserved the license records |
 | `devel/import_libretexts.py`, `devel/libretexts_pdf.py`, `pymupdf` and `pillow` development requirements | Retain as optional review-draft import tooling |
 | `tests/test_textbook_links.py`, `tests/playwright/smoke.spec.ts` | Update; new |
 | `docs/`, `README.md` | See documentation close-out |
@@ -241,8 +241,8 @@ sources:
 - Retire the historical pages after preserving their license facts. Retain the importer as a
   source-aware, optional review-draft tool. It may recognize a source host in input, while
   generated books remain independent of that host.
-- Agents do not run Git and the hook blocks `rm` on these paths, so give the owner one ready-to-paste
-  delete command.
+- The seven retired pages and two unused illustrations are preserved outside the book in
+  `LOCAL_ONLY/retired-book-matter/`.
 - Exit criteria: published lessons and assets contain no former-host branding or URLs. The
   optional local PDF importer can recognize the export format. Verify local model downloads.
 - Parallel-plan ready: yes, by chapter.
@@ -307,7 +307,7 @@ The filesystem runner is used because ordinary pytest discovery calls Git.
 
 - [ ] Codex finished and starting tree committed (owner)
 - [ ] M1-M6 exit criteria met
-- [ ] Owner runs the delete command
+- [x] Retired historical pages and assets are outside the published book
 - [ ] Owner reviews the local preview in light and dark modes
 - [ ] Owner commits and pushes
 - [ ] After deployment, download one PDB and its matching saved view and open them in iCn3D

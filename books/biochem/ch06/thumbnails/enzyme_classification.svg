@@ -1,6 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Enzyme classification</title>
-<desc id="desc">Seven enzyme classes are represented by seven differently colored molecular symbols. Original simplified conceptual illustration; shapes are schematic and not to molecular scale.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g><g transform="translate(80 34) scale(0.47)"><path d="M-14 -8 L0 -16 L14 -8 L14 8 L0 16 L-14 8 Z" fill="#f17a68" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -5 L0 -9 L7 -5" fill="none" stroke="#fff5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(43 55) scale(0.47)"><path d="M-14 -8 L0 -16 L14 -8 L14 8 L0 16 L-14 8 Z" fill="#f2bd53" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -5 L0 -9 L7 -5" fill="none" stroke="#fff5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(117 55) scale(0.47)"><path d="M-14 -8 L0 -16 L14 -8 L14 8 L0 16 L-14 8 Z" fill="#c1bbe5" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -5 L0 -9 L7 -5" fill="none" stroke="#fff5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(36 99) scale(0.47)"><path d="M-14 -8 L0 -16 L14 -8 L14 8 L0 16 L-14 8 Z" fill="#7f72a3" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -5 L0 -9 L7 -5" fill="none" stroke="#fff5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(124 99) scale(0.47)"><path d="M-14 -8 L0 -16 L14 -8 L14 8 L0 16 L-14 8 Z" fill="#f17a68" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -5 L0 -9 L7 -5" fill="none" stroke="#fff5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(58 129) scale(0.47)"><path d="M-14 -8 L0 -16 L14 -8 L14 8 L0 16 L-14 8 Z" fill="#f2bd53" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -5 L0 -9 L7 -5" fill="none" stroke="#fff5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(102 129) scale(0.47)"><path d="M-14 -8 L0 -16 L14 -8 L14 8 L0 16 L-14 8 Z" fill="#c1bbe5" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -5 L0 -9 L7 -5" fill="none" stroke="#fff5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="80" cy="82" r="17" fill="#7f72a3" stroke="#423450" stroke-width="3"/><circle cx="80" cy="82" r="7" fill="#e5efff" stroke="#423450" stroke-width="3"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">An enzyme classification record</title>
+  <desc id="desc">A tabbed catalogue record bears the four-part number EC 3.4.11.4. The record marks an N-terminal residue being released from a three-residue peptide.</desc>
+  <!-- Original vector construction. Source: ch06/06.02.md, EC 3.4.11.4 hierarchy. Original idealized index card for tripeptide aminopeptidase. N is the amino terminus; beads denote residues and a broken link marks the hydrolysis site. The thumbnail omits water and atom-level products. -->
+  <defs>
+    <linearGradient id="stock" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffef8"/>
+      <stop offset="100%" stop-color="#e8e3cf"/>
+    </linearGradient>
+    <linearGradient id="front-tab" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#edd0a4"/>
+      <stop offset="100%" stop-color="#dca674"/>
+    </linearGradient>
+    <linearGradient id="second" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d9edef"/>
+      <stop offset="100%" stop-color="#a2c9cd"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="catalogue">
+    <path d="M31 41 V29 Q31 25 35 25 H83 L87 20 H122 Q126 20 126 24 V96 H31 Z" fill="#dce6e7" stroke="#849aa3" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M23 51 V35 Q23 31 28 31 H62 L67 26 H96 Q100 26 100 32 V34 H132 Q136 34 136 38 V109 H23 Z" fill="url(#second)" stroke="#678b98" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="classification-slip">
+    <path d="M17 49 Q17 45 21 45 H27 L31 37 H65 Q68 37 70 42 L72 45 H138 Q143 45 143 50 V127 Q143 132 138 132 H21 Q17 132 17 127 Z" fill="url(#stock)" stroke="#344f62" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M22 48 H29 L33 40 H64 L68 48 Z" fill="url(#front-tab)" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="25" y="76" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#344f62">EC 3.4.11.4</text>
+    <path d="M25 84 H135" fill="none" stroke="#9db8b7" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="terminal-cleavage">
+    <text x="26" y="112" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#344f62">N</text>
+    <path d="M43 106 H54 M66 106 H72 M82 106 H89 M98 106 H115" fill="none" stroke="#344f62" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="58" cy="106" rx="8" ry="8" fill="#dca675" stroke="#b86235" stroke-width="1.7"/>
+    <ellipse cx="91" cy="106" rx="8" ry="8" fill="#92c5cd" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="120" cy="106" rx="8" ry="8" fill="#92c5cd" stroke="#344f62" stroke-width="1.7"/>
+    <path d="M80 95 L74 117" fill="none" stroke="#b86235" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
 </svg>

@@ -1,23 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Carbohydrate structure problems</title>
-  <desc id="desc">A worksheet with two linked sugar rings.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="structure-worksheet">
-      <rect x="24" y="20" width="112" height="120" rx="10" fill="#fff9eb" stroke="#472f48" stroke-width="4"/>
-      <path d="M60 82 L73 87 L90 81" fill="none" stroke="#472f48" stroke-width="4"/>
-      <g transform="translate(53 85) scale(0.63)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(101 85) scale(0.63)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e97d69" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <circle cx="74" cy="87" r="4.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2"/>
-      <path d="M45 45 H96 M45 115 H80" fill="none" stroke="#704e77" stroke-width="3.4"/>
-    </g>
-  </g>
+<title id="title">Locating the carbonyl of open-chain D-glucose</title>
+<desc id="desc">Fischer projection of D-glucose. The aldehyde is at the top. The four hydroxyl groups lie right, left, right and right.</desc>
+<!-- Original illustration. Evidence: 10.07.md problem 1; 10.02_assets/fischer_haworth_chair_and_wedge_dash_representations_of_glucose.webp. Horizontal bonds face the viewer; vertical ones face away. The carbonyl is marked in coral. -->
+<defs>
+
+</defs>
+<rect width="160" height="160" fill="#F8FAFC"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="open-chain-d-glucose">
+<path d="M81 34V122" fill="none" stroke="#344958" stroke-width="3"/>
+<text x="81" y="29" fill="#ae523f" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle">CHO</text>
+<text x="81" y="144" fill="#344958" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">CH&#x2082;OH</text>
+<path d="M59 48H103" fill="none" stroke="#344958" stroke-width="2.8"/>
+<text x="54" y="53" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">H</text>
+<text x="108" y="53" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">OH</text>
+<path d="M59 69H103" fill="none" stroke="#344958" stroke-width="2.8"/>
+<text x="54" y="74" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">HO</text>
+<text x="108" y="74" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">H</text>
+<path d="M59 90H103" fill="none" stroke="#344958" stroke-width="2.8"/>
+<text x="54" y="95" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">H</text>
+<text x="108" y="95" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">OH</text>
+<path d="M59 111H103" fill="none" stroke="#344958" stroke-width="2.8"/>
+<text x="54" y="116" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">H</text>
+<text x="108" y="116" fill="#344958" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">OH</text>
+</g>
+</g>
 </svg>

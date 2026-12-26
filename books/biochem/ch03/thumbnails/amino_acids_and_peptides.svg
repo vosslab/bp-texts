@@ -1,25 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">A curved chain of amino-acid residues</title>
-  <desc id="desc">Colored beads represent amino-acid residues joined along a single flexible peptide chain.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="amino_acids_and_peptides-title amino_acids_and_peptides-desc">
+  <title id="amino_acids_and_peptides-title">A glycine dipeptide</title>
+  <desc id="amino_acids_and_peptides-desc">Two glycine residues form a zigzag backbone with one internal amide. Blue atoms are nitrogen, slate atoms carbon and coral atoms oxygen. Hydrogens and terminal charge marks are omitted.</desc>
+  <!-- Original molecular illustration. Evidence: ch03/03.05.md, peptide bond formation; glycylglycine connectivity. Model: [NH3+]CC(=O)NCC(=O)[O-], RDKit ETKDGv3 seed 301, MMFF94. Atom IDs use zero-based input order including explicit hydrogens. Orthographic projection; screen-right and screen-down axes are (0.7255, 0.6844, 0.0731), (-0.6514, 0.6484, 0.3941). Positive depth points away. Peptide omega constrained to 180 degrees. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#dce4fe"/><stop offset="56%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></radialGradient>
-<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
-<radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
+    <radialGradient id="atom-C" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#a2b5c1"/>
+      <stop offset=".60" stop-color="#5a7284"/>
+      <stop offset="1" stop-color="#374957"/>
+    </radialGradient>
+    <radialGradient id="atom-N" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#8cc9ef"/>
+      <stop offset=".60" stop-color="#3984bb"/>
+      <stop offset="1" stop-color="#235982"/>
+    </radialGradient>
+    <radialGradient id="atom-O" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#ffad97"/>
+      <stop offset=".60" stop-color="#dc6558"/>
+      <stop offset="1" stop-color="#99473f"/>
+    </radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="chain-backbone">
-<path d="M25 110 C40 113 54 105 60 86 C65 70 60 55 72 45 C84 32 98 40 101 53 C105 69 88 86 97 99 C111 118 134 98 136 73" fill="none" stroke="#403a5e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M25 110 C40 113 54 105 60 86 C65 70 60 55 72 45 C84 32 98 40 101 53 C105 69 88 86 97 99 C111 118 134 98 136 73" fill="none" stroke="#7275b0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M39 110 C49 106 55 100 58 90 M109 106 Q125 105 131 92" fill="none" stroke="#c1caf7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-</g>
-<g id="amino-acid-residues">
-<circle cx="25" cy="110" r="12" fill="url(#gold-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-<circle cx="49" cy="101" r="10" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-<circle cx="62" cy="76" r="11" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-<circle cx="76" cy="41" r="12" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-<circle cx="100" cy="53" r="11" fill="url(#gold-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-<circle cx="95" cy="86" r="11" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-<circle cx="114" cy="106" r="12" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-<circle cx="136" cy="76" r="12" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2.25"/>
-</g>
+  <g id="chemical-bonds" stroke-linecap="round">
+    <path d="M20.13 140.00 L49.57 122.00" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M20.13 140.00 L49.57 122.00" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M49.57 122.00 L51.69 92.03" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M49.57 122.00 L51.69 92.03" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M53.47 87.36 L29.63 78.30" stroke="#476071" stroke-width="4.2"/>
+    <path d="M49.91 96.70 L26.07 87.64" stroke="#476071" stroke-width="4.2"/>
+    <path d="M51.69 92.03 L80.66 77.91" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M51.69 92.03 L80.66 77.91" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M80.66 77.91 L89.74 49.08" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M80.66 77.91 L89.74 49.08" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M89.74 49.08 L126.36 43.78" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M89.74 49.08 L126.36 43.78" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M130.89 45.90 L142.03 22.12" stroke="#476071" stroke-width="4.2"/>
+    <path d="M121.83 41.66 L132.97 17.88" stroke="#476071" stroke-width="4.2"/>
+    <path d="M126.36 43.78 L139.87 65.17" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M126.36 43.78 L139.87 65.17" stroke="#C0D1D6" stroke-width="5.0"/>
+  </g>
+  <g id="atoms-far-to-near">
+    <circle id="O7" cx="137.50" cy="20.00" r="7.25" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
+    <circle id="C5" cx="89.74" cy="49.08" r="8.00" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+    <circle id="C6" cx="126.36" cy="43.78" r="7.25" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+    <circle id="O3" cx="27.85" cy="82.97" r="7.25" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
+    <circle id="C2" cx="51.69" cy="92.03" r="7.25" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+    <circle id="N4" cx="80.66" cy="77.91" r="8.00" fill="url(#atom-N)" stroke="#235982" stroke-width="1.5"/>
+    <circle id="O8" cx="139.87" cy="65.17" r="8.00" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
+    <circle id="N0" cx="20.13" cy="140.00" r="8.00" fill="url(#atom-N)" stroke="#235982" stroke-width="1.5"/>
+    <circle id="C1" cx="49.57" cy="122.00" r="8.00" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+  </g>
 </svg>

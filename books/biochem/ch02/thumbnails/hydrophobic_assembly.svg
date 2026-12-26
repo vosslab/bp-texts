@@ -1,102 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Amphiphiles assembling into a micelle</title>
-  <desc id="desc">Single-tailed amphiphiles assemble into a micelle. Their polar heads face the surrounding water and their tails point into an internal hydrophobic core.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 160 160" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two phases in a separatory funnel</title>
+  <desc id="desc">A pear-shaped glass separatory funnel holds a golden upper layer above a blue aqueous layer, with a stopcock below.</desc>
+  <!-- Subject: books/biochem/ch02/02.07.md. Evidence: Opening section on oil, water and liquid-liquid extraction. Conceptual less-dense oil above an aqueous phase; colors distinguish phases. Separation is macroscopic. Original vector construction. -->
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#dce4fe"/><stop offset="56%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></radialGradient>
-<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
-<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#badce1"/>
+      <stop offset="25%" stop-color="#f4fcfd"/>
+      <stop offset="50%" stop-color="#e4f4f6"/>
+      <stop offset="75%" stop-color="#cde7eb"/>
+      <stop offset="100%" stop-color="#9ccbd3"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#64b6c8"/>
+      <stop offset="33.3333%" stop-color="#9ddce5"/>
+      <stop offset="66.6667%" stop-color="#77cad8"/>
+      <stop offset="100%" stop-color="#4199ad"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#edb251"/>
+      <stop offset="33.3333%" stop-color="#ffe3a1"/>
+      <stop offset="66.6667%" stop-color="#f9cc73"/>
+      <stop offset="100%" stop-color="#d59840"/>
+    </linearGradient>
+    <clipPath id="inside">
+      <path d="M70 22v11q0 6-8 9C40 50 34 65 43 80c7 12 27 23 34 36h6c7-13 27-24 34-36 9-15 3-30-19-38q-8-3-8-9V22Z"/>
+    </clipPath>
   </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="free-amphiphiles-and-water">
-<g transform="translate(28 46) rotate(15) scale(0.98)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(21 98) rotate(25) scale(0.9)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<line x1="39" y1="75" x2="58" y2="77" stroke="#595987" stroke-width="2.4" stroke-linecap="round" />
-<path d="M 53.907 71.944 L 58 77 L 52.944 81.093" fill="none" stroke="#595987" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-<g transform="translate(43 128) scale(0.46) rotate(12)">
-<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
-<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
-<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.8"/>
-<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
-<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
-</g>
-<g transform="translate(124 22) scale(0.46) rotate(-3)">
-<line x1="0" y1="0" x2="12.244" y2="-15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
-<line x1="0" y1="0" x2="12.244" y2="15.814" stroke="#403a5e" stroke-width="3.1" stroke-linecap="round" />
-<circle cx="0" cy="0" r="10.5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.8"/>
-<circle cx="12.244" cy="-15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
-<circle cx="12.244" cy="15.814" r="5.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.55"/>
-</g>
-</g>
-<g id="micelle-cutaway">
-<ellipse cx="104" cy="83" rx="34" ry="39" fill="#f5d796" stroke="#403a5e" stroke-width="2.3"/>
-<ellipse cx="102" cy="78" rx="22" ry="24" fill="#ffe8af" stroke="none" stroke-width="2"/>
-<g transform="translate(104 42) rotate(0) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(122 47.359) rotate(30) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(135.177 62) rotate(60) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(140 82) rotate(90) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(135.177 102) rotate(120) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(122 116.641) rotate(150) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(104 122) rotate(180) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(86 116.641) rotate(210) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(72.823 102) rotate(240) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(68 82) rotate(270) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(72.823 62) rotate(300) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-<g transform="translate(86 47.359) rotate(330) scale(0.94)">
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M0 0 C-1 8 5 12 0 17 S-3 23 0 28" fill="none" stroke="#ee7968" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="0" cy="0" r="5.8" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-</g>
-</g>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="drain">
+    <path d="M76 117v30l6-3 2-27Z" fill="url(#glass)" stroke="#355267" stroke-width="1.8"/>
+    <path d="M77 133v11" fill="none" stroke="#effcfc" stroke-width="1.6"/>
+  </g>
+  <g id="glass-reservoir">
+    <path d="M67 19 L67 31 Q67 35 61 38 C36 46 30 64 40 81 C47 94 66 104 74 116 L75 120 L85 120 L86 116 C94 104 113 94 120 81 C130 64 124 46 99 38 Q93 35 93 31 L93 19Z" fill="url(#glass)" stroke="#355267" stroke-width="2.1"/>
+  </g>
+  <g id="separated-liquids">
+    <g clip-path="url(#inside)">
+      <path d="M29 55h102v67H29Z" fill="url(#gold)" stroke="none" stroke-width="1.8"/>
+      <ellipse cx="80" cy="56" rx="39" ry="6.9" fill="#ffe5ae" stroke="#cc9d55" stroke-width="1.2"/>
+      <path d="M32 77Q78 91 128 77v45H32Z" fill="url(#liquid)" stroke="none" stroke-width="1.8"/>
+      <ellipse cx="80" cy="77" rx="41" ry="7.5" fill="#a7d9dd" stroke="#5396a4" stroke-width="1.45"/>
+      <path d="M41 78q37 13 77 0" fill="none" stroke="#effbf4" stroke-width="1.3"/>
+    </g>
+  </g>
+  <g id="glass-fittings">
+    <ellipse cx="80" cy="19" rx="16" ry="3.8" fill="#d4edf0" stroke="#355267" stroke-width="1.8"/>
+    <ellipse cx="80" cy="19" rx="12.7" ry="2" fill="#8abac4" stroke="none" stroke-width="1.6"/>
+    <path d="M57 46Q39 56 43 70" fill="none" stroke="#fff" stroke-width="3.0"/>
+    <path d="M48 84Q54 92 67 100" fill="none" stroke="#def5f6" stroke-width="2.0"/>
+    <path d="M66 119 L94 119 Q97 121 94 125H66Z" fill="#c8e1e5" stroke="#355267" stroke-width="1.7"/>
+    <path d="M66 117v11 M94 122l10-1v-6h5v9l-14 1" fill="none" stroke="#355267" stroke-width="2.4"/>
+  </g>
 </svg>

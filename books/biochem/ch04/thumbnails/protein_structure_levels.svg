@@ -1,36 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-  <title id="title">Levels of protein structure</title>
-  <desc id="desc">A residue sequence, alpha helix, folded chain, and four-part assembly show the four levels. Original illustration.</desc>
-  <defs><linearGradient id="coil-face" x2="100%" y2="0%"><stop offset="0%" stop-color="#b2c4f5"/><stop offset="48%" stop-color="#7b85c3"/><stop offset="100%" stop-color="#64669a"/></linearGradient><linearGradient id="coil-back" x2="100%" y2="0%"><stop offset="0%" stop-color="#767fb3"/><stop offset="100%" stop-color="#5a5681"/></linearGradient></defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-  <g id="illustration">
-<g id="primary-structure">
-  <path d="M17 38 L31 31 45 38 59 31" fill="none" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="17" cy="38" r="5" fill="#a2aede" stroke="#3e3959" stroke-width="3"/>
-  <circle cx="31" cy="31" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="3"/>
-  <circle cx="45" cy="38" r="5" fill="#edbd59" stroke="#3e3959" stroke-width="3"/>
-  <circle cx="59" cy="31" r="5" fill="#a2aede" stroke="#3e3959" stroke-width="3"/>
-</g>
-<g id="secondary-structure">
-  <g transform="translate(102 18) rotate(-12) scale(.56)" stroke="#3e3959" stroke-width="2.4" stroke-linejoin="round">
-<path d="M0 0 C0 10 33 11 42 18 v-10 C31 1 0 0 0 -10 Z" fill="url(#coil-back)"/>
-<path d="M0 30 C0 40 33 41 42 48 v-10 C31 31 0 30 0 20 Z" fill="url(#coil-back)"/>
-<path d="M0 60 C0 70 33 71 42 78 v-10 C31 61 0 60 0 50 Z" fill="url(#coil-back)"/>
-<path d="M42 8 C54 20 0 21 0 30 v-10 C0 11 51 15 42 8 Z" fill="url(#coil-face)"/>
-<path d="M42 38 C54 50 0 51 0 60 v-10 C0 41 51 45 42 38 Z" fill="url(#coil-face)"/>
-<path d="M42 68 C54 80 0 81 0 90 v-10 C0 71 51 75 42 68 Z" fill="url(#coil-face)"/>
-</g>
-</g>
-<g id="tertiary-structure">
-  <path d="M21 128 C10 114 19 95 31 94 C41 94 25 124 42 128 C53 129 54 103 46 98 C39 93 29 108 25 115" fill="none" stroke="#3e3959" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M21 128 C10 114 19 95 31 94 C41 94 25 124 42 128 C53 129 54 103 46 98 C39 93 29 108 25 115" fill="none" stroke="#919bd2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="quaternary-structure">
-  <path d="M113 88 C96 79 85 95 95 108 C84 122 100 135 113 125
-    C127 137 144 124 133 108 C144 95 127 83 113 88Z" fill="#a2addd" stroke="#3e3959" stroke-width="3"/>
-  <path d="M113 88 C105 98 123 106 113 113 C107 118 109 123 113 125" fill="none" stroke="#3e3959" stroke-width="3"/>
-  <path d="M95 108 C108 101 119 118 133 108" fill="none" stroke="#3e3959" stroke-width="3"/>
-  <path d="M99 98 C102 92 107 94 109 98 M120 117 C126 120 128 117 128 114" fill="none" stroke="#d1dffb" stroke-width="3" stroke-linecap="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Disulfide connectivity of insulin</title>
+  <desc id="desc">Two peptide chains of 21 and 30 residues are linked by two gold disulfides. A third bridge connects two sites on the upper chain.</desc>
+  <!-- Connectivity from SSBOND records of 2HIU, human insulin A6-A11, A7-B7 and A20-B19. Each bead represents one amino acid. Chain maps run N to C from left to right; conformation schematic. Source: https://www.rcsb.org/structure/2HIU. -->
+  <defs>
+    <linearGradient id="residue-A" x2="85%" y2="95%">
+      <stop offset="0.00" stop-color="#dcf1ec"/>
+      <stop offset="0.50" stop-color="#9fcfd0"/>
+      <stop offset="1.00" stop-color="#598e9c"/>
+    </linearGradient>
+    <linearGradient id="residue-B" x2="85%" y2="95%">
+      <stop offset="0.00" stop-color="#f5d8b3"/>
+      <stop offset="0.50" stop-color="#d9a085"/>
+      <stop offset="1.00" stop-color="#a77366"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="insulin-A">
+    <path d="M16.00 68.00 L21.70 68.32 L27.40 68.48 L33.10 68.33 L38.80 67.77 L44.50 66.78 L50.20 65.38 L55.90 63.66 L61.60 61.79 L67.30 59.96 L73.00 58.37 L78.70 57.24 L84.40 56.74 L90.10 56.97 L95.80 57.99 L101.50 59.75 L107.20 62.16 L112.90 65.04 L118.60 68.15 L124.30 71.25 L130.00 74.09" fill="none" stroke="#374c60" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="16.00" cy="68.00" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="21.70" cy="68.32" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="27.40" cy="68.48" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="33.10" cy="68.33" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="38.80" cy="67.77" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="44.50" cy="66.78" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="50.20" cy="65.38" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="55.90" cy="63.66" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="61.60" cy="61.79" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="67.30" cy="59.96" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="73.00" cy="58.37" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="78.70" cy="57.24" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="84.40" cy="56.74" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="90.10" cy="56.97" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="95.80" cy="57.99" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="101.50" cy="59.75" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="107.20" cy="62.16" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="112.90" cy="65.04" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="118.60" cy="68.15" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="124.30" cy="71.25" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+    <ellipse cx="130.00" cy="74.09" rx="3.9" ry="5.7" fill="url(#residue-A)" stroke="#58707b" stroke-width="0.83"/>
+  </g>
+  <g id="insulin-B">
+    <path d="M16.00 100.00 L20.45 102.97 L24.90 105.79 L29.34 108.35 L33.79 110.52 L38.24 112.22 L42.69 113.37
+        L47.14 113.95 L51.59 113.95 L56.03 113.41 L60.48 112.39 L64.93 110.97 L69.38 109.27 L73.83 107.39
+        L78.28 105.46 L82.72 103.60 L87.17 101.91 L91.62 100.47 L96.07 99.36 L100.52 98.60 L104.97 98.21
+        L109.41 98.15 L113.86 98.39 L118.31 98.85 L122.76 99.44 L127.21 100.06 L131.66 100.63 L136.10 101.03
+        L140.55 101.20 L145.00 101.06" fill="none" stroke="#374c60" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="16.00" cy="100.00" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="20.45" cy="102.97" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="24.90" cy="105.79" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="29.34" cy="108.35" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="33.79" cy="110.52" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="38.24" cy="112.22" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="42.69" cy="113.37" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="47.14" cy="113.95" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="51.59" cy="113.95" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="56.03" cy="113.41" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="60.48" cy="112.39" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="64.93" cy="110.97" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="69.38" cy="109.27" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="73.83" cy="107.39" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="78.28" cy="105.46" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="82.72" cy="103.60" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="87.17" cy="101.91" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="91.62" cy="100.47" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="96.07" cy="99.36" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="100.52" cy="98.60" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="104.97" cy="98.21" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="109.41" cy="98.15" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="113.86" cy="98.39" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="118.31" cy="98.85" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="122.76" cy="99.44" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="127.21" cy="100.06" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="131.66" cy="100.63" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="136.10" cy="101.03" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="140.55" cy="101.20" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+    <ellipse cx="145.00" cy="101.06" rx="3.9" ry="5.7" fill="url(#residue-B)" stroke="#80695e" stroke-width="0.83"/>
+  </g>
+  <g id="disulfide-1">
+    <path d="M44.50 66.78 C39.5 28 75.0 26 73.00 58.37" fill="none" stroke="#374c60" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M44.50 66.78 C39.5 28 75.0 26 73.00 58.37" fill="none" stroke="#d99c49" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="44.5" cy="66.8" rx="2.5" ry="2.5" fill="#f7d691" stroke="#946e44" stroke-width="1"/>
+    <ellipse cx="73.0" cy="58.4" rx="2.5" ry="2.5" fill="#f7d691" stroke="#946e44" stroke-width="1"/>
+  </g>
+  <g id="disulfide-2">
+    <path d="M50.20 65.38 C50.2 77.4 42.7 99.4 42.69 113.37" fill="none" stroke="#374c60" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M50.20 65.38 C50.2 77.4 42.7 99.4 42.69 113.37" fill="none" stroke="#d99c49" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="50.2" cy="65.4" rx="2.5" ry="2.5" fill="#f7d691" stroke="#946e44" stroke-width="1"/>
+    <ellipse cx="42.7" cy="113.4" rx="2.5" ry="2.5" fill="#f7d691" stroke="#946e44" stroke-width="1"/>
+  </g>
+  <g id="disulfide-3">
+    <path d="M124.30 71.25 C124.3 83.3 96.1 85.4 96.07 99.36" fill="none" stroke="#374c60" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M124.30 71.25 C124.3 83.3 96.1 85.4 96.07 99.36" fill="none" stroke="#d99c49" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="124.3" cy="71.3" rx="2.5" ry="2.5" fill="#f7d691" stroke="#946e44" stroke-width="1"/>
+    <ellipse cx="96.1" cy="99.4" rx="2.5" ry="2.5" fill="#f7d691" stroke="#946e44" stroke-width="1"/>
   </g>
 </svg>

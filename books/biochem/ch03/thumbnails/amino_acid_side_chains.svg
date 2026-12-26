@@ -1,31 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Three distinct amino-acid side chains</title>
-  <desc id="desc">Valine&#8217;s forked hydrocarbon, phenylalanine&#8217;s benzyl ring, and serine&#8217;s hydroxymethyl group extend from separate alpha-carbon anchors.</desc>
-  <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
-<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
-<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
-  </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="valine-phenylalanine-and-serine">
-<path d="M15 90 H145" fill="none" stroke="#bec4de" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
-<ellipse cx="31" cy="99" rx="19" ry="18" fill="#d7dffb" stroke="none" stroke-width="2"/>
-<ellipse cx="79" cy="99" rx="19" ry="18" fill="#d7dffb" stroke="none" stroke-width="2"/>
-<ellipse cx="129" cy="99" rx="19" ry="18" fill="#d7dffb" stroke="none" stroke-width="2"/>
-<path d="M31 94 L31 72 L20 59 M31 72 L43 58" fill="none" stroke="#403a5e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M79 93 L79 76 L86 67" fill="none" stroke="#403a5e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
-<g transform="translate(86 54) rotate(90)">
-<polygon points="13,0 6.5,11.258 -6.5,11.258 -13,0 -6.5,-11.258 6.5,-11.258" fill="none" stroke="#403a5e" stroke-linejoin="round" stroke-width="3"/>
-<line x1="9.23" y1="0" x2="4.615" y2="7.993" stroke="#403a5e" stroke-width="1.6" stroke-linecap="round" />
-<line x1="-4.615" y1="7.993" x2="-9.23" y2="0" stroke="#403a5e" stroke-width="1.6" stroke-linecap="round" />
-<line x1="-4.615" y1="-7.993" x2="4.615" y2="-7.993" stroke="#403a5e" stroke-width="1.6" stroke-linecap="round" />
-</g>
-<path d="M129 94 L129 73 L138 61" fill="none" stroke="#403a5e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="31" cy="94" r="8.5" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.8"/>
-<circle cx="79" cy="94" r="8.5" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.8"/>
-<circle cx="129" cy="94" r="8.5" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.8"/>
-<circle cx="138" cy="61" r="6" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.5"/>
-<line x1="141" y1="56" x2="145" y2="51" stroke="#403a5e" stroke-width="2" stroke-linecap="round" />
-<circle cx="146" cy="50" r="3.5" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.2"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="indole-title indole-desc">
+  <title id="indole-title">Tryptophan&#x2019;s indole side chain</title>
+  <desc id="indole-desc">A six-membered benzene ring shares an edge with a five-membered ring containing NH. Four double bonds mark the indole system. The five-membered ring connects through a methylene carbon to the labeled alpha carbon.</desc>
+  <!-- Original planar skeletal diagram of N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O.
+       Evidence: ch03/03.04_assets/tryptophan_structure.webp. Indole is shown as one
+       Kekule contributor. C3 bears the side chain, N1 bears hydrogen. Only the
+       alpha carbon of the backbone is shown; its other substituents are omitted. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g fill="none" stroke="#3b5567" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round">
+    <path id="benzene-ring" d="M12 82 L39 61 L74 74 L79 111 L50 132 L17 118 Z"/>
+    <path id="pyrrole-ring" d="M74 74 L107 59 L134 83 L123 102 M109 115 L79 111"/>
+    <path id="methylene-link" d="M107 59 L110 27 L126 21"/>
+    <path id="benzene-double-bonds" d="M40 70 L66 80 M21 86 L25 112 M51 122 L70 108"/>
+    <path id="pyrrole-double-bond" d="M106 69 L124 85"/>
+  </g>
+  <text x="111" y="122" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#296893">NH</text>
+  <text x="128" y="24" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#3b5567">C<tspan dy="3" font-size="12">&#x3B1;</tspan></text>
 </svg>

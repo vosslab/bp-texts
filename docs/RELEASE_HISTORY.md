@@ -12,8 +12,7 @@
 - Added unit-first breadcrumbs and navigation cards with short summaries. Unit and chapter
   cards show square illustrations and links to all the topics below them. The muted purple
   theme uses a distinct accent for each unit.
-- Reviewed previews for 145 numbered pages. Lessons include summaries for 475 inline headings
-  and 115 square SVG thumbnails for unit, chapter, and section introductions.
+- Reviewed previews for 145 numbered pages. Lessons include summaries for 475 inline headings.
   [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - Split sections 1.4.5 and 1.5.1 into four topic pages each, bringing the book to 30 standalone
   subsections.
@@ -25,8 +24,9 @@
   Credits and licenses page identifies the source authors, works, and applicable section and
   item terms, including noncommercial restrictions and unresolved terms.
   [FILE_FORMATS.md](FILE_FORMATS.md).
-- Documented the sources, changes, and reuse terms for 25 adapted thumbnails, including Servier
-  Medical Art assets located through Bioicons.
+- Replaced all 115 unit, chapter, and section thumbnails with original illustrations. The
+  [artwork credits](../books/biochem/credits.md#thumbnail-artwork) identify the structure
+  records, chemical models, and lesson examples behind the drawings.
 - Revised the adoption guide with assignable examples and optional Biology Problems homework.
   Added an instructor FAQ and a guide to companion resources.
   [../README.md](../README.md), [FAQ.md](FAQ.md), and [RELATED_PROJECTS.md](RELATED_PROJECTS.md)

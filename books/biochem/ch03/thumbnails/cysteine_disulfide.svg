@@ -1,29 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Covalent sulfur&#8211;sulfur bond between cysteine residues</title>
-  <desc id="desc">A solid bond between two gold sulfur atoms links two cysteine side chains. Each sulfur attaches to its peptide backbone through a methylene group.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="cysteine_disulfide-title cysteine_disulfide-desc">
+  <title id="cysteine_disulfide-title">The cystine bridge</title>
+  <desc id="cysteine_disulfide-desc">Two amber sulfur atoms link cysteine side chains. A methylene carbon with two white hydrogens separates each sulfur from its alpha carbon. The rest of each residue is outside this detail.</desc>
+  <!-- Original molecular illustration. Evidence: ch03/03.03.md, oxidized cysteine connectivity. Model: N[C@@H](CSSC[C@H](N)C(=O)O)C(=O)O, RDKit ETKDGv3 seed 301, MMFF94. Atom IDs use zero-based input order including explicit hydrogens. Orthographic projection; screen-right and screen-down axes are (0.5890, -0.7893, -0.1735), (-0.7784, -0.4964, -0.3843). Positive depth points away.  -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
-<radialGradient id="gold-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#fff3b7"/><stop offset="56%" stop-color="#e9b64f"/><stop offset="100%" stop-color="#b57a27"/></radialGradient>
+    <radialGradient id="atom-C" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#a2b5c1"/>
+      <stop offset=".60" stop-color="#5a7284"/>
+      <stop offset="1" stop-color="#374957"/>
+    </radialGradient>
+    <radialGradient id="atom-H" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".60" stop-color="#ecf2f2"/>
+      <stop offset="1" stop-color="#bac9cd"/>
+    </radialGradient>
+    <radialGradient id="atom-S" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#ffde7d"/>
+      <stop offset=".60" stop-color="#e8aa3e"/>
+      <stop offset="1" stop-color="#ae7029"/>
+    </radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="adjacent-peptide-backbones">
-<path d="M18 68 Q27 51 44 48 T67 23 M143 101 Q130 122 110 119 T92 141" fill="none" stroke="#403a5e" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M18 68 Q27 51 44 48 T67 23" fill="none" stroke="#7275b0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M143 101 Q130 122 110 119 T92 141" fill="none" stroke="#ee7968" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M20 63 Q33 49 44 47 M140 105 Q131 116 123 116" fill="none" stroke="#fcfdff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-</g>
-<g id="covalent-disulfide">
-<line x1="44" y1="48" x2="50" y2="73" stroke="#403a5e" stroke-width="5.7" stroke-linecap="round" />
-<line x1="50" y1="73" x2="68" y2="90" stroke="#403a5e" stroke-width="5.7" stroke-linecap="round" />
-<line x1="68" y1="90" x2="96" y2="68" stroke="#403a5e" stroke-width="7.2" stroke-linecap="round" />
-<line x1="68" y1="90" x2="96" y2="68" stroke="#e9b64f" stroke-width="3.4" stroke-linecap="round" />
-<line x1="96" y1="68" x2="110" y2="87" stroke="#403a5e" stroke-width="5.7" stroke-linecap="round" />
-<line x1="110" y1="87" x2="110" y2="119" stroke="#403a5e" stroke-width="5.7" stroke-linecap="round" />
-<circle cx="44" cy="48" r="7.3" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="50" cy="73" r="7.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="110" cy="87" r="7.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="110" cy="119" r="7.3" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="68" cy="90" r="11.6" fill="url(#gold-sphere)" stroke="#403a5e" stroke-width="2.4"/>
-<circle cx="96" cy="68" r="11.6" fill="url(#gold-sphere)" stroke="#403a5e" stroke-width="2.4"/>
-</g>
+  <g id="chemical-bonds" stroke-linecap="round">
+    <path d="M33.34 96.78 L47.43 119.78" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M33.34 96.78 L47.43 119.78" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M47.43 119.78 L69.26 98.76" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M47.43 119.78 L69.26 98.76" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M69.26 98.76 L113.17 82.78" stroke="#4C6273" stroke-width="8.7"/>
+    <path d="M69.26 98.76 L113.17 82.78" stroke="#E6A64E" stroke-width="7"/>
+    <path d="M113.17 82.78 L103.56 39.63" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M113.17 82.78 L103.56 39.63" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M103.56 39.63 L128.72 25.31" stroke="#4C6273" stroke-width="6.7"/>
+    <path d="M103.56 39.63 L128.72 25.31" stroke="#C0D1D6" stroke-width="5.0"/>
+    <path d="M47.43 119.78 L27.10 133.55" stroke="#4C6273" stroke-width="5.2"/>
+    <path d="M47.43 119.78 L27.10 133.55" stroke="#C0D1D6" stroke-width="3.5"/>
+    <path d="M47.43 119.78 L63.86 138.87" stroke="#4C6273" stroke-width="5.2"/>
+    <path d="M47.43 119.78 L63.86 138.87" stroke="#C0D1D6" stroke-width="3.5"/>
+    <path d="M103.56 39.63 L103.37 24.87" stroke="#4C6273" stroke-width="5.2"/>
+    <path d="M103.56 39.63 L103.37 24.87" stroke="#C0D1D6" stroke-width="3.5"/>
+    <path d="M103.56 39.63 L78.53 38.56" stroke="#4C6273" stroke-width="5.2"/>
+    <path d="M103.56 39.63 L78.53 38.56" stroke="#C0D1D6" stroke-width="3.5"/>
+  </g>
+  <g id="atoms-far-to-near">
+    <circle id="S3" cx="69.26" cy="98.76" r="12.43" fill="url(#atom-S)" stroke="#ae7029" stroke-width="1.5"/>
+    <circle id="H19" cx="103.37" cy="24.87" r="6.82" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+    <circle id="S4" cx="113.17" cy="82.78" r="12.43" fill="url(#atom-S)" stroke="#ae7029" stroke-width="1.5"/>
+    <circle id="H17" cx="27.10" cy="133.55" r="6.82" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+    <circle id="C5" cx="103.56" cy="39.63" r="11.00" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+    <circle id="C2" cx="47.43" cy="119.78" r="11.00" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+    <circle id="H20" cx="78.53" cy="38.56" r="6.82" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+    <circle id="H18" cx="63.86" cy="138.87" r="6.82" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+    <circle id="C6" cx="128.72" cy="25.31" r="11.00" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+    <circle id="C1" cx="33.34" cy="96.78" r="11.00" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+  </g>
 </svg>

@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">Affinity chromatography</title><desc id="desc">A target binds an immobilized ligand. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><rect x="52" y="24" width="56" height="102" rx="4" fill="#fff7e5" stroke="#3e3959" stroke-width="3"/><rect x="57" y="39" width="46" height="74" rx="1" fill="#c1ccf3" stroke="#6970aa" stroke-width="3"/><path d="M68 72 v-8 m-5 -4 l5 4 5 -4" fill="none" stroke="#6970aa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M91 72 v-8 m-5 -4 l5 4 5 -4" fill="none" stroke="#6970aa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M68 99 v-8 m-5 -4 l5 4 5 -4" fill="none" stroke="#6970aa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M91 99 v-8 m-5 -4 l5 4 5 -4" fill="none" stroke="#6970aa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 58 Q80 48 86 58 L83 64 H77 Z" fill="#ef806d" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="48" r="4" fill="#edbd59" stroke="#3e3959" stroke-width="2"/><path d="M68 126 v8 h24 v-8 M80 134 v12" fill="none" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="149" r="3" fill="#ef806d" stroke="#3e3959" stroke-width="1"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title description">
+  <title id="title">ATP tethered to an affinity bead</title>
+  <desc id="description">ATP extends from the curved face of a porous support. A spacer connects the ribose to the bead, leaving the base and phosphate chain exposed.</desc>
+  <!-- Original illustration for books/biochem/ch05/05.08.md.
+  https://www.rcsb.org/structure/1ATP (wwPDB coordinates, CC0).
+  ATP E 355 only. The adenine base is on the left. The spacer at O2' and the resin are schematic.
+  The original complex does not contain the support. See the ATP affinity resin example on page 15 of
+  https://d1lqgfmy9cwjff.cloudfront.net/bio/literature/je03.pdf#page=15
+  Heavy-atom connectivity from CONECT. Bond orders, hydrogens and charges omitted.
+  Orthographic view, illustrate XYZ angles [28, 66, 90] degrees, 9.3500 SVG units per angstrom.
+  -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <defs>
+    <radialGradient id="matrix" cx=".38" cy=".12" r=".73">
+      <stop stop-color="#d8f2ed"/>
+      <stop offset=".62" stop-color="#96c4c0"/>
+      <stop offset="1" stop-color="#518386"/>
+    </radialGradient>
+    <linearGradient id="cavity" x2="0" y2="1">
+      <stop stop-color="#396770"/>
+      <stop offset="1" stop-color="#84b8b5"/>
+    </linearGradient>
+  </defs>
+  <g id="affinity-resin">
+    <path d="M-2 156 Q80 93 162 156 V164 H-2Z" fill="url(#matrix)" stroke="#395d62" stroke-width="2.4"/>
+    <path d="M14 148 Q41 130 68 130" fill="none" stroke="#f0ffff" stroke-width="3" stroke-linecap="round"/>
+    <g fill="url(#cavity)" stroke="#caeae4" stroke-width="1.5">
+      <ellipse cx="24" cy="154" rx="12" ry="4" transform="rotate(-22 24 154)"/>
+      <ellipse cx="54" cy="142" rx="9" ry="4" transform="rotate(-10 54 142)"/>
+      <ellipse cx="73" cy="156" rx="14" ry="7"/>
+      <ellipse cx="96" cy="139" rx="10" ry="4" transform="rotate(8 96 139)"/>
+      <ellipse cx="121" cy="151" rx="12" ry="5" transform="rotate(18 121 151)"/>
+    </g>
+  </g>
+  <!-- Projection -->
+  <path id="spacer" d="M79 130 L69 117 L71.8 101.1" stroke="#365f67" stroke-width="5" stroke-linejoin="round" fill="none"/>
+  <g id="ligand" stroke-linecap="round" fill="none">
+    <path d="M137.4 44.7 L145.9 47.5 M137.4 44.7 L137.7 54.7 M137.4 44.7 L140.7 33.1 M137.4 44.7 L123.4 43.0 M114.3 31.7 L114.4 23.6 M114.3 31.7 L116.6 25.8 M114.3 31.7 L123.4 43.0 M114.3 31.7 L101.4 38.5 M94.0 44.6 L88.9 34.6 M94.0 44.6 L102.5 53.2 M94.0 44.6 L101.4 38.5 M94.0 44.6 L83.6 52.7 M83.6 52.7 L88.6 64.0 M88.6 64.0 L81.2 75.7 M81.2 75.7 L68.0 72.7 M81.2 75.7 L82.7 81.1 M68.0 72.7 L61.3 81.4 M82.7 81.1 L94.1 87.5 M82.7 81.1 L70.9 89.2 M70.9 89.2 L71.8 101.1 M70.9 89.2 L61.3 81.4 M61.3 81.4 L53.0 74.3 M53.0 74.3 L56.3 62.8 M53.0 74.3 L41.5 76.7 M56.3 62.8 L47.9 57.4 M47.9 57.4 L38.1 65.7 M38.1 65.7 L26.2 65.4 M38.1 65.7 L41.5 76.7 M26.2 65.4 L22.1 56.0 M26.2 65.4 L18.9 75.7 M18.9 75.7 L22.9 85.2 M22.9 85.2 L33.7 86.3 M33.7 86.3 L41.5 76.7" stroke="#f8fafc" stroke-width="8.5"/>
+    <path d="M137.4 44.7 L145.9 47.5 M137.4 44.7 L137.7 54.7 M137.4 44.7 L140.7 33.1 M137.4 44.7 L123.4 43.0 M114.3 31.7 L114.4 23.6 M114.3 31.7 L116.6 25.8 M114.3 31.7 L123.4 43.0 M114.3 31.7 L101.4 38.5 M94.0 44.6 L88.9 34.6 M94.0 44.6 L102.5 53.2 M94.0 44.6 L101.4 38.5 M94.0 44.6 L83.6 52.7 M83.6 52.7 L88.6 64.0 M88.6 64.0 L81.2 75.7 M81.2 75.7 L68.0 72.7 M81.2 75.7 L82.7 81.1 M68.0 72.7 L61.3 81.4 M82.7 81.1 L94.1 87.5 M82.7 81.1 L70.9 89.2 M70.9 89.2 L71.8 101.1 M70.9 89.2 L61.3 81.4 M61.3 81.4 L53.0 74.3 M53.0 74.3 L56.3 62.8 M53.0 74.3 L41.5 76.7 M56.3 62.8 L47.9 57.4 M47.9 57.4 L38.1 65.7 M38.1 65.7 L26.2 65.4 M38.1 65.7 L41.5 76.7 M26.2 65.4 L22.1 56.0 M26.2 65.4 L18.9 75.7 M18.9 75.7 L22.9 85.2 M22.9 85.2 L33.7 86.3 M33.7 86.3 L41.5 76.7" stroke="#432c2c" stroke-width="6.5"/>
+    <path d="M137.4 44.7 L145.9 47.5 M137.4 44.7 L137.7 54.7 M137.4 44.7 L140.7 33.1 M137.4 44.7 L123.4 43.0 M114.3 31.7 L114.4 23.6 M114.3 31.7 L116.6 25.8 M114.3 31.7 L123.4 43.0 M114.3 31.7 L101.4 38.5 M94.0 44.6 L88.9 34.6 M94.0 44.6 L102.5 53.2 M94.0 44.6 L101.4 38.5 M94.0 44.6 L83.6 52.7 M83.6 52.7 L88.6 64.0 M88.6 64.0 L81.2 75.7 M81.2 75.7 L68.0 72.7 M81.2 75.7 L82.7 81.1 M68.0 72.7 L61.3 81.4 M82.7 81.1 L94.1 87.5 M82.7 81.1 L70.9 89.2 M70.9 89.2 L71.8 101.1 M70.9 89.2 L61.3 81.4 M61.3 81.4 L53.0 74.3 M53.0 74.3 L56.3 62.8 M53.0 74.3 L41.5 76.7 M56.3 62.8 L47.9 57.4 M47.9 57.4 L38.1 65.7 M38.1 65.7 L26.2 65.4 M38.1 65.7 L41.5 76.7 M26.2 65.4 L22.1 56.0 M26.2 65.4 L18.9 75.7 M18.9 75.7 L22.9 85.2 M22.9 85.2 L33.7 86.3 M33.7 86.3 L41.5 76.7" stroke="#da7723" stroke-width="3.6"/>
+    <circle cx="22.1" cy="56.0" r="4" fill="#366497" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="18.9" cy="75.7" r="4" fill="#366497" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="47.9" cy="57.4" r="4" fill="#366497" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="33.7" cy="86.3" r="4" fill="#366497" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="88.9" cy="34.6" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="102.5" cy="53.2" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="137.7" cy="54.7" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="53.0" cy="74.3" r="4" fill="#366497" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="94.1" cy="87.5" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="140.7" cy="33.1" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="94.0" cy="44.6" r="5" fill="#ed8828" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="114.4" cy="23.6" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="71.8" cy="101.1" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="137.4" cy="44.7" r="5" fill="#ed8828" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="83.6" cy="52.7" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="123.4" cy="43.0" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="68.0" cy="72.7" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="101.4" cy="38.5" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="114.3" cy="31.7" r="5" fill="#ed8828" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="145.9" cy="47.5" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="116.6" cy="25.8" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+  </g>
+</svg>

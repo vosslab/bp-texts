@@ -1,6 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Thermodynamics</title>
-<desc id="desc">A ball moves down a stepped energy landscape. Original simplified conceptual illustration; shapes are schematic and not to molecular scale.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g><path d="M24 48 L57 48 L57 72 L90 72 L90 96 L130 96 L130 128 L24 128 Z" fill="#c1bbe5" stroke="#423450" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="40" cy="36" r="12" fill="#f17a68" stroke="#423450" stroke-width="3"/><path d="M58 51 L81 69" fill="none" stroke="#7f72a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M72.1 68.0 L81 69 L77.9 60.6" fill="none" stroke="#7f72a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M91 76 L117 94" fill="none" stroke="#7f72a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M108.0 93.5 L117 94 L113.4 85.8" fill="none" stroke="#7f72a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Ice melting into liquid water</title>
+  <desc id="desc">A translucent ice cube with rounded corners stands in its spreading meltwater. Its three facets contrast with the thin, irregular water surface.</desc>
+  <!-- Original vector construction. Source: ch06/06.05.md, Figure 1 and the ice-melting example. Original macroscopic view; the puddle and the solid are two phases of water. -->
+  <defs>
+    <linearGradient id="ice-top" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9ffff"/>
+      <stop offset="100%" stop-color="#a8d8e6"/>
+    </linearGradient>
+    <linearGradient id="ice-front" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d5f3f5"/>
+      <stop offset="100%" stop-color="#78b8cc"/>
+    </linearGradient>
+    <linearGradient id="ice-side" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9bccd9"/>
+      <stop offset="100%" stop-color="#518ba5"/>
+    </linearGradient>
+    <linearGradient id="water" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b9e7ea"/>
+      <stop offset="100%" stop-color="#80bed1"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="meltwater">
+    <path d="M18 106 C23 98 42 101 49 95 C58 87 88 88 97 91 C107 93 115 88 125 93 C133 98 130 104 140 108 C150 113 144 121 131 123 C114 126 111 136 94 134 C76 133 69 140 50 136 C39 133 26 136 21 128 C17 122 8 119 13 112 Z" fill="url(#water)" stroke="#558b9e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M28 125 C36 131 47 126 56 131 M115 119 Q134 117 137 113" fill="none" stroke="#e1f6f8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="ice-crystal">
+    <path d="M34 45 Q32 42 38 38 L78 21 Q83 19 89 22 L119 37 Q125 39 125 47 L120 95 Q120 101 114 104 L82 119 Q77 122 70 119 L38 105 Q32 103 32 96 Z" fill="url(#ice-front)" stroke="#344f62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M77 66 Q78 60 84 58 L123 42 L119 96 Q119 101 115 103 L81 118 Q78 119 77 115 Z" fill="url(#ice-side)" stroke="#6895a6" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M37 40 L78 23 Q83 21 88 23 L119 38 Q123 40 118 43 L82 59 Q78 61 73 59 L39 45 Q33 43 37 40 Z" fill="url(#ice-top)" stroke="#8cbac8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M38 51 Q37 72 37 91 Q38 98 43 100 L53 104" fill="none" stroke="#e9fbfc" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M82 66 L80 106" fill="none" stroke="#c4e5eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M47 43 L78 29 Q83 26 88 29" fill="none" stroke="#f6ffff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
 </svg>

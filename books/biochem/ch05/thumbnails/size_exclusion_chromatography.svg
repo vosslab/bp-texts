@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">Size-exclusion chromatography</title><desc id="desc">Molecules separate by access to porous beads. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><rect x="52" y="24" width="56" height="102" rx="4" fill="#fff7e5" stroke="#3e3959" stroke-width="3"/><rect x="57" y="39" width="46" height="74" rx="1" fill="#c1ccf3" stroke="#6970aa" stroke-width="3"/><circle cx="70" cy="58" r="9" fill="#fff7e5" stroke="#6970aa" stroke-width="2"/><circle cx="70" cy="58" r="3" fill="#c1ccf3" stroke="#6970aa" stroke-width="1"/><circle cx="90" cy="58" r="9" fill="#fff7e5" stroke="#6970aa" stroke-width="2"/><circle cx="90" cy="58" r="3" fill="#c1ccf3" stroke="#6970aa" stroke-width="1"/><circle cx="70" cy="82" r="9" fill="#fff7e5" stroke="#6970aa" stroke-width="2"/><circle cx="70" cy="82" r="3" fill="#c1ccf3" stroke="#6970aa" stroke-width="1"/><circle cx="90" cy="82" r="9" fill="#fff7e5" stroke="#6970aa" stroke-width="2"/><circle cx="90" cy="82" r="3" fill="#c1ccf3" stroke="#6970aa" stroke-width="1"/><circle cx="66" cy="101" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="2"/><circle cx="96" cy="47" r="3" fill="#edbd59" stroke="#3e3959" stroke-width="1"/><path d="M68 126 v8 h24 v-8 M80 134 v12" fill="none" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="149" r="3" fill="#ef806d" stroke="#3e3959" stroke-width="1"/></g></svg>
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Access to pores in a gel bead</title>
+  <desc id="desc">A large amber solute remains outside a porous bead. Small dark solutes fit inside the connected, pale channels of its cross section.</desc>
+  <!--
+Subject: ch05/05.06.md; 05.06_assets/gel_exclusion_chromatography.webp
+Evidence: Conceptual section; accessible channel width exceeds the small solute diameter and is less than the large solute diameter.
+Construction: Original editable schematic. Illustrative proportions. Servier Medical Art beaker used for finish reference only.
+-->
+  <defs>
+    <linearGradient id="amber">
+      <stop offset="0%" stop-color="#df9960"/>
+      <stop offset="27%" stop-color="#f6c884"/>
+      <stop offset="72%" stop-color="#e8ad69"/>
+      <stop offset="100%" stop-color="#cf884f"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#f8fafc"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="porous-bead-section">
+      <ellipse cx="99" cy="86" rx="46" ry="46" fill="#c2d9d0" stroke="#385467" stroke-width="2.3"/>
+      <defs>
+        <clipPath id="bead-edge">
+          <ellipse cx="99" cy="86" rx="46" ry="46" fill="#c2d9d0" stroke="#385467" stroke-width="2.3"/>
+        </clipPath>
+      </defs>
+      <g clip-path="url(#bead-edge)">
+        <path d="M51 72c14-8 29-1 33 14s29 25 57 13" fill="none" stroke="#83a59e" stroke-width="15"/>
+        <path d="M82 39c-8 16 4 22 5 31s-8 16-6 31 16 23 10 38" fill="none" stroke="#83a59e" stroke-width="15"/>
+        <path d="M139 59c-11-2-13 8-22 11s-19 0-23 9l-9 8" fill="none" stroke="#83a59e" stroke-width="15"/>
+        <path d="M51 72c14-8 29-1 33 14s29 25 57 13" fill="none" stroke="#f8fafc" stroke-width="11"/>
+        <path d="M82 39c-8 16 4 22 5 31s-8 16-6 31 16 23 10 38" fill="none" stroke="#f8fafc" stroke-width="11"/>
+        <path d="M139 59c-11-2-13 8-22 11s-19 0-23 9l-9 8" fill="none" stroke="#f8fafc" stroke-width="11"/>
+      </g>
+    </g>
+    <g id="excluded-solute">
+      <ellipse cx="30" cy="62" rx="14" ry="14" fill="url(#amber)" stroke="#9f7449" stroke-width="1.9"/>
+    </g>
+    <g id="pore-accessible-solutes">
+      <ellipse cx="45" cy="93" rx="3.7" ry="3.7" fill="#467a9a" stroke="#355c75" stroke-width="1.1"/>
+      <ellipse cx="66" cy="69" rx="3.7" ry="3.7" fill="#467a9a" stroke="#355c75" stroke-width="1.1"/>
+      <ellipse cx="84" cy="86" rx="3.7" ry="3.7" fill="#467a9a" stroke="#355c75" stroke-width="1.1"/>
+      <ellipse cx="111" cy="103" rx="3.7" ry="3.7" fill="#467a9a" stroke="#355c75" stroke-width="1.1"/>
+    </g>
+  </g>
+</svg>

@@ -1,29 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Weak acid and conjugate base in a buffer</title>
-  <desc id="desc">A solution contains a schematic weak acid with an attached proton and its conjugate base with a minus sign. Opposing arrows represent reversible proton transfer.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 160 160" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Conjugate buffer pair in a flask</title>
+  <desc id="desc">An Erlenmeyer flask holds blue solution. HA and A minus identify the acid and conjugate base within the buffer.</desc>
+  <!-- Subject: books/biochem/ch02/02.03.md. Evidence: A buffer contains a weak acid and conjugate base. The formula labels are a planar annotation on the front of the solution. Axial glass projection, ellipse height about one fifth of diameter. Original vector construction. -->
   <defs>
-<linearGradient id="buffer-glass" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#fcfdff"/><stop offset="100%" stop-color="#d9e1fe"/></linearGradient><linearGradient id="buffer-fluid" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#c1caf7"/><stop offset="100%" stop-color="#7275b0"/></linearGradient><radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
-<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#badce1"/>
+      <stop offset="25%" stop-color="#f4fcfd"/>
+      <stop offset="50%" stop-color="#e4f4f6"/>
+      <stop offset="75%" stop-color="#cde7eb"/>
+      <stop offset="100%" stop-color="#9ccbd3"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#64b6c8"/>
+      <stop offset="33.3333%" stop-color="#9ddce5"/>
+      <stop offset="66.6667%" stop-color="#77cad8"/>
+      <stop offset="100%" stop-color="#4199ad"/>
+    </linearGradient>
   </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="buffer-flask">
-<ellipse cx="82" cy="133" rx="50" ry="7" fill="#d4dbf6" stroke="none" stroke-width="2"/>
-<path d="M66 24 H95 V55 L129 113 C135 123 129 132 117 132 H44 C32 132 26 123 32 113 L66 55 Z" fill="url(#buffer-glass)" stroke="#403a5e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M49 91 C60 86 72 89 83 92 C101 97 107 91 114 90 L128 116 Q133 128 118 128 H44 Q29 128 34 116 Z" fill="url(#buffer-fluid)" stroke="#403a5e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M62 23 H99 M64 33 H96" fill="none" stroke="#403a5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M52 108 L47 118 M73 37 V51" fill="none" stroke="#fcfdff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-</g>
-<g id="acid-base-pair">
-<circle cx="54" cy="83" r="9" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.7"/>
-<circle cx="62" cy="76" r="4.8" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.4"/>
-<circle cx="105" cy="83" r="9" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.7"/>
-<line x1="102" y1="83" x2="108" y2="83" stroke="#403a5e" stroke-width="1.6" stroke-linecap="round" />
-<line x1="68" y1="80" x2="92" y2="80" stroke="#595987" stroke-width="1.8" stroke-linecap="round" />
-<path d="M 88.7 76.7 L 92 80 L 88.7 83.3" fill="none" stroke="#595987" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-<line x1="92" y1="87" x2="68" y2="87" stroke="#595987" stroke-width="1.8" stroke-linecap="round" />
-<path d="M 71.3 90.3 L 68 87 L 71.3 83.7" fill="none" stroke="#595987" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="83" cy="109" r="5.2" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="1.3"/>
-<line x1="80.6" y1="109" x2="85.4" y2="109" stroke="#403a5e" stroke-width="1.25" stroke-linecap="round" />
-<line x1="83" y1="106.6" x2="83" y2="111.4" stroke="#403a5e" stroke-width="1.25" stroke-linecap="round" />
-</g>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="flask-body">
+    <path d="M65 23 L65 54 Q65 59 61 65 L28 118 Q23 126 29 132 C44 146 113 146 131 132 Q137 127 133 119 L99 65 Q95 59 95 54 L95 23Z" fill="url(#glass)" stroke="#355267" stroke-width="2.15"/>
+    <path d="M88 31v24q0 7 4 13l32 53" fill="none" stroke="#9ecbd4" stroke-width="3.6"/>
+  </g>
+  <g id="buffer-solution">
+    <path d="M46 94 C58 101 104 101 115 94 L130 119 Q134 126 127 130 C110 140 49 140 32 130 Q27 127 31 119Z" fill="url(#liquid)" stroke="#5192a4" stroke-width="1.4"/>
+    <ellipse cx="80.5" cy="94" rx="34.5" ry="6.9" fill="#bceaf0" stroke="#66a6b5" stroke-width="1.4"/>
+    <path d="M47 94c6 7 57 9 67 0" fill="none" stroke="#e6f8f9" stroke-width="1.6"/>
+  </g>
+  <g id="glass-reflection">
+    <path d="M71 33v20q0 6-5 15l-25 44" fill="none" stroke="#fff" stroke-width="3.6"/>
+    <path d="M36 129 C52 138 106 139 124 130" fill="none" stroke="#e8f8f9" stroke-width="2"/>
+  </g>
+  <g id="rolled-lip">
+    <ellipse cx="80" cy="23" rx="18" ry="4.2" fill="#dcf2f4" stroke="#355267" stroke-width="1.9"/>
+    <ellipse cx="80" cy="23" rx="14" ry="2.55" fill="#81b9c5" stroke="#72a5b4" stroke-width="1"/>
+    <path d="M63 24q15 7 34 0" fill="none" stroke="#f6ffff" stroke-width="1.5"/>
+  </g>
+  <g id="buffer-pair" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#173a4b">
+    <text x="45" y="126">HA</text>
+    <text x="89" y="126">A<tspan dy="-10" font-size="19">&#x2212;</tspan></text>
+  </g>
 </svg>

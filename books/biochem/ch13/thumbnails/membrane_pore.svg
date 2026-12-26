@@ -1,15 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Membrane pore</title>
-  <desc id="desc">A cutaway pore-forming protein has a wide opening through the lipid bilayer.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-<ellipse cx="81" cy="87" rx="60" ry="31" fill="#f8d6a9" stroke="#492c46" stroke-width="3"/>
-<path d="M22 88 Q30 111 81 117 Q130 116 140 89 V105 Q128 126 81 130 Q35 126 22 105 Z" fill="#edbd85" stroke="#492c46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M40 105 l0 13 M52 111 l0 12 M65 115 l0 12 M96 116 l0 11 M109 113 l0 10 M124 107 l0 11" fill="none" stroke="#ad7555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M48 66 Q80 44 113 65 L108 101 Q106 116 80 119 Q54 116 52 101 Z" fill="#9468a2" stroke="#492c46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M58 85 L63 109 M74 90 L77 116 M99 87 L98 112" fill="none" stroke="#d6b7e8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="80" cy="65" rx="34" ry="23" fill="#d6b7e8" stroke="#492c46" stroke-width="3"/>
-<ellipse cx="80" cy="64" rx="21" ry="12" fill="#492c46" stroke="#492c46" stroke-width="3"/>
-<path d="M62 68 Q80 77 98 68" fill="none" stroke="#846a82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="79" cy="32" r="6" fill="#ee816d" stroke="#492c46" stroke-width="2"/>
-<path d="M80 41 v18 m-4 -5 l4 5 4 -5" fill="none" stroke="#ee816d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title description">
+  <title id="title">A toroidal pore lined by lipid heads</title>
+  <desc id="description">Two cut edges of one membrane turn toward a central water-filled passage. Polar heads face the passage and the tails point back into the membrane.</desc>
+  <!-- Original vector construction. Subject source: books/biochem/ch13/13.09.md.
+Evidence and view: Figure 12.9.2. Meridional section of an idealized rotationally symmetric lipid-lined pore. Continuous leaflets curve around the rim. The lumen holds no protein. -->
+  <defs>
+    <radialGradient id="lipid" cx="30%" cy="23%" r="88%">
+      <stop offset="0.000" stop-color="#dcf4ee"/>
+      <stop offset="0.500" stop-color="#87c6c5"/>
+      <stop offset="1.000" stop-color="#548e9b"/>
+    </radialGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#fff0cb"/>
+      <stop offset="0.500" stop-color="#eac48f"/>
+      <stop offset="1.000" stop-color="#d2a778"/>
+    </linearGradient>
+    <g id="phospholipid">
+      <path d="M-2 2 Q-3 8 -1.7 14 L-3 20 M2 2 L3 10 1.7 14 3.5 20" fill="none" stroke="#a17e5a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="4.8" ry="4.1" fill="url(#lipid)" stroke="#436b77" stroke-width="1.2"/>
+    </g>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="curved-lipid-rims">
+    <path d="M13 58 H48 A21 21 0 0 1 48 100 H13Z" fill="url(#core)" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <use href="#phospholipid" transform="translate(16.00 58.00) rotate(0.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(16.00 100.00) rotate(180.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(25.00 58.00) rotate(0.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(25.00 100.00) rotate(180.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(34.00 58.00) rotate(0.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(34.00 100.00) rotate(180.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(43.00 58.00) rotate(0.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(43.00 100.00) rotate(180.0) scale(0.920)"/>
+    <use href="#phospholipid" transform="translate(48.00 58.00) rotate(0.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(55.87 59.53) rotate(22.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(62.59 63.89) rotate(44.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(67.18 70.46) rotate(66.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(68.99 78.27) rotate(88.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(67.73 86.18) rotate(110.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(63.61 93.05) rotate(132.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(57.21 97.87) rotate(154.0) scale(0.720)"/>
+    <use href="#phospholipid" transform="translate(49.46 99.95) rotate(176.0) scale(0.720)"/>
+    <g transform="translate(160 0) scale(-1 1)">
+      <path d="M13 58 H48 A21 21 0 0 1 48 100 H13Z" fill="url(#core)" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#phospholipid" transform="translate(16.00 58.00) rotate(0.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(16.00 100.00) rotate(180.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(25.00 58.00) rotate(0.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(25.00 100.00) rotate(180.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(34.00 58.00) rotate(0.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(34.00 100.00) rotate(180.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(43.00 58.00) rotate(0.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(43.00 100.00) rotate(180.0) scale(0.920)"/>
+      <use href="#phospholipid" transform="translate(48.00 58.00) rotate(0.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(55.87 59.53) rotate(22.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(62.59 63.89) rotate(44.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(67.18 70.46) rotate(66.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(68.99 78.27) rotate(88.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(67.73 86.18) rotate(110.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(63.61 93.05) rotate(132.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(57.21 97.87) rotate(154.0) scale(0.720)"/>
+      <use href="#phospholipid" transform="translate(49.46 99.95) rotate(176.0) scale(0.720)"/>
+    </g>
+  </g>
 </svg>

@@ -1,143 +1,112 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Macromolecules</title>
-  <desc id="desc">A right-handed B-DNA double helix, linked carbohydrate rings, and a phospholipid bilayer. Schematic.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="double-helix" transform="translate(44 79) rotate(7) scale(0.85)">
-      <!-- Right-handed B-DNA. Drew et al. (1981), https://www.rcsb.org/structure/1BNA
-        C4' traces of chains A and B, paired A1:B24 to A12:B13.
-        Screen up (0.11156, 0.21663, 0.96986). Origin (14.62476, 20.90691, 8.90210).
-        The projected origin is shifted up 2 units.
-        Orthographic side view, 2.87 units per angstrom. View axis toward viewer
-        (-0.99183, 0.08509, 0.09508). Curves interpolate sugars. Bars symbolize base pairs.
-        Strand B runs antiparallel to A. Atoms and sequence omitted. -->
-      <defs>
-        <linearGradient id="near-a" x1="0" y1="0" x2="0" y2="1">
-          <stop stop-color="#685183"/>
-          <stop offset="0.36" stop-color="#bc9ad9"/>
-          <stop offset="0.68" stop-color="#bc9ad9"/>
-          <stop offset="1" stop-color="#685183"/>
-        </linearGradient>
-        <linearGradient id="near-b" x1="0" y1="0" x2="0" y2="1">
-          <stop stop-color="#ad5147"/>
-          <stop offset="0.36" stop-color="#fb9875"/>
-          <stop offset="0.68" stop-color="#fb9875"/>
-          <stop offset="1" stop-color="#ad5147"/>
-        </linearGradient>
-        <path id="strand-a" d="M-24.0 -53.3
-          C-20.0 -51.0 -16.3 -49.0 -11.9 -46.3
-          C-7.6 -43.6 -2.6 -40.2 2.0 -37.2
-          C6.7 -34.3 12.4 -31.2 16.0 -28.4
-          C19.6 -25.7 22.9 -23.5 23.9 -20.8
-          C24.8 -18.2 23.9 -15.4 21.8 -12.4
-          C19.7 -9.3 15.2 -5.9 11.4 -2.6
-          C7.6 0.6 3.1 4.1 -1.1 7.1
-          C-5.4 10.1 -10.7 11.8 -14.1 15.3
-          C-17.5 18.8 -20.0 25.0 -21.5 28.2
-          C-23.1 31.4 -24.5 31.5 -23.6 34.5
-          C-22.7 37.5 -18.6 42.3 -16.1 46.2"/>
-        <path id="strand-b" d="M19.0 -56.9
-          C19.4 -53.2 21.3 -49.4 20.3 -45.9
-          C19.3 -42.4 15.8 -40.0 13.1 -35.9
-          C10.4 -31.8 7.7 -25.6 4.1 -21.4
-          C0.5 -17.1 -5.0 -13.9 -8.7 -10.4
-          C-12.5 -6.9 -16.2 -3.8 -18.1 -0.6
-          C-20.1 2.7 -21.3 6.1 -20.7 9.1
-          C-20.1 12.2 -17.8 15.2 -14.4 17.9
-          C-11.0 20.5 -4.5 22.0 -0.4 25.0
-          C3.8 27.9 7.6 31.8 10.6 35.6
-          C13.6 39.3 16.6 43.8 17.6 47.3
-          C18.5 50.9 16.7 53.7 16.3 56.9"/>
-        <path id="paired-sugars" d="M-24.0 -53.3 L19.0 -56.9
-            M-11.9 -46.3 L20.3 -45.9
-            M2.0 -37.2 L13.1 -35.9
-            M16.0 -28.4 L4.1 -21.4
-            M23.9 -20.8 L-8.7 -10.4
-            M21.8 -12.4 L-18.1 -0.6
-            M11.4 -2.6 L-20.7 9.1
-            M-1.1 7.1 L-14.4 17.9
-            M-14.1 15.3 L-0.4 25.0
-            M-21.5 28.2 L10.6 35.6
-            M-23.6 34.5 L17.6 47.3
-            M-16.1 46.2 L16.3 56.9"/>
-        <path id="front-a-5-11" d="M23.9 -20.8
-          C24.8 -18.2 23.9 -15.4 21.8 -12.4
-          C19.7 -9.3 15.2 -5.9 11.4 -2.6
-          C7.6 0.6 3.1 4.1 -1.1 7.1
-          C-5.4 10.1 -10.7 11.8 -14.1 15.3
-          C-17.5 18.8 -20.0 25.0 -21.5 28.2
-          C-23.1 31.4 -24.5 31.5 -23.6 34.5"/>
-        <path id="front-b-24-18" d="M19.0 -56.9
-          C19.4 -53.2 21.3 -49.4 20.3 -45.9
-          C19.3 -42.4 15.8 -40.0 13.1 -35.9
-          C10.4 -31.8 7.7 -25.6 4.1 -21.4
-          C0.5 -17.1 -5.0 -13.9 -8.7 -10.4
-          C-12.5 -6.9 -16.2 -3.8 -18.1 -0.6
-          C-20.1 2.7 -21.3 6.1 -20.7 9.1"/>
-      </defs>
-      <g id="base-pairs" fill="none">
-        <use href="#paired-sugars" stroke="#bd8041" stroke-width="4.6"/>
-        <use href="#paired-sugars" stroke="#ffe4a8" stroke-width="2.2"/>
-      </g>
-      <g id="backbone-contours" fill="none">
-        <use href="#strand-a" stroke="#412c48" stroke-width="9.1"/>
-        <use href="#strand-a" stroke="#685183" stroke-width="6.1"/>
-        <use href="#strand-b" stroke="#412c48" stroke-width="9.1"/>
-        <use href="#strand-b" stroke="#ad5147" stroke-width="6.1"/>
-      </g>
-      <g id="foreground-turns" fill="none">
-        <use href="#front-a-5-11" stroke="#412c48" stroke-width="9.1" stroke-linecap="butt"/>
-        <use href="#front-a-5-11" stroke="url(#near-a)" stroke-width="6.1"/>
-        <use href="#front-b-24-18" stroke="#412c48" stroke-width="9.1" stroke-linecap="butt"/>
-        <use href="#front-b-24-18" stroke="url(#near-b)" stroke-width="6.1"/>
-      </g>
+  <title id="title">A membrane glycoprotein with an extracellular glycan</title>
+  <desc id="desc">A coral protein spans a section of lipid bilayer. Its outer domain carries two square sugar symbols followed by three round symbols in a branching N-glycan core.</desc>
+  <!-- Original conceptual section. Extracellular side above. Protein silhouette represents a generic
+    single-pass protein, not an experimental molecular surface. Source: OpenStax Anatomy and Physiology 2e,
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane
+    Glycan topology: books/biochem/ch10/10.05.md Fig. 9.5.1 and Table 9.5.1.
+    SNFG blue squares are GlcNAc and green circles are Man. The core attaches at an external Asn;
+    individual bonds, the asparagine side chain and additional glycan elaborations are omitted. -->
+  <defs>
+    <linearGradient id="peptide" x1=".12" y1=".15" x2=".91" y2=".91">
+      <stop stop-color="#ffdcc3"/>
+      <stop offset=".44" stop-color="#efab8c"/>
+      <stop offset=".78" stop-color="#d38372"/>
+      <stop offset="1" stop-color="#af655e"/>
+    </linearGradient>
+    <radialGradient id="phosphate" cx=".3" cy=".24" r=".83">
+      <stop stop-color="#e2f1ed"/>
+      <stop offset=".45" stop-color="#acd7d4"/>
+      <stop offset="1" stop-color="#75a6ac"/>
+    </radialGradient>
+    <linearGradient id="lipid-interior" x2="0" y2="1">
+      <stop stop-color="#d1dfd3"/>
+      <stop offset=".51" stop-color="#f5ead4"/>
+      <stop offset="1" stop-color="#c5d5cd"/>
+    </linearGradient>
+    <g id="tails" fill="none" stroke="#9a9982" stroke-width="1.55" stroke-linecap="round">
+      <path d="M-2 2 Q-3 7 -1 10 L-2 15 M2 2 L3 7 L1.7 10 L3 14"/>
     </g>
-    <g id="carbohydrate">
-      <path d="M110 44 L121 37" fill="none" stroke="#472f48" stroke-width="4"/>
-      <g transform="translate(97 48) scale(0.53)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(134 42) scale(0.53)">
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e97d69" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
-      </g>
+    <ellipse id="head" rx="5.45" ry="4.6" fill="url(#phosphate)" stroke="#577e87" stroke-width="1.05"/>
+    <g id="top-lipid">
+      <use href="#tails"/>
+      <use href="#head"/>
     </g>
-    <g id="lipid-bilayer">
-      <g transform="translate(89 104) rotate(0) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(105 104) rotate(0) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(121 104) rotate(0) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(137 104) rotate(0) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(89 136) rotate(180) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(105 136) rotate(180) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(121 136) rotate(180) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(137 136) rotate(180) scale(0.84)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
+    <g id="base-lipid">
+      <use href="#tails" transform="scale(1 -1)"/>
+      <use href="#head"/>
     </g>
+    <circle id="mannose" r="6.5" fill="#58a75d" stroke="#3f694e" stroke-width="1.65"/>
+    <rect id="glcnac" x="-5.55" y="-5.55" width="11.1" height="11.1" rx=".45" fill="#408ac1" stroke="#365f85" stroke-width="1.65"/>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="membrane-section" stroke-linejoin="round">
+    <path d="M13 96 Q15 92 21 89 C60 102 99 81 142 83 L145 111 L138 118 C90 113 61 139 13 126Z" fill="#a1bfc1" stroke="#77959b" stroke-width="1.2"/>
+    <path d="M13 96 C62 112 96 82 142 90 L142 119 C97 113 57 141 13 126Z" fill="url(#lipid-interior)"/>
+    <g id="rear-headgroups" opacity=".79">
+      <use href="#head" x="21" y="91"/>
+      <use href="#head" x="32" y="93"/>
+      <use href="#head" x="43" y="94"/>
+      <use href="#head" x="54" y="95"/>
+      <use href="#head" x="65" y="95"/>
+      <use href="#head" x="76" y="93"/>
+      <use href="#head" x="87" y="91"/>
+      <use href="#head" x="98" y="89"/>
+      <use href="#head" x="109" y="87"/>
+      <use href="#head" x="120" y="84"/>
+      <use href="#head" x="131" y="83"/>
+      <use href="#head" x="142" y="83"/>
+    </g>
+    <g id="outer-leaflet">
+      <use href="#top-lipid" x="17" y="96"/>
+      <use href="#top-lipid" x="28" y="98"/>
+      <use href="#top-lipid" x="39" y="99"/>
+      <use href="#top-lipid" x="50" y="100"/>
+      <use href="#top-lipid" x="61" y="100"/>
+      <use href="#top-lipid" x="72" y="98"/>
+      <use href="#top-lipid" x="83" y="96"/>
+      <use href="#top-lipid" x="94" y="94"/>
+      <use href="#top-lipid" x="105" y="92"/>
+      <use href="#top-lipid" x="116" y="89"/>
+      <use href="#top-lipid" x="127" y="88"/>
+      <use href="#top-lipid" x="138" y="88"/>
+    </g>
+    <g id="inner-leaflet">
+      <use href="#base-lipid" x="17" y="125"/>
+      <use href="#base-lipid" x="28" y="127"/>
+      <use href="#base-lipid" x="39" y="128"/>
+      <use href="#base-lipid" x="50" y="129"/>
+      <use href="#base-lipid" x="61" y="129"/>
+      <use href="#base-lipid" x="72" y="127"/>
+      <use href="#base-lipid" x="83" y="125"/>
+      <use href="#base-lipid" x="94" y="123"/>
+      <use href="#base-lipid" x="105" y="121"/>
+      <use href="#base-lipid" x="116" y="118"/>
+      <use href="#base-lipid" x="127" y="117"/>
+      <use href="#base-lipid" x="138" y="117"/>
+    </g>
+  </g>
+  <g id="spanning-protein" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M68 48 C66 42 57 42 53 47 C44 46 38 51 39 59 C32 64 36 74 44 76
+       C45 84 52 88 60 86 Q67 84 68 93 L69 116 Q70 124 65 128
+       C59 132 61 139 67 140 C68 146 77 147 81 142 C89 142 94 135 89 130
+       Q82 125 82 119 L83 93 C83 86 88 81 92 77 C98 74 98 67 95 63
+       C102 56 97 47 89 46 C86 39 77 39 73 45 Q70 44 68 48Z" fill="url(#peptide)" stroke="#805e5a" stroke-width="1.9"/>
+    <path d="M44 75 C50 79 54 76 56 73 C57 83 66 83 71 80 C73 84 73 88 73 93 L74 119
+       Q76 129 68 133 Q64 137 68 140 C60 138 62 132 66 129 Q71 125 70 116
+       L68 93 Q67 84 60 86 C52 88 46 84 44 75Z" fill="#cf8978"/>
+    <path d="M57 56 C57 49 65 47 70 51 C75 49 80 51 81 55 Q86 56 88 60
+       C84 57 80 59 78 60 C75 54 69 55 66 58 C63 55 60 55 57 56Z" fill="#ffdec3"/>
+    <path d="M64 72 C69 74 72 71 73 68 C76 73 82 72 85 68 C85 73 82 76 77 77 Q68 79 64 72Z" fill="#c27b6e"/>
+    <path d="M41 59 Q41 52 49 51 M76 46 Q81 42 85 46 M63 132 Q66 129 68 131" fill="none" stroke="#fff0d8" stroke-width="1.75"/>
+    <path d="M76 92 Q78 104 76 118" fill="none" stroke="#f7c4a9" stroke-width="2.75"/>
+  </g>
+  <g id="glycan-core" stroke-linejoin="round">
+    <path d="M91 51 L102 47 L114 35 L124 24 L111 11 M124 24 L142 18" fill="none" stroke="#475d65" stroke-width="2.45"/>
+    <use href="#glcnac" x="102" y="47"/>
+    <use href="#glcnac" x="114" y="35"/>
+    <use href="#mannose" x="124" y="24"/>
+    <use href="#mannose" x="111" y="11"/>
+    <use href="#mannose" x="142" y="18"/>
   </g>
 </svg>

@@ -4,16 +4,41 @@
 
 ### Additions and New Features
 - Added a [single-page artwork gallery](gallery.md) linking every unit, chapter and section
-  thumbnail to its source SVG and textbook page.
+  thumbnail to its source SVG and textbook page, with a contact sheet for comparison.
+
+### Behavior or Interface Changes
+- Redrew the nine sections flagged during phone review. The
+  [comparison sheet](screenshots/binding_thumbnails.webp) shows two capture methods, two
+  ligand close-ups, a pore and a carrier in section, and three receptor complexes.
+- Reworked the five enzyme surfaces from Goodsell SVG projections. The
+  [comparison sheet](screenshots/enzyme_thumbnails.webp) shows the previous artwork, renderer
+  output and revised illustrations at full and phone sizes.
+- Replaced all 115 biochemistry thumbnails with original, editable SVGs for 4 units, 14 chapters,
+  and 97 sections. Redrew lipid connectivity, glass and liquid layers, chemical bonds, membrane
+  topology, and ligand binding to make the distinguishing features visible at thumbnail size.
 
 ### Fixes and Maintenance
-- Redrew the left-handed DNA motif in Unit 3, Chapter 11 and Sections 3.11.4 and 3.11.6 using
-  the right-handed B-DNA coordinates from PDB 1BNA. Credited the structure and checked both
-  crossings, all twelve base pairs and the built thumbnails in light and dark modes.
+- Added type annotations to the thumbnail renderers and page hook. Switched SVG parsing to
+  defusedxml and kept dimension detection optional for malformed or unsafe SVGs.
+- Retired seven historical pages and two unused illustrations from the published book.
+  Preserved their source records locally and archived six temporary browser review scripts.
+- Corrected four left-handed B-DNA motifs in the pilot. The full redraw uses PDB 1BNA for the
+  duplex, nucleotide, and base-pair views in Chapters 1 and 11.
+- Identified the capsaicin-bound TRPV1 structure 7LPE as rat in the temperature-sensing lesson.
+- Documented CC BY 4.0 reuse terms for the original artwork and credited 25 PDB entries,
+  including 1BNA, alongside the other scientific sources.
+  [Artwork credits](../books/biochem/credits.md#thumbnail-artwork)
 
 ### Developer Tests and Notes
-- Reviewed all 115 biochemistry thumbnails and planned revisions by subject. Added drawing and
-  review standards for perspective, molecular evidence, readability at actual size, and credits.
+- Focused thumbnail review on scientific meaning, visibility at reading size and accessible
+  delivery. Recorded the [rendering steps](THUMBNAIL_ART.md#binding-and-transport-views)
+  and the decisions for each illustration in the
+  [thumbnail plan](active_plans/active/biochemistry_thumbnail_revision.md#phone-review-and-revisions).
+- Added a [reproducible enzyme thumbnail workflow](THUMBNAIL_ART.md#enzyme-surfaces)
+  with local PDB inputs, an explicit pocket cutaway and a side view of the ATCase assembly.
+- Added thumbnail standards for perspective, molecular evidence, readability at actual size, and
+  credits. Compared source geometry and inspected rendered redraws at 48 and 160 px.
+  [THUMBNAIL_ART.md](THUMBNAIL_ART.md)
 
 ## 2026-12-25
 

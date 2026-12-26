@@ -1,14 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Enzymes</title>
-<desc id="desc">The shape of a substrate matches a recessed active site, shown as a simplified cutaway. Original simplified conceptual illustration.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g id="substrate-binding">
-<ellipse cx="81" cy="126" rx="49" ry="7" fill="#d5e5f5"/>
-<path d="M34 82 C41 63 58 57 69 63 L83 81 L94 81 L105 61 C123 64 136 75 138 94 C141 126 112 133 81 131 C51 130 23 121 25 99 C26 93 29 87 34 82 Z" fill="#5e5376" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M32 76 C41 57 58 51 69 57 L83 75 H94 L106 55 C124 58 135 71 136 89 C137 113 114 124 80 123 C49 122 23 113 24 93 C25 87 28 81 32 76 Z" fill="#746894" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M32 85 C38 70 50 63 60 63 M31 100 C38 110 54 114 68 114" fill="none" stroke="#c4bee4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M72 54 L80 46 L93 45 L104 54 L95 70 L83 70 Z" fill="#f1bd54" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M79 53 L85 50 H91" fill="none" stroke="#f8fbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M88 24 L88 39" fill="none" stroke="#423450" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.16 33.14 L88 39 L91.84 33.14" fill="none" stroke="#423450" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Recognition in the trypsin specificity pocket</title>
+  <desc id="desc">A detail from the trypsin active site shows the two red oxygens of Asp189 facing two blue nitrogens of bound benzamidine. Dotted contacts distinguish recognition from covalent bonds.</desc>
+  <!-- Original vector construction. Source: bovine beta-trypsin complex, PDB 3PTB, https://www.rcsb.org/structure/3PTB (wwPDB coordinate data, CC0). First model, chain A; Asp189 CA, CB, CG, OD1 and OD2 and inhibitor BEN A1 heavy atoms. Orthographic view normal to BEN ring plane C2-C1-C6. Coordinates intact; radii illustrative, all covalent bonds drawn as sticks without bond-order encoding. Hydrogen, water and remaining protein omitted for visibility. Contacts are short O-to-N distances, not newly formed bonds. Source data and projection retained in review proof. -->
+  <defs>
+    <linearGradient id="Asp-C" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbebed"/>
+      <stop offset="61%" stop-color="#80b1c0"/>
+      <stop offset="100%" stop-color="#527e92"/>
+    </linearGradient>
+    <linearGradient id="Ben-C" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffdfaf"/>
+      <stop offset="61%" stop-color="#e3ad68"/>
+      <stop offset="100%" stop-color="#ac7848"/>
+    </linearGradient>
+    <linearGradient id="N" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c0d9f1"/>
+      <stop offset="61%" stop-color="#749cce"/>
+      <stop offset="100%" stop-color="#506c9f"/>
+    </linearGradient>
+    <linearGradient id="O" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd6c6"/>
+      <stop offset="61%" stop-color="#dd9582"/>
+      <stop offset="100%" stop-color="#b86f67"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="pocket-contacts">
+    <ellipse cx="37.03" cy="72.53" rx="1.45" ry="1.45" fill="#5c7387" stroke="none" stroke-width="2"/>
+    <ellipse cx="44.6" cy="68.54" rx="1.45" ry="1.45" fill="#5c7387" stroke="none" stroke-width="2"/>
+    <ellipse cx="52.17" cy="64.56" rx="1.45" ry="1.45" fill="#5c7387" stroke="none" stroke-width="2"/>
+    <ellipse cx="49.15" cy="103.88" rx="1.45" ry="1.45" fill="#5c7387" stroke="none" stroke-width="2"/>
+    <ellipse cx="56.58" cy="100.25" rx="1.45" ry="1.45" fill="#5c7387" stroke="none" stroke-width="2"/>
+    <ellipse cx="64.0" cy="96.61" rx="1.45" ry="1.45" fill="#5c7387" stroke="none" stroke-width="2"/>
+  </g>
+  <g id="covalent-connectivity">
+    <path d="M22.84 122.96 L20.00 100.23" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M22.84 122.96 L20.00 100.23" fill="none" stroke="#b7cad0" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M20.00 100.23 L29.25 95.60" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M20.00 100.23 L29.25 95.60" fill="none" stroke="#b7cad0" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.25 95.60 L25.67 78.52" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.25 95.60 L25.67 78.52" fill="none" stroke="#b7cad0" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.25 95.60 L38.02 109.33" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.25 95.60 L38.02 109.33" fill="none" stroke="#b7cad0" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M99.33 64.64 L103.34 44.00" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M99.33 64.64 L103.34 44.00" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M103.34 44.00 L123.69 37.04" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M103.34 44.00 L123.69 37.04" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M123.69 37.04 L140.00 51.13" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M123.69 37.04 L140.00 51.13" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M140.00 51.13 L135.67 72.13" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M140.00 51.13 L135.67 72.13" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M135.67 72.13 L115.30 78.65" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M135.67 72.13 L115.30 78.65" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M115.30 78.65 L99.33 64.64" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M115.30 78.65 L99.33 64.64" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M99.33 64.64 L79.12 71.53" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M99.33 64.64 L79.12 71.53" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M79.12 71.53 L63.53 58.57" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M79.12 71.53 L63.53 58.57" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M79.12 71.53 L75.14 91.16" fill="none" stroke="#344f62" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M79.12 71.53 L75.14 91.16" fill="none" stroke="#e0b789" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="atoms">
+    <ellipse cx="22.84" cy="122.96" rx="6.4" ry="6.4" fill="url(#Asp-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="20.0" cy="100.23" rx="6.4" ry="6.4" fill="url(#Asp-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="29.25" cy="95.6" rx="6.4" ry="6.4" fill="url(#Asp-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="25.67" cy="78.52" rx="6.4" ry="6.4" fill="url(#O)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="38.02" cy="109.33" rx="6.4" ry="6.4" fill="url(#O)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="63.53" cy="58.57" rx="6.4" ry="6.4" fill="url(#N)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="140.0" cy="51.13" rx="6.4" ry="6.4" fill="url(#Ben-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="123.69" cy="37.04" rx="6.4" ry="6.4" fill="url(#Ben-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="135.67" cy="72.13" rx="6.4" ry="6.4" fill="url(#Ben-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="99.33" cy="64.64" rx="6.4" ry="6.4" fill="url(#Ben-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="115.3" cy="78.65" rx="6.4" ry="6.4" fill="url(#Ben-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="103.34" cy="44.0" rx="6.4" ry="6.4" fill="url(#Ben-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="79.12" cy="71.53" rx="6.4" ry="6.4" fill="url(#Ben-C)" stroke="#344f62" stroke-width="1.7"/>
+    <ellipse cx="75.14" cy="91.16" rx="6.4" ry="6.4" fill="url(#N)" stroke="#344f62" stroke-width="1.7"/>
+  </g>
 </svg>

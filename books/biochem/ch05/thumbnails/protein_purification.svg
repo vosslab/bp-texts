@@ -1,1 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">Protein purification</title><desc id="desc">A mixed sample enters a column and yields a purified fraction. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><path d="M19 37 L32 30" fill="none" stroke="#3e3959" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 30 L45 39" fill="none" stroke="#3e3959" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 39 L32 49" fill="none" stroke="#3e3959" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="37" r="6" fill="#6970aa" stroke="#3e3959" stroke-width="2"/><circle cx="32" cy="30" r="6" fill="#ef806d" stroke="#3e3959" stroke-width="2"/><circle cx="45" cy="39" r="6" fill="#edbd59" stroke="#3e3959" stroke-width="2"/><circle cx="32" cy="49" r="6" fill="#6970aa" stroke="#3e3959" stroke-width="2"/><path d="M43 70 h17 m-8 -7 l8 7 -8 7" fill="none" stroke="#ef806d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="66" y="27" width="37" height="92" rx="4" fill="#fff7e5" stroke="#3e3959" stroke-width="3"/><rect x="71" y="45" width="27" height="60" rx="1" fill="#c1ccf3" stroke="#6970aa" stroke-width="3"/><circle cx="80" cy="61" r="4" fill="#ef806d" stroke="#3e3959" stroke-width="1"/><circle cx="92" cy="74" r="4" fill="#ef806d" stroke="#3e3959" stroke-width="1"/><circle cx="80" cy="87" r="4" fill="#ef806d" stroke="#3e3959" stroke-width="1"/><path d="M75 119 v10 h20 v-10" fill="none" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="123" cy="126" r="10" fill="#ef806d" stroke="#3e3959" stroke-width="3"/></g></svg>
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Packed chromatography column</title>
+  <desc id="desc">Two separated amber and blue bands travel through a packed glass column above a stopcock and outlet.</desc>
+  <!--
+Subject: ch05/index.md; 05.03.md
+Evidence: Column chromatography of colored sample zones. Parallel axial view; level circles have a 0.23 opening ratio.
+Construction: Original editable schematic. Illustrative proportions. Servier Medical Art beaker used for finish reference only.
+-->
+  <defs>
+    <linearGradient id="glass">
+      <stop offset="0%" stop-color="#a1c7d2"/>
+      <stop offset="10%" stop-color="#eef8fa"/>
+      <stop offset="30%" stop-color="#e3f3f5"/>
+      <stop offset="77%" stop-color="#c5e4e9"/>
+      <stop offset="100%" stop-color="#85b4c2"/>
+    </linearGradient>
+    <linearGradient id="steel">
+      <stop offset="0%" stop-color="#74909c"/>
+      <stop offset="17%" stop-color="#d4e0e5"/>
+      <stop offset="36%" stop-color="#f3f7f8"/>
+      <stop offset="60%" stop-color="#c0cfd5"/>
+      <stop offset="88%" stop-color="#8a9fa9"/>
+      <stop offset="100%" stop-color="#637d89"/>
+    </linearGradient>
+    <linearGradient id="resin">
+      <stop offset="0%" stop-color="#e1ede9"/>
+      <stop offset="38%" stop-color="#edf4ed"/>
+      <stop offset="83%" stop-color="#bad5ce"/>
+      <stop offset="100%" stop-color="#98bcb5"/>
+    </linearGradient>
+    <linearGradient id="amber">
+      <stop offset="0%" stop-color="#df9960"/>
+      <stop offset="27%" stop-color="#f6c884"/>
+      <stop offset="72%" stop-color="#e8ad69"/>
+      <stop offset="100%" stop-color="#cf884f"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#f8fafc"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="glass-barrel">
+      <path d="M51 18v80a29 6.67 0 0 0 58 0v-80" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+      <ellipse cx="80" cy="18" rx="29" ry="6.67" fill="#dfedf1" stroke="#385467" stroke-width="1.7"/>
+    </g>
+    <g id="packing">
+      <path d="M55 37v61a25 5.75 0 0 0 50 0v-61" fill="url(#resin)" stroke="#719b97" stroke-width="2"/>
+      <ellipse cx="80" cy="37" rx="25" ry="5.75" fill="#c4dcd2" stroke="#719b97" stroke-width="1.7"/>
+      <path d="M55 52q25 11.5 50 0v9q-25 11.5-50 0z" fill="url(#amber)" stroke="#b08857" stroke-width="1.1"/>
+      <path d="M55 77q25 11.5 50 0v8q-25 11.5-50 0z" fill="#6696ac" stroke="#507890" stroke-width="1.1"/>
+    </g>
+    <g id="packing-texture">
+      <ellipse cx="68" cy="46" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="74" cy="48" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="83" cy="45" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="93" cy="48" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="69" cy="72" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="77" cy="69" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="89" cy="73" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="93" cy="92" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="78" cy="95" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      <ellipse cx="66" cy="91" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+    </g>
+    <g id="front-wall">
+      <path d="M55 23v71 M60 26v16" fill="none" stroke="#fbffff" stroke-width="2.4"/>
+      <path d="M51 98q1 7 13 10l10 6v9h12v-9l10-6q12-3 13-10q-29 13-58 0z" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+    </g>
+    <g id="stopcock-and-delivery-tip">
+      <path d="M74 126v10l4 12h4l4-12v-10z" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+      <path d="M67 120v9a13 3.12 0 0 0 26 0v-9" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+      <ellipse cx="80" cy="120" rx="13" ry="3.12" fill="#d8e5e8" stroke="#385467" stroke-width="1.7"/>
+      <path d="M84 119l27-4 1 5-28 6z" fill="#49788d" stroke="#385467" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

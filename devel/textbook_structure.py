@@ -7,9 +7,10 @@ import pathlib
 import posixpath
 import re
 import urllib.parse
-import xml.etree.ElementTree
 
 # PIP3 modules
+import defusedxml.common
+import defusedxml.ElementTree as ET
 import jinja2
 from mkdocs import exceptions
 from mkdocs.config import defaults
@@ -222,8 +223,8 @@ def _webp_dimensions(path: pathlib.Path) -> tuple[int, int] | None:
 def _svg_dimensions(path: pathlib.Path) -> tuple[float, float] | None:
 	"""Use intrinsic SVG dimensions, or the viewBox for a vector with no intrinsic size."""
 	try:
-		attrs = xml.etree.ElementTree.parse(path).getroot().attrib
-	except xml.etree.ElementTree.ParseError:
+		attrs = ET.parse(path).getroot().attrib
+	except (ET.ParseError, defusedxml.common.DefusedXmlException):
 		return None
 	width = attrs.get("width")
 	height = attrs.get("height")
@@ -243,7 +244,7 @@ def _svg_dimensions(path: pathlib.Path) -> tuple[float, float] | None:
 class _PageSemantics(html.parser.HTMLParser):
 	"""Add attributes to rendered Markdown without reserializing its content."""
 
-	def __init__(self, content: str, page: pages.Page, files: Files):
+	def __init__(self, content: str, page: pages.Page, files: Files) -> None:
 		super().__init__(convert_charrefs=False)
 		self.files = files
 		self.destination = posixpath.dirname(page.file.dest_uri)

@@ -1,18 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Carbohydrate problem answers</title>
-  <desc id="desc">A worksheet with a sugar ring and a checkmark.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="checked-worksheet">
-      <rect x="24" y="20" width="112" height="120" rx="10" fill="#fff9eb" stroke="#472f48" stroke-width="4"/>
-      <g transform="translate(63 74) scale(0.87)">
-        <path d="M-9 -21 L-12 -34 M-13 18 L-16 29 M12 15 L19 25" fill="none" stroke="#472f48" stroke-width="3.5"/>
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
+  <title id="title">A positive reducing-sugar test</title>
+  <desc id="desc">Beside a blue reagent control, the heated positive sample contains brick-red copper(I) oxide precipitate.</desc>
+  <!-- Original illustration. Evidence: 10.08.md answer 2 and 10.03.md Benedict test. Schematic settled positive endpoint beside a reagent control. View: upright parallel tubes, projected openings have height to width ratio 0.21. -->
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.00" stop-color="#e8f5f6"/>
+      <stop offset="0.50" stop-color="#d2e7e9"/>
+      <stop offset="1.00" stop-color="#a2c4cd"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.00" stop-color="#86cede"/>
+      <stop offset="0.50" stop-color="#53a9c3"/>
+      <stop offset="1.00" stop-color="#307c9e"/>
+    </linearGradient>
+    <linearGradient id="oxide" x1="0" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.00" stop-color="#e19863"/>
+      <stop offset="0.50" stop-color="#bf643d"/>
+      <stop offset="1.00" stop-color="#984c36"/>
+    </linearGradient>
+    <linearGradient id="test" x1="0" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.00" stop-color="#f5e9cc"/>
+      <stop offset="0.50" stop-color="#eacb98"/>
+      <stop offset="1.00" stop-color="#daaa78"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="benedict-control-and-positive">
+      <g transform="translate(50 0)">
+        <path d="M-21 22L-18 29V113C-18 128 -12 137 0 138C12 137 18 128 18 113V29L21 22Z" fill="url(#glass)" stroke="#4b6877" stroke-width="2"/>
+        <path d="M-15.7 79V114C-15.7 127 -9.2 134 0 134C9.2 134 15.7 127 15.7 114V79Z" fill="url(#blue)" stroke="none" stroke-width="2"/>
+        <ellipse cx="0" cy="79" rx="15.7" ry="3.3" fill="#8bcedc" stroke="#6caebb" stroke-width="1.3"/>
+        <ellipse cx="0" cy="22" rx="21" ry="4.4" fill="#deedf0" stroke="#4b6877" stroke-width="1.3"/>
+        <ellipse cx="0" cy="22" rx="17" ry="2.5" fill="#9ac1cb" stroke="#70909d" stroke-width="1.3"/>
+        <path d="M-13.5 32V104" fill="none" stroke="#fbffff" stroke-width="2.2"/>
       </g>
-      <path d="M85 103 L97 115 L118 87" fill="none" stroke="#9469a1" stroke-width="7"/>
-      <path d="M43 111 H65" fill="none" stroke="#704e77" stroke-width="3.4"/>
+      <g transform="translate(109 0)">
+        <path d="M-21 22L-18 29V113C-18 128 -12 137 0 138C12 137 18 128 18 113V29L21 22Z" fill="url(#glass)" stroke="#4b6877" stroke-width="2"/>
+        <path d="M-15.7 79V114C-15.7 127 -9.2 134 0 134C9.2 134 15.7 127 15.7 114V79Z" fill="url(#test)" stroke="none" stroke-width="2"/>
+        <path d="M-15.5 113Q-12 114 -10 110Q-6 113 -3 107Q1 110 4 109Q8 112 11 108L15.5 109V115Q14.8 132 0 134Q-15 132 -15.5 113Z" fill="url(#oxide)" stroke="none" stroke-width="2"/>
+        <path d="M-11 117l3 1 3-3M0 122l3-1M7 115l3 1" fill="none" stroke="#b6663b" stroke-width="1.8"/>
+        <ellipse cx="0" cy="79" rx="15.7" ry="3.3" fill="#f5dcb9" stroke="#e6c49b" stroke-width="1.3"/>
+        <ellipse cx="0" cy="22" rx="21" ry="4.4" fill="#deedf0" stroke="#4b6877" stroke-width="1.3"/>
+        <ellipse cx="0" cy="22" rx="17" ry="2.5" fill="#9ac1cb" stroke="#70909d" stroke-width="1.3"/>
+        <path d="M-13.5 32V104" fill="none" stroke="#fbffff" stroke-width="2.2"/>
+      </g>
     </g>
   </g>
 </svg>

@@ -1,41 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Three charge states of glycine</title>
-  <desc id="desc">As pH increases from left to right, glycine goes from net positive to a zwitterion to net negative. Plus and minus marks indicate the group charges on the amino and carboxyl ends, respectively.</desc>
-  <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
-<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
-<radialGradient id="nitrogen-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#caecef"/><stop offset="56%" stop-color="#70afbe"/><stop offset="100%" stop-color="#32768e"/></radialGradient>
-  </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="glycine-charge-states">
-<rect x="11" y="49" width="43" height="62" rx="10" fill="#ffebd9" stroke="none" stroke-width="2"/>
-<g transform="translate(32 76)">
-<path d="M-15 0 L0 11 L15 0" fill="none" stroke="#403a5e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="-15" cy="0" r="7" fill="url(#nitrogen-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<circle cx="0" cy="11" r="6.3" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<circle cx="15" cy="0" r="7" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<line x1="-18.3" y1="-13" x2="-11.7" y2="-13" stroke="#403a5e" stroke-width="1.5" stroke-linecap="round" />
-<line x1="-15" y1="-16.3" x2="-15" y2="-9.7" stroke="#403a5e" stroke-width="1.5" stroke-linecap="round" />
-</g>
-<rect x="59" y="49" width="43" height="62" rx="10" fill="#dae1fc" stroke="none" stroke-width="2"/>
-<g transform="translate(80 76)">
-<path d="M-15 0 L0 11 L15 0" fill="none" stroke="#403a5e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="-15" cy="0" r="7" fill="url(#nitrogen-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<circle cx="0" cy="11" r="6.3" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<circle cx="15" cy="0" r="7" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<line x1="-18.3" y1="-13" x2="-11.7" y2="-13" stroke="#403a5e" stroke-width="1.5" stroke-linecap="round" />
-<line x1="-15" y1="-16.3" x2="-15" y2="-9.7" stroke="#403a5e" stroke-width="1.5" stroke-linecap="round" />
-<line x1="11.7" y1="-13" x2="18.3" y2="-13" stroke="#403a5e" stroke-width="1.5" stroke-linecap="round" />
-</g>
-<rect x="107" y="49" width="43" height="62" rx="10" fill="#ffefc3" stroke="none" stroke-width="2"/>
-<g transform="translate(128 76)">
-<path d="M-15 0 L0 11 L15 0" fill="none" stroke="#403a5e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="-15" cy="0" r="7" fill="url(#nitrogen-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<circle cx="0" cy="11" r="6.3" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<circle cx="15" cy="0" r="7" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<line x1="11.7" y1="-13" x2="18.3" y2="-13" stroke="#403a5e" stroke-width="1.5" stroke-linecap="round" />
-</g>
-<line x1="20" y1="127" x2="143" y2="127" stroke="#595987" stroke-width="3" stroke-linecap="round" />
-<path d="M 137.5 121.5 L 143 127 L 137.5 132.5" fill="none" stroke="#595987" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="amino_acid_charge-title amino_acid_charge-desc">
+  <title id="amino_acid_charge-title">Mean charge of glycine as pH rises</title>
+  <desc id="amino_acid_charge-desc">The curve falls from positive through zero to negative as glycine loses two protons. An amber dot marks zero mean charge at the isoelectric pH.</desc>
+  <!-- Original plot. Evidence: ch03/03.02.md and ch03/03.04.md, glycine pKa 2.35 and 9.78. The ideal diprotic model gives mean charge ([H+]^2 - Ka1 Ka2) / ([H+]^2 + Ka1 [H+] + Ka1 Ka2). Linear pH scale from 0 to 13; zero charge at y=78. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="charge-field">
+    <rect x="24" y="25" width="122" height="53" fill="#E7F2F9"/>
+    <rect x="24" y="78" width="122" height="54" fill="#F9EBE5"/>
+    <path d="M24 23 V133 H146" fill="none" stroke="#526874" stroke-width="2"/>
+    <path d="M24 78 H146" stroke="#879BA7" stroke-width="1.4" stroke-dasharray="4 4"/>
+  </g>
+  <g id="charge-signs" fill="none" stroke-linecap="round" stroke-width="3.4">
+    <path d="M8 38 H18 M13 33 V43" stroke="#3977A3"/>
+    <path d="M8 118 H18" stroke="#A45748"/>
+  </g>
+  <g id="charge-curve">
+    <path d="M25.00 38.18 L26.24 38.24 L27.48 38.33 L28.72 38.45 L29.96 38.61 L31.20 38.83 L32.44 39.13 L33.68 39.52
+        L34.92 40.05 L36.16 40.75 L37.40 41.67 L38.64 42.85 L39.88 44.34 L41.11 46.19 L42.35 48.40 L43.59 50.97
+        L44.83 53.84 L46.07 56.90 L47.31 60.01 L48.55 63.02 L49.79 65.81 L51.03 68.28 L52.27 70.39 L53.51 72.13
+        L54.75 73.53 L55.99 74.62 L57.23 75.47 L58.47 76.12 L59.71 76.60 L60.95 76.97 L62.19 77.24 L63.43 77.44
+        L64.67 77.59 L65.91 77.70 L67.15 77.78 L68.39 77.84 L69.62 77.88 L70.86 77.91 L72.10 77.94 L73.34 77.95
+        L74.58 77.97 L75.82 77.98 L77.06 77.98 L78.30 77.99 L79.54 78.00 L80.78 78.00 L82.02 78.01 L83.26 78.01
+        L84.50 78.02 L85.74 78.03 L86.98 78.04 L88.22 78.05 L89.46 78.07 L90.70 78.10 L91.94 78.14 L93.18 78.19
+        L94.42 78.25 L95.66 78.34 L96.90 78.47 L98.14 78.64 L99.38 78.87 L100.61 79.17 L101.85 79.59 L103.09 80.14
+        L104.33 80.86 L105.57 81.81 L106.81 83.03 L108.05 84.56 L109.29 86.46 L110.53 88.72 L111.77 91.34
+        L113.01 94.24 L114.25 97.31 L115.49 100.42 L116.73 103.41 L117.97 106.16 L119.21 108.58 L120.45 110.64
+        L121.69 112.33 L122.93 113.69 L124.17 114.75 L125.41 115.57 L126.65 116.19 L127.89 116.66 L129.12 117.01
+        L130.36 117.27 L131.60 117.46 L132.84 117.61 L134.08 117.71 L135.32 117.79 L136.56 117.84 L137.80 117.89
+        L139.04 117.92 L140.28 117.94 L141.52 117.96 L142.76 117.97 L144.00 117.98" fill="none" stroke="#385D79" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="80.52" cy="78" r="5.5" fill="#F6B44D" stroke="#73552E" stroke-width="1.8"/>
+    <text x="144" y="148" text-anchor="end" font-family="sans-serif" font-size="13" fill="#415566">pH</text>
+  </g>
 </svg>

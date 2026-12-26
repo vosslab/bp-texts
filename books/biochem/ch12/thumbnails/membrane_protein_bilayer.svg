@@ -1,61 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Lipids and membrane structure</title>
-  <desc id="desc">A membrane protein spans both phospholipid leaflets. Schematic. Protein contour scaled and recolored from Servier Medical Art, protein-1.svg, via Bioicons (https://bioicons.com/), https://smart.servier.com/. Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="transmembrane-protein">
-      <path d="M17 61 H143 V101 H17Z" fill="#f6dbac" stroke="none" stroke-width="0"/>
-      <g transform="translate(21 61) rotate(0) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(38 61) rotate(0) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(55 61) rotate(0) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(105 61) rotate(0) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(122 61) rotate(0) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(139 61) rotate(0) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(21 101) rotate(180) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(38 101) rotate(180) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(55 101) rotate(180) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(105 101) rotate(180) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(122 101) rotate(180) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(139 101) rotate(180) scale(1)">
-        <path d="M-2 3 Q-7 10 -5 18 M2 3 Q7 10 5 16" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(58 26) rotate(0) scale(0.5) translate(-3.873 -9.026)">
-        <path d="M 43.973,11.913 C 22.147,22.546 25.465,47.89 24.505,58.025 22.606,78.792 9.315,94.483 5.517,114.25 c -4.757,27.363 5.216,41.035 11.393,65.34 2.858,10.654 5.696,23.826 13.771,32.44 7.136,7.596 18.05,11.633 36.099,8.096 20.407,-3.538 28.962,-32.42 30.86,-51.67 3.799,-41.554 -4.756,-64.84 -0.959,-94.222 C 102.378,28.123 65.821,0.76 43.973,11.913 Z" fill="#d5c1e6" stroke="#472f48" stroke-width="7"/>
-      </g>
+  <title id="title">Cholesterol between membrane lipids</title>
+  <desc id="desc">In a magnified leaflet, the hydroxyl end of cholesterol sits alongside polar lipid heads. Four fused rings and a branched hydrocarbon tail extend between neighboring acyl chains.</desc>
+  <!-- Original illustration. Subject: ch12/12.03.md, cholesterol in membranes and cholesterol_structure.webp. Original schematic inset of one leaflet. Ring connectivity and the 5,6 double bond are shown, stereochemistry and hydrogens are omitted. Head and tail glyphs summarize neighboring phospholipids. The opposite leaflet is outside this close-up. -->
+  <defs>
+    <radialGradient id="head" cx="34%" cy="23%" r="81%">
+      <stop offset="0" stop-color="#e1f7f4"/>
+      <stop offset="0.36" stop-color="#a9ddd9"/>
+      <stop offset="0.78" stop-color="#6ea9ad"/>
+      <stop offset="1" stop-color="#47818d"/>
+    </radialGradient>
+    <radialGradient id="oxygen" cx="34%" cy="23%" r="81%">
+      <stop offset="0" stop-color="#ffdbd2"/>
+      <stop offset="0.45" stop-color="#e98e75"/>
+      <stop offset="1" stop-color="#b65449"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 49 Q76 46 134 41 L138 137 Q80 141 21 145 Z" fill="#f7eedc" stroke="none" stroke-width="1"/>
+    <g id="leaflet-lipids">
+      <path d="M13.6 53 C19.6 73 7.6 89 14.6 110 S21.6 137 15.6 145" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M13.6 53 C19.6 73 7.6 89 14.6 110 S21.6 137 15.6 145" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <path d="M22.4 53 C28.4 73 16.4 89 23.4 110 S30.4 137 24.4 145" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M22.4 53 C28.4 73 16.4 89 23.4 110 S30.4 137 24.4 145" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <circle cx="18.00" cy="49.00" r="10.00" fill="url(#head)" stroke="#497785" stroke-width="1.55"/>
+      <path d="M39.6 50 C45.6 70 33.6 86 40.6 107 S48.6 134 41.6 142" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M39.6 50 C45.6 70 33.6 86 40.6 107 S48.6 134 41.6 142" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <path d="M48.4 50 C54.4 70 42.4 86 49.4 107 S57.4 134 50.4 142" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M48.4 50 C54.4 70 42.4 86 49.4 107 S57.4 134 50.4 142" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <circle cx="44.00" cy="46.00" r="10.00" fill="url(#head)" stroke="#497785" stroke-width="1.55"/>
+      <path d="M99.6 48 C105.6 68 93.6 84 100.6 105 S109.6 132 101.6 140" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M99.6 48 C105.6 68 93.6 84 100.6 105 S109.6 132 101.6 140" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <path d="M108.4 48 C114.4 68 102.4 84 109.4 105 S118.4 132 110.4 140" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M108.4 48 C114.4 68 102.4 84 109.4 105 S118.4 132 110.4 140" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <circle cx="104.00" cy="44.00" r="10.00" fill="url(#head)" stroke="#497785" stroke-width="1.55"/>
+      <path d="M129.6 45 C135.6 65 123.6 81 130.6 102 S140.6 129 131.6 137" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M129.6 45 C135.6 65 123.6 81 130.6 102 S140.6 129 131.6 137" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <path d="M138.4 45 C144.4 65 132.4 81 139.4 102 S149.4 129 140.4 137" fill="none" stroke="#9d835d" stroke-width="5.1"/>
+      <path d="M138.4 45 C144.4 65 132.4 81 139.4 102 S149.4 129 140.4 137" fill="none" stroke="#dfc798" stroke-width="3"/>
+      <circle cx="134.00" cy="41.00" r="10.00" fill="url(#head)" stroke="#497785" stroke-width="1.55"/>
+    </g>
+    <g id="intercalated-cholesterol">
+      <path d="M79.39 48.38 L79.72 56.71 L72.63 61.10 L65.21 57.16 L64.88 48.83 L71.97 44.44 Z" fill="#e5a478" stroke="#845642" stroke-width="2.0"/>
+      <path d="M72.63 61.10 L72.96 69.43 L65.87 73.81 L58.45 69.87 L58.12 61.54 L65.21 57.16 Z" fill="#e5a478" stroke="#845642" stroke-width="2.0"/>
+      <path d="M72.96 69.43 L80.37 73.37 L80.70 81.70 L73.61 86.09 L66.20 82.14 L65.87 73.81 Z" fill="#e5a478" stroke="#845642" stroke-width="2.0"/>
+      <path d="M73.61 86.09 L72.20 94.51 L63.85 95.50 L60.28 88.17 L66.20 82.14 Z" fill="#e5a478" stroke="#845642" stroke-width="2.0"/>
+      <path d="M64.91 58.36 L59.18 62.10" fill="none" stroke="#855c47" stroke-width="1.5"/>
+      <path d="M72.63 61.10 L79.52 64.76" fill="none" stroke="#855c47" stroke-width="2.5"/>
+      <path d="M73.61 86.09 L80.77 89.89" fill="none" stroke="#855c47" stroke-width="2.5"/>
+      <path d="M76.32 101.45 L85.05 101.00" fill="none" stroke="#855c47" stroke-width="2.5"/>
+      <path d="M72.20 94.51 L76.32 101.45 L72.37 108.87 L76.90 115.69 L73.10 122.85 L77.48 129.93 L73.68 137.09" fill="none" stroke="#855c47" stroke-width="3"/>
+      <path d="M77.48 129.93 L85.67 129.87" fill="none" stroke="#855c47" stroke-width="2.5"/>
+      <path d="M71.97 44.44 L72.00 38.00" fill="none" stroke="#855c47" stroke-width="3"/>
+      <circle cx="72.00" cy="38.00" r="4.90" fill="url(#oxygen)" stroke="#965448" stroke-width="1.4"/>
     </g>
   </g>
 </svg>

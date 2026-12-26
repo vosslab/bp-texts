@@ -1,38 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Carbohydrate overview</title>
-  <desc id="desc">A monosaccharide beside a disaccharide, with a branched polysaccharide below. Schematic.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="carbohydrate-types">
-      <g transform="translate(36 50) scale(0.66)">
-        <path d="M-9 -21 L-12 -34 M-13 18 L-16 29 M12 15 L19 25" fill="none" stroke="#472f48" stroke-width="3.5"/>
-        <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
-        <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-        <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g id="disaccharide">
-        <path d="M99 49 L109 45 L120 49" fill="none" stroke="#472f48" stroke-width="3.5"/>
-        <g transform="translate(88 53) scale(0.49)">
-          <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#f7d88b" stroke="#472f48" stroke-width="4"/>
-          <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-          <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
+  <title id="title">Wheat stores carbohydrate in its grain</title>
+  <desc id="desc">Tapered spikelets enclose the developing grains of one awned wheat ear.</desc>
+  <!-- Original illustration. Evidence: 10.01.md, plant seeds store glucose as starch. Botanical habit study; individual kernels are enclosed in bracts. -->
+  <defs>
+    <linearGradient id="husk" x1="0" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.00" stop-color="#fff0ba"/>
+      <stop offset="0.50" stop-color="#e9c17b"/>
+      <stop offset="1.00" stop-color="#d6a452"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(4 8) scale(.93)">
+      <g id="wheat-ear">
+        <path d="M58 151Q71 89 87 16" fill="none" stroke="#866936" stroke-width="4"/>
+        <g transform="translate(63 125) scale(1.00)">
+          <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
         </g>
-        <g transform="translate(127 53) scale(0.49)">
-          <polygon points="-24,-9 -9,-21 13,-20 24,-7 12,15 -13,18" fill="#e97d69" stroke="#472f48" stroke-width="4"/>
-          <path d="M-13 18 L12 15 L24 -7" fill="none" stroke="#472f48" stroke-width="5"/>
-          <circle cx="13" cy="-20" r="4.2" fill="#fff9eb" stroke="#472f48" stroke-width="2.5"/>
+        <g transform="translate(68 106) scale(0.91)">
+          <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
         </g>
-        <circle cx="109" cy="45" r="3.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2"/>
-      </g>
-      <g id="branched-chain">
-        <path d="M28 125 L54 112 L79 126 L104 112 L130 125 M79 126 V92 L105 87" fill="none" stroke="#472f48" stroke-width="4"/>
-        <circle cx="28" cy="125" r="7.7" fill="#e7b34d" stroke="#472f48" stroke-width="2.6"/>
-        <circle cx="54" cy="112" r="7.7" fill="#f7d88b" stroke="#472f48" stroke-width="2.6"/>
-        <circle cx="79" cy="126" r="7.7" fill="#e7b34d" stroke="#472f48" stroke-width="2.6"/>
-        <circle cx="104" cy="112" r="7.7" fill="#f7d88b" stroke="#472f48" stroke-width="2.6"/>
-        <circle cx="130" cy="125" r="7.7" fill="#e7b34d" stroke="#472f48" stroke-width="2.6"/>
-        <circle cx="79" cy="92" r="7.7" fill="#d5c1e6" stroke="#472f48" stroke-width="2.6"/>
-        <circle cx="105" cy="87" r="7.7" fill="#d5c1e6" stroke="#472f48" stroke-width="2.6"/>
+        <g transform="translate(73 87) scale(0.83)">
+          <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
+        <g transform="translate(78 68) scale(0.74)">
+          <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
+        <g transform="translate(83 49) scale(0.66)">
+          <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
+        <g transform="translate(66 117) scale(1.00)">
+          <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
+        <g transform="translate(71 98) scale(0.91)">
+          <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
+        <g transform="translate(76 79) scale(0.83)">
+          <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
+        <g transform="translate(81 60) scale(0.74)">
+          <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
+        <g transform="translate(86 41) scale(0.66)">
+          <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+          <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#husk)" stroke="#7d653e" stroke-width="2"/>
+          <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+        </g>
       </g>
     </g>
   </g>

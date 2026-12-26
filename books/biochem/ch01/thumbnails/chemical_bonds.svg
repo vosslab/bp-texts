@@ -1,23 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Single and double covalent bonds in ethene</title>
-  <desc id="desc">Two parallel lines show the carbon-carbon double bond in ethene. Each carbon has a single bond to each of two hydrogens.</desc>
+  <title id="title">The carbonyl of formaldehyde</title>
+  <desc id="desc">Two parallel rods join carbon to oxygen above. Two single bonds connect carbon to hydrogen in the same plane.</desc>
+  <!-- Evidence: ch01/01.02.md, formaldehyde structure under Organic Chemistry. CH2O represented in a frontal trigonal-planar view. -->
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#c5f0e3"/><stop offset="56%" stop-color="#258d88"/><stop offset="100%" stop-color="#176b70"/></radialGradient>
-<radialGradient id="ivory-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#f9fffc"/><stop offset="56%" stop-color="#e4f7f0"/><stop offset="100%" stop-color="#9bcac7"/></radialGradient>
+    <radialGradient id="carbon" cx="32%" cy="26%" r="80%">
+      <stop stop-color="#b7c6cb"/>
+      <stop offset=".58" stop-color="#647987"/>
+      <stop offset="1" stop-color="#314453"/>
+    </radialGradient>
+    <radialGradient id="hydrogen" cx="32%" cy="26%" r="80%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".58" stop-color="#e4edf2"/>
+      <stop offset="1" stop-color="#a3b6c2"/>
+    </radialGradient>
+    <radialGradient id="oxygen" cx="32%" cy="26%" r="80%">
+      <stop stop-color="#ffe0cc"/>
+      <stop offset=".58" stop-color="#ec8873"/>
+      <stop offset="1" stop-color="#b55450"/>
+    </radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="ethene">
-<line x1="51" y1="74" x2="107" y2="74" stroke="#403a5e" stroke-width="4" stroke-linecap="round" />
-<line x1="51" y1="86" x2="107" y2="86" stroke="#403a5e" stroke-width="4" stroke-linecap="round" />
-<line x1="55" y1="80" x2="29" y2="45" stroke="#403a5e" stroke-width="5" stroke-linecap="round" />
-<line x1="55" y1="80" x2="29" y2="115" stroke="#403a5e" stroke-width="5" stroke-linecap="round" />
-<line x1="105" y1="80" x2="131" y2="45" stroke="#403a5e" stroke-width="5" stroke-linecap="round" />
-<line x1="105" y1="80" x2="131" y2="115" stroke="#403a5e" stroke-width="5" stroke-linecap="round" />
-<circle cx="55" cy="80" r="14" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="105" cy="80" r="14" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="29" cy="45" r="10" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="29" cy="115" r="10" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="131" cy="45" r="10" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="2"/>
-<circle cx="131" cy="115" r="10" fill="url(#ivory-sphere)" stroke="#403a5e" stroke-width="2"/>
-</g>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="planar-bonds">
+    <path d="M73 88 L73 31" fill="none" stroke="#405768" stroke-width="6.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M73 88 L73 31" fill="none" stroke="#b7c9cf" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87 88 L87 31" fill="none" stroke="#405768" stroke-width="6.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87 88 L87 31" fill="none" stroke="#b7c9cf" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80 88 L32 116" fill="none" stroke="#405768" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80 88 L32 116" fill="none" stroke="#b7c9cf" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80 88 L128 116" fill="none" stroke="#405768" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80 88 L128 116" fill="none" stroke="#b7c9cf" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="atoms">
+    <circle cx="80.00" cy="31.00" r="21" fill="url(#oxygen)" stroke="#405768" stroke-width="1.6"/>
+    <circle cx="80.00" cy="88.00" r="20" fill="url(#carbon)" stroke="#405768" stroke-width="1.6"/>
+    <circle cx="32.00" cy="116.00" r="15" fill="url(#hydrogen)" stroke="#405768" stroke-width="1.6"/>
+    <circle cx="128.00" cy="116.00" r="15" fill="url(#hydrogen)" stroke="#405768" stroke-width="1.6"/>
+  </g>
 </svg>

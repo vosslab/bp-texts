@@ -1,20 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Catalytic bond cleavage</title>
-<desc id="desc">A protease cleaves a peptide bond. The broken bond is highlighted between two schematic peptide fragments next to the active site. Original simplified conceptual illustration.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g id="proteolysis">
-<path d="M24 97 C28 86 43 82 56 90 C69 98 63 111 78 112 C96 113 93 91 108 86 C124 80 136 90 138 108 C140 129 122 135 85 136 C44 137 14 126 24 97 Z" fill="#5e5376" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M24 93 C28 81 45 77 56 85 C69 93 63 106 78 107 C96 108 93 86 108 81 C124 76 137 86 138 104 C140 123 121 130 85 130 C43 131 15 121 24 93 Z" fill="#746894" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M32 98 C38 89 47 89 52 92 M108 88 Q118 82 130 94" fill="none" stroke="#c4bee4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M25 58 L47 62 L63 74" fill="none" stroke="#423450" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M98 74 L115 62 L137 57" fill="none" stroke="#423450" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="25" cy="58" r="7" fill="#c4bee4" stroke="#423450" stroke-width="2.4"/>
-<circle cx="47" cy="62" r="8" fill="#c4bee4" stroke="#423450" stroke-width="2.4"/>
-<circle cx="64" cy="74" r="8.5" fill="#f17a68" stroke="#423450" stroke-width="2.4"/>
-<circle cx="97" cy="74" r="8.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
-<circle cx="115" cy="62" r="8" fill="#c4bee4" stroke="#423450" stroke-width="2.4"/>
-<circle cx="137" cy="57" r="7" fill="#c4bee4" stroke="#423450" stroke-width="2.4"/>
-<path d="M81 37 L81 63" fill="none" stroke="#ac4d4f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M77.16 57.14 L81 63 L84.84 57.14" fill="none" stroke="#ac4d4f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M72 74 H76 M85 74 H89" fill="none" stroke="#ac4d4f" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+  <title id="title">The chymotrypsin cleavage site</title>
+  <desc id="desc">A phenylalanine side chain extends from a peptide backbone. Amber marks the single bond between its carbonyl carbon and the following amide nitrogen, the bond cleaved by chymotrypsin.</desc>
+  <!-- Original skeletal fragment based on 08.01, Specificity and Substrate binding. The aromatic P1 phenylalanine side chain includes one methylene before its six-membered ring. The scissile C-N bond is on its carboxyl side. Wavy ends mark continuation of the peptide; side-chain stereochemistry not specified in this planar connectivity view. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+
+  <g id="peptide" fill="none" stroke="#3e5867" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path id="preceding-peptide" d="M9 58q2-6 5-1t5-1l3-3"/>
+    <path d="M41 54 57 64 82 49M80 47V26m5 22V26"/>
+    <path id="scissile-bond" d="M82 49 101 60" stroke="#bc683a" stroke-width="6"/>
+    <path d="M120 60 136 50q3-3 5 1t6-1"/>
+  </g>
+  <g id="backbone-heteroatoms" font-family="sans-serif" font-weight="600" font-size="17" text-anchor="middle">
+    <text x="31" y="54" fill="#366382">N</text>
+    <text x="31" y="39" fill="#366382" font-size="13">H</text>
+    <text x="82" y="24" fill="#aa5546">O</text>
+    <text x="111" y="68" fill="#366382">N</text>
+    <text x="111" y="83" fill="#366382" font-size="13">H</text>
+  </g>
+  <g id="phenylalanine-benzyl" fill="none" stroke="#3e5867" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M57 64v20l17 10" fill="none"/>
+    <path d="M74 94l18 10v21l-18 11-18-11v-21z" fill="#dfedf0"/>
+    <path d="m75 100 12 7m0 15-12 8m-14-22v14" stroke-width="2.7"/>
+  </g>
 </svg>

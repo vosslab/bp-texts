@@ -1,36 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Four classes of biomolecules</title>
-  <desc id="desc">Four schematic motifs represent a sugar ring, a two-tailed phospholipid, a folded chain, and a single nucleic acid strand.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A membrane phospholipid</title>
+  <desc id="desc">A compact phosphate-containing head joins a glycerol backbone. Two ester-linked chains extend to the right. The upper chain bends at a cis double bond. Each connector shows which atoms are bonded. Bond orders and hydrogens are omitted.</desc>
+  <!-- Lesson 01.07, Phospholipids and Figs. 1.7.6 and 1.7.7. Conceptual heavy-atom model of a glycerophosphoethanolamine. Carbon slate, oxygen coral, nitrogen blue, phosphorus ochre; hydrogens implicit. Simplified conformation with shorter acyl chains, upper chain cis at the bend. Uniform connectors omit bond orders throughout. The two acyl carbonyls and the cis alkene have double bonds. The zwitterionic head has NH3+ and a phosphate diester with net charge -1 (one P=O and one terminal O- in a resonance contributor). Formal charges and stereochemical wedges are omitted. -->
   <defs>
-<radialGradient id="teal-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#dce4fe"/><stop offset="56%" stop-color="#7275b0"/><stop offset="100%" stop-color="#595987"/></radialGradient>
-<radialGradient id="coral-sphere" cx="32%" cy="25%" r="78%"><stop offset="0%" stop-color="#ffccb7"/><stop offset="56%" stop-color="#ee7968"/><stop offset="100%" stop-color="#b64947"/></radialGradient>
+    <radialGradient id="c" cx="30%" cy="23%" r="84%">
+      <stop offset="0.00" stop-color="#d4dfe1"/>
+      <stop offset="0.50" stop-color="#889fa8"/>
+      <stop offset="1.00" stop-color="#4c626f"/>
+    </radialGradient>
+    <radialGradient id="o" cx="30%" cy="23%" r="84%">
+      <stop offset="0.00" stop-color="#ffcbac"/>
+      <stop offset="0.50" stop-color="#df8873"/>
+      <stop offset="1.00" stop-color="#a25753"/>
+    </radialGradient>
+    <radialGradient id="n" cx="30%" cy="23%" r="84%">
+      <stop offset="0.00" stop-color="#c7dfff"/>
+      <stop offset="0.50" stop-color="#799bc0"/>
+      <stop offset="1.00" stop-color="#456789"/>
+    </radialGradient>
+    <radialGradient id="ph" cx="30%" cy="23%" r="84%">
+      <stop offset="0.00" stop-color="#ffe9ae"/>
+      <stop offset="0.50" stop-color="#e6af60"/>
+      <stop offset="1.00" stop-color="#ae773e"/>
+    </radialGradient>
   </defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-<g id="carbohydrate">
-<polygon points="20,51 35,31 54,35 66,54 51,66 30,63" fill="#c1caf7" stroke="#403a5e" stroke-linejoin="round" stroke-width="2.6"/>
-<path d="M20 51 L14 39 M51 66 L56 75 M54 35 L57 24" fill="none" stroke="#403a5e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="54" cy="35" r="5.2" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="1.6"/>
-<path d="M30 62 L51 66 L66 54" fill="none" stroke="#7275b0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-</g>
-<g id="lipid">
-<path d="M107 44 C108 52 105 54 110 61 L120 73 L119 84 M121 37 C122 49 130 51 129 62 L137 70 L140 79" fill="none" stroke="#403a5e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M107 44 C108 52 105 54 110 61 L120 73 L119 84 M121 37 C122 49 130 51 129 62 L137 70 L140 79" fill="none" stroke="#e9b64f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="112" cy="36" r="11.5" fill="url(#coral-sphere)" stroke="#403a5e" stroke-width="2"/>
-</g>
-<g id="polypeptide">
-<path d="M20 115 C35 94 52 137 68 108" fill="none" stroke="#403a5e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M20 115 C35 94 52 137 68 108" fill="none" stroke="#ee7968" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M22 110 C36 101 51 127 65 109" fill="none" stroke="#ffb79c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
-</g>
-<g id="nucleic-acid">
-<path d="M95 122 L111 103 L127 106 L142 88" fill="none" stroke="#403a5e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-<line x1="96" y1="121" x2="91" y2="106" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
-<line x1="113" y1="103" x2="109" y2="88" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
-<line x1="129" y1="105" x2="124" y2="90" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
-<line x1="142" y1="92" x2="135" y2="79" stroke="#e9b64f" stroke-width="5" stroke-linecap="round" />
-<circle cx="95" cy="122" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
-<circle cx="111" cy="103" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
-<circle cx="127" cy="106" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
-<circle cx="142" cy="88" r="4.4" fill="url(#teal-sphere)" stroke="#403a5e" stroke-width="1.4"/>
-</g>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="heavy-atom-model" transform="translate(-1 -1)">
+    <g id="saturated-acyl-chain">
+      <path d="M51.00 108.00 L59.00 113.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M59.00 113.00 L66.00 107.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M66.00 107.00 L74.00 112.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M74.00 112.00 L81.00 106.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M81.00 106.00 L89.00 111.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M89.00 111.00 L96.00 105.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M96.00 105.00 L104.00 110.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M104.00 110.00 L111.00 104.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M111.00 104.00 L119.00 109.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M119.00 109.00 L126.00 103.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M126.00 103.00 L134.00 108.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M134.00 108.00 L141.00 102.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M141.00 102.00 L148.00 107.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <circle cx="59" cy="113" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="66" cy="107" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="74" cy="112" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="81" cy="106" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="89" cy="111" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="96" cy="105" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="104" cy="110" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="111" cy="104" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="119" cy="109" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="126" cy="103" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="134" cy="108" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="141" cy="102" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="148" cy="107" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+    </g>
+    <g id="cis-unsaturated-acyl-chain">
+      <path d="M59.00 84.00 L65.00 88.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M65.00 88.00 L72.00 82.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M72.00 82.00 L80.00 86.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M80.00 86.00 L87.00 80.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M87.00 80.00 L95.00 84.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M95.00 84.00 L104.00 78.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M104.00 78.00 L104.00 66.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M104.00 66.00 L112.00 60.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M112.00 60.00 L111.00 51.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M111.00 51.00 L119.00 45.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M119.00 45.00 L118.00 36.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M118.00 36.00 L126.00 30.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <circle cx="65" cy="88" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="72" cy="82" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="80" cy="86" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="87" cy="80" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="95" cy="84" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="104" cy="78" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="104" cy="66" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="112" cy="60" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="111" cy="51" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="119" cy="45" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="118" cy="36" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="126" cy="30" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+    </g>
+    <g id="ester-oxygens-and-glycerol">
+      <path d="M35.00 105.00 L39.00 94.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M39.00 94.00 L31.00 85.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M35.00 105.00 L42.00 113.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M42.00 113.00 L51.00 108.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M51.00 108.00 L50.00 99.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M39.00 94.00 L49.00 88.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M49.00 88.00 L59.00 84.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M59.00 84.00 L59.00 74.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <circle cx="35" cy="105" r="5.8" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="39" cy="94" r="5.8" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="31" cy="85" r="5.8" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="42" cy="113" r="5.8" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="49" cy="88" r="5.8" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="50" cy="99" r="4.5" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="59" cy="74" r="4.5" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="51" cy="108" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="59" cy="84" r="5.3" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+    </g>
+    <g id="phosphoethanolamine-head">
+      <path d="M31.00 85.00 L32.00 70.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M32.00 70.00 L25.00 59.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M25.00 59.00 L14.00 63.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M25.00 59.00 L33.00 51.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M25.00 59.00 L18.00 48.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M18.00 48.00 L24.00 38.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M24.00 38.00 L18.00 28.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <path d="M18.00 28.00 L26.00 19.00" fill="none" stroke="#536976" stroke-width="4.6"/>
+      <circle cx="32" cy="70" r="6.2" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="25" cy="59" r="8" fill="url(#ph)" stroke="#a06b38" stroke-width="0.9"/>
+      <circle cx="14" cy="63" r="6.6" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="33" cy="51" r="6.6" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="18" cy="48" r="6.3" fill="url(#o)" stroke="#9a6059" stroke-width="0.9"/>
+      <circle cx="24" cy="38" r="6.2" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="18" cy="28" r="6.2" fill="url(#c)" stroke="#526875" stroke-width="0.9"/>
+      <circle cx="26" cy="19" r="7.2" fill="url(#n)" stroke="#496786" stroke-width="0.9"/>
+    </g>
+  </g>
 </svg>

@@ -1,19 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Nuclease cleaves DNA</title>
-  <desc id="desc">An enzyme beside a DNA duplex with staggered breaks in its two backbones. Schematic. Protein contour scaled, rotated, and recolored from Servier Medical Art, protein-1.svg, via Bioicons (https://bioicons.com/), https://smart.servier.com/. Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="cleavage-site">
-      <g id="nuclease">
-        <g transform="translate(34 80) rotate(-22) scale(0.37) translate(-3.873 -9.026)">
-          <path d="M 43.973,11.913 C 22.147,22.546 25.465,47.89 24.505,58.025 22.606,78.792 9.315,94.483 5.517,114.25 c -4.757,27.363 5.216,41.035 11.393,65.34 2.858,10.654 5.696,23.826 13.771,32.44 7.136,7.596 18.05,11.633 36.099,8.096 20.407,-3.538 28.962,-32.42 30.86,-51.67 3.799,-41.554 -4.756,-64.84 -0.959,-94.222 C 102.378,28.123 65.821,0.76 43.973,11.913 Z" fill="#d5c1e6" stroke="#472f48" stroke-width="7"/>
-        </g>
-      </g>
-      <path d="M23 58 H66 M91 58 H137 M23 88 H79 M104 88 H137" fill="none" stroke="#472f48" stroke-width="8"/>
-      <path d="M23 58 H66 M91 58 H137" fill="none" stroke="#9469a1" stroke-width="5.1"/>
-      <path d="M23 88 H79 M104 88 H137" fill="none" stroke="#e97d69" stroke-width="5.1"/>
-      <path d="M31 61 V85 M47 61 V85 M63 61 V85 M113 61 V85 M129 61 V85" fill="none" stroke="#e7b34d" stroke-width="5"/>
-      <path d="M79 52 L75 62 L84 65 M91 80 L86 90 L94 95" fill="none" stroke="#ab5d4e" stroke-width="3.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Staggered restriction-enzyme cut</title>
+  <desc id="desc">Two offset double-stranded fragments end in complementary four-base single-stranded overhangs. The unpaired bases remain attached to opposite strands.</desc>
+  <!-- Original illustration. Source: ch11/11.05.md, Type II restriction enzyme cleavage. Original planar product scheme. Four-nucleotide overhangs have equal length, with opposite facing teeth, as after EcoRI cleavage. The separated fragments are translated for clarity. Sequence, enzyme and terminal chemical groups omitted. -->
+  <defs></defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g transform="rotate(-20 80 80)">
+    <g id="left-fragment">
+      <path d="M19 55 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M19 81 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M31 55 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M31 81 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M43 55 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M43 81 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M55 81 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M67 81 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M79 81 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M91 81 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M15 55 H47" fill="none" stroke="#476576" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M15 54.2 H47" fill="none" stroke="#92b9cb" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M15 81 H95" fill="none" stroke="#476576" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M15 80.2 H95" fill="none" stroke="#dfae81" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="right-fragment">
+      <path d="M79 91 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M91 91 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M103 91 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M115 91 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M127 91 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M127 117 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M139 91 v10" fill="none" stroke="#68849f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M139 117 v-10" fill="none" stroke="#bd8b61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M75 91 H143" fill="none" stroke="#476576" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M75 90.2 H143" fill="none" stroke="#92b9cb" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M123 117 H143" fill="none" stroke="#476576" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M123 116.2 H143" fill="none" stroke="#dfae81" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
   </g>
 </svg>

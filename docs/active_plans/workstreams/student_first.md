@@ -21,7 +21,7 @@ student controls for exploring structures from these lessons.
   and quotes they cover. The rights review lists records that still need an author or reuse
   decision.
 - **M4 Independence.** The book hosts 21 coordinate files and 19 saved views. The taste lesson
-  pairs a Goodsell overview of TAS1R3 with labeled contact diagrams. The candidate omits seven
+  pairs a Goodsell overview of TAS1R3 with labeled contact diagrams. The book omits seven
   historical pages. The PDF importer remains available for local review outside published content.
 - **M5 Summaries.** All 145 numbered pages have a reviewed description. The candidate changes 121
   descriptions from the baseline. The editing guide describes how to write a description that
@@ -35,23 +35,15 @@ student controls for exploring structures from these lessons.
 - Review source records with unresolved authorship or license terms before deciding whether to
   seek permission, rewrite, or omit the affected material.
   [biochemistry_source_review.md](../reports/biochemistry_source_review.md)
-- Remove the seven historical source pages and their unused assets. Retain the optional PDF
-  importer and its development requirements for future source recovery.
 - Review the local preview in both color modes and run the local release gates. The owner handles
   Git, publication, and archiving the plan.
 - After publication, download a PDB and its matching saved view from the public book and
   confirm that iCn3D restores the selection.
 
-### Retire the historical pages
+### Historical pages
 
-The owner can run this command from the repository root after reviewing the preserved credits.
-It names only the seven retired pages and their two illustrations. The PDF importer stays in
-`devel/`.
-
-```sh
-rm -- books/biochem/front/contents.md books/biochem/front/cover.md \
-  books/biochem/front/info.md books/biochem/front/licensing_1.md \
-  books/biochem/front/licensing_2.md books/biochem/back/licensing_1.md \
-  books/biochem/back/licensing_2.md books/biochem/front/cover_assets/biochemistry_cover_artwork.webp \
-  books/biochem/front/info_assets/libretexts_logo.webp
-```
+The seven retired pages and their two illustrations matched the preserved source copies in
+`LOCAL_ONLY/student-first-baseline/`. They now reside in `LOCAL_ONLY/retired-book-matter/`
+outside the published book. The original licensing reports remain available there. The
+[credits page](../../../books/biochem/credits.md) covers the current edition. The optional
+PDF importer remains in `devel/`.

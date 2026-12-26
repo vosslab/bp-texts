@@ -1,21 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">DNA paired strands</title>
-  <desc id="desc">The top adenine&#8211;thymine pair has two hydrogen bonds. The lower guanine&#8211;cytosine pair has three. Dots represent the bonds, and arrows show the opposite directions of the two DNA backbones.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="complementary-base-pairs">
-      <path d="M31 124 V39 M31 39 L24 49 M31 39 L38 49" fill="none" stroke="#704e77" stroke-width="6"/>
-      <path d="M129 36 V121 M129 121 L122 111 M129 121 L136 111" fill="none" stroke="#ab5d4e" stroke-width="6"/>
-      <path d="M31 63 H41 M119 63 H129 M31 98 H41 M119 98 H129" fill="none" stroke="#472f48" stroke-width="4"/>
-      <path d="M43 53 H66 L72 58 V68 L66 73 H43 Q39 73 39 69 V57 Q39 53 43 53Z" fill="#e7b34d" stroke="#472f48" stroke-width="3.5"/>
-      <path d="M117 53 H94 L88 58 V68 L94 73 H117 Q121 73 121 69 V57 Q121 53 117 53Z" fill="#d5c1e6" stroke="#472f48" stroke-width="3.5"/>
-      <path d="M43 88 H62 L72 94 V102 L62 108 H43 Q39 108 39 104 V92 Q39 88 43 88Z" fill="#9469a1" stroke="#472f48" stroke-width="3.5"/>
-      <path d="M117 88 H98 L88 94 V102 L98 108 H117 Q121 108 121 104 V92 Q121 88 117 88Z" fill="#e97d69" stroke="#472f48" stroke-width="3.5"/>
-      <circle cx="80" cy="60" r="1.9" fill="#472f48" stroke="none" stroke-width="0"/>
-      <circle cx="80" cy="66" r="1.9" fill="#472f48" stroke="none" stroke-width="0"/>
-      <circle cx="80" cy="92" r="1.9" fill="#472f48" stroke="none" stroke-width="0"/>
-      <circle cx="80" cy="98" r="1.9" fill="#472f48" stroke="none" stroke-width="0"/>
-      <circle cx="80" cy="104" r="1.9" fill="#472f48" stroke="none" stroke-width="0"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Guanine paired with cytosine</title>
+  <desc id="desc">Guanine and cytosine face each other across three dotted hydrogen bonds. Blue atoms are nitrogen and salmon atoms are oxygen.</desc>
+  <!-- Original illustration. Source: RCSB PDB 1BNA A2 guanine and B23 cytosine. https://www.rcsb.org/structure/1BNA . Face-on view, right A2 N9 to B23 N1, up A2 N2 to O6 orthogonalized against right. Dots mark the three Watson-Crick donor-acceptor contacts. Hydrogen atoms, sugars and bond orders omitted. -->
+  <defs>
+    <radialGradient id="jade" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#daf1e8"/>
+      <stop offset="0.50" stop-color="#6aa69f"/>
+      <stop offset="1.00" stop-color="#387073"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#eae4f7"/>
+      <stop offset="0.50" stop-color="#a39ac3"/>
+      <stop offset="1.00" stop-color="#6c6788"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#fff0ca"/>
+      <stop offset="0.50" stop-color="#e9b96d"/>
+      <stop offset="1.00" stop-color="#bb844e"/>
+    </radialGradient>
+    <radialGradient id="red" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffddcf"/>
+      <stop offset="0.50" stop-color="#da9587"/>
+      <stop offset="1.00" stop-color="#a56160"/>
+    </radialGradient>
+    <radialGradient id="carbon" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#e1eff0"/>
+      <stop offset="0.50" stop-color="#9cbabf"/>
+      <stop offset="1.00" stop-color="#5b7f87"/>
+    </radialGradient>
+    <radialGradient id="nitrogen" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#cde6ff"/>
+      <stop offset="0.50" stop-color="#81a8d7"/>
+      <stop offset="1.00" stop-color="#466995"/>
+    </radialGradient>
+    <radialGradient id="oxygen" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffdace"/>
+      <stop offset="0.50" stop-color="#dc8f79"/>
+      <stop offset="1.00" stop-color="#9a5c56"/>
+    </radialGradient>
+    <radialGradient id="phosphorus" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffebbf"/>
+      <stop offset="0.50" stop-color="#e2af62"/>
+      <stop offset="1.00" stop-color="#b47c45"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="projected-atoms-and-bonds">
+    <ellipse cx="101.15" cy="78.54" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="107.20" cy="107.26" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="80.60" cy="51.14" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="84.31" cy="80.66" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="88.45" cy="49.99" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="90.47" cy="110.07" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="92.73" cy="79.60" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="96.30" cy="48.85" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <ellipse cx="98.83" cy="108.67" rx="1.60" ry="1.60" fill="#8b6642" stroke="none" stroke-width="1"/>
+    <path d="M114.54 61.47 L103.13 47.85" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M113.94 60.87 L102.53 47.25" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M114.54 61.47 L132.49 58.19" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M113.94 60.87 L131.89 57.59" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M132.49 58.19 L144.00 72.14" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M131.89 57.59 L143.40 71.54" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="103.13" cy="47.85" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M108.48 77.63 L114.54 61.47" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M107.88 77.03 L113.94 60.87" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="132.49" cy="58.19" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M137.17 88.35 L144.00 72.14" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M136.57 87.75 L143.40 71.54" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="114.54" cy="61.47" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="144.00" cy="72.14" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M16.00 71.00 L29.92 60.26" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M15.40 70.40 L29.32 59.66" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M20.46 88.35 L16.00 71.00" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M19.86 87.75 L15.40 70.40" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M119.61 91.07 L108.48 77.63" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M119.01 90.47 L107.88 77.03" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M20.46 88.35 L38.56 88.40" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M19.86 87.75 L37.96 87.80" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.92 60.26 L43.69 71.30" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M29.32 59.66 L43.09 70.70" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M137.17 88.35 L119.61 91.07" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M136.57 87.75 L119.01 90.47" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M48.88 102.82 L38.56 88.40" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M48.28 102.22 L37.96 87.80" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M43.69 71.30 L38.56 88.40" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M43.09 70.70 L37.96 87.80" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65.93 99.08 L48.88 102.82" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65.33 98.48 L48.28 102.22" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M43.69 71.30 L61.87 67.28" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M43.09 70.70 L61.27 66.68" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65.93 99.08 L78.11 112.15" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65.33 98.48 L77.51 111.55" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M71.86 82.22 L65.93 99.08" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M71.26 81.62 L65.33 98.48" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="108.48" cy="77.63" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M61.87 67.28 L69.00 52.83" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M61.27 66.68 L68.40 52.23" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M61.87 67.28 L71.86 82.22" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M61.27 66.68 L71.26 81.62" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="16.00" cy="71.00" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M119.61 91.07 L114.47 106.04" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M119.01 90.47 L113.87 105.44" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="29.92" cy="60.26" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="137.17" cy="88.35" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="20.46" cy="88.35" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="38.56" cy="88.40" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="48.88" cy="102.82" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="43.69" cy="71.30" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="119.61" cy="91.07" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="65.93" cy="99.08" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="61.87" cy="67.28" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="69.00" cy="52.83" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="78.11" cy="112.15" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="71.86" cy="82.22" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="114.47" cy="106.04" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
   </g>
 </svg>

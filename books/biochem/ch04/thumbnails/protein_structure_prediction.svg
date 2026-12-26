@@ -1,26 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-  <title id="title">Protein structure prediction</title>
-  <desc id="desc">A model viewer displays a schematic protein prediction with colors suggesting local confidence. Original illustration.</desc>
-  <defs><linearGradient id="viewer-surface" x2="100%" y2="100%"><stop offset="0%" stop-color="#e9f0ff"/><stop offset="100%" stop-color="#cad0ed"/></linearGradient></defs>
-  <rect width="160" height="160" fill="#ebefff"/>
-  <g id="illustration">
-<g id="model-viewer">
-  <path d="M70 116 V133 H90 V116" fill="#a0a8d4" stroke="#3e3959" stroke-width="3"/>
-  <path d="M54 135 H106" fill="none" stroke="#3e3959" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="14" y="25" width="132" height="93" rx="9" fill="#3e3959"/>
-  <rect x="21" y="32" width="118" height="77" rx="4" fill="url(#viewer-surface)"/>
-  <path d="M29 48 V40 H39 M121 40 H131 V48 M29 91 V101 H39 M121 101 H131 V91" fill="none"
-    stroke="#989bbe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="predicted-ribbon">
-  <path d="M41 79 C27 58 56 45 65 57 C76 72 46 90 58 94 C70 98 85 89 83 71" fill="none" stroke="#3e3959" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M41 79 C27 58 56 45 65 57 C76 72 46 90 58 94 C70 98 85 89 83 71" fill="none" stroke="#817eac" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M83 71 C80 48 93 41 104 50 C119 62 89 83 98 90 C107 96 120 88 125 72" fill="none" stroke="#3e3959" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M83 71 C80 48 93 41 104 50 C119 62 89 83 98 90 C107 96 120 88 125 72" fill="none" stroke="#ecc467" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M45 48 C55 41 72 38 81 50 S97 66 110 64" fill="none" stroke="#3e3959" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M45 48 C55 41 72 38 81 50 S97 66 110 64" fill="none" stroke="#9da5df" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M110 64 C116 63 123 59 125 53" fill="none" stroke="#3e3959" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M110 64 C116 63 123 59 125 53" fill="none" stroke="#ef806d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Contact map of a predicted fold</title>
+  <desc id="desc">The diagonal records nearby sequence positions. Dark patches off the diagonal show sequence-distant regions brought together in the predicted structure.</desc>
+  <!-- Computed model, ESMFold MGYP001363004432 linked from 04.08.md. Order A-chain C-alpha atoms N to C on both axes. Partition into 24 consecutive near-equal groups; shade by fraction of residue pairs within 10 angstrom in each block. This is a contact map, not confidence. Source: 04.08_assets/metagenomic_protein_mgyp001363004432_esmfold_icn3d.pdb. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="matrix-frame">
+    <path d="M21 22 H138 V139 H21 Z" fill="#e9f2f3" stroke="#374c60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="contact-band-1">
+    <path d="M26.8 23.0h4.8v4.8h-4.8z M22.0 27.8h4.8v4.8h-4.8z M41.2 27.8h4.8v4.8h-4.8z M55.6 27.8h4.8v4.8h-4.8z
+        M36.4 32.6h4.8v4.8h-4.8z M41.2 32.6h4.8v4.8h-4.8z M55.6 32.6h4.8v4.8h-4.8z M113.2 32.6h4.8v4.8h-4.8z
+        M118.0 32.6h4.8v4.8h-4.8z M31.6 37.4h4.8v4.8h-4.8z M50.8 37.4h4.8v4.8h-4.8z M65.2 37.4h4.8v4.8h-4.8z
+        M26.8 42.2h4.8v4.8h-4.8z M31.6 42.2h4.8v4.8h-4.8z M65.2 42.2h4.8v4.8h-4.8z M65.2 47.0h4.8v4.8h-4.8z
+        M79.6 47.0h4.8v4.8h-4.8z M84.4 47.0h4.8v4.8h-4.8z M113.2 47.0h4.8v4.8h-4.8z M36.4 51.8h4.8v4.8h-4.8z
+        M74.8 51.8h4.8v4.8h-4.8z M103.6 51.8h4.8v4.8h-4.8z M113.2 51.8h4.8v4.8h-4.8z M26.8 56.6h4.8v4.8h-4.8z
+        M31.6 56.6h4.8v4.8h-4.8z M65.2 56.6h4.8v4.8h-4.8z M70.0 56.6h4.8v4.8h-4.8z M74.8 56.6h4.8v4.8h-4.8z
+        M113.2 56.6h4.8v4.8h-4.8z M79.6 61.4h4.8v4.8h-4.8z M84.4 61.4h4.8v4.8h-4.8z M36.4 66.2h4.8v4.8h-4.8z
+        M41.2 66.2h4.8v4.8h-4.8z M46.0 66.2h4.8v4.8h-4.8z M55.6 66.2h4.8v4.8h-4.8z M55.6 71.0h4.8v4.8h-4.8z
+        M113.2 71.0h4.8v4.8h-4.8z M50.8 75.8h4.8v4.8h-4.8z M55.6 75.8h4.8v4.8h-4.8z M94.0 75.8h4.8v4.8h-4.8z
+        M103.6 75.8h4.8v4.8h-4.8z M46.0 80.6h4.8v4.8h-4.8z M60.4 80.6h4.8v4.8h-4.8z M84.4 80.6h4.8v4.8h-4.8z
+        M46.0 85.4h4.8v4.8h-4.8z M60.4 85.4h4.8v4.8h-4.8z M79.6 85.4h4.8v4.8h-4.8z M74.8 95.0h4.8v4.8h-4.8z
+        M103.6 99.8h4.8v4.8h-4.8z M118.0 99.8h4.8v4.8h-4.8z M50.8 104.6h4.8v4.8h-4.8z M74.8 104.6h4.8v4.8h-4.8z
+        M98.8 104.6h4.8v4.8h-4.8z M122.8 109.4h4.8v4.8h-4.8z M31.6 114.2h4.8v4.8h-4.8z M46.0 114.2h4.8v4.8h-4.8z
+        M50.8 114.2h4.8v4.8h-4.8z M55.6 114.2h4.8v4.8h-4.8z M70.0 114.2h4.8v4.8h-4.8z M127.6 114.2h4.8v4.8h-4.8z
+        M31.6 119.0h4.8v4.8h-4.8z M98.8 119.0h4.8v4.8h-4.8z M108.4 123.8h4.8v4.8h-4.8z M127.6 123.8h4.8v4.8h-4.8z
+        M113.2 128.6h4.8v4.8h-4.8z M122.8 128.6h4.8v4.8h-4.8z" fill="#d1e4e6" stroke="#d1e4e6" stroke-width="0.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="contact-band-2">
+    <path d="M31.6 27.8h4.8v4.8h-4.8z M113.2 27.8h4.8v4.8h-4.8z M118.0 27.8h4.8v4.8h-4.8z M127.6 27.8h4.8v4.8h-4.8z
+        M26.8 32.6h4.8v4.8h-4.8z M50.8 32.6h4.8v4.8h-4.8z M55.6 37.4h4.8v4.8h-4.8z M60.4 37.4h4.8v4.8h-4.8z
+        M46.0 42.2h4.8v4.8h-4.8z M70.0 42.2h4.8v4.8h-4.8z M41.2 47.0h4.8v4.8h-4.8z M60.4 47.0h4.8v4.8h-4.8z
+        M31.6 51.8h4.8v4.8h-4.8z M108.4 51.8h4.8v4.8h-4.8z M36.4 56.6h4.8v4.8h-4.8z M60.4 56.6h4.8v4.8h-4.8z
+        M36.4 61.4h4.8v4.8h-4.8z M46.0 61.4h4.8v4.8h-4.8z M55.6 61.4h4.8v4.8h-4.8z M65.2 61.4h4.8v4.8h-4.8z
+        M60.4 66.2h4.8v4.8h-4.8z M41.2 71.0h4.8v4.8h-4.8z M79.6 71.0h4.8v4.8h-4.8z M89.2 75.8h4.8v4.8h-4.8z
+        M70.0 80.6h4.8v4.8h-4.8z M113.2 80.6h4.8v4.8h-4.8z M103.6 85.4h4.8v4.8h-4.8z M74.8 90.2h4.8v4.8h-4.8z
+        M113.2 90.2h4.8v4.8h-4.8z M122.8 90.2h4.8v4.8h-4.8z M98.8 95.0h4.8v4.8h-4.8z M94.0 99.8h4.8v4.8h-4.8z
+        M122.8 99.8h4.8v4.8h-4.8z M84.4 104.6h4.8v4.8h-4.8z M50.8 109.4h4.8v4.8h-4.8z M113.2 109.4h4.8v4.8h-4.8z
+        M26.8 114.2h4.8v4.8h-4.8z M79.6 114.2h4.8v4.8h-4.8z M89.2 114.2h4.8v4.8h-4.8z M108.4 114.2h4.8v4.8h-4.8z
+        M26.8 119.0h4.8v4.8h-4.8z M122.8 119.0h4.8v4.8h-4.8z M89.2 123.8h4.8v4.8h-4.8z M98.8 123.8h4.8v4.8h-4.8z
+        M118.0 123.8h4.8v4.8h-4.8z M26.8 128.6h4.8v4.8h-4.8z M132.4 128.6h4.8v4.8h-4.8z M127.6 133.4h4.8v4.8h-4.8z" fill="#aacfd3" stroke="#aacfd3" stroke-width="0.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="contact-band-3">
+    <path d="M108.4 32.6h4.8v4.8h-4.8z M41.2 37.4h4.8v4.8h-4.8z M36.4 42.2h4.8v4.8h-4.8z M50.8 42.2h4.8v4.8h-4.8z
+        M55.6 42.2h4.8v4.8h-4.8z M50.8 47.0h4.8v4.8h-4.8z M70.0 47.0h4.8v4.8h-4.8z M74.8 47.0h4.8v4.8h-4.8z
+        M41.2 51.8h4.8v4.8h-4.8z M46.0 51.8h4.8v4.8h-4.8z M55.6 51.8h4.8v4.8h-4.8z M41.2 56.6h4.8v4.8h-4.8z
+        M50.8 56.6h4.8v4.8h-4.8z M46.0 71.0h4.8v4.8h-4.8z M46.0 75.8h4.8v4.8h-4.8z M79.6 75.8h4.8v4.8h-4.8z
+        M74.8 80.6h4.8v4.8h-4.8z M89.2 85.4h4.8v4.8h-4.8z M94.0 85.4h4.8v4.8h-4.8z M98.8 85.4h4.8v4.8h-4.8z
+        M84.4 90.2h4.8v4.8h-4.8z M94.0 90.2h4.8v4.8h-4.8z M98.8 90.2h4.8v4.8h-4.8z M103.6 90.2h4.8v4.8h-4.8z
+        M84.4 95.0h4.8v4.8h-4.8z M89.2 95.0h4.8v4.8h-4.8z M103.6 95.0h4.8v4.8h-4.8z M84.4 99.8h4.8v4.8h-4.8z
+        M89.2 99.8h4.8v4.8h-4.8z M89.2 104.6h4.8v4.8h-4.8z M94.0 104.6h4.8v4.8h-4.8z M108.4 104.6h4.8v4.8h-4.8z
+        M122.8 104.6h4.8v4.8h-4.8z M31.6 109.4h4.8v4.8h-4.8z M103.6 109.4h4.8v4.8h-4.8z M127.6 119.0h4.8v4.8h-4.8z
+        M103.6 123.8h4.8v4.8h-4.8z M118.0 128.6h4.8v4.8h-4.8z" fill="#75afb9" stroke="#75afb9" stroke-width="0.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="contact-band-4">
+    <path d="M22.0 23.0h4.8v4.8h-4.8z M41.2 42.2h4.8v4.8h-4.8z M46.0 47.0h4.8v4.8h-4.8z M55.6 47.0h4.8v4.8h-4.8z
+        M46.0 56.6h4.8v4.8h-4.8z M55.6 56.6h4.8v4.8h-4.8z M74.8 61.4h4.8v4.8h-4.8z M70.0 66.2h4.8v4.8h-4.8z
+        M65.2 71.0h4.8v4.8h-4.8z M60.4 75.8h4.8v4.8h-4.8z M84.4 75.8h4.8v4.8h-4.8z M89.2 80.6h4.8v4.8h-4.8z
+        M74.8 85.4h4.8v4.8h-4.8z M79.6 90.2h4.8v4.8h-4.8z M89.2 90.2h4.8v4.8h-4.8z M118.0 114.2h4.8v4.8h-4.8z
+        M113.2 119.0h4.8v4.8h-4.8z" fill="#528a9e" stroke="#528a9e" stroke-width="0.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="contact-band-5">
+    <path d="M26.8 27.8h4.8v4.8h-4.8z M31.6 32.6h4.8v4.8h-4.8z M36.4 37.4h4.8v4.8h-4.8z M50.8 51.8h4.8v4.8h-4.8z
+        M60.4 61.4h4.8v4.8h-4.8z M65.2 66.2h4.8v4.8h-4.8z M70.0 71.0h4.8v4.8h-4.8z M74.8 75.8h4.8v4.8h-4.8z
+        M79.6 80.6h4.8v4.8h-4.8z M84.4 85.4h4.8v4.8h-4.8z M94.0 95.0h4.8v4.8h-4.8z M98.8 99.8h4.8v4.8h-4.8z
+        M103.6 104.6h4.8v4.8h-4.8z M108.4 109.4h4.8v4.8h-4.8z M113.2 114.2h4.8v4.8h-4.8z
+        M118.0 119.0h4.8v4.8h-4.8z M122.8 123.8h4.8v4.8h-4.8z M127.6 128.6h4.8v4.8h-4.8z
+        M132.4 133.4h4.8v4.8h-4.8z" fill="#385e79" stroke="#385e79" stroke-width="0.22" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="sequence-rulers">
+    <path d="M16 23 V137 M22 144 H137" fill="none" stroke="#647e8a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M12 23 H16 M12 61 H16 M12 99 H16 M12 137 H16 M22 144 V148 M60 144 V148 M98 144 V148 M137 144 V148" fill="none" stroke="#647e8a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
 </svg>

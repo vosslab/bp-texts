@@ -1,18 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Michaelis-Menten kinetics</title>
-<desc id="desc">Initial velocity plotted against substrate concentration follows a Michaelis&#8211;Menten hyperbola. At Km, the guides meet the curve exactly at half of Vmax. Original simplified conceptual illustration.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g id="axes">
-<path d="M27 128 L27 23" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M27 128 L139 128" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</g><g id="half-maximum-guides">
-<path d="M28 32 H134" fill="none" stroke="#5b799a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
-<path d="M27 80 H48 V128" fill="none" stroke="#ac4d4f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
-<path d="M23 32 L31 32" fill="none" stroke="#5b799a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M23 80 L31 80" fill="none" stroke="#ac4d4f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M48 124 L48 132" fill="none" stroke="#ac4d4f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-</g><g id="michaelis-menten-curve">
-<path d="M27 128.000 L29 119.652 L31 112.640 L33 106.667 L35 101.517 L37 97.032 L39 93.091 L41 89.600 L43 86.486 L45 83.692 L47 81.171 L48 80.000 L49 78.884 L51 76.800 L53 74.894 L55 73.143 L57 71.529 L59 70.038 L61 68.655 L63 67.368 L65 66.169 L67 65.049 L69 64.000 L71 63.015 L73 62.090 L75 61.217 L77 60.394 L79 59.616 L81 58.880 L83 58.182 L85 57.519 L87 56.889 L89 56.289 L91 55.718 L93 55.172 L95 54.652 L97 54.154 L99 53.677 L101 53.221 L103 52.784 L105 52.364 L107 51.960 L109 51.573 L111 51.200 L113 50.841 L115 50.495 L117 50.162 L119 49.841 L121 49.530 L123 49.231 L125 48.941 L127 48.661 L129 48.390 L131 48.128 L133 47.874" fill="none" stroke="#746894" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="48" cy="80" r="5.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Half the limiting rate at the Michaelis constant</title>
+  <desc id="desc">A rectangular guide and an amber point locate the substrate concentration giving exactly half the limiting initial velocity on the Michaelis&#x2013;Menten curve.</desc>
+  <!-- Original vector construction. Source: ch07/07.04.md, Experimental approach. Linear axes, origin (27,128), Km at x=48 and Vmax at y=32. Every curve vertex uses y=128-96(x-27)/(21+x-27), including (48,80). -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="half-rate-construction">
+      <path d="M27 80 H48 V128 H27 Z" fill="#f7e4be" stroke="none" stroke-width="0" />
+      <path d="M27 32 H143" fill="none" stroke="#7993a2" stroke-width="2.1" stroke-dasharray="6 5"/>
+      <path d="M27 80 H48 V128" fill="none" stroke="#b65a32" stroke-width="2.8" />
+    </g>
+    <g id="rate-and-substrate">
+      <path d="M27 24 V128 H143" fill="none" stroke="#364f64" stroke-width="2" />
+      <text x="12" y="25" font-family="sans-serif" font-style="italic" font-size="14" fill="#364f64">v</text>
+      <text x="126" y="145" font-family="sans-serif" font-style="italic" font-size="14" fill="#364f64">[S]</text>
+      <path d="M27 128.00 L30 116.00 L33 106.67 L36 99.20 L39 93.09 L42 88.00 L45 83.69 L48 80.00 L51 76.80 L54 74.00
+          L57 71.53 L60 69.33 L63 67.37 L66 65.60 L69 64.00 L72 62.55 L75 61.22 L78 60.00 L81 58.88 L84 57.85
+          L87 56.89 L90 56.00 L93 55.17 L96 54.40 L99 53.68 L102 53.00 L105 52.36 L108 51.76 L111 51.20 L114 50.67
+          L117 50.16 L120 49.68 L123 49.23 L126 48.80 L129 48.39 L132 48.00 L135 47.63 L138 47.27 L141 46.93" fill="none" stroke="#236c83" stroke-width="4.4" />
+      <circle cx="48" cy="80" r="5.3" fill="#eca04e" stroke="#7e492e" stroke-width="1.8"/>
+    </g>
+    <g id="half-scale">
+      <path d="M20 33 H16 V79 H20 M20 81 H16 V127 H20" fill="none" stroke="#9aaeb8" stroke-width="1.8" />
+    </g>
+  </g>
 </svg>

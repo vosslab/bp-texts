@@ -1,15 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">RNA hairpin</title>
-  <desc id="desc">One continuous RNA strand folds back on itself. The loop is unpaired, and opposing bases pair along the stem.</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="hairpin-stem-and-loop">
-      <path d="M66 71 H93 M65 83 H94 M62 96 H97 M60 109 H99" fill="none" stroke="#e7b34d" stroke-width="5.3"/>
-      <path d="M36 136 C44 126 54 122 60 109 C66 96 70 73 63 65 C57 59 50 52 50 42 C50 27 63 20 77 20 C94 20 110 30 110 44 C110 55 103 59 97 65 C90 73 92 96 99 109 C104 120 112 123 125 126" fill="none" stroke="#472f48" stroke-width="10"/>
-      <path d="M36 136 C44 126 54 122 60 109 C66 96 70 73 63 65 C57 59 50 52 50 42 C50 27 63 20 77 20 C94 20 110 30 110 44 C110 55 103 59 97 65 C90 73 92 96 99 109 C104 120 112 123 125 126" fill="none" stroke="#9469a1" stroke-width="6.4"/>
-      <circle cx="36" cy="136" r="4.5" fill="#e97d69" stroke="#472f48" stroke-width="2.4"/>
-      <circle cx="125" cy="126" r="4.5" fill="#d5c1e6" stroke="#472f48" stroke-width="2.4"/>
-      <path d="M75 22 L77 34 M98 28 L91 38 M51 42 L63 44" fill="none" stroke="#e7b34d" stroke-width="3.6"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">RNA stem and loop</title>
+  <desc id="desc">One RNA chain turns through a seven-nucleotide loop. Four complementary pairs hold the stem together; the two free ends emerge below.</desc>
+  <!-- Original illustration. Source: ch11/11.03.md, secondary structure and stem-loop. Original topological view; a sphere stands for one nucleotide. The opposed, separated ends of the bases indicate noncovalent pairing. Colors distinguish loop and stem; spatial fold and sequence omitted. -->
+  <defs>
+    <radialGradient id="jade" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#daf1e8"/>
+      <stop offset="0.50" stop-color="#6aa69f"/>
+      <stop offset="1.00" stop-color="#387073"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#eae4f7"/>
+      <stop offset="0.50" stop-color="#a39ac3"/>
+      <stop offset="1.00" stop-color="#6c6788"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#fff0ca"/>
+      <stop offset="0.50" stop-color="#e9b96d"/>
+      <stop offset="1.00" stop-color="#bb844e"/>
+    </radialGradient>
+    <radialGradient id="red" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffddcf"/>
+      <stop offset="0.50" stop-color="#da9587"/>
+      <stop offset="1.00" stop-color="#a56160"/>
+    </radialGradient>
+    <radialGradient id="carbon" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#e1eff0"/>
+      <stop offset="0.50" stop-color="#9cbabf"/>
+      <stop offset="1.00" stop-color="#5b7f87"/>
+    </radialGradient>
+    <radialGradient id="nitrogen" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#cde6ff"/>
+      <stop offset="0.50" stop-color="#81a8d7"/>
+      <stop offset="1.00" stop-color="#466995"/>
+    </radialGradient>
+    <radialGradient id="oxygen" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffdace"/>
+      <stop offset="0.50" stop-color="#dc8f79"/>
+      <stop offset="1.00" stop-color="#9a5c56"/>
+    </radialGradient>
+    <radialGradient id="phosphorus" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffebbf"/>
+      <stop offset="0.50" stop-color="#e2af62"/>
+      <stop offset="1.00" stop-color="#b47c45"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="four-base-pairs" fill="none" stroke-width="7" stroke-linecap="butt">
+    <!-- The facing ends of the bases are 8.7 units apart in each pair. -->
+    <path stroke="#9b7363" d="M49 112 l10.2 5.45 M57 97 l10.2 5.45 M65 82 l10.2 5.45 M73 67 l10.2 5.45"/>
+    <path stroke="#687a9b" d="M77 127 l-10.2 -5.45 M85 112 l-10.2 -5.45 M93 97 l-10.2 -5.45 M101 82 l-10.2 -5.45"/>
+  </g>
+  <g id="continuous-rna-backbone">
+    <path d="M17.00 126.00 L34.00 125.00 L49.00 112.00 L57.00 97.00 L65.00 82.00 L73.00 67.00 L72.00 49.00 L82.00 33.00 L99.00 26.00 L117.00 31.00 L128.00 45.00 L129.00 62.00 L118.00 76.00 L101.00 82.00 L93.00 97.00 L85.00 112.00 L77.00 127.00 L79.00 142.00" fill="none" stroke="#435d69" stroke-width="7.7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M16.70 125.20 L33.70 124.20 L48.70 111.20 L56.70 96.20 L64.70 81.20 L72.70 66.20 L71.70 48.20 L81.70 32.20 L98.70 25.20 L116.70 30.20 L127.70 44.20 L128.70 61.20 L117.70 75.20 L100.70 81.20 L92.70 96.20 L84.70 111.20 L76.70 126.20 L78.70 141.20" fill="none" stroke="#acbfc1" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="eighteen-nucleotide-positions">
+    <ellipse cx="17.00" cy="126.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="34.00" cy="125.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="49.00" cy="112.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="57.00" cy="97.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="65.00" cy="82.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="73.00" cy="67.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="72.00" cy="49.00" rx="5.75" ry="5.75" fill="url(#gold)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="82.00" cy="33.00" rx="5.75" ry="5.75" fill="url(#gold)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="99.00" cy="26.00" rx="5.75" ry="5.75" fill="url(#gold)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="117.00" cy="31.00" rx="5.75" ry="5.75" fill="url(#gold)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="128.00" cy="45.00" rx="5.75" ry="5.75" fill="url(#gold)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="129.00" cy="62.00" rx="5.75" ry="5.75" fill="url(#gold)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="118.00" cy="76.00" rx="5.75" ry="5.75" fill="url(#gold)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="101.00" cy="82.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="93.00" cy="97.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="85.00" cy="112.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="77.00" cy="127.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
+    <ellipse cx="79.00" cy="142.00" rx="5.75" ry="5.75" fill="url(#jade)" stroke="#577780" stroke-width="0.95"/>
   </g>
 </svg>

@@ -1,19 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Nucleotide building blocks</title>
-  <desc id="desc">A phosphate group and a nitrogenous base attach to a five-membered sugar. Schematic. Base silhouette extracted, rotated, outlined, and recolored from Servier Medical Art, adenosine-ribbon.svg, via Bioicons (https://bioicons.com/), https://smart.servier.com/. Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="phosphate-sugar-base">
-      <path d="M40 80 H63 M95 75 H109" fill="none" stroke="#472f48" stroke-width="5"/>
-      <circle cx="32" cy="80" r="15" fill="#e97d69" stroke="#472f48" stroke-width="3"/>
-      <polygon points="75,56 99,71 91,100 63,99 55,72" fill="#e7b34d" stroke="#472f48" stroke-width="4"/>
-      <circle cx="75" cy="56" r="4.4" fill="#fff9eb" stroke="#472f48" stroke-width="2.3"/>
-      <g transform="translate(106 75) rotate(-90) scale(0.76) translate(-10 0)">
-        <path d="M15.43 43.464c0-2.509-1.259-4.178-2.948-5.017 5.047-.84 5.467-3.348 5.467-4.598V6.256c0-2.089-1.679-5.017-7.995-5.017-6.306 0-7.995 2.928-7.995 5.017V33.85c0 1.25.43 3.758 5.476 4.598-2.108.84-2.948 2.508-2.948 5.017 0 2.928 2.109 5.426 5.467 5.426 2.948 0 5.477-2.498 5.477-5.426z" fill="#d5c1e6" stroke="none" stroke-width="0"/>
-        <path d="M17.12 6.256V33.85c0 1.25-.41 3.758-5.407 4.598 1.669.84 2.918 2.508 2.918 5.017 0 2.928-2.079 5.017-4.997 5.426h.42c2.908 0 5.407-2.498 5.407-5.426 0-2.509-1.25-4.178-2.909-5.017 4.987-.84 5.397-3.348 5.397-4.598V6.256c0-2.089-1.659-5.017-7.895-5.017h-.42c5.827.42 7.486 3.348 7.486 5.017z" fill="#fff9eb" stroke="none" stroke-width="0"/>
-        <path d="M7.066 43.464c0-2.509 1.279-4.178 2.978-5.017-5.107-.84-5.527-3.348-5.527-4.598V6.256c0-1.669.85-4.597 6.796-4.597-.42-.42-.85-.42-1.27-.42-6.375 0-8.084 2.928-8.084 5.017V33.85c0 1.25.43 3.758 5.536 4.598-2.128.84-2.978 2.508-2.978 5.017 0 2.928 2.119 5.426 5.527 5.426h1.27c-2.55-.83-4.248-2.918-4.248-5.426z" fill="#9469a1" stroke="none" stroke-width="0"/>
-        <path d="M15.43 43.464c0-2.509-1.259-4.178-2.948-5.017 5.047-.84 5.467-3.348 5.467-4.598V6.256c0-2.089-1.679-5.017-7.995-5.017-6.306 0-7.995 2.928-7.995 5.017V33.85c0 1.25.43 3.758 5.476 4.598-2.108.84-2.948 2.508-2.948 5.017 0 2.928 2.109 5.426 5.467 5.426 2.948 0 5.477-2.498 5.477-5.426z" fill="none" stroke="#472f48" stroke-width="1.65"/>
-      </g>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">A deoxyguanosine nucleotide</title>
+  <desc id="desc">A phosphate group with a gold phosphorus atom connects to a five-membered sugar and the two fused rings of guanine.</desc>
+  <!-- Original illustration. Source: PDB 1BNA A2, including A1 O3' as terminal phosphate oxygen. https://www.rcsb.org/structure/1BNA . Orthographic ball-and-stick view, normal bisects least-squares sugar and six-membered-base ring normals on their common hemisphere. Roll 24 degrees from projected P to O6. Hydrogen atoms, formal charges and bond orders omitted. -->
+  <defs>
+    <radialGradient id="jade" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#daf1e8"/>
+      <stop offset="0.50" stop-color="#6aa69f"/>
+      <stop offset="1.00" stop-color="#387073"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#eae4f7"/>
+      <stop offset="0.50" stop-color="#a39ac3"/>
+      <stop offset="1.00" stop-color="#6c6788"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#fff0ca"/>
+      <stop offset="0.50" stop-color="#e9b96d"/>
+      <stop offset="1.00" stop-color="#bb844e"/>
+    </radialGradient>
+    <radialGradient id="red" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffddcf"/>
+      <stop offset="0.50" stop-color="#da9587"/>
+      <stop offset="1.00" stop-color="#a56160"/>
+    </radialGradient>
+    <radialGradient id="carbon" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#e1eff0"/>
+      <stop offset="0.50" stop-color="#9cbabf"/>
+      <stop offset="1.00" stop-color="#5b7f87"/>
+    </radialGradient>
+    <radialGradient id="nitrogen" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#cde6ff"/>
+      <stop offset="0.50" stop-color="#81a8d7"/>
+      <stop offset="1.00" stop-color="#466995"/>
+    </radialGradient>
+    <radialGradient id="oxygen" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffdace"/>
+      <stop offset="0.50" stop-color="#dc8f79"/>
+      <stop offset="1.00" stop-color="#9a5c56"/>
+    </radialGradient>
+    <radialGradient id="phosphorus" cx="33%" cy="25%" r="76%">
+      <stop offset="0.00" stop-color="#ffebbf"/>
+      <stop offset="0.50" stop-color="#e2af62"/>
+      <stop offset="1.00" stop-color="#b47c45"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g id="projected-atoms-and-bonds">
+    <ellipse cx="47.78" cy="59.00" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M47.78 59.00 L35.10 44.83" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M47.18 58.40 L34.50 44.23" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="16.00" cy="43.63" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M35.10 44.83 L16.00 43.63" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M34.50 44.23 L15.40 43.03" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M35.10 44.83 L44.67 26.68" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M34.50 44.23 L44.07 26.08" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="35.10" cy="44.83" rx="6.50" ry="6.50" fill="url(#phosphorus)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="44.67" cy="26.68" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M35.10 44.83 L34.35 56.12" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M34.50 44.23 L33.75 55.52" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M34.35 56.12 L24.93 74.10" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M33.75 55.52 L24.33 73.50" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="34.35" cy="56.12" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="24.93" cy="74.10" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M24.93 74.10 L31.08 80.61" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M24.33 73.50 L30.48 80.01" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87.64 69.40 L105.99 72.37" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87.04 68.80 L105.39 71.77" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="105.99" cy="72.37" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M105.99 72.37 L111.17 87.45" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M105.39 71.77 L110.57 86.85" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="144.00" cy="93.31" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M129.19 96.89 L144.00 93.31" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M128.59 96.29 L143.40 92.71" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="87.64" cy="69.40" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M31.08 80.61 L50.02 88.26" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30.48 80.01 L49.42 87.66" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M111.17 87.45 L129.19 96.89" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M110.57 86.85 L128.59 96.29" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M81.07 81.97 L87.64 69.40" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80.47 81.37 L87.04 68.80" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="50.02" cy="88.26" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="111.17" cy="87.45" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="129.19" cy="96.89" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="31.08" cy="80.61" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M111.17 87.45 L96.39 93.97" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M110.57 86.85 L95.79 93.37" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M50.02 88.26 L61.23 82.94" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M49.42 87.66 L60.63 82.34" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M129.19 96.89 L128.64 111.98" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M128.59 96.29 L128.04 111.38" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M31.08 80.61 L31.88 65.16" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30.48 80.01 L31.28 64.56" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M81.07 81.97 L96.39 93.97" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80.47 81.37 L95.79 93.37" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="81.07" cy="81.97" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M61.23 82.94 L81.07 81.97" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M60.63 82.34 L80.47 81.37" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="96.39" cy="93.97" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="128.64" cy="111.98" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M96.43 109.01 L96.39 93.97" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M95.83 108.41 L95.79 93.37" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M53.60 62.88 L61.23 82.94" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M53.00 62.28 L60.63 82.34" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M31.88 65.16 L53.60 62.88" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M31.28 64.56 L53.00 62.28" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="61.23" cy="82.94" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M128.64 111.98 L113.28 117.94" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M128.04 111.38 L112.68 117.34" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="31.88" cy="65.16" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="53.60" cy="62.88" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M113.28 117.94 L96.43 109.01" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M112.68 117.34 L95.83 108.41" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M31.88 65.16 L21.30 70.81" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M31.28 64.56 L20.70 70.21" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="96.43" cy="109.01" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="113.28" cy="117.94" rx="3.80" ry="3.80" fill="url(#carbon)" stroke="#56717c" stroke-width="0.65"/>
+    <path d="M113.28 117.94 L115.77 133.32" fill="none" stroke="#526b76" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M112.68 117.34 L115.17 132.72" fill="none" stroke="#b4c6c8" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="21.30" cy="70.81" rx="4.65" ry="4.65" fill="url(#oxygen)" stroke="#56717c" stroke-width="0.65"/>
+    <ellipse cx="115.77" cy="133.32" rx="4.55" ry="4.55" fill="url(#nitrogen)" stroke="#56717c" stroke-width="0.65"/>
   </g>
 </svg>

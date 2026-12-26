@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc"><title id="title">Ion-exchange chromatography</title><desc id="desc">Charged proteins interact with column material. Schematic; not to scale. Original illustration.</desc><rect width="160" height="160" fill="#ebefff"/><g id="illustration"><rect x="52" y="24" width="56" height="102" rx="4" fill="#fff7e5" stroke="#3e3959" stroke-width="3"/><rect x="57" y="39" width="46" height="74" rx="1" fill="#c1ccf3" stroke="#6970aa" stroke-width="3"/><circle cx="68" cy="58" r="7" fill="#edbd59" stroke="#6970aa" stroke-width="2"/><path d="M65 58 h6" fill="none" stroke="#3e3959" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="90" cy="58" r="7" fill="#edbd59" stroke="#6970aa" stroke-width="2"/><path d="M87 58 h6" fill="none" stroke="#3e3959" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="68" cy="82" r="7" fill="#edbd59" stroke="#6970aa" stroke-width="2"/><path d="M65 82 h6" fill="none" stroke="#3e3959" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="90" cy="82" r="7" fill="#edbd59" stroke="#6970aa" stroke-width="2"/><path d="M87 82 h6" fill="none" stroke="#3e3959" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="79" cy="71" r="5" fill="#ef806d" stroke="#3e3959" stroke-width="2"/><path d="M76 71 h6 M79 68 v6" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="82" cy="101" r="5" fill="#6970aa" stroke="#3e3959" stroke-width="2"/><path d="M68 126 v8 h24 v-8 M80 134 v12" fill="none" stroke="#3e3959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="149" r="3" fill="#ef806d" stroke="#3e3959" stroke-width="1"/></g></svg>
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">A cation on a negative exchanger</title>
+  <desc id="desc">A positively charged analyte associates with a negative group fixed to the resin. The charge symbols mark the two partners.</desc>
+  <!--
+Subject: ch05/05.07.md; 05.07_assets/cation_exchange_chromatography.webp
+Evidence: Conceptual cation-exchange surface; the plus and minus are charge symbols, and the spatial gap denotes a noncovalent association.
+Construction: Original editable schematic. Illustrative proportions. Servier Medical Art beaker used for finish reference only.
+-->
+  <defs>
+    <linearGradient id="resin">
+      <stop offset="0%" stop-color="#e1ede9"/>
+      <stop offset="38%" stop-color="#edf4ed"/>
+      <stop offset="83%" stop-color="#bad5ce"/>
+      <stop offset="100%" stop-color="#98bcb5"/>
+    </linearGradient>
+    <linearGradient id="amber">
+      <stop offset="0%" stop-color="#df9960"/>
+      <stop offset="27%" stop-color="#f6c884"/>
+      <stop offset="72%" stop-color="#e8ad69"/>
+      <stop offset="100%" stop-color="#cf884f"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#f8fafc"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="resin-surface">
+      <path d="M16 116q46-16 128-3v18q-70-12-128 3z" fill="url(#resin)" stroke="#678b87" stroke-width="2"/>
+      <path d="M28 112l3-13 7-5 M72 109l-2-12 9-9 M125 110l4-12-3-6" fill="none" stroke="#627f8f" stroke-width="3.5"/>
+    </g>
+    <g id="fixed-anions">
+      <ellipse cx="39" cy="91" rx="10" ry="10" fill="#5486a2" stroke="#385467" stroke-width="1.7"/>
+      <path d="M34 91h10" fill="none" stroke="#fff" stroke-width="3.3"/>
+      <ellipse cx="80" cy="84" rx="10" ry="10" fill="#5486a2" stroke="#385467" stroke-width="1.7"/>
+      <path d="M75 84h10" fill="none" stroke="#fff" stroke-width="3.3"/>
+      <ellipse cx="124" cy="90" rx="10" ry="10" fill="#5486a2" stroke="#385467" stroke-width="1.7"/>
+      <path d="M119 90h10" fill="none" stroke="#fff" stroke-width="3.3"/>
+    </g>
+    <g id="retained-cation">
+      <path d="M58 48c-4-11 1-23 13-24 8-7 16-4 23 0 14-1 23 9 21 20 4 10-4 20-13 20-6 9-18 10-25 4-10 1-17-6-19-12z" fill="url(#amber)" stroke="#997450" stroke-width="2"/>
+      <path d="M78 51h10 M83 46v10" fill="none" stroke="#694c36" stroke-width="3.3"/>
+    </g>
+  </g>
+</svg>

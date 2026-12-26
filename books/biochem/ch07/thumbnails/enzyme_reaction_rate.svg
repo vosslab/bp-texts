@@ -1,14 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Enzyme kinetics</title>
-<desc id="desc">A product progress curve rises with elapsed time. The dashed tangent at the origin shows the initial reaction rate. Original simplified conceptual illustration.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g id="axes">
-<path d="M27 128 L27 23" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M27 128 L139 128" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</g><g id="reaction-progress">
-<path d="M27 128.000 L29 122.752 L31 117.831 L33 113.219 L35 108.894 L37 104.839 L39 101.038 L41 97.474 L43 94.133 L45 91.001 L47 88.065 L49 85.311 L51 82.730 L53 80.311 L55 78.042 L57 75.915 L59 73.921 L61 72.052 L63 70.299 L65 68.656 L67 67.115 L69 65.671 L71 64.317 L73 63.048 L75 61.858 L77 60.742 L79 59.696 L81 58.715 L83 57.796 L85 56.934 L87 56.126 L89 55.368 L91 54.658 L93 53.992 L95 53.368 L97 52.782 L99 52.234 L101 51.719 L103 51.237 L105 50.785 L107 50.361 L109 49.963 L111 49.591 L113 49.242 L115 48.914 L117 48.607 L119 48.319 L121 48.049 L123 47.796 L125 47.559 L127 47.337 L129 47.128 L131 46.933 L133 46.750 L135 46.578 V128 Z" fill="#dcd8f1" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M27 128 L60 38.58" fill="none" stroke="#ac4d4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
-<path d="M27 128.000 L29 122.752 L31 117.831 L33 113.219 L35 108.894 L37 104.839 L39 101.038 L41 97.474 L43 94.133 L45 91.001 L47 88.065 L49 85.311 L51 82.730 L53 80.311 L55 78.042 L57 75.915 L59 73.921 L61 72.052 L63 70.299 L65 68.656 L67 67.115 L69 65.671 L71 64.317 L73 63.048 L75 61.858 L77 60.742 L79 59.696 L81 58.715 L83 57.796 L85 56.934 L87 56.126 L89 55.368 L91 54.658 L93 53.992 L95 53.368 L97 52.782 L99 52.234 L101 51.719 L103 51.237 L105 50.785 L107 50.361 L109 49.963 L111 49.591 L113 49.242 L115 48.914 L117 48.607 L119 48.319 L121 48.049 L123 47.796 L125 47.559 L127 47.337 L129 47.128 L131 46.933 L133 46.750 L135 46.578" fill="none" stroke="#746894" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="27" cy="128" r="4.5" fill="#f1bd54" stroke="#423450" stroke-width="2.4"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Timing the initial reaction</title>
+  <desc id="desc">A stopwatch accompanies a product-versus-time trace. A dashed tangent marks the steeper initial slope before product accumulation slows.</desc>
+  <!-- Original vector construction. Source: ch07/index.md and ch07/07.02.03.md, product progress curves. Idealized P = 91(1-exp(-t/41)) in drawing units. Initial tangent has slope 91/41. Stopwatch is a timing symbol. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="elapsed-time">
+      <g transform="translate(32 -6) scale(.69)">
+        <path d="M81 23 L86 18 L95 28 L89 33 Z" fill="#758c9f" stroke="#364f64" stroke-width="2" />
+        <path d="M79 18 L85 12 Q87 11 89 13 L94 18 L86 26 Z" fill="#a8b9c7" stroke="#364f64" stroke-width="2" />
+        <circle cx="110" cy="47" r="27" fill="#97b0bf" stroke="#364f64" stroke-width="2"/>
+        <circle cx="108.5" cy="45.5" r="23.5" fill="#f5fafb" stroke="#364f64" stroke-width="2"/>
+        <path d="M108.50 26.50 l-0.00 2.80" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M121.94 32.06 l-1.98 1.98" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M127.50 45.50 l-2.80 0.00" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M121.94 58.94 l-1.98 -1.98" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M108.50 64.50 l-0.00 -2.80" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M95.06 58.94 l1.98 -1.98" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M89.50 45.50 l2.80 -0.00" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M95.06 32.06 l1.98 1.98" fill="none" stroke="#364f64" stroke-width="1.6" />
+        <path d="M109 46 L119 32" fill="none" stroke="#b65a32" stroke-width="3" />
+        <circle cx="109" cy="46" r="2.6" fill="#364f64" stroke="#364f64" stroke-width="1"/>
+      </g>
+    </g>
+    <g id="product-progress">
+      <path d="M23 28 V129 H142" fill="none" stroke="#364f64" stroke-width="2" />
+      <text x="10" y="24" font-family="sans-serif" font-style="italic" font-size="14" fill="#364f64">P</text>
+      <text x="136" y="145" font-family="sans-serif" font-style="italic" font-size="14" fill="#364f64">t</text>
+      <path d="M23 129.00 L26 122.58 L29 116.61 L32 111.06 L35 105.91 L38 101.12 L41 96.66 L44 92.53 L47 88.68 L50 85.10
+          L53 81.78 L56 78.69 L59 75.82 L62 73.15 L65 70.67 L68 68.37 L71 66.22 L74 64.23 L77 62.38 L80 60.66
+          L83 59.06 L86 57.58 L89 56.19 L92 54.91 L95 53.72 L98 52.61 L101 51.58 L104 50.62 L107 49.73 L110 48.90
+          L113 48.13 L116 47.42 L119 46.75 L122 46.14 L125 45.56 L128 45.03 L131 44.53 L134 44.07 L137 43.64
+          L140 43.24 L141 43.12" fill="none" stroke="#236c83" stroke-width="4.7" />
+      <path d="M23 129 L65 35.78" fill="none" stroke="#b65a32" stroke-width="2.6" stroke-dasharray="5 4"/>
+    </g>
+  </g>
 </svg>

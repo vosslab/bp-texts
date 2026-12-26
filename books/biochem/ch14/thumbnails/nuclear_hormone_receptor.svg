@@ -1,15 +1,277 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Nuclear hormone receptor</title>
-  <desc id="desc">A ligand enters the cell and binds a receptor that acts at a DNA target in the nucleus.</desc>
-  <rect width="160" height="160" fill="#f1eafd"/>
-<ellipse cx="85" cy="85" rx="56" ry="52" fill="#f1e5f0" stroke="#4c2c3b" stroke-width="3"/>
-<ellipse cx="100" cy="91" rx="31" ry="31" fill="#d7c5ef" stroke="#4c2c3b" stroke-width="3"/>
-<g id="target-dna">
-<path d="M84 75 C112 71 90 106 115 106 M83 88 C112 86 96 111 113 114" fill="none" stroke="#9e678d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M86 81 L91 85 M96 87 L100 90 M98 99 L104 101 M105 105 L111 108" fill="none" stroke="#9e678d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M99 82 Q104 74 110 78 Q115 82 111 88 L107 96 Q101 100 97 96 Q91 91 99 82 Z" fill="#e4ad48" stroke="#4c2c3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<path d="M18 52 l5 -7 h7 l5 7 -8 10 z" fill="#ee816d" stroke="#4c2c3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M35 63 Q57 66 70 82 m-7 0 l7 0 -2 -7" fill="none" stroke="#a74a4e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="49" cy="98" r="4" fill="#e0b5d7" stroke="#4c2c3b" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title description">
+  <title id="title">Estradiol in the estrogen receptor</title>
+  <desc id="description">A cutaway through the binding domain exposes the four fused rings of estradiol with oxygen atoms at opposite ends.</desc>
+  <!-- Original illustration for books/biochem/ch14/14.03.md.
+  https://www.rcsb.org/structure/1A52 (wwPDB coordinates, CC0).
+  Receptor chain A with EST A 1. Protein centers from 30 to 0.7 angstroms behind the ligand centroid
+  define the rear wall. The other receptor copy and solvent are omitted.
+  Heavy-atom connectivity from CONECT. Bond orders, hydrogens and charges omitted.
+  Protein rendered with goodsell-oxillustrate-rs, simplified depth shading.
+  Orthographic view, illustrate XYZ angles [59.1189, -16.6395, -71.6342] degrees, 11.5000 SVG units per angstrom.
+  -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- Projection -->
+  <defs>
+    <radialGradient id="pearl0" cx=".33" cy=".27" r=".76">
+      <stop offset="0" stop-color="#89908e"/>
+      <stop offset="0.56" stop-color="#848b89"/>
+      <stop offset="1" stop-color="#727977"/>
+    </radialGradient>
+    <radialGradient id="pearl1" cx=".33" cy=".27" r=".76">
+      <stop offset="0" stop-color="#a0a9a6"/>
+      <stop offset="0.56" stop-color="#9aa2a0"/>
+      <stop offset="1" stop-color="#868d8b"/>
+    </radialGradient>
+    <radialGradient id="pearl2" cx=".33" cy=".27" r=".76">
+      <stop offset="0" stop-color="#b7c1bf"/>
+      <stop offset="0.56" stop-color="#b0bab7"/>
+      <stop offset="1" stop-color="#99a29f"/>
+    </radialGradient>
+    <radialGradient id="pearl3" cx=".33" cy=".27" r=".76">
+      <stop offset="0" stop-color="#cedad7"/>
+      <stop offset="0.56" stop-color="#c6d1ce"/>
+      <stop offset="1" stop-color="#adb6b4"/>
+    </radialGradient>
+    <radialGradient id="pearl4" cx=".33" cy=".27" r=".76">
+      <stop offset="0" stop-color="#e8f4f1"/>
+      <stop offset="0.56" stop-color="#dfebe8"/>
+      <stop offset="1" stop-color="#c2ccca"/>
+    </radialGradient>
+  </defs>
+  <g id="silhouette" fill="#294757">
+    <circle cx="97.8" cy="176.7" r="21.4"/>
+    <circle cx="132.0" cy="-15.4" r="21.4"/>
+    <circle cx="-9.9" cy="-13.7" r="21.4"/>
+    <circle cx="166.9" cy="96.9" r="21.4"/>
+    <circle cx="-12.8" cy="172.0" r="21.4"/>
+    <circle cx="121.2" cy="13.8" r="21.4"/>
+    <circle cx="76.2" cy="177.3" r="21.4"/>
+    <circle cx="1.1" cy="173.8" r="21.4"/>
+    <circle cx="-7.2" cy="126.3" r="21.4"/>
+    <circle cx="98.6" cy="29.7" r="21.4"/>
+    <circle cx="-16.1" cy="12.2" r="21.4"/>
+    <circle cx="53.0" cy="171.5" r="21.4"/>
+    <circle cx="88.5" cy="-7.3" r="21.4"/>
+    <circle cx="174.8" cy="115.6" r="21.4"/>
+    <circle cx="130.3" cy="178.0" r="21.4"/>
+    <circle cx="38.4" cy="177.3" r="21.4"/>
+    <circle cx="66.1" cy="-17.0" r="21.4"/>
+    <circle cx="33.7" cy="-18.3" r="21.4"/>
+    <circle cx="4.3" cy="67.1" r="21.4"/>
+    <circle cx="12.7" cy="175.2" r="21.4"/>
+    <circle cx="169.9" cy="122.1" r="21.4"/>
+    <circle cx="56.5" cy="43.6" r="21.4"/>
+    <circle cx="5.7" cy="-15.8" r="21.4"/>
+    <circle cx="106.4" cy="73.7" r="21.4"/>
+    <circle cx="-8.5" cy="-10.4" r="21.4"/>
+    <circle cx="95.1" cy="-17.5" r="21.4"/>
+    <circle cx="113.7" cy="-7.9" r="21.4"/>
+    <circle cx="-2.9" cy="116.5" r="21.4"/>
+    <circle cx="123.5" cy="38.0" r="21.4"/>
+    <circle cx="9.2" cy="104.2" r="21.4"/>
+    <circle cx="165.0" cy="-6.8" r="21.4"/>
+    <circle cx="-13.7" cy="148.2" r="21.4"/>
+    <circle cx="104.6" cy="175.6" r="21.4"/>
+    <circle cx="66.8" cy="5.5" r="21.4"/>
+    <circle cx="-8.7" cy="3.6" r="21.4"/>
+    <circle cx="-12.2" cy="117.4" r="21.4"/>
+    <circle cx="115.8" cy="-6.8" r="21.4"/>
+    <circle cx="172.1" cy="170.9" r="21.4"/>
+    <circle cx="76.9" cy="19.0" r="21.4"/>
+    <circle cx="40.9" cy="10.2" r="21.4"/>
+    <circle cx="158.8" cy="173.9" r="21.4"/>
+    <circle cx="49.5" cy="171.4" r="21.4"/>
+    <circle cx="163.4" cy="30.6" r="21.4"/>
+    <circle cx="176.3" cy="141.8" r="21.4"/>
+    <circle cx="-17.6" cy="30.2" r="21.4"/>
+    <circle cx="151.5" cy="19.8" r="21.4"/>
+    <circle cx="22.1" cy="179.3" r="21.4"/>
+    <circle cx="81.1" cy="7.6" r="21.4"/>
+    <circle cx="175.7" cy="34.4" r="21.4"/>
+    <circle cx="7.4" cy="172.6" r="21.4"/>
+    <circle cx="20.0" cy="78.3" r="21.4"/>
+    <circle cx="14.4" cy="-13.4" r="21.4"/>
+    <circle cx="135.4" cy="-15.8" r="21.4"/>
+    <circle cx="-2.7" cy="32.1" r="21.4"/>
+    <circle cx="-11.4" cy="174.1" r="21.4"/>
+    <circle cx="157.0" cy="-8.7" r="21.4"/>
+    <circle cx="173.1" cy="82.4" r="21.4"/>
+    <circle cx="157.5" cy="46.7" r="21.4"/>
+    <circle cx="167.4" cy="162.0" r="21.4"/>
+    <circle cx="158.9" cy="74.1" r="21.4"/>
+    <circle cx="150.4" cy="174.4" r="21.4"/>
+    <circle cx="55.0" cy="2.3" r="21.4"/>
+  </g>
+  <g id="molecular-surface">
+    <circle cx="84.3" cy="148.0" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="86.7" cy="138.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="32.7" cy="176.2" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="82.4" cy="113.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="16.0" cy="74.3" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="74.9" cy="89.9" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="97.8" cy="176.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="132.0" cy="-15.4" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="52.1" cy="74.5" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="109.1" cy="134.9" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="68.0" cy="99.8" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="-9.9" cy="-13.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="166.9" cy="96.9" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="-12.8" cy="172.0" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="121.2" cy="13.8" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="76.2" cy="177.3" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="114.6" cy="30.2" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="43.0" cy="36.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="64.6" cy="51.2" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="1.1" cy="173.8" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="-7.2" cy="126.3" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="134.3" cy="49.7" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="96.1" cy="55.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="98.6" cy="29.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="-16.1" cy="12.2" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="90.5" cy="42.6" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="66.0" cy="95.1" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="124.9" cy="40.4" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="164.8" cy="101.9" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="137.6" cy="167.5" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="69.7" cy="82.2" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="53.0" cy="171.5" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="29.9" cy="94.7" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="116.7" cy="119.8" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="88.5" cy="-7.3" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="174.8" cy="115.6" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="130.3" cy="178.0" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="58.6" cy="106.6" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="38.4" cy="177.3" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="155.0" cy="96.0" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="28.8" cy="153.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="66.1" cy="-17.0" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="27.4" cy="167.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="124.2" cy="40.0" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="33.7" cy="-18.3" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="125.7" cy="74.0" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="139.6" cy="67.6" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="4.3" cy="67.1" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="12.7" cy="175.2" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="169.9" cy="122.1" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="155.4" cy="132.2" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="56.5" cy="43.6" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="148.0" cy="67.6" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="83.5" cy="34.0" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="120.2" cy="81.8" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="22.3" cy="67.7" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="5.7" cy="-15.8" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="108.2" cy="105.9" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="106.4" cy="73.7" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="-8.5" cy="-10.4" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="15.2" cy="39.4" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="3.9" cy="159.4" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="64.5" cy="142.5" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="93.4" cy="144.0" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="151.1" cy="135.8" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="119.3" cy="167.7" r="19.3" fill="url(#pearl0)"/>
+    <circle cx="50.5" cy="135.5" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="17.7" cy="55.4" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="95.1" cy="-17.5" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="78.6" cy="136.5" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="153.2" cy="148.6" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="113.7" cy="-7.9" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="5.1" cy="131.8" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="144.9" cy="124.4" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="-2.9" cy="116.5" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="11.3" cy="167.2" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="123.5" cy="38.0" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="9.2" cy="104.2" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="102.9" cy="80.0" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="109.3" cy="165.2" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="138.3" cy="42.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="117.6" cy="138.4" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="50.5" cy="122.3" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="78.6" cy="123.4" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="83.3" cy="78.5" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="80.4" cy="57.7" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="64.6" cy="116.2" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="165.0" cy="-6.8" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="-13.7" cy="148.2" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="104.6" cy="175.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="66.8" cy="5.5" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="30.4" cy="14.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="-8.7" cy="3.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="117.5" cy="34.0" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="18.4" cy="23.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="-12.2" cy="117.4" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="140.7" cy="127.1" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="126.9" cy="137.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="115.8" cy="-6.8" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="141.3" cy="41.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="52.8" cy="-1.6" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="172.1" cy="170.9" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="153.5" cy="102.9" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="138.3" cy="111.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="76.9" cy="19.0" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="40.9" cy="10.2" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="128.0" cy="36.1" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="155.4" cy="45.0" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="15.4" cy="28.7" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="124.8" cy="145.8" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="152.7" cy="86.8" r="19.3" fill="url(#pearl2)"/>
+    <circle cx="59.4" cy="157.2" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="158.8" cy="173.9" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="49.5" cy="171.4" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="163.4" cy="30.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="176.3" cy="141.8" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="42.0" cy="68.3" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="22.6" cy="-7.2" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="-17.6" cy="30.2" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="32.9" cy="3.9" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="34.0" cy="166.4" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="151.5" cy="19.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="22.1" cy="179.3" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="134.0" cy="114.3" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="81.1" cy="7.6" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="1.0" cy="161.3" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="28.3" cy="64.1" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="175.7" cy="34.4" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="33.0" cy="126.3" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="7.4" cy="172.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="-1.6" cy="9.2" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="20.0" cy="78.3" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="14.4" cy="-13.4" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="44.8" cy="117.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="102.0" cy="169.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="18.3" cy="126.3" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="36.0" cy="8.9" r="19.3" fill="url(#pearl3)"/>
+    <circle cx="-11.8" cy="21.5" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="148.6" cy="21.0" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="135.4" cy="-15.8" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="33.2" cy="54.6" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="3.9" cy="-1.4" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="10.1" cy="38.2" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="98.5" cy="143.1" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="109.3" cy="156.4" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="143.3" cy="-5.8" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="137.4" cy="10.8" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="-2.7" cy="32.1" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="42.2" cy="109.1" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="15.6" cy="117.9" r="19.3" fill="url(#pearl1)"/>
+    <circle cx="19.9" cy="48.4" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="-11.4" cy="174.1" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="157.0" cy="-8.7" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="173.1" cy="82.4" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="157.5" cy="46.7" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="27.7" cy="109.3" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="167.4" cy="162.0" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="158.9" cy="74.1" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="150.4" cy="174.4" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="0.8" cy="-1.8" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="-5.1" cy="147.1" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="0.6" cy="119.2" r="19.3" fill="url(#pearl4)"/>
+    <circle cx="55.0" cy="2.3" r="19.3" fill="url(#pearl4)"/>
+  </g>
+  <g id="ligand" stroke-linecap="round" fill="none">
+    <path d="M50.6 80.4 L41.7 88.3 M50.6 80.4 L63.8 87.1 M41.7 88.3 L45.7 103.1 M45.7 103.1 L36.4 110.5 M45.7 103.1 L59.0 110.4 M59.0 110.4 L68.3 102.6 M68.3 102.6 L81.9 110.7 M68.3 102.6 L63.8 87.1 M81.9 110.7 L88.7 102.3 M88.7 102.3 L89.1 84.6 M89.1 84.6 L72.3 78.3 M89.1 84.6 L96.5 76.3 M72.3 78.3 L63.8 87.1 M72.3 78.3 L72.4 60.7 M72.4 60.7 L81.4 52.2 M81.4 52.2 L97.6 58.5 M97.6 58.5 L96.5 76.3 M97.6 58.5 L104.9 53.7 M97.6 58.5 L108.7 53.6 M96.5 76.3 L112.5 80.6 M112.5 80.6 L116.2 67.3 M116.2 67.3 L104.9 53.7 M104.9 53.7 L112.3 38.7" stroke="#f8fafc" stroke-width="8.5"/>
+    <path d="M50.6 80.4 L41.7 88.3 M50.6 80.4 L63.8 87.1 M41.7 88.3 L45.7 103.1 M45.7 103.1 L36.4 110.5 M45.7 103.1 L59.0 110.4 M59.0 110.4 L68.3 102.6 M68.3 102.6 L81.9 110.7 M68.3 102.6 L63.8 87.1 M81.9 110.7 L88.7 102.3 M88.7 102.3 L89.1 84.6 M89.1 84.6 L72.3 78.3 M89.1 84.6 L96.5 76.3 M72.3 78.3 L63.8 87.1 M72.3 78.3 L72.4 60.7 M72.4 60.7 L81.4 52.2 M81.4 52.2 L97.6 58.5 M97.6 58.5 L96.5 76.3 M97.6 58.5 L104.9 53.7 M97.6 58.5 L108.7 53.6 M96.5 76.3 L112.5 80.6 M112.5 80.6 L116.2 67.3 M116.2 67.3 L104.9 53.7 M104.9 53.7 L112.3 38.7" stroke="#432c2c" stroke-width="6.5"/>
+    <path d="M50.6 80.4 L41.7 88.3 M50.6 80.4 L63.8 87.1 M41.7 88.3 L45.7 103.1 M45.7 103.1 L36.4 110.5 M45.7 103.1 L59.0 110.4 M59.0 110.4 L68.3 102.6 M68.3 102.6 L81.9 110.7 M68.3 102.6 L63.8 87.1 M81.9 110.7 L88.7 102.3 M88.7 102.3 L89.1 84.6 M89.1 84.6 L72.3 78.3 M89.1 84.6 L96.5 76.3 M72.3 78.3 L63.8 87.1 M72.3 78.3 L72.4 60.7 M72.4 60.7 L81.4 52.2 M81.4 52.2 L97.6 58.5 M97.6 58.5 L96.5 76.3 M97.6 58.5 L104.9 53.7 M97.6 58.5 L108.7 53.6 M96.5 76.3 L112.5 80.6 M112.5 80.6 L116.2 67.3 M116.2 67.3 L104.9 53.7 M104.9 53.7 L112.3 38.7" stroke="#da7723" stroke-width="3.6"/>
+    <circle cx="112.3" cy="38.7" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+    <circle cx="36.4" cy="110.5" r="4" fill="#be4b36" stroke="#372e38" stroke-width="1.35"/>
+  </g>
 </svg>

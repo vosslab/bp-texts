@@ -1,17 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Control of enzymatic activity</title>
-<desc id="desc">A gold substrate approaches the active pocket at the top of the enzyme. A coral allosteric regulator approaches a different pocket on the right face. Original simplified conceptual illustration.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g id="distinct-binding-sites">
-<ellipse cx="76" cy="133" rx="49" ry="6" fill="#d5e5f5"/>
-<path d="M25 67 C32 50 49 51 55 59 L61 70 H72 L82 58 C95 55 110 60 119 70 C124 76 125 81 120 87 Q108 89 108 100 Q109 111 122 111 C115 130 91 136 65 133 C42 130 19 126 19 103 C19 90 20 79 25 67 Z" fill="#5e5376" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M23 63 C30 46 48 45 54 53 L60 66 H72 L81 53 C95 49 111 55 119 66 C122 71 123 78 118 83 Q106 86 106 97 Q107 107 120 107 C113 123 90 130 65 128 C42 125 17 122 17 99 C17 86 18 75 23 63 Z" fill="#746894" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M23 94 C22 79 29 62 42 57 M31 111 C42 119 55 120 67 120" fill="none" stroke="#c4bee4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M76.00 27.00 L71.00 35.66 L61.00 35.66 L56.00 27.00 L61.00 18.34 L71.00 18.34 Z" fill="#f1bd54" stroke="#423450" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M61 26 L64 22 H69" fill="none" stroke="#f8fbff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M66 41 L66 57" fill="none" stroke="#423450" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M62.16 51.14 L66 57 L69.84 51.14" fill="none" stroke="#423450" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="140" cy="97" r="8.5" fill="#f17a68" stroke="#423450" stroke-width="2.4"/>
-<path d="M136 96 Q138 93 141 93" fill="none" stroke="#f8fbff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M128 97 L116 97" fill="none" stroke="#423450" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M121.44 93.44 L116 97 L121.44 100.56" fill="none" stroke="#423450" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Reduced maximal enzyme activity</title>
+  <desc id="desc">Two initial-rate curves rise from the origin. Pure noncompetitive inhibition lowers the plateau while preserving the substrate concentration at half of each maximum.</desc>
+  <!-- Original mathematical drawing based on 09.01.md, Michaelis-Menten plot of noncompetitive inhibition. Linear substrate axis, S/Km from 0 to 6; v/Vmax = f S/(Km+S), with f=1 or 0.5. Dashed lines indicate the two asymptotes. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+
+  <g id="reference-plateaus" fill="none" stroke-width="1.8" stroke-dasharray="5 4">
+    <path d="M24 31H144" stroke="#7599a2"/>
+    <path d="M24 81H144" stroke="#c99577"/>
+  </g>
+  <g id="axes" fill="none" stroke="#435e70" stroke-width="3" stroke-linecap="round">
+    <path d="M24 22V131H145"/>
+  </g>
+  <g id="initial-rate-curves" stroke-width="5" stroke-linecap="round" fill="none">
+    <path stroke="#266f83" d="M24.00 131.00 L25.31 124.68 L26.63 119.12 L27.94 114.18 L29.26 109.76 L30.57 105.79 L31.89 102.20
+        L33.20 98.94 L34.52 95.96 L35.83 93.24 L37.15 90.73 L38.46 88.42 L39.78 86.28 L41.09 84.29 L42.40 82.45
+        L43.72 80.72 L45.03 79.11 L46.35 77.60 L47.66 76.18 L48.98 74.84 L50.29 73.58 L51.61 72.40 L52.92 71.27
+        L54.24 70.21 L55.55 69.20 L56.87 68.24 L58.18 67.33 L59.49 66.46 L60.81 65.63 L62.12 64.84 L63.44 64.09
+        L64.75 63.36 L66.07 62.67 L67.38 62.01 L68.70 61.38 L70.01 60.77 L71.33 60.18 L72.64 59.62 L73.96 59.08
+        L75.27 58.55 L76.58 58.05 L77.90 57.57 L79.21 57.10 L80.53 56.65 L81.84 56.21 L83.16 55.79 L84.47 55.38
+        L85.79 54.99 L87.10 54.61 L88.42 54.24 L89.73 53.88 L91.04 53.53 L92.36 53.19 L93.67 52.87 L94.99 52.55
+        L96.30 52.24 L97.62 51.94 L98.93 51.65 L100.25 51.37 L101.56 51.09 L102.88 50.82 L104.19 50.56
+        L105.51 50.31 L106.82 50.06 L108.13 49.82 L109.45 49.58 L110.76 49.35 L112.08 49.13 L113.39 48.91
+        L114.71 48.69 L116.02 48.49 L117.34 48.28 L118.65 48.08 L119.97 47.89 L121.28 47.70 L122.60 47.51
+        L123.91 47.33 L125.22 47.15 L126.54 46.98 L127.85 46.81 L129.17 46.64 L130.48 46.48 L131.80 46.32
+        L133.11 46.16 L134.43 46.01 L135.74 45.86 L137.06 45.71 L138.37 45.57 L139.69 45.42 L141.00 45.29"/>
+    <path stroke="#b56641" d="M24.00 131.00 L25.31 127.84 L26.63 125.06 L27.94 122.59 L29.26 120.38 L30.57 118.39 L31.89 116.60
+        L33.20 114.97 L34.52 113.48 L35.83 112.12 L37.15 110.87 L38.46 109.71 L39.78 108.64 L41.09 107.65
+        L42.40 106.72 L43.72 105.86 L45.03 105.05 L46.35 104.30 L47.66 103.59 L48.98 102.92 L50.29 102.29
+        L51.61 101.70 L52.92 101.14 L54.24 100.60 L55.55 100.10 L56.87 99.62 L58.18 99.16 L59.49 98.73
+        L60.81 98.32 L62.12 97.92 L63.44 97.54 L64.75 97.18 L66.07 96.84 L67.38 96.51 L68.70 96.19 L70.01 95.88
+        L71.33 95.59 L72.64 95.31 L73.96 95.04 L75.27 94.78 L76.58 94.53 L77.90 94.28 L79.21 94.05 L80.53 93.82
+        L81.84 93.61 L83.16 93.40 L84.47 93.19 L85.79 92.99 L87.10 92.80 L88.42 92.62 L89.73 92.44 L91.04 92.27
+        L92.36 92.10 L93.67 91.93 L94.99 91.77 L96.30 91.62 L97.62 91.47 L98.93 91.32 L100.25 91.18 L101.56 91.05
+        L102.88 90.91 L104.19 90.78 L105.51 90.65 L106.82 90.53 L108.13 90.41 L109.45 90.29 L110.76 90.18
+        L112.08 90.06 L113.39 89.95 L114.71 89.85 L116.02 89.74 L117.34 89.64 L118.65 89.54 L119.97 89.44
+        L121.28 89.35 L122.60 89.26 L123.91 89.17 L125.22 89.08 L126.54 88.99 L127.85 88.90 L129.17 88.82
+        L130.48 88.74 L131.80 88.66 L133.11 88.58 L134.43 88.50 L135.74 88.43 L137.06 88.36 L138.37 88.28
+        L139.69 88.21 L141.00 88.14"/>
+  </g>
+  <g id="axis-quantities" fill="#364e5e" font-family="sans-serif" font-size="15">
+    <text x="13" y="18" font-style="italic">v</text>
+    <text x="130" y="150">[S]</text>
+  </g>
 </svg>

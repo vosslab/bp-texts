@@ -1,15 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="title desc">
-<title id="title">Catalysis and activation energy</title>
-<desc id="desc">Catalyzed and uncatalyzed free energy profiles share identical reactant and product energies. The catalyzed path has the lower barrier. Original simplified conceptual illustration.</desc>
-<rect width="160" height="160" fill="#e5efff"/>
-<g id="axes">
-<path d="M27 128 L27 23" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.29 28.02 L27 23 L23.71 28.02" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M27 128 L139 128" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.98 131.29 L139 128 L133.98 124.71" fill="none" stroke="#423450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</g><g id="activation-barriers">
-<path d="M28 99 H39 C57 99 62 38 82 38 C102 38 106 108 124 108 H134" fill="none" stroke="#ac4d4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M28 99 H39 C58 99 64 69 82 69 C102 69 110 108 124 108 H134" fill="none" stroke="#746894" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M82 38 L82 69" fill="none" stroke="#5b799a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
-<circle cx="82" cy="38" r="4.5" fill="#f17a68" stroke="#423450" stroke-width="2.4"/>
-<circle cx="82" cy="69" r="4.5" fill="#c4bee4" stroke="#423450" stroke-width="2.4"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Alternative pathways across an energy barrier</title>
+  <desc id="desc">The uncatalyzed route rises to a high crest. The catalyzed route crosses two smaller barriers separated by an intermediate. Both start and finish at the same energies.</desc>
+  <!-- Original vector construction. Source: ch07/07.03.md, Activation energy and Changes. Illustrative two-step catalytic route; no measured energies. Shared reactants at y=103 and products at y=121; lower y denotes higher free energy. -->
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="axes">
+      <path d="M15 26 V139 H146" fill="none" stroke="#364f64" stroke-width="2" />
+      <text x="9" y="21" font-family="sans-serif" font-style="italic" font-size="14" fill="#364f64">G</text>
+    </g>
+    <g id="uncatalyzed-profile">
+      <path d="M21 103 H35 C52 103 60 28 79 28 C101 28 108 121 127 121 H141" fill="none" stroke="#b65a32" stroke-width="3.8" />
+    </g>
+    <g id="catalyzed-profile">
+      <path d="M21 103 H35 C51 103 55 65 67 65 C77 65 76 80 85 80 C91 80 91 71 98 71 C112 71 113 121 127 121 H141" fill="none" stroke="#236c83" stroke-width="4.6" />
+    </g>
+    <g id="shared-states">
+      <circle cx="27" cy="103" r="3.8" fill="#364f64" stroke="#364f64" stroke-width="1"/>
+      <circle cx="135" cy="121" r="3.8" fill="#364f64" stroke="#364f64" stroke-width="1"/>
+    </g>
+  </g>
 </svg>

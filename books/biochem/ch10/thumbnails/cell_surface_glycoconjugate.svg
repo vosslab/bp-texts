@@ -1,68 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Glycoconjugate at a cell surface</title>
-  <desc id="desc">A branched glycan attached to a protein that spans a phospholipid membrane. Schematic. Protein contour scaled and recolored from Servier Medical Art, protein-1.svg, via Bioicons (https://bioicons.com/), https://smart.servier.com/. Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).</desc>
-  <rect width="160" height="160" fill="#fff1da"/>
-  <g id="illustration" stroke-linecap="round" stroke-linejoin="round">
-    <g id="surface-glycoprotein">
-      <g transform="translate(24 101) rotate(0) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(41 101) rotate(0) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(58 101) rotate(0) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(102 101) rotate(0) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(119 101) rotate(0) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(136 101) rotate(0) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#9469a1" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(24 134) rotate(180) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(41 134) rotate(180) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(58 134) rotate(180) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(102 134) rotate(180) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(119 134) rotate(180) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(136 134) rotate(180) scale(0.88)">
-        <path d="M-2 3 Q-7 10 -5 21 M2 3 Q7 10 5 19" fill="none" stroke="#704e77" stroke-width="2.8"/>
-        <circle cx="0" cy="0" r="6.2" fill="#d5c1e6" stroke="#472f48" stroke-width="2.5"/>
-      </g>
-      <g transform="translate(66 82) rotate(0) scale(0.31) translate(-3.873 -9.026)">
-        <path d="M 43.973,11.913 C 22.147,22.546 25.465,47.89 24.505,58.025 22.606,78.792 9.315,94.483 5.517,114.25 c -4.757,27.363 5.216,41.035 11.393,65.34 2.858,10.654 5.696,23.826 13.771,32.44 7.136,7.596 18.05,11.633 36.099,8.096 20.407,-3.538 28.962,-32.42 30.86,-51.67 3.799,-41.554 -4.756,-64.84 -0.959,-94.222 C 102.378,28.123 65.821,0.76 43.973,11.913 Z" fill="#d5c1e6" stroke="#472f48" stroke-width="7"/>
-      </g>
-      <g transform="translate(82 61) scale(0.89)">
-        <path d="M0 30 V8 M0 8 L-25 -13 V-37 M0 8 L25 -13 V-37" fill="none" stroke="#472f48" stroke-width="4.5"/>
-        <circle cx="0" cy="8" r="8.1" fill="#e7b34d" stroke="#472f48" stroke-width="3"/>
-        <circle cx="-25" cy="-13" r="8.1" fill="#e97d69" stroke="#472f48" stroke-width="3"/>
-        <circle cx="25" cy="-13" r="8.1" fill="#d5c1e6" stroke="#472f48" stroke-width="3"/>
-        <circle cx="-25" cy="-37" r="8.1" fill="#f7d88b" stroke="#472f48" stroke-width="3"/>
-        <circle cx="25" cy="-37" r="8.1" fill="#e7b34d" stroke="#472f48" stroke-width="3"/>
-      </g>
+  <title id="title">A glycolipid in the outer leaflet</title>
+  <desc id="desc">A yellow galactose and a blue glucose project into the extracellular space. Their ceramide anchor has two chains in the outer leaflet.</desc>
+  <!-- Original illustration. Evidence: 10.05.md, glycolipids display sugars at the surface. ChEBI example CHEBI:84765, https://www.ebi.ac.uk/chebi/CHEBI:84765 ; acyl-chain chemistry omitted. SNFG: terminal Gal beta1-4 Glc beta-linked to ceramide. Hydrophobic chains simplified. -->
+  <defs>
+    <radialGradient id="head" cx="31%" cy="24%" r="80%">
+      <stop offset="0" stop-color="#e4f3f3"/>
+      <stop offset="0.45" stop-color="#b3d4d9"/>
+      <stop offset="0.84" stop-color="#8bb4bf"/>
+      <stop offset="1" stop-color="#719da9"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="#F8FAFC"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="lipid-bilayer">
+      <path d="M5 91H152V137H5Z" fill="#e8f0ef" stroke="none" stroke-width="2"/>
+      <path d="M8 95q-3 7 -1 12l-2 7M12 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="10.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M8 134q-3 -7 -1 -12l-2 -7M12 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="10.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M25 95q-3 7 -1 12l-2 7M29 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="27.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M25 134q-3 -7 -1 -12l-2 -7M29 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="27.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M42 95q-3 7 -1 12l-2 7M46 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="44.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M42 134q-3 -7 -1 -12l-2 -7M46 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="44.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M59 95q-3 7 -1 12l-2 7M63 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="61.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M59 134q-3 -7 -1 -12l-2 -7M63 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="61.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M76 134q-3 -7 -1 -12l-2 -7M80 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="78.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M93 95q-3 7 -1 12l-2 7M97 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="95.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M93 134q-3 -7 -1 -12l-2 -7M97 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="95.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M110 95q-3 7 -1 12l-2 7M114 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="112.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M110 134q-3 -7 -1 -12l-2 -7M114 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="112.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M127 95q-3 7 -1 12l-2 7M131 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="129.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M127 134q-3 -7 -1 -12l-2 -7M131 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="129.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M144 95q-3 7 -1 12l-2 7M148 95q3 8 2 12l3 6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="146.00" cy="92.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+      <path d="M144 134q-3 -7 -1 -12l-2 -7M148 134q3 -8 2 -12l3 -6" fill="none" stroke="#809da9" stroke-width="2.2"/>
+      <circle cx="146.00" cy="137.00" r="6.20" fill="url(#head)" stroke="#496878" stroke-width="1.4"/>
+    </g>
+    <g id="lactosylceramide">
+      <path d="M77 67L77 94L72 104L75 116M77 94L84 101L81 111L83 116" fill="none" stroke="#9d683f" stroke-width="4"/>
+      <path d="M77 67L102 31" fill="none" stroke="#344958" stroke-width="3.5"/>
+      <circle cx="77.00" cy="67.00" r="12.00" fill="#2983bb" stroke="#344958" stroke-width="2.2"/>
+      <circle cx="102.00" cy="31.00" r="14.00" fill="#ffc94a" stroke="#344958" stroke-width="2.2"/>
     </g>
   </g>
 </svg>
