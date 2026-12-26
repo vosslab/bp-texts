@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title description">
-  <title id="title">A scaffold protein double belt surrounds a nanodisc</title>
-  <desc id="description">A wedge cut from the round membrane patch exposes two leaflets. The blue-green heads face water on either side, and their paired tails face the center. Two purple scaffold proteins enclose the curved rim.</desc>
+  <title id="title">A membrane channel in a nanodisc cutaway</title>
+  <desc id="description">Two purple scaffold belts support a membrane patch. A schematic orange channel spans its cut edge, with blue ions illustrating passage through the pore.</desc>
   <!-- Subject: DMPC nanodisc in 13.06 figures 12.6.16 and 12.6.17.
 Evidence: 13.06_assets/phospholipid_nanodisc_icn3d.pdb; model 1 headgroup positions and
 models 2 and 3, chain A, establish two scaffold proteins around the circumference.
@@ -28,6 +28,11 @@ Belts are continuous envelopes of peripheral helices. Side chains and individual
     </radialGradient>
   </defs>
   <rect width="160" height="160" fill="#f8fafc"/>
+  <!-- Chapter 13. Composite illustration. The generic pore and ions are added to the lipid scaffold diagram, not coordinates from the nanodisc model. Ellipse opening sin(38 degrees). -->
+  <defs>
+    <radialGradient id="ion" cx=".30" cy=".24" r=".82"><stop stop-color="#faffff"/><stop offset=".55" stop-color="#67b7df"/><stop offset="1" stop-color="#367295"/></radialGradient>
+    <linearGradient id="subunit"><stop stop-color="#ac5037"/><stop offset=".27" stop-color="#fcbe84"/><stop offset=".65" stop-color="#dc8053"/><stop offset="1" stop-color="#974334"/></linearGradient>
+  </defs>
   <g id="leaflet-section">
     <path d="M80.00 62.35 L138.18 84.73 138.18 120.03 80.00 97.65Z" fill="#ceab79" stroke="#89734f" stroke-width="1" stroke-linejoin="round"/>
     <path d="M87.24 66.24 L85.82 71.21 86.77 75.98 85.34 79.85" fill="none" stroke="#876b4d" stroke-width="1.55" stroke-linejoin="round"/>
@@ -301,5 +306,33 @@ Belts are continuous envelopes of peripheral helices. Side chains and individual
     <ellipse cx="59.00" cy="88.01" rx="4.25" ry="3.62" fill="url(#head)" stroke="#719b90" stroke-width=".7"/>
     <ellipse cx="43.43" cy="91.49" rx="4.25" ry="3.62" fill="url(#head)" stroke="#719b90" stroke-width=".7"/>
     <ellipse cx="56.50" cy="95.13" rx="4.25" ry="3.62" fill="url(#head)" stroke="#719b90" stroke-width=".7"/>
+  </g>  <g id="model-pore">
+    <path d="M65 37Q66 24 80 24Q98 24 98 37V106Q89 116 73 112Z" fill="#593a42" stroke="#703d37" stroke-width="2"/>
+    <path d="M68 39Q80 26 92 39V106Q83 112 68 106Z" fill="#316479"/>
+    <path d="M71.00 23.46v25a9 5.54 0 0 0 18 0v-25Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="80.0" cy="23.46" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+    <path d="M55.44 27.43v25a9 5.54 0 0 0 18 0v-25Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="64.44" cy="27.43" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+    <path d="M86.56 27.43v25a9 5.54 0 0 0 18 0v-25Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="95.56" cy="27.43" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+    <path d="M49.00 37.00v25a9 5.54 0 0 0 18 0v-25Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="58.0" cy="37.0" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+    <path d="M93.00 37.00v25a9 5.54 0 0 0 18 0v-25Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="102.0" cy="37.0" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+    <path d="M55.44 46.57v25a9 5.54 0 0 0 18 0v-25Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="64.44" cy="46.57" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+    <path d="M85.93 46.94v74a9 5.54 0 0 0 18 0v-74Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="94.93" cy="46.94" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+    <path d="M63.39 49.70v74a9 5.54 0 0 0 18 0v-74Z" fill="url(#subunit)" stroke="#743f37" stroke-width="1.8"/>
+    <ellipse cx="72.39" cy="49.7" rx="9" ry="5.54" fill="#ffcd98" stroke="#743f37" stroke-width="1.4"/>
+
+  </g>  <g id="ion-passage">
+    <path d="M82 52V130" stroke="#deeff7" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+    <circle cx="83.00" cy="12.00" r="7.00" fill="url(#ion)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="82.00" cy="45.00" r="6.00" fill="url(#ion)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="82.00" cy="83.00" r="6.00" fill="url(#ion)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="82.00" cy="124.00" r="7.00" fill="url(#ion)" stroke="#3b5562" stroke-width="1.7"/>
+    <path d="M82 136V151m-6 -7 6 7 6 -7" stroke="#21768d" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+
   </g>
 </svg>

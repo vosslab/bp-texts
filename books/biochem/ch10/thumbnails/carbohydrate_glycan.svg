@@ -1,19 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-<title id="title">The branched core of an N-glycan</title>
-<desc id="desc">Two blue GlcNAc squares lead to a green mannose with two terminal mannose arms.</desc>
-<!-- Original illustration. Evidence: 10.05_assets/core_oligosaccharide_man_3_glcnac_2_attached_to_asn_in_n_linked_glycoproteins.webp. SNFG Man3GlcNAc2. Reducing end at bottom. Branches are alpha1-3 and alpha1-6; protein and linkage labels omitted. -->
-<defs>
+<title id="title">A complex N-glycan with two sialylated arms</title>
+<desc id="desc">Two blue squares and three green circles form the core. Each arm continues through a blue square and yellow circle to a purple diamond representing sialic acid.</desc>
 
-</defs>
 <rect width="160" height="160" fill="#F8FAFC"/>
-<g stroke-linecap="round" stroke-linejoin="round">
-<g id="n-glycan-core">
-<path d="M80 135V67L36 30M80 67L124 30" fill="none" stroke="#344958" stroke-width="4"/>
-<rect x="68" y="121" width="24" height="24" fill="#287db4" stroke="#344958" stroke-width="2.2"/>
-<rect x="68" y="87" width="24" height="24" fill="#287db4" stroke="#344958" stroke-width="2.2"/>
-<circle cx="80.00" cy="65.00" r="14.00" fill="#51a865" stroke="#344958" stroke-width="2.2"/>
-<circle cx="36.00" cy="29.00" r="17.00" fill="#51a865" stroke="#344958" stroke-width="2.2"/>
-<circle cx="124.00" cy="29.00" r="17.00" fill="#51a865" stroke="#344958" stroke-width="2.2"/>
-</g>
-</g>
+  <!-- 10.05, complex N-glycans and terminal sialic acid. SNFG topology. Both arms Neu5Ac-Gal-GlcNAc-Man on the Man3GlcNAc2 core. Reducing end at bottom, linkage labels and protein omitted. -->
+  <g id="glycosidic-links">
+    <path d="M80 141V93" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M80.00 93.00 L49.00 77.00 L33.00 58.00 L24.00 36.00 L39.00 14.00" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M80.00 93.00 L111.00 77.00 L127.00 58.00 L136.00 36.00 L121.00 14.00" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  </g>  <g id="Man">
+    <circle cx="80.00" cy="93.00" r="10.1" fill="#304f60"/>
+    <circle cx="80.00" cy="93.00" r="8.1" fill="#58a864"/>
+    <circle cx="49.00" cy="77.00" r="10.1" fill="#304f60"/>
+    <circle cx="49.00" cy="77.00" r="8.1" fill="#58a864"/>
+    <circle cx="111.00" cy="77.00" r="10.1" fill="#304f60"/>
+    <circle cx="111.00" cy="77.00" r="8.1" fill="#58a864"/>
+
+  </g>  <g id="GlcNAc">
+    <rect x="71.5" y="132.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+    <rect x="71.5" y="108.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+    <rect x="24.5" y="49.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+    <rect x="118.5" y="49.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+
+  </g>  <g id="Gal">
+    <circle cx="24.00" cy="36.00" r="10.1" fill="#304f60"/>
+    <circle cx="24.00" cy="36.00" r="8.1" fill="#f7ca47"/>
+    <circle cx="136.00" cy="36.00" r="10.1" fill="#304f60"/>
+    <circle cx="136.00" cy="36.00" r="8.1" fill="#f7ca47"/>
+
+  </g>  <g id="Neu5Ac">
+    <path d="M39 3l11 11-11 11-11-11Z" fill="#a67dba" stroke="#64477c" stroke-width="2"/>
+    <path d="M121 3l11 11-11 11-11-11Z" fill="#a67dba" stroke="#64477c" stroke-width="2"/>
+
+  </g>
 </svg>

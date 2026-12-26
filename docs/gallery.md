@@ -5,6 +5,7 @@ and a title to open its page. Each chapter starts with its overview image, follo
 sections in the same order as the links below. The images come directly from the textbook.
 
 [Contact sheet, December 26, 2026](screenshots/thumbnail_overhaul.webp) |
+[Units and chapters before and after](screenshots/overview_thumbnails.webp) |
 [Enzyme surfaces before and after](screenshots/enzyme_thumbnails.webp) |
 [Binding and transport before and after](screenshots/binding_thumbnails.webp) |
 [Artwork credits](../books/biochem/credits.md#thumbnail-artwork) | [THUMBNAIL_ART.md](THUMBNAIL_ART.md)
@@ -13,16 +14,16 @@ sections in the same order as the links below. The images come directly from the
 
 <a href="../books/biochem/unit01/thumbnails/folded_protein.svg"><img
   src="../books/biochem/unit01/thumbnails/folded_protein.svg" width="120" height="120"
-  alt="Unit 1 Proteins | Ubiquitin fold" title="Unit 1 Proteins"></a>
+  alt="Unit 1 Proteins | Separating proteins and studying their folds" title="Unit 1 Proteins"></a>
 <a href="../books/biochem/unit02/thumbnails/enzyme_catalysis.svg"><img
   src="../books/biochem/unit02/thumbnails/enzyme_catalysis.svg" width="120" height="120"
-  alt="Unit 2 Enzymes | Three sugars in the lysozyme cleft" title="Unit 2 Enzymes"></a>
+  alt="Unit 2 Enzymes | Enzyme binding and saturation kinetics" title="Unit 2 Enzymes"></a>
 <a href="../books/biochem/unit03/thumbnails/macromolecular_collection.svg"><img
   src="../books/biochem/unit03/thumbnails/macromolecular_collection.svg" width="120" height="120"
-  alt="Unit 3 Macromolecules | A membrane glycoprotein with an extracellular glycan" title="Unit 3 Macromolecules"></a>
+  alt="Unit 3 Macromolecules | Sugars attached to a lipid and a protein" title="Unit 3 Macromolecules"></a>
 <a href="../books/biochem/unit04/thumbnails/cell_signals_and_senses.svg"><img
   src="../books/biochem/unit04/thumbnails/cell_signals_and_senses.svg" width="120" height="120"
-  alt="Unit 4 Other | Section through the human eye" title="Unit 4 Other"></a>
+  alt="Unit 4 Other | From the optics of the eye to a retinal rod" title="Unit 4 Other"></a>
 
 [Unit 1 Proteins](../books/biochem/unit01/index.md) /
 [Unit 2 Enzymes](../books/biochem/unit02/index.md) /
@@ -38,7 +39,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch01/thumbnails/molecules_of_life.svg"><img
   src="../books/biochem/ch01/thumbnails/molecules_of_life.svg" width="96" height="96"
-  alt="1.1 Molecules of Life | Methane in a space-filling view" title="1.1 Molecules of Life"></a>
+  alt="1.1 Molecules of Life | Molecular shapes in the chemistry of life" title="1.1 Molecules of Life"></a>
 <a href="../books/biochem/ch01/thumbnails/cellular_foundations.svg"><img
   src="../books/biochem/ch01/thumbnails/cellular_foundations.svg" width="96" height="96"
   alt="1.1.1 Biochemistry of Cells | Mitochondrion with its interior exposed" title="1.1.1 Biochemistry of Cells"></a>
@@ -82,7 +83,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch02/thumbnails/water_chemistry.svg"><img
   src="../books/biochem/ch02/thumbnails/water_chemistry.svg" width="96" height="96"
-  alt="1.2 Chemistry of Water | A water drop above a ripple" title="1.2 Chemistry of Water"></a>
+  alt="1.2 Chemistry of Water | A drop of water and a hydrogen bond" title="1.2 Chemistry of Water"></a>
 <a href="../books/biochem/ch02/thumbnails/water_molecules.svg"><img
   src="../books/biochem/ch02/thumbnails/water_molecules.svg" width="96" height="96"
   alt="1.2.1 Water Properties | A hydrogen bond between two waters" title="1.2.1 Water Properties"></a>
@@ -122,7 +123,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch03/thumbnails/amino_acids_and_peptides.svg"><img
   src="../books/biochem/ch03/thumbnails/amino_acids_and_peptides.svg" width="96" height="96"
-  alt="1.3 Amino Acids and Peptides | A glycine dipeptide" title="1.3 Amino Acids and Peptides"></a>
+  alt="1.3 Amino Acids and Peptides | Two different side chains on a peptide backbone" title="1.3 Amino Acids and Peptides"></a>
 <a href="../books/biochem/ch03/thumbnails/amino_acid_structure.svg"><img
   src="../books/biochem/ch03/thumbnails/amino_acid_structure.svg" width="96" height="96"
   alt="1.3.1 Amino Acid Side Chains | Tetrahedral L-alanine" title="1.3.1 Amino Acid Side Chains"></a>
@@ -150,7 +151,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch04/thumbnails/protein_folding.svg"><img
   src="../books/biochem/ch04/thumbnails/protein_folding.svg" width="96" height="96"
-  alt="1.4 Protein Structure and Folding | The crambin fold" title="1.4 Protein Structure and Folding"></a>
+  alt="1.4 Protein Structure and Folding | Crambin from surface to disulfides" title="1.4 Protein Structure and Folding"></a>
 <a href="../books/biochem/ch04/thumbnails/protein_structure_overview.svg"><img
   src="../books/biochem/ch04/thumbnails/protein_structure_overview.svg" width="96" height="96"
   alt="1.4.1 Protein Structure Overview | Hydroxynitrile lyase dimer" title="1.4.1 Protein Structure Overview"></a>
@@ -190,7 +191,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch05/thumbnails/protein_purification.svg"><img
   src="../books/biochem/ch05/thumbnails/protein_purification.svg" width="96" height="96"
-  alt="1.5 Protein Purification | Packed chromatography column" title="1.5 Protein Purification"></a>
+  alt="1.5 Protein Purification | Chromatography from column to fractions" title="1.5 Protein Purification"></a>
 <a href="../books/biochem/ch05/thumbnails/purification_workflow.svg"><img
   src="../books/biochem/ch05/thumbnails/purification_workflow.svg" width="96" height="96"
   alt="1.5.1 Purification Workflow | Collecting eluted fractions" title="1.5.1 Purification Workflow"></a>
@@ -250,7 +251,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch06/thumbnails/reaction_energy_landscape.svg"><img
   src="../books/biochem/ch06/thumbnails/reaction_energy_landscape.svg" width="96" height="96"
-  alt="2.6 Enzyme Thermodynamics | Lowering the activation barrier" title="2.6 Enzyme Thermodynamics"></a>
+  alt="2.6 Enzyme Thermodynamics | Activation barriers and the net energy change" title="2.6 Enzyme Thermodynamics"></a>
 <a href="../books/biochem/ch06/thumbnails/enzyme_active_site.svg"><img
   src="../books/biochem/ch06/thumbnails/enzyme_active_site.svg" width="96" height="96"
   alt="2.6.1 Enzymes | Recognition in the trypsin specificity pocket" title="2.6.1 Enzymes"></a>
@@ -282,7 +283,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch07/thumbnails/enzyme_reaction_rate.svg"><img
   src="../books/biochem/ch07/thumbnails/enzyme_reaction_rate.svg" width="96" height="96"
-  alt="2.7 Enzyme Kinetics | Timing the initial reaction" title="2.7 Enzyme Kinetics"></a>
+  alt="2.7 Enzyme Kinetics | Comparing product formation over time" title="2.7 Enzyme Kinetics"></a>
 <a href="../books/biochem/ch07/thumbnails/substrate_rate_curve.svg"><img
   src="../books/biochem/ch07/thumbnails/substrate_rate_curve.svg" width="96" height="96"
   alt="2.7.1 Enzyme Saturation | Diminishing gains in initial velocity" title="2.7.1 Enzyme Saturation"></a>
@@ -310,7 +311,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch08/thumbnails/inhibitor_blocks_enzyme.svg"><img
   src="../books/biochem/ch08/thumbnails/inhibitor_blocks_enzyme.svg" width="96" height="96"
-  alt="2.8 Enzyme Inhibition | Ovomucoid bound to chymotrypsin" title="2.8 Enzyme Inhibition"></a>
+  alt="2.8 Enzyme Inhibition | Inhibition at the chymotrypsin active site" title="2.8 Enzyme Inhibition"></a>
 <a href="../books/biochem/ch08/thumbnails/catalytic_bond_cleavage.svg"><img
   src="../books/biochem/ch08/thumbnails/catalytic_bond_cleavage.svg" width="96" height="96"
   alt="2.8.1 Chymotrypsin Catalysis | The chymotrypsin cleavage site" title="2.8.1 Chymotrypsin Catalysis"></a>
@@ -330,7 +331,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch09/thumbnails/allosteric_protein_switch.svg"><img
   src="../books/biochem/ch09/thumbnails/allosteric_protein_switch.svg" width="96" height="96"
-  alt="2.9 Enzyme Allostery | Aspartate transcarbamoylase with CTP" title="2.9 Enzyme Allostery"></a>
+  alt="2.9 Enzyme Allostery | Allosteric regulation of aspartate transcarbamoylase" title="2.9 Enzyme Allostery"></a>
 <a href="../books/biochem/ch09/thumbnails/enzyme_activity_control.svg"><img
   src="../books/biochem/ch09/thumbnails/enzyme_activity_control.svg" width="96" height="96"
   alt="2.9.1 Enzyme Control Mechanisms | Reduced maximal enzyme activity" title="2.9.1 Enzyme Control Mechanisms"></a>
@@ -354,7 +355,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch10/thumbnails/carbohydrate_glycan.svg"><img
   src="../books/biochem/ch10/thumbnails/carbohydrate_glycan.svg" width="96" height="96"
-  alt="3.10 Carbohydrates | The branched core of an N-glycan" title="3.10 Carbohydrates"></a>
+  alt="3.10 Carbohydrates | A complex N-glycan with two sialylated arms" title="3.10 Carbohydrates"></a>
 <a href="../books/biochem/ch10/thumbnails/carbohydrate_diversity.svg"><img
   src="../books/biochem/ch10/thumbnails/carbohydrate_diversity.svg" width="96" height="96"
   alt="3.10.1 Carbohydrate Overview | Wheat stores carbohydrate in its grain" title="3.10.1 Carbohydrate Overview"></a>
@@ -394,7 +395,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch11/thumbnails/dna_double_helix.svg"><img
   src="../books/biochem/ch11/thumbnails/dna_double_helix.svg" width="96" height="96"
-  alt="3.11 Nucleic Acids | Surface of a B-DNA duplex" title="3.11 Nucleic Acids"></a>
+  alt="3.11 Nucleic Acids | B-DNA and a folded RNA strand" title="3.11 Nucleic Acids"></a>
 <a href="../books/biochem/ch11/thumbnails/nucleotide_building_blocks.svg"><img
   src="../books/biochem/ch11/thumbnails/nucleotide_building_blocks.svg" width="96" height="96"
   alt="3.11.1 Nucleotides and DNA Packaging | A deoxyguanosine nucleotide" title="3.11.1 Nucleotides and DNA Packaging"></a>
@@ -430,7 +431,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch12/thumbnails/lipid_bilayer.svg"><img
   src="../books/biochem/ch12/thumbnails/lipid_bilayer.svg" width="96" height="96"
-  alt="3.12 Lipids | A curved phospholipid bilayer" title="3.12 Lipids"></a>
+  alt="3.12 Lipids | How lipids form micelles and bilayers" title="3.12 Lipids"></a>
 <a href="../books/biochem/ch12/thumbnails/triacylglycerol.svg"><img
   src="../books/biochem/ch12/thumbnails/triacylglycerol.svg" width="96" height="96"
   alt="3.12.1 Fatty Acids and Lipid Classes | Three fatty acids esterified to glycerol" title="3.12.1 Fatty Acids and Lipid Classes"></a>
@@ -450,7 +451,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch13/thumbnails/membrane_protein_overview.svg"><img
   src="../books/biochem/ch13/thumbnails/membrane_protein_overview.svg" width="96" height="96"
-  alt="3.13 Membranes and Membrane Proteins | A scaffold protein double belt surrounds a nanodisc" title="3.13 Membranes and Membrane Proteins"></a>
+  alt="3.13 Membranes and Membrane Proteins | A membrane channel in a nanodisc cutaway" title="3.13 Membranes and Membrane Proteins"></a>
 <a href="../books/biochem/ch13/thumbnails/phospholipid_bilayer.svg"><img
   src="../books/biochem/ch13/thumbnails/phospholipid_bilayer.svg" width="96" height="96"
   alt="3.13.1 Membrane Structure and Properties | Two leaflets of a fluid bilayer" title="3.13.1 Membrane Structure and Properties"></a>
@@ -502,7 +503,7 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
 
 <a href="../books/biochem/ch14/thumbnails/cell_signaling_and_senses.svg"><img
   src="../books/biochem/ch14/thumbnails/cell_signaling_and_senses.svg" width="96" height="96"
-  alt="4.14 Cell Signaling and the Senses | Rhodopsin crossing the disc membrane" title="4.14 Cell Signaling and the Senses"></a>
+  alt="4.14 Cell Signaling and the Senses | Light absorption by retinal in rhodopsin" title="4.14 Cell Signaling and the Senses"></a>
 <a href="../books/biochem/ch14/thumbnails/signal_reception.svg"><img
   src="../books/biochem/ch14/thumbnails/signal_reception.svg" width="96" height="96"
   alt="4.14.1 Cell Signaling | Growth factor bound to its receptor" title="4.14.1 Cell Signaling"></a>

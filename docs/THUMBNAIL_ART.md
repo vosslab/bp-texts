@@ -9,18 +9,26 @@ in [gallery.md](gallery.md). Keep its entries in book order when adding a page o
 path or title. Replacing an SVG in place updates its preview directly.
 See [the biochemistry revision plan](active_plans/active/biochemistry_thumbnail_revision.md).
 
-## Choose one visual claim
+## Match the illustration to the scope of the page
 
 Read the page heading, summary and relevant lesson figure. Write one sentence naming the feature
 the drawing must preserve. Compose from that feature and the scientific reference. When the
 view is unclear, compare rough alternatives at the current phone size.
 
-- **Unit.** Choose one representative structure or encounter. A folded protein can stand for the
-  unit. Its helix and sheet must belong to the same fold.
-- **Chapter.** Show the object or relation that unites its sections. Give it a different silhouette
-  from the unit and adjacent chapters.
+- **Unit.** Connect ideas across the unit. Let one subject lead and use the surrounding space
+  to show how it is studied or where it functions. A gel beside a folded protein connects
+  purification with structure. An eye in section leads to the discs of a retinal rod.
+- **Chapter.** Show a relationship that runs through the sections. Pair an apparatus with
+  its output, compare related structures or reveal another scale with a cutaway. Follow the
+  blue and amber bands from the column to the peaks and collection tubes in Chapter 5.
 - **Section.** Move closer. For affinity chromatography, show how the ligand is tethered to the bead.
   A full instrument is useful when the lesson is about the instrument.
+
+Compare the [overview examples](screenshots/overview_thumbnails.webp) at card and phone sizes.
+The main subject should read first. Keep the extra detail when it helps a reader explain the
+relationship. Separate independent examples with open space. Use a leader for an enlargement
+and identify illustrative plots or added models in the SVG notes. Check for accidental bonds,
+false scale comparisons and plots that could be mistaken for measurements of the pictured sample.
 
 Use the beaker's treatment of depth as the finish reference. The far rim stays visible through
 the opening, the lip turns into the spout, and the pale liquid surface sits above a deeper body of
@@ -129,8 +137,11 @@ source source_me.sh && PATH="$HOME/nsh/RUST/goodsell-oxillustrate-rs/target/rele
 ```
 
 The [rendering script](../devel/render_enzyme_thumbnails.py) writes the selected coordinates,
-scene JSON, raw SVG and reduced SVG to the review directory. It uses the existing book SVGs
-for their titles, descriptions and source notes. Update these when changing the selection.
+scene JSON, raw SVG and reduced SVG to the review directory. It replaces the first gradient
+definitions through the end of the `molecular-surface` group. Keep overview charts, inset
+definitions and contact details after this group. The containing transform, titles, descriptions
+and source notes stay in place. When changing the selection or view, check those notes and
+reposition any leader that points to a particular residue.
 For comparisons restore the raw SVG's full `0 0 640 640` frame before scaling it to 160 px.
 Copy the reviewed SVGs into their respective `thumbnails/` folders and refresh the gallery.
 

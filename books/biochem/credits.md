@@ -43,7 +43,10 @@ and links to their publication. The coordinate data carry the
   and the [glycoconjugate lesson](ch10/10.05.md) informed the [Unit 3](unit03/index.md)
   glycoprotein diagram. OpenStax's
   [vision section](https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception)
-  informed the [Unit 4](unit04/index.md) eye section.
+  informed the [Unit 4](unit04/index.md) eye section. The [gel lanes](ch05/05.04.md) and
+  [saturation curve](ch07/07.04.md) illustrate general principles. The lipid-linked sugars
+  use the glycan symbols described below. The enlarged rod follows the
+  [photoreceptor lesson](ch14/14.07.md).
 - **DNA in Chapters 1 and 11.** The B-DNA crystal structure determined by Drew and colleagues
   supplies four views. [Genetic foundations](ch01/01.04.md) traces paired backbone sugar
   positions. The [Chapter 11 introduction](ch11/index.md) shows the duplex as packed atoms.
@@ -78,11 +81,13 @@ and links to their publication. The coordinate data carry the
   examples and equations. The [ligand binding cutaway](ch07/07.05.md) shows biotin in an
   avidin pocket from [2AVI](https://www.rcsb.org/structure/2AVI).
 - **Inhibition and regulation in Chapters 8-9.** The [chymotrypsin complex](ch08/index.md)
-  shows bound ovomucoid inhibitor ([1CHO](https://www.rcsb.org/structure/1CHO)).
+  shows bound ovomucoid inhibitor ([1CHO](https://www.rcsb.org/structure/1CHO)). The inset
+  uses the same coordinates to show Ser195 near the Leu18 carbonyl of the inhibitor.
   [Allosteric regulation](ch08/08.03.md) shows phosphoglycolate in a pocket between two
   phosphofructokinase subunits ([6PFK](https://www.rcsb.org/structure/6PFK)).
   [Chapter 9](ch09/index.md) shows the CTP-bound aspartate transcarbamoylase assembly
-  ([1ZA1](https://www.rcsb.org/structure/1ZA1)). The [phosphoserine formula](ch09/09.02.md)
+  ([1ZA1](https://www.rcsb.org/structure/1ZA1)). The illustrative response curves follow
+  [Figure 4.46](ch09/09.01.md). The [phosphoserine formula](ch09/09.02.md)
   follows Chemical Component Dictionary entry [SEP](https://www.rcsb.org/ligand/SEP).
   The [oxygen-binding detail](ch09/09.03.md) uses heme, oxygen, and histidine coordinates
   from oxyhemoglobin ([2DN1](https://www.rcsb.org/structure/2DN1)).
@@ -101,7 +106,8 @@ and links to their publication. The coordinate data carry the
   molecular biology examples from the lessons. The [lipid](ch12/index.md) and
   [membrane](ch13/index.md) diagrams follow the chapter examples for connectivity, membrane
   topology, and transport. The chapter introduction illustrates the two scaffold-protein belts
-  around the membrane in the [nanodisc model](ch13/13.06.md). The [channel](ch13/13.08.md)
+  around the membrane in the [nanodisc model](ch13/13.06.md). An added schematic pore
+  illustrates ion passage. The [channel](ch13/13.08.md)
   shows opposing pore domains of Kv1.2 ([3LUT](https://www.rcsb.org/structure/3LUT)).
   The [active transport](ch13/13.10.md) cutaway shows inward-open lactose permease bound
   to a sugar analog ([1PV7](https://www.rcsb.org/structure/1PV7)).
@@ -114,7 +120,8 @@ and links to their publication. The coordinate data carry the
   depicts the capsaicin-bound structure at 48 &deg;C ([7LPE](https://www.rcsb.org/structure/7LPE)).
   The [mechanosensory channel](ch14/14.10.md) shows the three curved blades of mouse Piezo1
   ([5Z10](https://www.rcsb.org/structure/5Z10)). The [chapter introduction](ch14/index.md)
-  shows the seven membrane-spanning helices of rhodopsin ([1U19](https://www.rcsb.org/structure/1U19)).
+  shows the seven membrane-spanning helices of rhodopsin and retinal linked to lysine 296
+  ([1U19](https://www.rcsb.org/structure/1U19)).
 
 </details>
 

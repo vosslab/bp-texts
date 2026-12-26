@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">A membrane glycoprotein with an extracellular glycan</title>
-  <desc id="desc">A coral protein spans a section of lipid bilayer. Its outer domain carries two square sugar symbols followed by three round symbols in a branching N-glycan core.</desc>
+  <title id="title">Sugars attached to a lipid and a protein</title>
+  <desc id="desc">A short sugar chain rises from a membrane lipid on the left. Beside it a spanning protein carries a branching sugar chain on the same extracellular side.</desc>
   <!-- Original conceptual section. Extracellular side above. Protein silhouette represents a generic
     single-pass protein, not an experimental molecular surface. Source: OpenStax Anatomy and Physiology 2e,
     https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane
@@ -40,6 +40,7 @@
     <rect id="glcnac" x="-5.55" y="-5.55" width="11.1" height="11.1" rx=".45" fill="#408ac1" stroke="#365f85" stroke-width="1.65"/>
   </defs>
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- Chapters 10 and 12. GM3 beside a glycoprotein. SNFG blue circle Glc, yellow circle Gal, purple diamond Neu5Ac. Ceramide shown as paired chains. Linkage details omitted. -->
   <g id="membrane-section" stroke-linejoin="round">
     <path d="M13 96 Q15 92 21 89 C60 102 99 81 142 83 L145 111 L138 118 C90 113 61 139 13 126Z" fill="#a1bfc1" stroke="#77959b" stroke-width="1.2"/>
     <path d="M13 96 C62 112 96 82 142 90 L142 119 C97 113 57 141 13 126Z" fill="url(#lipid-interior)"/>
@@ -58,7 +59,7 @@
       <use href="#head" x="142" y="83"/>
     </g>
     <g id="outer-leaflet">
-      <use href="#top-lipid" x="17" y="96"/>
+      <use href="#tails" x="17" y="96"/>
       <use href="#top-lipid" x="28" y="98"/>
       <use href="#top-lipid" x="39" y="99"/>
       <use href="#top-lipid" x="50" y="100"/>
@@ -108,5 +109,11 @@
     <use href="#mannose" x="124" y="24"/>
     <use href="#mannose" x="111" y="11"/>
     <use href="#mannose" x="142" y="18"/>
+  </g>  <g id="ganglioside">
+    <path d="M17 98L22 81L16 59L26 35" stroke="#304f60" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="22.00" cy="81.00" r="8.2" fill="#316da3"/>
+    <circle cx="16.00" cy="59.00" r="8.2" fill="#8f681f"/>
+    <circle cx="16.00" cy="59.00" r="6.4" fill="#ffcf50"/>
+    <path d="M26 24 L36 35 26 46 16 35Z" fill="#a77aba" stroke="#684a85" stroke-width="2"/>
   </g>
 </svg>

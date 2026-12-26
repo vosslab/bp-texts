@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Lowering the activation barrier</title>
-  <desc id="desc">Two reaction-coordinate profiles connect identical starting and ending states. The amber summit is higher than the teal summit.</desc>
+  <title id="title">Activation barriers and the net energy change</title>
+  <desc id="desc">Amber and blue arrows measure the two barriers from a common reactant level. A short downward arrow shows the same overall decrease in free energy for either path.</desc>
   <!-- Original vector construction. Source: ch06/index.md and ch06/06.04.md, ideal reaction-coordinate profiles. View: Gibbs energy increases upward; progress to the right. The filled interval distinguishes pathways, not statistical uncertainty. Endpoints (24,98) and (144,118) agree. Curves illustrative; no experimental values. -->
   <defs>
     <linearGradient id="barrier" x2="0%" y2="100%">
@@ -9,6 +9,7 @@
     </linearGradient>
   </defs>
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- Guide lines track reactant and transition-state levels. Reaction coordinate increases to the right. -->
   <g id="axes">
     <path d="M18 29 V132 H145" fill="none" stroke="#344f62" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M14 33 L18 25 L22 33 M139 128 L147 132 L139 136" fill="none" stroke="#344f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -20,5 +21,11 @@
     <path d="M24 98 C39 98 44 95 56 84 C68 73 77 66 85 72 C96 80 101 95 110 106 C120 118 132 118 144 118" fill="none" stroke="#328497" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
     <ellipse cx="24" cy="98" rx="3.8" ry="3.8" fill="#344f62" stroke="none" stroke-width="2"/>
     <ellipse cx="144" cy="118" rx="3.8" ry="3.8" fill="#344f62" stroke="none" stroke-width="2"/>
+  </g>  <g id="barrier-and-net-changes">
+    <path d="M25 98H143 M73 27H129 M80 70H114" stroke="#718796" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+    <path d="M127 97 V27 m-4 6 l4 -6 4 6" stroke="#bd592b" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M114 97 V70 m-4 6 l4 -6 4 6" stroke="#21768d" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M138 99V115m-4 -5 4 5 4 -5" stroke="#304f60" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
   </g>
 </svg>

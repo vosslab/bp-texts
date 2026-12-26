@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Section through the human eye</title>
-  <desc id="desc">The clear corneal dome at left covers the iris opening. Behind it, a suspended biconvex lens faces the curved retina. The optic nerve leaves the rear of the globe.</desc>
+  <title id="title">From the optics of the eye to a retinal rod</title>
+  <desc id="desc">A bundle of rays converges at the retina behind the lens. A separate enlarged view shows a rod inner segment and the stack of membrane discs in its outer segment.</desc>
   <!-- Original anatomical scheme. Source: OpenStax, Anatomy and Physiology, 14.1 Sensory Perception, "Vision".
     https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception
     Meridional section through lens and optic disc. Anterior is left. Wall thickness, zonular bundles and
-    the disc opening are enlarged. The inner retinal layer ends at the ciliary body. No ray tracing. -->
+    the disc opening are enlarged. The inner retinal layer ends at the ciliary body. Rays simplified. -->
   <defs>
     <radialGradient id="vitreous" cx=".34" cy=".3" r=".83">
       <stop stop-color="#fffdf6"/>
@@ -29,6 +29,12 @@
     </linearGradient>
   </defs>
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- 14.07. Schematic paraxial rays through a meridional section. Rod detail shows disc spacing exaggerated. Retinal location illustrative, outside the optic disc. -->
+  <defs>
+    <linearGradient id="outer" x2="0" y2="1"><stop stop-color="#f1cc92"/><stop offset=".42" stop-color="#ffebc8"/><stop offset="1" stop-color="#c27855"/></linearGradient>
+    <linearGradient id="inner" x2="0" y2="1"><stop stop-color="#7bb7ba"/><stop offset=".4" stop-color="#c4e7df"/><stop offset="1" stop-color="#639699"/></linearGradient>
+  </defs>
+  <g id="optical-section" transform="translate(10 -7) scale(.91)">
   <g stroke-linejoin="round" stroke-linecap="round" transform="rotate(-8 78 78)">
     <g id="optic-nerve">
       <path d="M119 84 C131 89 142 95 151 103 Q154 111 145 117 C136 110 124 105 113 105Z" fill="url(#axon)" stroke="#6d6258" stroke-width="1.6"/>
@@ -59,5 +65,36 @@
       <path d="M40 63 C36 69 35 78 37 85" fill="none" stroke="#fff" stroke-width="1.45"/>
       <path d="M41 93 Q52 79 43 65" fill="none" stroke="#91c9c8" stroke-width="1"/>
     </g>
+  <g id="focusing">
+    <path d="M-8 68H11 L33 72 L52 73 L125 78 L52 83 L33 84 L11 88H-8 M-8 78H125" stroke="#ffebac" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-8 68H11 L33 72 L52 73 L125 78 L52 83 L33 84 L11 88H-8 M-8 78H125" stroke="#c47b20" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="125.00" cy="78.00" r="3" fill="#a54f2c"/>
+
+  </g>
+  </g>
+  </g>  <g id="photoreceptor">
+    <path d="M120 48L155 60V112L132 126" stroke="#304f60" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="120.00" cy="48.00" r="3" fill="#304f60"/>
+    <path d="M13 134Q18 127 32 128L59 129Q71 130 75 137L83 137V144L75 144Q64 153 32 152Q14 150 13 144Z" fill="url(#inner)" stroke="#355f68" stroke-width="2"/>
+    <path d="M79 131 C79 128 84 127 89 127H142Q151 127 151 140Q151 153 142 153H89Q79 153 79 149Z" fill="url(#outer)" stroke="#794d43" stroke-width="2"/>
+    <ellipse cx="85" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="90" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="95" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="100" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="105" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="110" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="115" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="120" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="125" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="130" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="135" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="140" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <ellipse cx="145" cy="140" rx="2.7" ry="10" fill="#eca66b" stroke="#884c39" stroke-width="1.4"/>
+    <path d="M24 135q8 5 0 11" stroke="#498487" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34 135q8 5 0 11" stroke="#498487" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44 135q8 5 0 11" stroke="#498487" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M54 135q8 5 0 11" stroke="#498487" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M85 133H145" stroke="#ffdeb5" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
   </g>
 </svg>

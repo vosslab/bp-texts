@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title description">
-<title id="title">Rhodopsin crossing the disc membrane</title>
-<desc id="description">A bundle of seven transmembrane helices crosses a rod disc membrane. The resolved loops join adjacent helices on alternating aqueous sides.</desc>
-<!-- Original vector illustration. Source: books/biochem/ch14/index.md. PDB 1U19, https://www.rcsb.org/structure/1U19. Chain A; spans 33-65, 70-101, 105-140, 149-173, 199-224, 241-278, 284-309. Each rod joins mean C-alpha positions of four endpoint residues. View normal is perpendicular to bundle and projected Y; intradiscal side up. Local helices outside spans shown as loops, chromophore and glycans omitted. -->
-<defs>
-</defs>
+<title id="title">Light absorption by retinal in rhodopsin</title>
+<desc id="description">A light wave points toward gold retinal inside a seven-helix receptor. The blue atom marks the nitrogen of lysine 296 linked to retinal.</desc>
+<!-- Original vector illustration. Source: books/biochem/ch14/index.md. PDB 1U19, https://www.rcsb.org/structure/1U19. Chain A; spans 33-65, 70-101, 105-140, 149-173, 199-224, 241-278, 284-309. Each rod joins mean C-alpha positions of four endpoint residues. View normal is perpendicular to bundle and projected Y; intradiscal side up. Local helices outside spans shown as loops, glycans omitted. -->
 <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- 14.07. Retinal RET A1296 carbons and Lys296 NZ in the same projection as the helices. Cutaway exposes retinal. The photon symbol has no molecular length scale. -->
+  <defs>
+    <radialGradient id="retinal" cx=".30" cy=".24" r=".82"><stop stop-color="#fff7c4"/><stop offset=".55" stop-color="#ffc050"/><stop offset="1" stop-color="#bd5a20"/></radialGradient>
+    <radialGradient id="lysine" cx=".30" cy=".24" r=".82"><stop stop-color="#9ed9f3"/><stop offset=".55" stop-color="#4182c4"/><stop offset="1" stop-color="#244a9b"/></radialGradient>
+  </defs>
 <g id="lipid-bilayer">
 <path d="M7 58 H153 V107 H7 Z" fill="#E8DECC" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M9.7 59.6 l-1 12.0 l1 10.1 M12 59.6 l1.4 11.8 l-.5 10.6" fill="none" stroke="#C3AE92" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
@@ -186,5 +189,53 @@
         Q77.9 144.6 81.0 144.6 Q84.2 144.6 85.8 147.8 L87.3 151.0" fill="none" stroke="#A5C9C6" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M72.2 113.4 Q76.6 122.6 76.9 124.2 Q77.2 125.7 77.0 122.8 Q76.8 119.8 80.4 119.7 Q84.0 119.6 84.6 117.1 L85.1 114.6" fill="none" stroke="#456F7B" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M72.2 113.4 Q76.6 122.6 76.9 124.2 Q77.2 125.7 77.0 122.8 Q76.8 119.8 80.4 119.7 Q84.0 119.6 84.6 117.1 L85.1 114.6" fill="none" stroke="#A5C9C6" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
-</g>
+</g>  <g id="excitation">
+    <path d="M9 13q11 -6 10 8t10 8t10 8t10 8l18 16m-13 -1 13 1 -3 -12" stroke="#fff6d6" fill="none" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9 13q11 -6 10 8t10 8t10 8t10 8l18 16m-13 -1 13 1 -3 -12" stroke="#c8771f" fill="none" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  </g>  <g id="chromophore-cutaway">
+    <circle cx="91.76" cy="73.43" r="6" fill="#fff6de"/>
+    <circle cx="91.44" cy="68.78" r="6" fill="#fff6de"/>
+    <circle cx="91.43" cy="75.95" r="6" fill="#fff6de"/>
+    <circle cx="92.35" cy="71.15" r="6" fill="#fff6de"/>
+    <circle cx="95.29" cy="71.03" r="6" fill="#fff6de"/>
+    <circle cx="89.49" cy="75.85" r="6" fill="#fff6de"/>
+    <circle cx="91.04" cy="71.31" r="6" fill="#fff6de"/>
+    <circle cx="89.83" cy="73.62" r="6" fill="#fff6de"/>
+    <circle cx="91.05" cy="69.00" r="6" fill="#fff6de"/>
+    <circle cx="88.75" cy="74.33" r="6" fill="#fff6de"/>
+    <circle cx="89.35" cy="68.15" r="6" fill="#fff6de"/>
+    <circle cx="91.60" cy="64.06" r="6" fill="#fff6de"/>
+    <circle cx="89.28" cy="65.80" r="6" fill="#fff6de"/>
+    <circle cx="80.96" cy="64.51" r="6" fill="#fff6de"/>
+    <circle cx="87.09" cy="65.40" r="6" fill="#fff6de"/>
+    <circle cx="86.51" cy="63.15" r="6" fill="#fff6de"/>
+    <circle cx="81.53" cy="63.23" r="6" fill="#fff6de"/>
+    <circle cx="84.15" cy="62.77" r="6" fill="#fff6de"/>
+    <circle cx="77.05" cy="62.17" r="6" fill="#fff6de"/>
+    <circle cx="79.71" cy="62.35" r="6" fill="#fff6de"/>
+    <circle cx="75.51" cy="61.82" r="6" fill="#fff6de"/>
+    <circle cx="91.76" cy="73.43" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="91.44" cy="68.78" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="91.43" cy="75.95" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="92.35" cy="71.15" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="95.29" cy="71.03" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="89.49" cy="75.85" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="91.04" cy="71.31" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="89.83" cy="73.62" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="91.05" cy="69.00" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="88.75" cy="74.33" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="89.35" cy="68.15" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="91.60" cy="64.06" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="89.28" cy="65.80" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="80.96" cy="64.51" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="87.09" cy="65.40" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="86.51" cy="63.15" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="81.53" cy="63.23" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="84.15" cy="62.77" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="77.05" cy="62.17" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="79.71" cy="62.35" r="4.20" fill="url(#retinal)" stroke="#834b2f" stroke-width="0.8"/>
+    <circle cx="75.51" cy="61.82" r="4.20" fill="url(#lysine)" stroke="#203c82" stroke-width="0.8"/>
+
+  </g>
 </svg>

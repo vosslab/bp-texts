@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Ubiquitin fold</title>
-  <desc id="desc">A copper helix crosses a blue five-strand sheet. Slim turquoise turns connect the secondary structures into one continuous chain.</desc>
+  <title id="title">Separating proteins and studying their folds</title>
+  <desc id="desc">A blue gel shows progressively fewer bands from left to right. Above it, a ribbon traces the beta sheet and helix of ubiquitin.</desc>
   <!--
 Subject: Unit 1, human ubiquitin. Original orthographic ribbon illustration.
 Evidence: 1UBQ, model 1, chain A residues 1-76; deposited HELIX and SHEET records.
@@ -10,6 +10,11 @@ Preserve: sheet order 2,1,5,3,4; arrows point toward the C terminus.
 Simplification: smoothed C-alpha ribbon, simplified three-ten helix and loops. Solvent and side chains omitted.
 -->
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- Chapters 4 and 5. Illustrative purification lanes beside a separate example of a fold. No measured sample or mass assignments. -->
+  <defs>
+    <linearGradient id="slab" x2=".4" y2="1"><stop stop-color="#f6ffff"/><stop offset=".64" stop-color="#c8e5f0"/><stop offset="1" stop-color="#abcbdc"/></linearGradient>
+  </defs>
+  <g id="molecular-view" transform="translate(22 -3) scale(.86)">
   <defs>
     <linearGradient id="loop" x2="0.7" y2="1">
       <stop stop-color="#99c9cc"/>
@@ -251,5 +256,29 @@ Simplification: smoothed C-alpha ribbon, simplified three-ten helix and loops. S
       M101.9 127.8Q101.4 128.6 103.4 129.7Q105.4 130.8 106.5 130.7Q107.6 130.6 108.2 130.1Q108.8 129.6 105.6 128.3Q102.4 127.0 101.9 127.8Z
       M114.6 109.5Q115.0 108.4 114.7 108.3Q114.4 108.2 113.9 109.5Q113.4 110.8 113.8 110.7Q114.2 110.6 114.6 109.5Z" fill="url(#helix-light)" fill-rule="evenodd" stroke="#416473" stroke-width="0.55"/>
     </g>
+  </g>
+  </g>  <g id="gel-lanes" transform="translate(6 86) skewY(-6) scale(.96 .92)">
+    <path d="M0 0 H75 V69 H0Z" fill="url(#slab)" stroke="#3f687f" stroke-width="2.2"/>
+    <path d="M0 69 L3 72 H78 V3 L75 0 V69Z" fill="#82a9b9" stroke="#41657a" stroke-width="1.6"/>    <path d="M5 1 v5 h10 v-5" stroke="#6e98a4" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 13 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 21 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 30 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 42 q5 1 10 0" stroke="#204c87" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 54 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 62 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 1 v5 h10 v-5" stroke="#6e98a4" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 16 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 23 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 33 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 42 q5 1 10 0" stroke="#204c87" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 51 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 59 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41 1 v5 h10 v-5" stroke="#6e98a4" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41 23 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41 42 q5 1 10 0" stroke="#204c87" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41 51 q5 1 10 0" stroke="#5183ac" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M59 1 v5 h10 v-5" stroke="#6e98a4" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M59 42 q5 1 10 0" stroke="#204c87" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
   </g>
 </svg>

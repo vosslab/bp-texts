@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">A curved phospholipid bilayer</title>
-  <desc id="desc">The cut edge of a bending membrane exposes two layers of polar heads and pairs of hydrocarbon tails meeting inside.</desc>
+  <title id="title">How lipids form micelles and bilayers</title>
+  <desc id="desc">A circular section shows single tails pointing into a micelle. In the curved sheet below, double tails meet between opposing layers of water-facing heads.</desc>
   <!-- Original illustration. Subject: ch12/index.md and ch12/12.02.md, figure double_chain_amphiphile_bilayer_formation.webp. Idealized curved bilayer strip, section projected with depth up and right. Surface normals set the lipid orientations. Atom positions and hydration omitted. -->
   <defs>
     <radialGradient id="head" cx="34%" cy="23%" r="81%">
@@ -16,6 +16,8 @@
     </radialGradient>
   </defs>
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- 12.02. Separate cross sections of two kinds of amphiphile assemblies in water. Micelle through equator, tail packing schematic. -->
+  <g id="bilayer" transform="translate(-1 27) scale(.91)">
   <g stroke-linecap="round" stroke-linejoin="round">
     <g id="receding-surface">
       <circle cx="15.73" cy="66.58" r="5.40" fill="url(#head)" stroke="#77939a" stroke-width="0.9"/>
@@ -196,5 +198,54 @@
       <circle cx="125.33" cy="74.98" r="5.80" fill="url(#head)" stroke="#477481" stroke-width="1.2"/>
       <circle cx="148.67" cy="107.47" r="5.80" fill="url(#head)" stroke="#477481" stroke-width="1.2"/>
     </g>
+  </g>
+  </g>  <g id="micelle-section" transform="translate(11 0)">
+    <circle cx="109.00" cy="37.00" r="26.00" fill="url(#core)" stroke="#956a35" stroke-width="1.5"/>
+    <path d="M134.00 37.00 L128.00 38.00 L123.00 36.00 L118.00 38.00 L114.00 37.00" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M134.00 37.00 L128.00 38.00 L123.00 36.00 L118.00 38.00 L114.00 37.00" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M131.84 47.17 L125.95 45.64 L122.20 41.78 L116.82 41.57 L113.57 39.03" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M131.84 47.17 L125.95 45.64 L122.20 41.78 L116.82 41.57 L113.57 39.03" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M125.73 55.58 L120.97 51.79 L119.11 46.73 L114.28 44.36 L112.35 40.72" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M125.73 55.58 L120.97 51.79 L119.11 46.73 L114.28 44.36 L112.35 40.72" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116.73 60.78 L113.92 55.38 L114.28 50.01 L110.83 45.87 L110.55 41.76" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116.73 60.78 L113.92 55.38 L114.28 50.01 L110.83 45.87 L110.55 41.76" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106.39 61.86 L106.02 55.79 L108.53 51.03 L107.06 45.85 L108.48 41.97" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106.39 61.86 L106.02 55.79 L108.53 51.03 L107.06 45.85 L108.48 41.97" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M96.50 58.65 L98.63 52.95 L102.87 49.62 L103.63 44.29 L106.50 41.33" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M96.50 58.65 L98.63 52.95 L102.87 49.62 L103.63 44.29 L106.50 41.33" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88.77 51.69 L93.04 47.36 L98.26 46.04 L101.13 41.48 L104.95 39.94" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88.77 51.69 L93.04 47.36 L98.26 46.04 L101.13 41.48 L104.95 39.94" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84.55 42.20 L90.21 39.97 L95.51 40.89 L99.99 37.89 L104.11 38.04" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84.55 42.20 L90.21 39.97 L95.51 40.89 L99.99 37.89 L104.11 38.04" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84.55 31.80 L90.62 32.07 L95.10 35.07 L100.40 34.15 L104.11 35.96" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84.55 31.80 L90.62 32.07 L95.10 35.07 L100.40 34.15 L104.11 35.96" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88.77 22.31 L94.22 25.02 L97.09 29.58 L102.31 30.90 L104.95 34.06" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88.77 22.31 L94.22 25.02 L97.09 29.58 L102.31 30.90 L104.95 34.06" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M96.50 15.35 L100.37 20.05 L101.13 25.38 L105.37 28.71 L106.50 32.67" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M96.50 15.35 L100.37 20.05 L101.13 25.38 L105.37 28.71 L106.50 32.67" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106.39 12.14 L108.01 18.00 L106.54 23.18 L109.05 27.94 L108.48 32.03" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106.39 12.14 L108.01 18.00 L106.54 23.18 L109.05 27.94 L108.48 32.03" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116.73 13.22 L115.82 19.24 L112.38 23.38 L112.73 28.75 L110.55 32.24" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116.73 13.22 L115.82 19.24 L112.38 23.38 L112.73 28.75 L110.55 32.24" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M125.73 18.42 L122.46 23.55 L117.62 25.93 L115.77 30.98 L112.35 33.28" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M125.73 18.42 L122.46 23.55 L117.62 25.93 L115.77 30.98 L112.35 33.28" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M131.84 26.83 L126.76 30.19 L121.38 30.39 L117.63 34.25 L113.57 34.97" stroke="#9d7339" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M131.84 26.83 L126.76 30.19 L121.38 30.39 L117.63 34.25 L113.57 34.97" stroke="#f7d290" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="135.00" cy="37.00" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="132.75" cy="47.58" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="126.40" cy="56.32" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="117.03" cy="61.73" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="106.28" cy="62.86" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="96.00" cy="59.52" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="87.97" cy="52.28" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="83.57" cy="42.41" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="83.57" cy="31.59" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="87.97" cy="21.72" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="96.00" cy="14.48" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="106.28" cy="11.14" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="117.03" cy="12.27" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="126.40" cy="17.68" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+    <circle cx="132.75" cy="26.42" r="5.90" fill="url(#head)" stroke="#416672" stroke-width="1.25"/>
+
   </g>
 </svg>

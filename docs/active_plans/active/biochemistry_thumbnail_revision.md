@@ -10,6 +10,10 @@ Browse the final compositions in [gallery.md](../../gallery.md). The
 proof. Use [THUMBNAIL_ART.md](../../THUMBNAIL_ART.md) for drawing and acceptance criteria
 and [credits.md](../../../books/biochem/credits.md#thumbnail-artwork) for sources.
 
+The [overview comparison](../../screenshots/overview_thumbnails.webp) shows how the four
+units and fourteen chapters connect ideas across their lessons. The 97 section views retain
+their narrower focus. Inspect the relationship at card size and the main subject at phone size.
+
 The [enzyme surface revision](../../screenshots/enzyme_thumbnails.webp) replaces five
 smoothed views with simplified Goodsell SVGs. Use the
 [enzyme workflow](../../THUMBNAIL_ART.md#enzyme-surfaces) for future surface views. Keep
@@ -42,10 +46,10 @@ book, document and paragraph is in [textbook_structure.py](../../../devel/textbo
 
 | Unit | Composition |
 | --- | --- |
-| [1. Proteins](../../gallery.md#unit-1-proteins) | [1UBQ](https://www.rcsb.org/structure/1UBQ) ubiquitin ribbon. Connected turns trace the chain from the five-strand sheet through the principal helix. |
-| [2. Enzymes](../../gallery.md#unit-2-enzymes) | [1HEW](https://www.rcsb.org/structure/1HEW) lysozyme groove holding a three-sugar inhibitor between its lobes. The illustration depicts binding. |
-| [3. Macromolecules](../../gallery.md#unit-3-macromolecules) | A membrane glycoprotein carries a branched Man3GlcNAc2 core on its extracellular domain. |
-| [4. Other](../../gallery.md#unit-4-other) | An eye in section places the cornea, iris, biconvex lens and retina along the optical axis. The optic nerve exits at the rear. |
+| [1. Proteins](../../gallery.md#unit-1-proteins) | [1UBQ](https://www.rcsb.org/structure/1UBQ) ubiquitin ribbon beside gel lanes showing successive purification stages. |
+| [2. Enzymes](../../gallery.md#unit-2-enzymes) | [1HEW](https://www.rcsb.org/structure/1HEW) lysozyme groove holding a three-sugar inhibitor between its lobes. An adjacent saturation curve illustrates the general relationship between substrate concentration and rate. |
+| [3. Macromolecules](../../gallery.md#unit-3-macromolecules) | The outer membrane face carries both a GM3 glycolipid and a protein with a branched Man3GlcNAc2 core. |
+| [4. Other](../../gallery.md#unit-4-other) | Rays converge on the retina in an eye section. An enlarged rod shows its stack of outer segment discs. |
 
 ## Chapter and section illustrations
 
@@ -54,20 +58,20 @@ through the structures, contacts and plots below.
 
 | Chapter | Composition and distinguishing features |
 | --- | --- |
-| [1. Molecules](../../gallery.md#11-molecules-of-life) | Tetrahedral methane introduces molecular shape. Formaldehyde keeps its carbonyl double bond. The phospholipid shows the glycerol, phosphate and two ester-linked chains as connectivity, with hydrogens and bond orders omitted. |
-| [2. Water](../../gallery.md#12-chemistry-of-water) | A drop over a ripple introduces water. A hydrogen bond joins a donor H to an acceptor O. The buffer pair sits inside a conical flask with an open mouth and level liquid surface. The titration uses a planar curve. |
-| [3. Amino acids](../../gallery.md#13-amino-acids-and-peptides) | Glycylglycine introduces the backbone. A methylene group separates each sulfur from its alpha carbon in cystine. The peptide-plane detail isolates the carbonyl and the C-N bond. |
-| [4. Protein structure](../../gallery.md#14-protein-structure-and-folding) | Crambin shows a compact fold. Section views distinguish a right-handed alpha helix, a collagen triple helix, insulin disulfides, a dimer interface and a contact map of a predicted fold. |
-| [5. Purification](../../gallery.md#15-protein-purification) | A cylindrical packed column shows separated bands above the stopcock. Section details distinguish access to a porous bead, capture by opposite charges, and capture by an immobilized ligand. |
-| [6. Thermodynamics](../../gallery.md#26-enzyme-thermodynamics) | Catalyzed and uncatalyzed energy profiles share reactant and product levels and differ in barrier height. A heated gas lifts a piston, showing heat entering and work leaving. |
-| [7. Kinetics](../../gallery.md#27-enzyme-kinetics) | A stopwatch and initial tangent frame the time course. The Michaelis-Menten construction places half the limiting initial rate at the Michaelis constant. |
-| [8. Inhibition](../../gallery.md#28-enzyme-inhibition) | [1CHO](https://www.rcsb.org/structure/1CHO) shows ovomucoid bound to chymotrypsin. The cleavage detail marks the bond after phenylalanine. Competitive lines share the reciprocal-rate intercept. [6PFK](https://www.rcsb.org/structure/6PFK) locates phosphoglycolate at the chain A/B regulatory pocket. |
-| [9. Allostery](../../gallery.md#29-enzyme-allostery) | [1ZA1](https://www.rcsb.org/structure/1ZA1) shows catalytic tiers and lateral regulatory subunits in ATCase. The heme detail shows bent oxygen bound to iron opposite the proximal histidine. |
-| [10. Carbohydrates](../../gallery.md#310-carbohydrates) | The Man3GlcNAc2 core uses SNFG symbols. The section views distinguish a D-glucose Fischer projection, a beta-D-glucopyranose chair, and the alpha(1 to 4) oxygen bridge of maltose. |
-| [11. Nucleic acids](../../gallery.md#311-nucleic-acids) | The oblique B-DNA surface exposes unequal grooves. Section details show a deoxyguanosine nucleotide, three G-C contacts, H versus OH at sugar C2', and a continuous stem-loop backbone. |
-| [12. Lipids](../../gallery.md#312-lipids) | The curved bilayer exposes heads on both aqueous sides. Tricaprylin has three eight-carbon acyl chains. A cylindrical micelle shows a single layer around its hydrophobic core. |
-| [13. Membranes](../../gallery.md#313-membranes-and-membrane-proteins) | A nanodisc cutaway exposes the two leaflets and the scaffold protein double belt. The sections distinguish a nested bilayer, a phospholipid monolayer around oil, a continuous aqueous channel and inward-open lactose permease. |
-| [14. Signaling](../../gallery.md#414-cell-signaling-and-the-senses) | [1U19](https://www.rcsb.org/structure/1U19) places seven rhodopsin spans across the rod disc membrane. The GPCR complex places its G protein on the cytoplasmic face. The temperature section depicts TRPV1 observed with capsaicin at 48 degrees Celsius. |
+| [1. Molecules](../../gallery.md#11-molecules-of-life) | Pyramidal ammonia, tetrahedral methane, linear carbon dioxide and bent water compare molecular shapes. Formaldehyde keeps its carbonyl double bond. The phospholipid shows the glycerol, phosphate and two ester-linked chains as connectivity, with hydrogens and bond orders omitted. |
+| [2. Water](../../gallery.md#12-chemistry-of-water) | Two enlarged water molecules over a drop show a donor H aligned with an acceptor O. The buffer pair sits inside a conical flask with an open mouth and level liquid surface. The titration uses a planar curve. |
+| [3. Amino acids](../../gallery.md#13-amino-acids-and-peptides) | L-alanyl-L-serine contrasts two side chains around a planar peptide bond. A methylene group separates each sulfur from its alpha carbon in cystine. The peptide-plane detail isolates the carbonyl and the C-N bond. |
+| [4. Protein structure](../../gallery.md#14-protein-structure-and-folding) | Crambin shows its atomic envelope, fold and three disulfide bridges. Section views distinguish a right-handed alpha helix, a collagen triple helix, insulin disulfides, a dimer interface and a contact map of a predicted fold. |
+| [5. Purification](../../gallery.md#15-protein-purification) | Two colored bands in a column correspond to successive peaks and collected fractions. Section details distinguish access to a porous bead, capture by opposite charges, and capture by an immobilized ligand. |
+| [6. Thermodynamics](../../gallery.md#26-enzyme-thermodynamics) | Catalyzed and uncatalyzed energy profiles share reactant and product levels and compare barrier heights with the net free energy change. A heated gas lifts a piston, showing heat entering and work leaving. |
+| [7. Kinetics](../../gallery.md#27-enzyme-kinetics) | A stopwatch, initial tangent and common sampling time compare three progress curves. The Michaelis-Menten construction places half the limiting initial rate at the Michaelis constant. |
+| [8. Inhibition](../../gallery.md#28-enzyme-inhibition) | [1CHO](https://www.rcsb.org/structure/1CHO) shows ovomucoid bound to chymotrypsin and a detail of Ser195 facing the inhibitor carbonyl. The cleavage detail marks the bond after phenylalanine. Competitive lines share the reciprocal-rate intercept. [6PFK](https://www.rcsb.org/structure/6PFK) locates phosphoglycolate at the chain A/B regulatory pocket. |
+| [9. Allostery](../../gallery.md#29-enzyme-allostery) | [1ZA1](https://www.rcsb.org/structure/1ZA1) shows catalytic tiers and lateral regulatory subunits in ATCase above the shifted ATP and CTP response curves. The heme detail shows bent oxygen bound to iron opposite the proximal histidine. |
+| [10. Carbohydrates](../../gallery.md#310-carbohydrates) | SNFG symbols trace both arms of a complex N-glycan from the Man3GlcNAc2 core to terminal sialic acids. The section views distinguish a D-glucose Fischer projection, a beta-D-glucopyranose chair, and the alpha(1 to 4) oxygen bridge of maltose. |
+| [11. Nucleic acids](../../gallery.md#311-nucleic-acids) | The oblique B-DNA surface exposes unequal grooves beside a separate RNA hairpin. Section details show a deoxyguanosine nucleotide, three G-C contacts, H versus OH at sugar C2', and a continuous stem-loop backbone. |
+| [12. Lipids](../../gallery.md#312-lipids) | A round micelle and curved bilayer compare single-tail and double-tail packing. Tricaprylin has three eight-carbon acyl chains. A cylindrical micelle shows a single layer around its hydrophobic core. |
+| [13. Membranes](../../gallery.md#313-membranes-and-membrane-proteins) | A schematic ion channel spans the cut face of a two-belt nanodisc. The sections distinguish a nested bilayer, a phospholipid monolayer around oil, a continuous aqueous channel and inward-open lactose permease. |
+| [14. Signaling](../../gallery.md#414-cell-signaling-and-the-senses) | [1U19](https://www.rcsb.org/structure/1U19) places retinal within the seven rhodopsin spans. A wave marks the incoming light. The GPCR complex places its G protein on the cytoplasmic face. The temperature section depicts TRPV1 observed with capsaicin at 48 degrees Celsius. |
 
 ## DNA correction and redraw
 

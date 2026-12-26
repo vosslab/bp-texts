@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 160 160" stroke-linejoin="round" stroke-linecap="round">
-  <title id="title">A water drop above a ripple</title>
-  <desc id="desc">A falling blue drop is reflected in the curved ridges of a water surface.</desc>
+  <title id="title">A drop of water and a hydrogen bond</title>
+  <desc id="desc">Two enlarged, bent water molecules cross the face of a drop. Dots connect a donor hydrogen to the oxygen of the second molecule.</desc>
   <!-- Subject: books/biochem/ch02/index.md. Evidence: Conceptual macroscopic view of liquid water, surface tension and a disturbed free surface. Original vector construction. -->
   <defs>
     <radialGradient id="drop" cx="30%" cy="23%" r="83%">
@@ -16,6 +16,8 @@
     </linearGradient>
   </defs>
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- Chapter 2, 02.01 and 02.06. Separate molecular scale. Each idealized water angle is 104.5 degrees. The hydrogen bond follows the donor O-H direction. -->
+  <g id="ripples" transform="translate(0 15)">
   <g id="water-surface">
     <path d="M10 109 Q35 94 64 97 Q93 101 118 98 Q139 95 150 100 C147 117 128 137 82 140 C42 141 21 126 10 109Z" fill="url(#surface)" stroke="none" stroke-width="1.8"/>
     <path d="M13 109 Q39 94 63 97 M112 99 Q137 95 148 100" fill="none" stroke="#87b8c5" stroke-width="1.4"/>
@@ -23,9 +25,35 @@
     <path d="M42 111 C60 119 98 119 116 112 M57 104 C69 109 92 110 104 105" fill="none" stroke="#f0fcfc" stroke-width="2.0"/>
     <ellipse cx="81" cy="103" rx="17" ry="3.4" fill="#67acbd" stroke="none" stroke-width="1.6"/>
   </g>
+
+  </g>  <g id="water-drop" transform="translate(-49 -10) scale(1.6 1.32)">
   <g id="falling-drop">
     <path d="M81 15 C79 34 57 53 57 69 C57 84 68 93 81 93 C96 93 106 82 105 69 C104 53 88 38 81 15Z" fill="url(#drop)" stroke="#355267" stroke-width="2.2"/>
     <path d="M76 42 C70 54 62 63 64 72" fill="none" stroke="#d5f3f5" stroke-width="3.7"/>
     <path d="M86 87 Q100 82 100 69" fill="none" stroke="#4a91a7" stroke-width="1.8"/>
+  </g>
+  </g>
+  <defs>
+    <radialGradient id="oxygen" cx=".30" cy=".24" r=".82"><stop stop-color="#ffceb1"/><stop offset=".55" stop-color="#dd6752"/><stop offset="1" stop-color="#933d38"/></radialGradient>
+    <radialGradient id="hydrogen" cx=".30" cy=".24" r=".82"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#edf5fa"/><stop offset="1" stop-color="#a9c2ce"/></radialGradient>
+  </defs>
+  <g id="water-dimer">
+    <path d="M76 77.7 L97 84.1" stroke="#f2fbfd" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M76 77.7 L97 84.1" stroke="#263d58" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+    <path d="M41.00 67.00 L63.95 74.02" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41.00 67.00 L63.95 74.02" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41.00 67.00 L42.05 43.02" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41.00 67.00 L42.05 43.02" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="41.00" cy="67.00" r="14.00" fill="url(#oxygen)" stroke="#753937" stroke-width="2"/>
+    <circle cx="63.95" cy="74.02" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="42.05" cy="43.02" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <path d="M113.00 89.00 L128.75 107.11" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M113.00 89.00 L128.75 107.11" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M113.00 89.00 L126.59 69.22" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M113.00 89.00 L126.59 69.22" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="113.00" cy="89.00" r="14.00" fill="url(#oxygen)" stroke="#753937" stroke-width="2"/>
+    <circle cx="128.75" cy="107.11" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="126.59" cy="69.22" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+
   </g>
 </svg>

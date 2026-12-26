@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Methane in a space-filling view</title>
-  <desc id="desc">Four pale hydrogen atoms surround a slate carbon atom. The near pair partly hides the carbon surface.</desc>
+  <title id="title">Molecular shapes in the chemistry of life</title>
+  <desc id="desc">Four molecular models compare pyramidal ammonia, tetrahedral methane, linear carbon dioxide and bent water. Pale hydrogen atoms surround blue nitrogen, slate carbon or red oxygen.</desc>
   <!-- Evidence: ch01/01.07.md, Fig. 1.7.1. Idealized CH4 with tetrahedral hydrogen positions, projected about a twofold axis. Atomic radii adjusted to reveal carbon. -->
   <defs>
     <radialGradient id="carbon" cx="32%" cy="26%" r="80%">
@@ -15,6 +15,12 @@
     </radialGradient>
   </defs>
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- Chapter 1, sections 1.2, 1.5 and 1.6. Idealized projections at illustrative scales. NH3 viewed obliquely, CO2 and H2O in plane. Atom sizes adjusted to expose central atoms. -->
+  <defs>
+    <radialGradient id="oxygen" cx=".30" cy=".24" r=".82"><stop stop-color="#ffbba5"/><stop offset=".55" stop-color="#db6556"/><stop offset="1" stop-color="#963f3a"/></radialGradient>
+    <radialGradient id="nitrogen" cx=".30" cy=".24" r=".82"><stop stop-color="#aed8ed"/><stop offset=".55" stop-color="#4685b1"/><stop offset="1" stop-color="#23597a"/></radialGradient>
+  </defs>
+  <g id="methane" transform="translate(62 -1) scale(.62)">
   <g id="rear-hydrogens">
     <circle cx="46.00" cy="47.00" r="27" fill="url(#hydrogen)" stroke="#405768" stroke-width="1.6"/>
     <circle cx="114.00" cy="113.00" r="27" fill="url(#hydrogen)" stroke="#405768" stroke-width="1.6"/>
@@ -25,5 +31,22 @@
   <g id="near-hydrogens">
     <circle cx="114.00" cy="46.00" r="28" fill="url(#hydrogen)" stroke="#405768" stroke-width="1.6"/>
     <circle cx="46.00" cy="114.00" r="28" fill="url(#hydrogen)" stroke="#405768" stroke-width="1.6"/>
+  </g>
+  </g>  <g id="ammonia">
+    <circle cx="15.00" cy="36.00" r="11.00" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="56.00" cy="36.00" r="11.00" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="35.50" cy="32.00" r="16.00" fill="url(#nitrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="35.50" cy="54.00" r="11.00" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+
+  </g>  <g id="carbon-dioxide">
+    <circle cx="21.00" cy="126.00" r="14.00" fill="url(#oxygen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="43.00" cy="115.00" r="16.00" fill="url(#carbon)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="65.00" cy="104.00" r="14.00" fill="url(#oxygen)" stroke="#3b5562" stroke-width="1.7"/>
+
+  </g>  <g id="water">
+    <circle cx="103.00" cy="133.00" r="12.00" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="140.00" cy="133.00" r="12.00" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    <circle cx="121.50" cy="118.70" r="18.00" fill="url(#oxygen)" stroke="#3b5562" stroke-width="1.7"/>
+
   </g>
 </svg>

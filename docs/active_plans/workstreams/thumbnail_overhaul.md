@@ -134,3 +134,35 @@ to regenerate the eight coordinate views and edit the nickel site.
   intro images, plus all 115 gallery entries. Phone and laptop layouts passed
   in both themes. Inspected the nine revised thumbnails beside their phone headings.
   Local browser results are in `tests/_temp/overhaul/delivery/results.json`.
+
+## Unit and chapter overview review
+
+The [comparison sheet](../../screenshots/overview_thumbnails.webp) pairs each of the 18
+previous overviews with its revision and 72 and 48 px previews. The
+[composition tables](../active/biochemistry_thumbnail_revision.md#unit-illustrations)
+describe the subjects. The 97 section illustrations retain their close focus.
+
+- Connected structure to experimental evidence in the protein and enzyme units. The gel
+  lanes and rate plot are illustrative. The purification column, peaks and tubes preserve
+  blue-before-amber elution order. The collection rims and menisci share the column view.
+- Checked both L stereocenters and the trans peptide bond in the Ala-Ser model. Projected
+  all three crambin disulfides with the backbone camera. The chymotrypsin inset uses the
+  deposited 1CHO contact between Ser195 OG and the Leu18 carbonyl carbon. The dotted
+  line indicates proximity. Rebuilt the five enzyme SVGs and checked that the overview
+  plots and contact inset survive regeneration.
+- Separated the micelle from the bilayer and the RNA hairpin from the B-DNA duplex at
+  phone size. Rechecked 1BNA against the projected 486 atoms and all 11 steps per strand.
+  The duplex group uses translation and uniform positive scaling. The nanodisc channel
+  is schematic. The rhodopsin cutaway projects retinal and Lys296 NZ from 1U19.
+- Reviewed the strict build and all 115 SVGs. Chromium checked 153 pages, 18 cards and
+  115 gallery entries at 390 and 1366 px in both themes. Inspected the rendered phone
+  cards, summary views and the overview comparisons. At phone size the contact inset
+  locates the interaction. Open the SVG to inspect individual atoms.
+
+The SVG creator skill references under `references/local-only/` informed this pass.
+`scientific_illustration/A_Handbook_of_Biological_Illustration-1988.md` (lines 285-295)
+informed lighting and overlaps. The ellipse construction in
+`object_construction/How_to_Draw_Drawing_and_Sketching_Objects_and_Environments_from_Your_Imagination-2013.md`
+(lines 1566-1578) guided the tube rims. The grouping discussion in
+`svg_authoring/Generative_Art_with_JavaScript_and_SVG-2024.md` (lines 2346-2354)
+guided separation of molecular projections and diagrams.

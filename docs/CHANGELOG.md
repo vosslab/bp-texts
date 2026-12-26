@@ -7,6 +7,9 @@
   thumbnail to its source SVG and textbook page, with a contact sheet for comparison.
 
 ### Behavior or Interface Changes
+- Expanded the 4 unit and 14 chapter illustrations to connect related concepts at card and
+  phone sizes. Added a [comparison sheet](screenshots/overview_thumbnails.webp), updated
+  the gallery and drawing guide, and preserved charts and insets during enzyme rendering.
 - Redrew the nine sections flagged during phone review. The
   [comparison sheet](screenshots/binding_thumbnails.webp) shows two capture methods, two
   ligand close-ups, a pore and a carrier in section, and three receptor complexes.

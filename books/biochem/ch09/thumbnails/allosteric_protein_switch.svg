@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Aspartate transcarbamoylase with CTP</title>
-  <desc id="desc">Two blue catalytic trimers stack above and below the middle of the assembly. Rose regulatory dimers flank them, with bound CTP in gold.</desc>
+  <title id="title">Allosteric regulation of aspartate transcarbamoylase</title>
+  <desc id="desc">Gold CTP binds the rose regulatory dimers between blue catalytic trimers. The red CTP response curve lies to the right of the teal ATP curve.</desc>
   <!--
   Source: https://www.rcsb.org/structure/1ZA1 (wwPDB coordinates, CC0).
   Assembly 1, all three symmetry copies. Catalytic A,C and regulatory B,D repeated in each copy.
@@ -11,6 +11,8 @@
   Goodsell vector projection simplified with devel/render_enzyme_thumbnails.py.
   -->
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- 09.01 figure 4.46. Illustrative velocity versus aspartate, constant carbamoyl phosphate. Same Vmax in this illustration. Local molecular scale precedes group transform. -->
+  <g id="atcase" transform="translate(12 -13) scale(.85)">
   <defs>
     <radialGradient id="blue0" cx=".33" cy=".27" r=".76">
       <stop offset="0" stop-color="#63838c"/>
@@ -2076,5 +2078,11 @@
     <circle cx="118.7" cy="85.0" r="3.2" fill="url(#rose4)"/>
     <circle cx="124.5" cy="75.6" r="1.8" fill="url(#gold4)"/>
     <circle cx="133.3" cy="87.3" r="3.2" fill="url(#rose4)"/>
+  </g>
+  </g>  <g id="aspartate-response">
+    <path d="M14 98V149H150" stroke="#304f60" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14.00 149.00 L16.00 148.99 L18.00 148.93 L20.00 148.77 L22.00 148.46 L24.00 147.95 L26.00 147.22 L28.00 146.23 L30.00 144.99 L32.00 143.49 L34.00 141.77 L36.00 139.85 L38.00 137.78 L40.00 135.63 L42.00 133.42 L44.00 131.23 L46.00 129.07 L48.00 127.00 L50.00 125.03 L52.00 123.18 L54.00 121.45 L56.00 119.86 L58.00 118.40 L60.00 117.07 L62.00 115.85 L64.00 114.75 L66.00 113.75 L68.00 112.84 L70.00 112.03 L72.00 111.29 L74.00 110.62 L76.00 110.01 L78.00 109.47 L80.00 108.97 L82.00 108.52 L84.00 108.11 L86.00 107.74 L88.00 107.40 L90.00 107.09 L92.00 106.81 L94.00 106.55 L96.00 106.32 L98.00 106.10 L100.00 105.90 L102.00 105.72 L104.00 105.56 L106.00 105.40 L108.00 105.26 L110.00 105.13 L112.00 105.00 L114.00 104.89 L116.00 104.79 L118.00 104.69 L120.00 104.60 L122.00 104.51 L124.00 104.44 L126.00 104.36 L128.00 104.29 L130.00 104.23 L132.00 104.17 L134.00 104.11 L136.00 104.06 L138.00 104.01 L140.00 103.97 L142.00 103.92 L144.00 103.88 L146.00 103.84 L148.00 103.81 L150.00 103.77" stroke="#21768d" fill="none" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14.00 149.00 L16.00 149.00 L18.00 148.99 L20.00 148.97 L22.00 148.93 L24.00 148.87 L26.00 148.77 L28.00 148.63 L30.00 148.46 L32.00 148.23 L34.00 147.95 L36.00 147.61 L38.00 147.22 L40.00 146.76 L42.00 146.23 L44.00 145.64 L46.00 144.99 L48.00 144.27 L50.00 143.49 L52.00 142.66 L54.00 141.77 L56.00 140.83 L58.00 139.85 L60.00 138.83 L62.00 137.78 L64.00 136.71 L66.00 135.63 L68.00 134.53 L70.00 133.42 L72.00 132.32 L74.00 131.23 L76.00 130.14 L78.00 129.07 L80.00 128.02 L82.00 127.00 L84.00 126.00 L86.00 125.03 L88.00 124.09 L90.00 123.18 L92.00 122.30 L94.00 121.45 L96.00 120.64 L98.00 119.86 L100.00 119.12 L102.00 118.40 L104.00 117.72 L106.00 117.07 L108.00 116.44 L110.00 115.85 L112.00 115.29 L114.00 114.75 L116.00 114.24 L118.00 113.75 L120.00 113.29 L122.00 112.84 L124.00 112.43 L126.00 112.03 L128.00 111.65 L130.00 111.29 L132.00 110.94 L134.00 110.62 L136.00 110.31 L138.00 110.01 L140.00 109.73 L142.00 109.47 L144.00 109.21 L146.00 108.97 L148.00 108.74 L150.00 108.52" stroke="#a44356" fill="none" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+
   </g>
 </svg>

@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Timing the initial reaction</title>
-  <desc id="desc">A stopwatch accompanies a product-versus-time trace. A dashed tangent marks the steeper initial slope before product accumulation slows.</desc>
+  <title id="title">Comparing product formation over time</title>
+  <desc id="desc">Three progress curves accumulate different amounts of product in the same interval. The dashed tangent marks the initial rate of the fastest reaction.</desc>
   <!-- Original vector construction. Source: ch07/index.md and ch07/07.02.03.md, product progress curves. Idealized P = 91(1-exp(-t/41)) in drawing units. Initial tangent has slope 91/41. Stopwatch is a timing symbol. -->
   <rect width="160" height="160" fill="#F8FAFC"/>
+  <!-- Same endpoint, different time constants. Additional illustrative traces use 83 and 180 in place of 41. The three dots sample t = 49. -->
   <g stroke-linejoin="round" stroke-linecap="round">
     <g id="elapsed-time">
-      <g transform="translate(32 -6) scale(.69)">
+      <g transform="translate(37 -5) scale(.61)">
         <path d="M81 23 L86 18 L95 28 L89 33 Z" fill="#758c9f" stroke="#364f64" stroke-width="2" />
         <path d="M79 18 L85 12 Q87 11 89 13 L94 18 L86 26 Z" fill="#a8b9c7" stroke="#364f64" stroke-width="2" />
         <circle cx="110" cy="47" r="27" fill="#97b0bf" stroke="#364f64" stroke-width="2"/>
@@ -33,5 +34,16 @@
           L140 43.24 L141 43.12" fill="none" stroke="#236c83" stroke-width="4.7" />
       <path d="M23 129 L65 35.78" fill="none" stroke="#b65a32" stroke-width="2.6" stroke-dasharray="5 4"/>
     </g>
+  </g>  <g id="equal-time-comparison">
+    <path d="M72 39V129" stroke="#94aab4" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+    <circle cx="72.00" cy="65.54" r="5.2" fill="white"/>
+    <circle cx="72.00" cy="65.54" r="3.9" fill="#236c83"/>
+    <path d="M23.00 129.00 L25.00 126.83 L27.00 124.72 L29.00 122.65 L31.00 120.64 L33.00 118.67 L35.00 116.75 L37.00 114.88 L39.00 113.05 L41.00 111.26 L43.00 109.51 L45.00 107.81 L47.00 106.15 L49.00 104.53 L51.00 102.94 L53.00 101.40 L55.00 99.89 L57.00 98.41 L59.00 96.98 L61.00 95.57 L63.00 94.20 L65.00 92.86 L67.00 91.56 L69.00 90.28 L71.00 89.04 L73.00 87.82 L75.00 86.64 L77.00 85.48 L79.00 84.35 L81.00 83.24 L83.00 82.17 L85.00 81.12 L87.00 80.09 L89.00 79.09 L91.00 78.11 L93.00 77.15 L95.00 76.22 L97.00 75.31 L99.00 74.42 L101.00 73.56 L103.00 72.71 L105.00 71.88 L107.00 71.08 L109.00 70.29 L111.00 69.52 L113.00 68.77 L115.00 68.04 L117.00 67.32 L119.00 66.62 L121.00 65.94 L123.00 65.28 L125.00 64.63 L127.00 63.99 L129.00 63.37 L131.00 62.77 L133.00 62.18 L135.00 61.61 L137.00 61.04 L139.00 60.49 L141.00 59.96" stroke="#ad5b37" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="72.00" cy="88.43" r="5.2" fill="white"/>
+    <circle cx="72.00" cy="88.43" r="3.9" fill="#ad5b37"/>
+    <path d="M23.00 129.00 L25.00 127.99 L27.00 127.00 L29.00 126.02 L31.00 125.04 L33.00 124.08 L35.00 123.13 L37.00 122.19 L39.00 121.26 L41.00 120.34 L43.00 119.43 L45.00 118.53 L47.00 117.64 L49.00 116.76 L51.00 115.89 L53.00 115.03 L55.00 114.18 L57.00 113.34 L59.00 112.50 L61.00 111.68 L63.00 110.87 L65.00 110.06 L67.00 109.27 L69.00 108.48 L71.00 107.70 L73.00 106.93 L75.00 106.17 L77.00 105.41 L79.00 104.67 L81.00 103.93 L83.00 103.20 L85.00 102.48 L87.00 101.77 L89.00 101.07 L91.00 100.37 L93.00 99.68 L95.00 99.00 L97.00 98.33 L99.00 97.66 L101.00 97.00 L103.00 96.35 L105.00 95.70 L107.00 95.07 L109.00 94.43 L111.00 93.81 L113.00 93.19 L115.00 92.58 L117.00 91.98 L119.00 91.38 L121.00 90.79 L123.00 90.21 L125.00 89.63 L127.00 89.06 L129.00 88.50 L131.00 87.94 L133.00 87.39 L135.00 86.84 L137.00 86.30 L139.00 85.77 L141.00 85.24" stroke="#77649c" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="72.00" cy="107.31" r="5.2" fill="white"/>
+    <circle cx="72.00" cy="107.31" r="3.9" fill="#77649c"/>
+
   </g>
 </svg>

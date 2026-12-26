@@ -227,15 +227,18 @@ def main() -> None:
 		settings, palette = scene(code, angles, chains, frame)
 		chapter, subject = key.split("/")
 		source = pathlib.Path("books/biochem") / chapter / "thumbnails" / f"{subject}.svg"
-		# Retain the authored accessibility text, projection notes and background.
-		header, marker, _ = source.read_text().partition("  <defs>")
-		if not marker:
-			raise ValueError(f"Missing gradient definitions in {source}")
+		# The generated layer runs from its gradients through the surface group.
+		# Overview charts and contact details follow it in the authored SVG.
+		header, marker, layers = source.read_text().partition("  <defs>")
+		_, surface, atoms = layers.partition('  <g id="molecular-surface">')
+		_, closing, suffix = atoms.partition("  </g>")
+		if not (marker and surface and closing):
+			raise ValueError(f"Missing molecular surface or gradients in {source}")
 		scale, drawing = project(args.output, code, lines, settings, palette)
 		camera = f"Orthographic view, illustrate XYZ angles {angles} degrees, "
 		camera += f"{scale:.4f} SVG units per angstrom."
 		header = re.sub(r"Orthographic view, illustrate XYZ angles .*", camera, header)
-		result = header + drawing + "\n</svg>\n"
+		result = header + drawing + suffix
 		ET.fromstring(result)
 		(args.output / source.name).write_text(result)
 
