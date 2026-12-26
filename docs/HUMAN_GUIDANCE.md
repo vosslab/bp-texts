@@ -58,6 +58,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want cards with square images and short summaries for units and chapters, plus every
   chapter or section link below each card heading. Use compact text cards in chapter and
   subsection lists, keep section images on their lesson pages, and use one column on phones.
+- I want professional scientific illustrations for unit, chapter, and section thumbnails. Use
+  [Servier Medical Art's beaker](https://smart.servier.com/smart_image/smart-beaker/) as a visual
+  reference. Keep perspective consistent and biomolecular structures accurate.
 - I want students to see what a page covers and what they can learn from it before they open it.
   Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - Use my Biochemistry Lecture purple `#6B638F` as the base, with bright `#A719DB` for small

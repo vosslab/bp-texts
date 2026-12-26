@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-26
+
+### Additions and New Features
+- Added a [single-page artwork gallery](gallery.md) linking every unit, chapter and section
+  thumbnail to its source SVG and textbook page.
+
+### Fixes and Maintenance
+- Redrew the left-handed DNA motif in Unit 3, Chapter 11 and Sections 3.11.4 and 3.11.6 using
+  the right-handed B-DNA coordinates from PDB 1BNA. Credited the structure and checked both
+  crossings, all twelve base pairs and the built thumbnails in light and dark modes.
+
+### Developer Tests and Notes
+- Reviewed all 115 biochemistry thumbnails and planned revisions by subject. Added drawing and
+  review standards for perspective, molecular evidence, readability at actual size, and credits.
+
 ## 2026-12-25
 
 ### Additions and New Features

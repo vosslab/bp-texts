@@ -24,6 +24,11 @@ and uses the [SIL Open Font License 1.1](../assets/fonts/OFL.txt).
 
 ## Thumbnail artwork
 
+The B-DNA drawings in Unit 3, Chapter 11 and Sections 3.11.4 and 3.11.6 follow the sugar
+positions in [PDB 1BNA](https://www.rcsb.org/structure/1BNA), determined by
+[Drew and colleagues (1981)](https://doi.org/10.1073/pnas.78.4.2179). The colored curves trace
+the two backbones. Gold bars represent base pairs.
+
 Original thumbnails use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Other thumbnails adapt artwork from [Servier Medical Art](https://smart.servier.com/) via
 [Bioicons](https://bioicons.com/) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).

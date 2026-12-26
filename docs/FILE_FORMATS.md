@@ -30,7 +30,8 @@ lesson content and the native page table of contents.
 - Use `description: >-` with indented text for the preview below the heading and on cards.
   Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - Set `thumbnail` to a square SVG on unit, chapter, and section pages. The path is relative to
-  the Markdown file. Section thumbnails appear on the lesson itself.
+  the Markdown file. Section thumbnails appear on the lesson itself. Apply the drawing and
+  acceptance rules in [THUMBNAIL_ART.md](THUMBNAIL_ART.md) to new and revised thumbnails.
 
 The [weak acids and bases lesson](../books/biochem/ch02/02.04.md) starts with metadata like this.
 
