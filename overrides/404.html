@@ -1,0 +1,16 @@
+{% extends "main.html" %}
+
+{% block htmltitle %}
+  <title>{{ config.site_name }} - 404</title>
+{% endblock %}
+
+{% block header %}
+  <a href="#not-found-heading" class="md-skip">
+    {{ lang.t("action.skip") }}
+  </a>
+  {{ super() }}
+{% endblock %}
+
+{% block content %}
+  <h1 id="not-found-heading" tabindex="-1">404 - Not found</h1>
+{% endblock %}

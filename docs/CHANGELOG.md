@@ -60,6 +60,20 @@
   students choose what to read. Added the biochemistry summary writing guide.
 
 ### Fixes and Maintenance
+- Improved keyboard navigation, search and palette focus, and skip links in
+  `books/assets/accessibility.js`, `mkdocs.yml`, and `overrides/404.html`. In
+  `books/assets/textbook.css`, changed the dark model fill from #554c75 at 1.62:1 to
+  #c9bde4 at 7.20:1. Added a white (`#ffffff`) outline to the search field in
+  `books/assets/textbook.css`,
+  raising its contrast against the header from 1.42:1 to 5.52:1. In
+  `books/assets/molecules/viewer.css`, changed light borders from #ada6c1 (2.33:1) and
+  #d7d3e3 (1.47:1) to #625775 (6.69:1) on white, dark borders from #5a5468 (2.00:1) to
+  #827a91 (3.55:1) on #2b2738, and dark focus from #a719db (2.62:1) to #c65bf0
+  (4.25:1) on the same dark background.
+- Improved image dimensions and loading and table header handling in `devel/textbook_structure.py`.
+  Revised headings in `books/biochem/ch04/04.07.04.md`, `ch06/06.01.md`, `ch11/11.05.md`,
+  and `ch12/12.03.md`. Moved the existing Vitamin A heading and retinol figure beneath
+  Vitamins while preserving the prose.
 - Retained the PDF import functions and their optional development dependencies. The importer
   now accepts local review paths, runs without Git and writes WebP at quality 95 or 90.
 - Converted 20 PNGs and two single-frame GIFs to WebP at quality 95. Preserved the coordinates
@@ -105,6 +119,7 @@
   records. Recorded unresolved authorship and license evidence for owner review.
 - Added a reuse note to citations for 13 sections adapted from *Biochemistry Free and Easy*.
   The note records the conflict between the section license notices and the author's PDF.
+- Synchronized shared style guides, tests, and repository support files from the starter template.
 
 ### Removals and Deprecations
 - Removed 15 broken Biology Problems HTML embeds, their question snippets, and the JavaScript and
@@ -120,6 +135,10 @@
   up the two PDF importer scripts.
 
 ### Developer Tests and Notes
+- Added mobile keyboard navigation coverage in `tests/playwright/smoke.spec.ts`. Generated
+  [PALETTE_CONTRAST_AUDIT.md](PALETTE_CONTRAST_AUDIT.md), with all 100 text checks meeting
+  the 5.5:1 target and all 49 nontext checks meeting the 3:1 target. Seven browser tests and
+  the strict build passed.
 - Documented the Goodsell rendering workflow and the JSmol viewer in
   [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md). Included a tested binding-site script,
   atom counts and a WebP screenshot.

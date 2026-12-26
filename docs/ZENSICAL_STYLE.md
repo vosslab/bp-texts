@@ -30,7 +30,11 @@ nav:
 - Set `site_url` to the published URL including the project prefix. Use relative links and
   keep established public paths, navigation labels and anchors stable.
 - Bundle approved fonts and licenses with site assets. Register their CSS in `extra_css`.
-  Check the rendered fonts, contrast, keyboard navigation and mobile layout locally.
+  Follow `docs/WEB_STYLE.md` and `docs/CSS_STYLE.md` for theme overrides. Check the rendered fonts,
+  contrast, keyboard navigation and mobile layout locally.
+- Give pages descriptive titles, logical headings and meaningful link text. Include alt text
+  for informative images. In the generated site, check skip links, keyboard access to search
+  and navigation, and focus return when closing the mobile menu.
 - Edit public Markdown and assets in `site_docs/`. Keep repository guidance in `docs/`.
   Preserve the configured `docs_dir` and generation steps on existing sites.
 - Reserve `dist/` for generated files. Each build can replace its contents. Preview and

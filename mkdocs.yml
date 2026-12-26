@@ -216,6 +216,9 @@ nav:
 extra_css:
   - "assets/textbook.css"
 
+extra_javascript:
+  - "assets/accessibility.js"
+
 markdown_extensions:
   - tables
   - md_in_html

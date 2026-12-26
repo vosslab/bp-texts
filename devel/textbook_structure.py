@@ -1,9 +1,13 @@
-"""Build textbook navigation records after MkDocs reads the page metadata."""
+"""Build textbook navigation records and supply semantics for rendered Markdown."""
 
 # Standard Library
 import dataclasses
+import html.parser
+import pathlib
 import posixpath
 import re
+import urllib.parse
+import xml.etree.ElementTree
 
 # PIP3 modules
 import jinja2
@@ -194,3 +198,133 @@ def on_env(env: jinja2.Environment, *, config: defaults.MkDocsConfig, files: Fil
 		records[source] = TextbookPage(book, level, None, None, link, home.link, page.title)
 	env.globals["textbook_pages"] = records
 	return env
+
+
+#============================================
+def _webp_dimensions(path: pathlib.Path) -> tuple[int, int] | None:
+	"""Read the dimensions from the first chunk of a WebP file."""
+	with path.open("rb") as stream:
+		header = stream.read(30)
+	if len(header) < 30 or header[:4] != b"RIFF" or header[8:12] != b"WEBP":
+		return None
+	chunk = header[12:16]
+	if chunk == b"VP8X":
+		return 1 + int.from_bytes(header[24:27], "little"), 1 + int.from_bytes(header[27:30], "little")
+	if chunk == b"VP8L" and header[20] == 0x2F:
+		bits = int.from_bytes(header[21:25], "little")
+		return 1 + (bits & 0x3FFF), 1 + ((bits >> 14) & 0x3FFF)
+	if chunk == b"VP8 " and header[23:26] == b"\x9d\x01\x2a":
+		return int.from_bytes(header[26:28], "little") & 0x3FFF, int.from_bytes(header[28:30], "little") & 0x3FFF
+	return None
+
+
+#============================================
+def _svg_dimensions(path: pathlib.Path) -> tuple[float, float] | None:
+	"""Use intrinsic SVG dimensions, or the viewBox for a vector with no intrinsic size."""
+	try:
+		attrs = xml.etree.ElementTree.parse(path).getroot().attrib
+	except xml.etree.ElementTree.ParseError:
+		return None
+	width = attrs.get("width")
+	height = attrs.get("height")
+	if width is None and height is None:
+		viewbox = re.split(r"[\s,]+", attrs.get("viewBox", "").strip())
+		if len(viewbox) == 4:
+			width, height = viewbox[2:]
+	if width is None or height is None:
+		return None
+	dimensions = [re.fullmatch(r"([0-9]+(?:\.[0-9]+)?)(?:px)?", value) for value in (width, height)]
+	if not all(dimensions):
+		return None
+	return float(dimensions[0][1]), float(dimensions[1][1])
+
+
+#============================================
+class _PageSemantics(html.parser.HTMLParser):
+	"""Add attributes to rendered Markdown without reserializing its content."""
+
+	def __init__(self, content: str, page: pages.Page, files: Files):
+		super().__init__(convert_charrefs=False)
+		self.files = files
+		self.destination = posixpath.dirname(page.file.dest_uri)
+		title = next(iter(page.toc), None)
+		self.skip_id = title.id if title is not None else None
+		self.line_offsets = [0, *(line.end() for line in re.finditer("\n", content))]
+		self.additions: list[tuple[int, str]] = []
+		self.table_headers: list[bool] = []
+		self.image_count = 0
+
+	def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+		values = dict(attrs)
+		added = []
+		if tag == "table":
+			self.table_headers.append(False)
+		elif tag == "thead" and self.table_headers:
+			self.table_headers[-1] = True
+		elif tag == "th" and self.table_headers and self.table_headers[-1] and "scope" not in values:
+			added.append('scope="col"')
+		elif tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
+			if self.skip_id and values.get("id") == self.skip_id and "tabindex" not in values:
+				added.append('tabindex="-1"')
+		elif tag == "img" and values.get("src"):
+			self.image_count += 1
+			added.extend(self._image_size(values))
+			# Keep the first illustrations eager because they may appear in the initial viewport.
+			if self.image_count > 2 and "loading" not in values and values.get("fetchpriority") != "high":
+				added.append('loading="lazy"')
+		if added:
+			line, column = self.getpos()
+			position = self.line_offsets[line - 1] + column + len(tag) + 1
+			self.additions.append((position, " " + " ".join(added)))
+
+	def handle_endtag(self, tag: str) -> None:
+		if tag == "thead" and self.table_headers:
+			self.table_headers[-1] = False
+		elif tag == "table" and self.table_headers:
+			self.table_headers.pop()
+
+	def _image_size(self, attrs: dict[str, str | None]) -> list[str]:
+		"""Fill missing dimensions using the local image aspect ratio and any authored size."""
+		if "width" in attrs and "height" in attrs:
+			return []
+		url = urllib.parse.urlsplit(attrs["src"])
+		if url.scheme or url.netloc or url.path.startswith("/"):
+			return []
+		path = posixpath.normpath(posixpath.join(self.destination, urllib.parse.unquote(url.path)))
+		file = self.files.get_file_from_path(path)
+		if file is None or not file.abs_src_path:
+			return []
+		source = pathlib.Path(file.abs_src_path)
+		sizing = {".webp": _webp_dimensions, ".svg": _svg_dimensions}
+		if source.suffix not in sizing:
+			return []
+		size = sizing[source.suffix](source)
+		if size is None or min(size) <= 0:
+			return []
+		width, height = size
+		if "width" in attrs:
+			authored_width = attrs["width"] or ""
+			if re.fullmatch(r"[1-9][0-9]*", authored_width):
+				return [f'height="{max(1, round(height * int(authored_width) / width))}"']
+		elif "height" in attrs:
+			authored_height = attrs["height"] or ""
+			if re.fullmatch(r"[1-9][0-9]*", authored_height):
+				return [f'width="{max(1, round(width * int(authored_height) / height))}"']
+		else:
+			return [f'width="{max(1, round(width))}"', f'height="{max(1, round(height))}"']
+		return []
+
+
+#============================================
+def on_page_content(content: str, *, page: pages.Page, config: defaults.MkDocsConfig, files: Files) -> str:
+	"""Set focus, table scope, and image attributes after MkDocs resolves links."""
+	parser = _PageSemantics(content, page, files)
+	parser.feed(content)
+	parser.close()
+	fragments = []
+	start = 0
+	for position, attributes in parser.additions:
+		fragments.extend((content[start:position], attributes))
+		start = position
+	fragments.append(content[start:])
+	return "".join(fragments)

@@ -11,7 +11,7 @@
 	--bp-molecule-purple: #6b638f;
 	--bp-molecule-purple-deep: #51476e;
 	--bp-molecule-panel: #f6f5fa;
-	--bp-molecule-line: #d7d3e3;
+	--bp-molecule-line: #625775;
 	--bp-molecule-muted: #615d6e;
 	--bp-molecule-focus: #a719db;
 	--bp-molecule-canvas: #ffffff;
@@ -24,8 +24,9 @@
 		--bp-molecule-ink: #f7f3ff;
 		--bp-molecule-purple-deep: #e0d1ff;
 		--bp-molecule-panel: #2b2738;
-		--bp-molecule-line: #5a5468;
+		--bp-molecule-line: #827a91;
 		--bp-molecule-muted: #cec8dc;
+		--bp-molecule-focus: #c65bf0;
 	}
 }
 
@@ -179,7 +180,7 @@
 }
 
 .bp-molecule button {
-	border: 1px solid #ada6c1;
+	border: 1px solid #625775;
 	background: #ffffff;
 	color: #443862;
 	cursor: pointer;
@@ -200,7 +201,10 @@
 	border-color: #51476e;
 	background: #51476e;
 	color: #ffffff;
-	box-shadow: inset 0 -0.2rem 0 #bcaddb;
+	text-decoration: underline;
+	text-decoration-color: #bcaddb;
+	text-decoration-thickness: 0.12em;
+	text-underline-offset: 0.16em;
 }
 
 .bp-molecule__controls button:not(:last-child) {
@@ -275,6 +279,37 @@
 	color: var(--bp-molecule-muted);
 	font-size: 0.9rem;
 	line-height: 1.5;
+}
+
+@media (forced-colors: active) {
+	.bp-molecule {
+		--bp-molecule-page: Canvas;
+		--bp-molecule-ink: CanvasText;
+		--bp-molecule-panel: Canvas;
+		--bp-molecule-line: CanvasText;
+		--bp-molecule-muted: CanvasText;
+		--bp-molecule-focus: Highlight;
+	}
+
+	.bp-molecule button {
+		border-color: ButtonText;
+		background: ButtonFace;
+		color: ButtonText;
+	}
+
+	.bp-molecule .bp-molecule__choices [aria-pressed="true"] {
+		border-color: Highlight;
+		background: Highlight;
+		color: HighlightText;
+		box-shadow: none;
+	}
+
+	.bp-molecule #still,
+	.bp-molecule__back,
+	.bp-molecule__links a,
+	.bp-molecule__credit a {
+		color: LinkText;
+	}
 }
 
 @media (max-width: 48rem) {

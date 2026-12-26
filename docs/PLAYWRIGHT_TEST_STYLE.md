@@ -103,9 +103,10 @@ reason.
   condition holds.
 - Poll app or DOM state with `expect.poll`, `page.waitForFunction`, or
   `locator(...).waitFor({ state })`.
-- Advance through real, visible clicks. A click that a user could perform is the
-  point of a browser test: if the control is hidden or unreachable, the test
-  should fail there.
+- Use visible clicks for pointer paths. For keyboard paths, navigate with Tab and Shift+Tab
+  from a known starting point and activate controls with the expected keys. Assert focus with
+  `toBeFocused()`. For a modal, check that Escape closes it and focus returns to the opener.
+- Wait for the resulting UI state. An animation may never start under reduced motion.
 
 ## Assertions and pass/fail signaling
 
@@ -138,6 +139,65 @@ Assert visible behavior and app state, and signal pass or fail one way per file.
   walkthroughs so the sequence is readable.
 - Sweep a matrix with `browser.newContext({ viewport, colorScheme })` when you
   need desktop and mobile across light and dark.
+- Follow [WEB_STYLE.md](WEB_STYLE.md) for accessibility checks. Exercise relevant paths with
+  `reducedMotion: "reduce"` or `forcedColors: "active"` and verify essential feedback remains
+  visible. When current engines differ, check the affected behavior in each.
+- For [CSS_STYLE.md](CSS_STYLE.md) container queries, vary the container at a fixed viewport
+  and verify content stays readable and controls remain reachable across the breakpoint.
+
+## Measure where content starts
+
+For the compression pass in [CSS_STYLE.md](CSS_STYLE.md#check-the-spacing), start at the top
+of a fresh page with real content loaded. Compare the same data, zoom and scroll position at
+390 x 844 and 1366 x 768 CSS pixels. Record before and after values for each viewport.
+
+| Measure | What to report |
+| --- | --- |
+| First useful content | CSS pixels from the page top to the first useful text or graphic and the percentage of viewport height that precedes it. |
+| First task control | CSS pixels to the first enabled control that advances the task. Skip unrelated navigation. |
+| Visible items | Count complete, unobscured units on the first screen. Name the unit, such as result rows or answer choices. |
+| Persistent overhead | Percentage of the viewport occupied by bars that remain while scrolling. Count overlapping areas once. |
+
+This example uses the preferences layout with an optional full-width sticky header. Adapt
+the locators to the task. Use the first useful text inside a row for the start measurement
+and the entire row for the count. Mark measures that do not apply as such.
+
+```js
+const item = page.getByText("Weekly summary", { exact: true });
+const action = page.getByRole("checkbox", { name: /Weekly summary/ });
+await item.waitFor({ state: "visible" });
+await action.waitFor({ state: "visible" });
+if (!(await action.isEnabled())) throw new Error("Choose an enabled task control");
+await page.evaluate(async () => { await document.fonts.ready; });
+const viewport = await page.evaluate(() => [innerWidth, innerHeight]);
+const [width, height] = viewport;
+const content = await item.boundingBox();
+const control = await action.boundingBox();
+const header = await page.locator(".sticky-header").evaluateAll(
+  bars => bars[0]?.getBoundingClientRect().bottom ?? 0
+);
+const boxes = await page.locator(".option:visible").evaluateAll(rows =>
+  rows.map(row => row.getBoundingClientRect().toJSON())
+);
+const visibleItems = boxes.filter(box =>
+  box.top >= header && box.bottom <= height && box.left >= 0 && box.right <= width
+).length;
+console.log({
+  viewport,
+  contentTopPx: Math.round(content.y),
+  percentBeforeContent: Math.round(100 * content.y / height),
+  controlTopPx: Math.round(control.y),
+  visibleItems,
+  persistentPercent: Math.round(100 * header / height),
+});
+```
+
+Check counts against the initial screenshot for clipping and overlays. Scroll to confirm
+which bars persist. The example assumes one bar flush with the top edge or none. For sidebars
+or multiple bars, divide their combined visible area by viewport area. If a bar shrinks,
+measure its settled size after scrolling. Keep the initial content measurements separate.
+Explain what pushed any essential item below the first screen. Use these comparisons for
+review and reserve pixel limits for explicit project requirements.
 
 ## Common pitfalls
 
@@ -146,7 +206,7 @@ Each row pairs a house default with the pitfall it replaces.
 | Use this | Instead of | Why |
 | --- | --- | --- |
 | Web-first waits (`expect`, `expect.poll`, `waitForFunction`) | Fixed `waitForTimeout` sleeps | Sleeps flake as timing shifts; readiness waits are stable |
-| Real visible clicks | Synthetic event dispatch on hidden nodes | A real click proves the control is reachable |
+| Visible clicks or keyboard navigation | Synthetic events on hidden nodes | Real input checks reachability |
 | Built output over HTTP | Loading a raw file over `file://` | HTTP matches shipped behavior and avoids CORS gaps |
 | `getByRole` / `getByLabel`, then `data-*` | `data-testid` hooks | Accessible selectors test user intent |
 | One signaling style per file | Mixing `expect`, `assert`, and bare exits | Consistent signaling makes failures unambiguous |

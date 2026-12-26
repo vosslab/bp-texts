@@ -57,6 +57,9 @@ on the revision being pushed.
 - Run applicable type checks, lint, unit tests, browser tests and font checks locally.
 - Build the production site locally with the committed dependencies. Inspect the generated
   entry page, links, fonts and assets at the published base path. Resolve failures locally.
+- Apply the browser checks in `docs/WEB_STYLE.md` to the built site. Test keyboard navigation
+  and narrow-screen reflow on a representative page. Check that critical images load directly
+  from the generated markup and that optional resources leave the page usable while loading.
 - Trace the workflow through build scripts, package hooks and generator settings. Keep checks
   such as `tsc --noEmit`, `devel/check_codebase.sh` and strict warning enforcement in local commands.
 
