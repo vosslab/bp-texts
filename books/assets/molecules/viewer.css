@@ -53,7 +53,7 @@
 .bp-molecule #content {
 	max-inline-size: 68rem;
 	margin-inline: auto;
-	padding: clamp(1rem, 4vw, 3.25rem) 1rem;
+	padding: 0.65rem 1rem 1.25rem;
 }
 
 .bp-molecule__back,
@@ -67,12 +67,12 @@
 
 .bp-molecule__back {
 	display: inline-block;
-	margin-block-end: 1rem;
+	margin-block-end: 0.45rem;
 }
 
 .bp-molecule__header {
 	max-inline-size: 74ch;
-	margin-block-end: 1.5rem;
+	margin-block-end: 0.7rem;
 }
 
 .bp-molecule__eyebrow {
@@ -93,8 +93,8 @@
 }
 
 .bp-molecule h1 {
-	margin-block: 0.3rem 0.7rem;
-	font-size: clamp(2rem, 4.8vw, 3.4rem);
+	margin-block: 0.15rem 0.3rem;
+	font-size: clamp(1.65rem, 1.35rem + 1.5vw, 2.5rem);
 	letter-spacing: -0.035em;
 }
 
@@ -220,11 +220,11 @@
 	justify-content: center;
 	border-radius: 0 0.85rem 0.85rem 0;
 	background: var(--bp-molecule-panel);
-	padding: clamp(1rem, 2.5vw, 2rem);
+	padding: clamp(0.8rem, 1.5vw, 1.25rem);
 }
 
 .bp-molecule__choices {
-	margin-block-end: 1.45rem;
+	margin-block-end: 0.75rem;
 	gap: 0.35rem;
 }
 
@@ -234,7 +234,7 @@
 
 .bp-molecule__copy {
 	display: grid;
-	gap: 0.75rem;
+	gap: 0.5rem;
 }
 
 .bp-molecule #status {
@@ -246,11 +246,11 @@
 	border-block-start: 1px solid var(--bp-molecule-line);
 	color: var(--bp-molecule-muted);
 	font-size: 1rem;
-	padding-block-start: 1rem;
+	padding-block-start: 0.5rem;
 }
 
 .bp-molecule__links {
-	margin-block-start: 1.25rem;
+	margin-block-start: 0.75rem;
 	gap: 0.6rem 1rem;
 }
 
@@ -275,7 +275,7 @@
 }
 
 .bp-molecule__credit {
-	margin: 1.25rem 0 0;
+	margin: 0.75rem 0 0;
 	color: var(--bp-molecule-muted);
 	font-size: 0.9rem;
 	line-height: 1.5;

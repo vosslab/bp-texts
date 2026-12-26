@@ -22,6 +22,18 @@
 - Refreshed the README WebP screenshots of the subject index and buffer example for the purple theme.
 
 ### Behavior or Interface Changes
+- Added a three-round final compression review rule with measured before and after comparisons on
+  phone and laptop. Extended the spacing helper to report actionable controls and lesson content
+  alongside complete card counts.
+- Applied the three measured layout rounds to breadcrumbs and headings, summaries and learning-goal
+  spacing, then card text width and paragraph gaps. Across the same 145 numbered pages, median first
+  lesson block or contents link moved from 294 to 251 CSS px at 1366×768 and from 387 to 350 CSS px
+  at 390×844.
+- Tightened spacing in `books/assets/textbook.css` and `books/assets/molecules/viewer.css` without
+  changing content. Across 145 numbered pages, median first lesson block or contents link moved
+  from 497 to 294 CSS px at 1366×768 and from 593 to 387 CSS px at 390×844. Added the optional
+  `tests/playwright/helper_measure_spacing.mjs` helper for measuring a running preview URL.
+  The strict build and all 7 browser tests passed.
 - Replaced four viewer screenshots in the taste lesson with a Goodsell illustration of sucrose
   docked to TAS1R3. Kept the labeled contact diagrams, grouped optional model downloads, and
   recorded the editable scene and rendering command.
@@ -65,7 +77,8 @@
   `books/assets/textbook.css`, changed the dark model fill from #554c75 at 1.62:1 to
   #c9bde4 at 7.20:1. Added a white (`#ffffff`) outline to the search field in
   `books/assets/textbook.css`,
-  raising its contrast against the header from 1.42:1 to 5.52:1. In
+  raising its contrast against the header from 1.42:1 to 5.52:1. Added narrow-screen
+  header and drawer sizing for enlarged text. In
   `books/assets/molecules/viewer.css`, changed light borders from #ada6c1 (2.33:1) and
   #d7d3e3 (1.47:1) to #625775 (6.69:1) on white, dark borders from #5a5468 (2.00:1) to
   #827a91 (3.55:1) on #2b2738, and dark focus from #a719db (2.62:1) to #c65bf0

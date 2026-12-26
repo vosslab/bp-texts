@@ -65,4 +65,21 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Students use this textbook as a reference to look up specific information. Make navigation
   reference-first and show where topics fit by unit, chapter, section, and subsection, without
   requiring students to follow a lesson sequence.
+- I consider density a design quality and want websites to use compact spacing by default. Empty
+  space adds scrolling and has an aesthetics cost.
+
+## Final compression pass
+
+- Start with a baseline, then complete three successive compression rounds. Compare before and after
+  screenshots on phone and laptop. Keep improvements that preserve usability, readability, and
+  visual hierarchy.
+- Trim UI by removing redundant copy, unnecessary containers, excess padding, oversized headings,
+  and decorative whitespace. Preserve approved textbook copy.
+- For each size, record pixels from the top to first useful content and to the first actionable
+  control. Count complete items visible before scrolling and name the unit, such as cards or
+  controls.
+- Measure the share of the screen occupied by persistent headers, navigation and toolbars. Count
+  overlapping areas once.
+- Follow [WEB_STYLE.md](WEB_STYLE.md#compact-by-default). For a running preview, use
+  `node tests/playwright/helper_measure_spacing.mjs http://127.0.0.1:8000/`.
 
