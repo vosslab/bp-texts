@@ -6,6 +6,7 @@ site_dir: dist
 hooks:
   - devel/textbook_structure.py
   - devel/textbook_credits.py
+  - devel/textbook_models.py
 
 theme:
   name: material

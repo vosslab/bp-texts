@@ -75,6 +75,22 @@ lesson's existing illustration.
 
 **Owner.** [FILE_FORMATS.md](FILE_FORMATS.md) and [books/](../books/).
 
+### Interactive molecular views
+
+**Decision.** Open a separate, local JSmol page when a student chooses **Explore in 3D**.
+Keep the PDB download and any original iCn3D selection with the lesson.
+
+**Why.** A lesson can include many structures. Students reading it need the figures
+immediately and can choose which coordinates to load. A ribbon alone would hide the lipid
+and carbohydrate models. Each view selects the relevant parts of the actual PDB.
+
+**Consequence.** The build packages the local HTML5 runtime once. An annotated link
+selects a reviewed set of scenes. Authors can change the model, camera or question
+independently of the shared controls. The WebP and download remain usable if loading fails.
+
+**Owner.** [JSmol and PDB imaging](JSMOL_AND_PDB_IMAGING.md) and
+[the model hook](../devel/textbook_models.py).
+
 ### Book URL structure
 
 **Decision.** Use `/bp-texts/` as the catalog. Give each book a short directory under `books/` with

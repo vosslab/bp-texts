@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title | e }} | {{ site_name | e }}</title>
+  <link rel="stylesheet" href="{{ assets | e }}/molecules/viewer.css">
+  <script type="module" src="{{ assets | e }}/molecules/viewer.js"></script>
+</head>
+<body class="bp-molecule">
+  <main id="content">
+    <a class="bp-molecule__back" href="{{ back | e }}">Back to lesson</a>
+    <header class="bp-molecule__header">
+      <p class="bp-molecule__eyebrow">Molecular model</p>
+      <h1>{{ title | e }}</h1>
+      <p>Rotate the model to examine its parts from different angles.</p>
+    </header>
+
+    <section id="study" class="bp-molecule__study" data-view="{{ profile | e }}"
+      data-scenes="{{ scenes | tojson | forceescape }}"
+      aria-label="Explore {{ title | e }} in three dimensions">
+      <div class="bp-molecule__plate">
+        <div id="frame">
+          <div id="viewer" aria-hidden="true"></div>
+          <img id="picture" src="{{ poster | e }}" width="996" height="812"
+            fetchpriority="high" alt="Static molecular illustration for {{ title | e }}.">
+        </div>
+        <div class="bp-molecule__tools">
+          <div id="tools" class="bp-molecule__controls" hidden>
+            <button type="button" data-control="left" aria-label="Rotate left" title="Rotate left">&#x21B6;</button>
+            <button type="button" data-control="right" aria-label="Rotate right" title="Rotate right">&#x21B7;</button>
+            <button type="button" data-control="out" aria-label="Zoom out" title="Zoom out">-</button>
+            <button type="button" data-control="in" aria-label="Zoom in" title="Zoom in">+</button>
+            <button type="button" data-control="reset">Reset view</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bp-molecule__notes">
+        <div id="choices" class="bp-molecule__choices" role="group" aria-label="Molecular view" hidden></div>
+        <div class="bp-molecule__copy">
+          <h2 id="name">Static molecular illustration</h2>
+          <p id="detail">Use the PDB download to explore these coordinates in another viewer.</p>
+          <p id="status" role="status" aria-live="polite" aria-atomic="true">
+            The illustration and PDB download are available without JavaScript.
+          </p>
+          <p id="hint" hidden>
+            Drag the model to rotate it. Use the buttons below the model to rotate, zoom or reset it.
+          </p>
+        </div>
+        <div class="bp-molecule__links">
+          <a id="pdb" href="{{ pdb | e }}" download>Download PDB</a>
+          <button id="still" type="button" hidden>Show illustration</button>
+        </div>
+        <p class="bp-molecule__credit">
+          Interactive view uses <a href="{{ notices | e }}">JSmol</a>. The PDB and illustration stay
+          with this lesson.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

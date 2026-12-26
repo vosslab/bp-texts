@@ -4,6 +4,10 @@
 
 ### Highlights
 
+- Added 21 local JSmol models in five lessons. Students can rotate a structure, compare
+  aligned proteins, inspect membrane components and locate sucrose in its predicted
+  binding pocket. [JSmol and PDB imaging](JSMOL_AND_PDB_IMAGING.md).
+
 - Separated the collection catalog from the biochemistry book and kept credits with the book.
 - Added unit-first breadcrumbs and navigation cards with short summaries. Unit and chapter
   cards show square illustrations and links to all the topics below them. The muted purple

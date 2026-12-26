@@ -64,8 +64,12 @@ Existing Markdown is preserved. WebP quality defaults to 95. Use `-q 90` for sma
 Check the source authors, terms, illustrations and links before adapting a passage to the
 [book's Markdown format](FILE_FORMATS.md). The site builds from the edited pages in `books/`.
 
-## Open a model download
+## Explore molecular models
 
-Use the WebP link for a still image. To explore a model, download its coordinates (PDB) and
-the saved view (TXT) if available. Follow the book's
-[instructions for opening the files in iCn3D](../books/biochem/front/interactive_models.md#open-a-saved-model).
+Choose **Explore in 3D** in a lesson. Try **Binding site** in the taste lesson or **Scaffold**
+in the nanodisc example. Rotate with the mouse or keyboard controls. **Show illustration**
+preserves the current angle. Use **Back to lesson** to return to the figure.
+
+The PDB download works independently. For exercises using a saved view, follow the
+[iCn3D instructions](../books/biochem/front/interactive_models.md#open-a-saved-model).
+To add a model or render a Goodsell WebP, see [JSmol and PDB imaging](JSMOL_AND_PDB_IMAGING.md).

@@ -119,6 +119,72 @@ body,
 	outline-offset: 2px;
 }
 
+/* Maintain a direct link to each structure, including when scripts are disabled. */
+.md-typeset .bp-model {
+	scroll-margin-block-start: 5rem;
+	margin-block: 1rem 1.35rem;
+	padding: 0.7rem 0.95rem;
+	background: var(--bp-wash);
+	border-inline-start: 0.22rem solid var(--bp-accent);
+	border-radius: 0 var(--bp-radius) var(--bp-radius) 0;
+	break-inside: avoid;
+}
+
+.md-typeset .bp-model > p {
+	margin: 0;
+}
+
+.md-typeset .bp-model > p + p {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.4rem 1rem;
+	margin-block-start: 0.45rem;
+}
+
+.md-typeset .bp-model a.bp-explore {
+	display: inline-block;
+	padding: 0.45rem 0.8rem;
+	border-radius: 0.4rem;
+	background: var(--bp-brand-field);
+	color: #fff;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.md-typeset .bp-model a.bp-explore:is(:hover, :focus-visible) {
+	text-decoration: underline;
+	text-underline-offset: 0.17em;
+}
+
+.md-typeset .bp-model details {
+	margin: 0.55rem 0 0;
+	border: 0;
+	box-shadow: none;
+	background: transparent;
+	color: var(--bp-muted);
+	font-size: 0.75rem;
+	padding: 0;
+}
+
+.md-typeset .bp-model summary {
+	display: list-item;
+	padding: 0;
+	margin: 0;
+	background: transparent;
+	cursor: pointer;
+}
+
+.md-typeset .bp-model summary::before,
+.md-typeset .bp-model summary::after {
+	display: none;
+}
+
+.md-typeset .bp-model summary:focus-visible {
+	outline: 3px solid var(--bp-focus);
+	outline-offset: 2px;
+}
+
 .md-nav--primary .md-nav__title[for="__drawer"] {
 	--bp-focus: var(--bp-header-focus, #fff);
 }

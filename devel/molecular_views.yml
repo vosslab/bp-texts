@@ -1,0 +1,186 @@
+# Each scene starts with all coordinate frames available and representations cleared.
+protein:
+  - label: Ribbon
+    name: Trace a single chain
+    detail: Follow the ribbon from blue to red. Which parts of the chain fold back toward one another?
+    script: select protein; cartoon on; color cartoons group;
+  - &protein_surface
+    label: Space-fill
+    name: Inspect the surface
+    detail: Rotate the spheres to find cavities that were hard to see in the ribbon view. Each sphere represents an atom.
+    script: select protein; spacefill on; color atoms [x8569B4];
+
+capsid:
+  - label: Domains
+    name: Find the two domains
+    detail: Capsid_N appears in cyan and Capsid_NCLDV in magenta. Which domain includes two separated stretches of sequence?
+    script: >-
+      select protein; cartoon on; color cartoons [xB0AABB];
+      select 25-146:A or 185-319:A; color cartoons [x029AB2];
+      select 326-515:A; color cartoons [xBF2C91];
+  - label: Sequence
+    name: Trace the connections
+    detail: Follow the ribbon from blue to red. Find the part of the chain that leaves the cyan domain and returns to it.
+    script: select protein; cartoon on; color cartoons group;
+  - *protein_surface
+
+silk:
+  - label: Chains
+    name: Count the chains
+    detail: Each chain has its own color. Where do the chains meet? Follow one ribbon through the assembly.
+    script: select protein; cartoon on; color cartoons chain;
+  - label: Space-fill
+    name: Compare contact surfaces
+    detail: The spheres show how much space the atoms occupy. Rotate the assembly and trace the boundary between two colors.
+    script: select protein; spacefill on; color atoms chain;
+  - label: Arg and Tyr
+    name: Compare side chains
+    detail: Find the blue arginine side chains and the gold tyrosine rings. Which pairs appear close from one angle but farther apart after you rotate the model?
+    script: >-
+      select protein; cartoon on; color cartoons [xB0AABB];
+      select (sidechain or *.CA) and arg; wireframe 0.2; color atoms [x3262BC];
+      select (sidechain or *.CA) and tyr; wireframe 0.2; color atoms [xD28A06];
+
+binder:
+  - label: Chains
+    name: Identify the smaller chain
+    detail: Thrombin is purple. Follow the gold ribbon to see how the predicted binder lies across the larger protein.
+    script: >-
+      select :A; cartoon on; color cartoons [x8569B4];
+      select :B; cartoon on; color cartoons [xDB910E]; rotate y 180;
+  - label: Space-fill
+    name: Examine the interface
+    detail: Rotate the model until you can see the boundary between the two surfaces. Compare this prediction with the other thrombin model in the lesson.
+    script: >-
+      select :A; spacefill on; color atoms [x8569B4];
+      select :B; spacefill on; color atoms [xDB910E]; rotate y 180;
+
+dna:
+  - label: Complex
+    name: Find the DNA
+    detail: Trace the gold DNA strands. Which parts of the purple protein approach the grooves of the DNA?
+    script: >-
+      select protein; cartoon on; color cartoons [x8569B4];
+      select nucleic; cartoon on; color cartoons [xDA9217];
+  - label: Bases
+    name: Inspect the grooves
+    detail: Sticks show the DNA bases and backbone. Rotate the model to see where the protein reaches between the strands.
+    script: >-
+      select protein; cartoon on; color cartoons [x8569B4];
+      select nucleic; wireframe 0.16; color atoms cpk; select nucleic and carbon; color atoms [xDA9217];
+
+alignment:
+  - label: Overlay
+    name: Compare the folds
+    detail: The first structure is purple and the second is teal. Which stretches follow the same path, and which diverge?
+    script: >-
+      select protein and */1; cartoon on; color cartoons [x8569B4];
+      select protein and */2; cartoon on; color cartoons [x008779];
+  - label: First
+    name: Follow the first structure
+    detail: Find a helix or sheet you can use as a landmark when you compare the two structures.
+    script: select protein and */1; cartoon on; color cartoons [x8569B4];
+  - label: Second
+    name: Follow the second structure
+    detail: Locate the same landmark in teal. Return to the overlay to check your match.
+    script: select protein and */2; cartoon on; color cartoons [x008779];
+
+plp:
+  - label: Docking pose
+    name: Locate pyridoxal phosphate
+    detail: Find the small molecule among the purple ribbons. Where does this docking model place it relative to the fold?
+    script: >-
+      select protein; cartoon on; color cartoons [x8569B4];
+      select ([LIG] or [UNL]) and not hydrogen; spacefill on; color atoms cpk;
+      select ([LIG] or [UNL]) and carbon; color atoms [xF4AE1D];
+  - label: Ligand
+    name: Find the phosphate group
+    detail: Look for an orange phosphorus atom surrounded by red oxygen atoms. Compare the orientation of this group across docking predictions.
+    script: >-
+      select ([LIG] or [UNL]) and not hydrogen; wireframe 0.16; spacefill 25%; color atoms cpk;
+      center {[LIG] or [UNL]}; zoom 560;
+
+lipid:
+  - label: Bicelle
+    name: Find the rim
+    detail: Compare the purple long-chain lipids with the shorter teal lipids. Which group bends around the rim of the disc?
+    script: >-
+      select [DMP] and not hydrogen; spacefill 75%; color atoms [x8569B4];
+      select [C6D] and not hydrogen; spacefill 75%; color atoms [x008779]; rotate x 65;
+  - label: Head groups
+    name: Locate the two faces
+    detail: Only phosphorus atoms are shown. Rotate the disc to see how the purple and teal head groups outline the two faces and the edge.
+    script: >-
+      select [DMP] and phosphorus; spacefill 2.0; color atoms [x8569B4];
+      select [C6D] and phosphorus; spacefill 2.0; color atoms [x008779]; rotate x 80;
+
+nanodisc:
+  - label: Nanodisc
+    name: Trace the protein belt
+    detail: Find the two ribbons around the gold lipids. How do the proteins shield the edge of the bilayer?
+    script: >-
+      select [DMP] and not hydrogen; spacefill 70%; color atoms [xE6B747];
+      select protein and */2; cartoon on; color cartoons [x8569B4];
+      select protein and */3; cartoon on; color cartoons [x008779]; rotate x 60;
+  - label: Scaffold
+    name: Isolate the scaffold
+    detail: With the lipids hidden, trace the two protein chains around the disc. How much of the perimeter does each cover?
+    script: >-
+      select protein and */2; cartoon on; color cartoons [x8569B4];
+      select protein and */3; cartoon on; color cartoons [x008779]; rotate x 30;
+  - label: Side chains
+    name: Look inside the belt
+    detail: Gold sticks mark side chains of alanine, valine, leucine, isoleucine, methionine, phenylalanine and tryptophan. Which face would contact the lipid tails?
+    script: >-
+      select protein; cartoon on; color cartoons [x8569B4];
+      select protein and (sidechain or *.CA) and (ala or val or leu or ile or met or phe or trp);
+      wireframe 0.16; color atoms [xD28A06];
+
+lps:
+  - label: Sticks
+    name: Find the lipid tails
+    detail: Follow the gray carbon chains toward the sugar rings. Where are the red oxygen atoms concentrated? This file contains the bound LPS molecule alone.
+    script: select not hydrogen; wireframe 0.15; spacefill 15%; color atoms cpk; rotate x 90;
+  - label: Space-fill
+    name: Compare the two ends
+    detail: Rotate the molecule and compare the width of the lipid tails with the width of the oxygen-rich region.
+    script: select not hydrogen; spacefill on; color atoms cpk; rotate x 90;
+
+peptidoglycan:
+  - label: Mesh
+    name: Trace the network
+    detail: Follow a long strand across the cell wall. Where do smaller segments connect neighboring strands?
+    script: select not hydrogen; wireframe 0.12; color atoms cpk;
+  - label: Space-fill
+    name: Inspect the gaps
+    detail: The spheres represent atoms. Rotate the network to see which gaps extend through the layer.
+    script: select not hydrogen; spacefill on; color atoms cpk;
+
+sucrose:
+  - label: Ribbon
+    name: Follow the fold
+    detail: Trace the purple ribbon to the gold and red sugar. Rotate the subunit to see which parts of the chain surround sucrose in this docking prediction.
+    script: >-
+      select protein; cartoon on; color cartoons [x8569B4];
+      select [LIG] and not hydrogen; color atoms [xF4AE1D]; spacefill 1.95;
+      select [LIG] and oxygen; color atoms [xE83222];
+      rotate x -90; rotate z 21; center {protein}; zoom 132;
+  - label: Space-fill
+    name: Look for a pocket
+    detail: Each sphere represents an atom. Rotate TAS1R3 until you see where the surface wraps around the sugar.
+    script: >-
+      select protein; spacefill on; color atoms [x8569B4];
+      select [LIG] and not hydrogen; color atoms [xF4AE1D]; spacefill 1.95;
+      select [LIG] and oxygen; color atoms [xE83222];
+      rotate x -90; rotate z 21; center {protein}; zoom 132;
+  - label: Binding site
+    name: Inspect the neighbors
+    detail: Find Cys499, Ser500 and Cys521. Which red oxygen atoms on sucrose face these residues? This view shows a predicted pose.
+    script: >-
+      select protein and (499:A or 500:A or 521:A); wireframe 0.17; spacefill 19%; color atoms [x8569B4];
+      select (499:A and *.SG) or (500:A and *.O) or (521:A and *.CB);
+      label %n%r; color labels [x362652]; font label 15 SansSerif Bold;
+      set labelOffset 0 14; set labelFront; select 499:A and *.SG; set labelOffsetExact -23 -34;
+      select [LIG] and not hydrogen; color atoms [xF4AE1D]; spacefill 25%; wireframe 0.13;
+      select [LIG] and oxygen; color atoms [xE83222];
+      rotate y -38; rotate x 10; center {[LIG] or 499:A or 500:A or 521:A}; zoom 1580;

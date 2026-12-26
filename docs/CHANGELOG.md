@@ -3,6 +3,7 @@
 ## 2026-12-25
 
 ### Additions and New Features
+- Added local JSmol viewers for 21 lesson models, with named views, keyboard controls, WebP illustrations and direct downloads. Added two Goodsell protein illustrations, editable scenes, runtime packaging, browser checks and an authoring guide.
 - Made the collection home separate from `/biochem/` and kept credits with the book.
 - Added icons and linked breadcrumbs to show where topics sit in the book hierarchy.
 - Replaced number-only images with text and gave figures and equations descriptive filenames.
@@ -119,7 +120,11 @@
   up the two PDF importer scripts.
 
 ### Developer Tests and Notes
-
+- Documented the Goodsell rendering workflow and the JSmol viewer in
+  [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md). Included a tested binding-site script,
+  atom counts and a WebP screenshot.
+- Verified all 51 molecular views under the Pages prefix, including the labeled TAS1R3
+  binding site. Tested navigation, keyboard controls, narrow layouts and loading failures.
 - Updated the Playwright preflight to check for the built textbook stylesheet. Replaced the
   missing-include check that reported source lines with `tests/test_textbook_links.py`, which
   guards against upstream course links throughout the book and BPW HTML in chapter indexes.

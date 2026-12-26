@@ -235,6 +235,9 @@ sources:
   - **LibreTexts-only further reading:** drop the link and keep the sentence if it still makes sense.
   - **Model files:** save in the page's `_assets/` folder. Extract the iCn3D coordinates and saved
     view before converting the picture to WebP at quality 95 or 90. Check both downloads in iCn3D.
+    Complete the [JSmol workstream](../workstreams/jsmol.md) for all local coordinate files.
+    Generate viewer pages from annotated links and verify the controls and visible atoms under
+    the Pages prefix. Keep the illustration and PDB usable without JavaScript.
 - Retire the historical pages after preserving their license facts. Retain the importer as a
   source-aware, optional review-draft tool. It may recognize a source host in input, while
   generated books remain independent of that host.

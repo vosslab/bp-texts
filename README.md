@@ -42,6 +42,11 @@ syllabus includes a unit on metabolic pathways, plan to supplement the book for 
 
 ## More examples to review
 
+- Choose **Explore in 3D** in the taste lesson. Compare the sugar's position in the
+  ribbon and space-filling views, then use **Binding site** to inspect nearby amino acids.
+  [Taste lesson](https://vosslab.github.io/bp-texts/biochem/ch14/14.08/#model-sucrose_bound_tas1r3_icn3d),
+  [illustrations and JSmol](docs/JSMOL_AND_PDB_IMAGING.md)
+
 - Use the myoglobin model to locate the heme iron that binds oxygen.
   [Protein function lesson](https://vosslab.github.io/bp-texts/biochem/ch04/04.06/),
   [myoglobin animation](https://vosslab.github.io/bp-texts/biochem/ch04/04.06_assets/myoglobin_heme_animation.webp)

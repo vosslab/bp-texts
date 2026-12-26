@@ -59,28 +59,13 @@ description: >-
 - Put molecular coordinates in the lesson's `_assets/` directory. A PDB file works on its own.
   For a specific iCn3D selection, pair `subject_icn3d.pdb` with `subject_icn3d_state.txt`.
   Use the clearest illustration in the lesson and avoid duplicate viewer screenshots.
-
-### Rebuild the TAS1R3 illustration
-
-The [taste lesson](../books/biochem/ch14/14.08.md) uses the full docked TAS1R3 subunit to
-locate sucrose. The [scene](../devel/illustrations/sucrose_bound_tas1r3.json) enlarges the
-ligand atoms for visibility. The two labeled close-ups show individual contacts.
-
-From the repository root, fill blank B-factor fields in a temporary copy for the renderer.
-This preserves the coordinates and all reported B-factors. The Goodsell renderer
-(`illustrate` 26.12.0) writes WebP at quality 90 by default.
-
-```sh
-assets=books/biochem/ch14/14.08_assets
-mkdir -p LOCAL_ONLY/sucrose-art
-input=LOCAL_ONLY/sucrose-art/review.pdb
-awk '/^(ATOM  |HETATM)/ && substr($0,61,6) ~ /^ +$/ {
-    $0 = substr($0,1,60) "  0.00" substr($0,67)
-} { print }' "$assets/sucrose_bound_tas1r3_icn3d.pdb" > "$input"
-"$HOME/nsh/RUST/goodsell-oxillustrate-rs/target/release/illustrate" "$input" \
-    --style goodsell --scene devel/illustrations/sucrose_bound_tas1r3.json \
-    --output "$assets/sucrose_bound_tas1r3.webp"
-```
+- Put `[Title](04.08_assets/subject.pdb){: .bp-model data-view="protein" }` on a separate
+  line to generate a viewer. The default illustration is `subject.webp`. Use
+  `data-poster="other.webp"` after `data-view` to name another WebP in the same directory.
+  Choose the [view that fits the coordinates](JSMOL_AND_PDB_IMAGING.md#add-a-model).
+- Keep editable Goodsell scenes in [devel/illustrations/](../devel/illustrations/).
+  [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md) shows how to render the TAS1R3
+  illustration from its PDB and reproduce the binding-site selection in JSmol.
 
 ## Works and page sources
 

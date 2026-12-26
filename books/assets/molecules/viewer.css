@@ -1,0 +1,312 @@
+@font-face {
+	font-family: "Atkinson Hyperlegible Next";
+	src: url("../fonts/atkinson_hyperlegible_next.woff2") format("woff2");
+	font-display: swap;
+}
+
+:root {
+	color-scheme: light dark;
+	--bp-molecule-page: #ffffff;
+	--bp-molecule-ink: #272235;
+	--bp-molecule-purple: #6b638f;
+	--bp-molecule-purple-deep: #51476e;
+	--bp-molecule-panel: #f6f5fa;
+	--bp-molecule-line: #d7d3e3;
+	--bp-molecule-muted: #615d6e;
+	--bp-molecule-focus: #a719db;
+	--bp-molecule-canvas: #ffffff;
+	--bp-molecule-canvas-ink: #28233a;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bp-molecule-page: #201e29;
+		--bp-molecule-ink: #f7f3ff;
+		--bp-molecule-purple-deep: #e0d1ff;
+		--bp-molecule-panel: #2b2738;
+		--bp-molecule-line: #5a5468;
+		--bp-molecule-muted: #cec8dc;
+	}
+}
+
+.bp-molecule {
+	margin: 0;
+	border-block-start: 0.4rem solid var(--bp-molecule-purple);
+	background: var(--bp-molecule-page);
+	color: var(--bp-molecule-ink);
+	font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+	font-size: 1.125rem;
+	line-height: 1.5;
+}
+
+.bp-molecule *,
+.bp-molecule *::before,
+.bp-molecule *::after {
+	box-sizing: border-box;
+}
+
+.bp-molecule [hidden] {
+	display: none !important;
+}
+
+.bp-molecule #content {
+	max-inline-size: 68rem;
+	margin-inline: auto;
+	padding: clamp(1rem, 4vw, 3.25rem) 1rem;
+}
+
+.bp-molecule__back,
+.bp-molecule__links a,
+.bp-molecule__credit a {
+	color: var(--bp-molecule-purple-deep);
+	font-weight: 700;
+	text-decoration-thickness: 0.1em;
+	text-underline-offset: 0.16em;
+}
+
+.bp-molecule__back {
+	display: inline-block;
+	margin-block-end: 1rem;
+}
+
+.bp-molecule__header {
+	max-inline-size: 74ch;
+	margin-block-end: 1.5rem;
+}
+
+.bp-molecule__eyebrow {
+	margin: 0;
+	color: var(--bp-molecule-purple-deep);
+	font-size: 0.9rem;
+	font-weight: 750;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+}
+
+.bp-molecule h1,
+.bp-molecule h2 {
+	margin: 0;
+	line-height: 1.12;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+}
+
+.bp-molecule h1 {
+	margin-block: 0.3rem 0.7rem;
+	font-size: clamp(2rem, 4.8vw, 3.4rem);
+	letter-spacing: -0.035em;
+}
+
+.bp-molecule h2 {
+	font-size: 1.65rem;
+}
+
+.bp-molecule__header > p:last-child,
+.bp-molecule__copy p {
+	margin-block: 0;
+}
+
+.bp-molecule__study {
+	display: grid;
+	grid-template-columns: minmax(0, 1.5fr) minmax(22rem, 1fr);
+	overflow: clip;
+	border: 1px solid var(--bp-molecule-line);
+	border-radius: 0.9rem;
+}
+
+.bp-molecule__plate {
+	min-inline-size: 0;
+	border-radius: 0.85rem;
+	background: var(--bp-molecule-canvas);
+	color: var(--bp-molecule-canvas-ink);
+}
+
+.bp-molecule #frame {
+	position: relative;
+	isolation: isolate;
+	block-size: clamp(18rem, 41vw, 29rem);
+	margin: 0.7rem;
+	overflow: hidden;
+	background: var(--bp-molecule-canvas);
+}
+
+.bp-molecule #picture,
+.bp-molecule #viewer,
+.bp-molecule #viewer > div,
+.bp-molecule #viewer canvas {
+	position: absolute;
+	inset: 0;
+	display: block;
+	inline-size: 100% !important;
+	block-size: 100% !important;
+}
+
+.bp-molecule #picture {
+	z-index: 2;
+	background: var(--bp-molecule-canvas);
+	object-fit: contain;
+}
+
+.bp-molecule #viewer {
+	z-index: 1;
+	visibility: hidden;
+}
+
+.bp-molecule__tools {
+	display: flex;
+	min-block-size: 4rem;
+	align-items: center;
+	justify-content: center;
+	padding: 0 0.4rem 0.75rem;
+}
+
+.bp-molecule__controls,
+.bp-molecule__choices,
+.bp-molecule__links {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.bp-molecule button,
+.bp-molecule__links a {
+	min-block-size: 2.75rem;
+	border-radius: 0.45rem;
+	font: inherit;
+	font-size: 1rem;
+	font-weight: 700;
+}
+
+.bp-molecule button {
+	border: 1px solid #ada6c1;
+	background: #ffffff;
+	color: #443862;
+	cursor: pointer;
+	padding: 0.38rem 0.7rem;
+}
+
+.bp-molecule button:hover {
+	background: #eeeaf9;
+}
+
+.bp-molecule button:focus-visible,
+.bp-molecule a:focus-visible {
+	outline: 0.2rem solid var(--bp-molecule-focus);
+	outline-offset: 0.15rem;
+}
+
+.bp-molecule .bp-molecule__choices [aria-pressed="true"] {
+	border-color: #51476e;
+	background: #51476e;
+	color: #ffffff;
+	box-shadow: inset 0 -0.2rem 0 #bcaddb;
+}
+
+.bp-molecule__controls button:not(:last-child) {
+	inline-size: 2.75rem;
+	padding: 0;
+	font-size: 1.35rem;
+}
+
+.bp-molecule__notes {
+	display: flex;
+	min-inline-size: 0;
+	flex-direction: column;
+	justify-content: center;
+	border-radius: 0 0.85rem 0.85rem 0;
+	background: var(--bp-molecule-panel);
+	padding: clamp(1rem, 2.5vw, 2rem);
+}
+
+.bp-molecule__choices {
+	margin-block-end: 1.45rem;
+	gap: 0.35rem;
+}
+
+.bp-molecule__choices button {
+	padding-inline: 0.65rem;
+}
+
+.bp-molecule__copy {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.bp-molecule #status {
+	color: var(--bp-molecule-muted);
+	font-size: 1rem;
+}
+
+.bp-molecule #hint {
+	border-block-start: 1px solid var(--bp-molecule-line);
+	color: var(--bp-molecule-muted);
+	font-size: 1rem;
+	padding-block-start: 1rem;
+}
+
+.bp-molecule__links {
+	margin-block-start: 1.25rem;
+	gap: 0.6rem 1rem;
+}
+
+.bp-molecule__links:has(#still[hidden]) {
+	margin-block-start: 0.5rem;
+}
+
+.bp-molecule__links a {
+	display: inline-flex;
+	align-items: center;
+}
+
+.bp-molecule #still {
+	min-block-size: auto;
+	border: 0;
+	background: transparent;
+	color: var(--bp-molecule-purple-deep);
+	padding: 0;
+	text-decoration: underline;
+	text-decoration-thickness: 0.1em;
+	text-underline-offset: 0.16em;
+}
+
+.bp-molecule__credit {
+	margin: 1.25rem 0 0;
+	color: var(--bp-molecule-muted);
+	font-size: 0.9rem;
+	line-height: 1.5;
+}
+
+@media (max-width: 48rem) {
+	.bp-molecule__study {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.bp-molecule #frame {
+		block-size: clamp(16rem, 73vw, 24rem);
+	}
+
+	.bp-molecule__notes {
+		border-radius: 0 0 0.85rem 0.85rem;
+	}
+
+	.bp-molecule__controls {
+		gap: 0.3rem;
+	}
+
+	.bp-molecule__choices {
+		margin-block-end: 1rem;
+	}
+
+	.bp-molecule__choices button {
+		flex: 1 0 auto;
+		padding-inline: 0.35rem;
+	}
+}
+
+@media (max-width: 22rem) {
+	.bp-molecule__controls button:last-child,
+	.bp-molecule__choices button {
+		flex-basis: 100%;
+	}
+}

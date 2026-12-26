@@ -8,6 +8,7 @@ books/
 +- assets/
 |  +- icons/
 |  +- fonts/
+|  +- molecules/             Molecular viewer controls and styles
 |  `- textbook.css
 `- biochem/
    +- index.md               Book overview
@@ -47,6 +48,12 @@ books/
 - [overrides/](../overrides/) contains the Material templates, including the textbook layout and
   breadcrumbs.
 - [books/assets/](../books/assets/) contains shared CSS, fonts, and icons.
+- [devel/illustrations/](../devel/illustrations/) holds editable Goodsell scenes. Their PDB
+  inputs and WebP figures live beside the lessons that use them.
+- [devel/textbook_models.py](../devel/textbook_models.py) reads
+  [molecular_views.yml](../devel/molecular_views.yml) and builds a standalone
+  [viewer page](../overrides/partials/molecule.html) beside each annotated PDB.
+  [devel/vendor/](../devel/vendor/) holds the versioned JSmol runtime.
 - [devel/](../devel/) contains build, preview, and maintenance scripts. The structure hook supplies
   the book hierarchy and card data. The credits hook assembles the credits for each book.
   [devel/textbook_structure.py](../devel/textbook_structure.py),
@@ -65,6 +72,7 @@ figures under [books/biochem/](../books/biochem/).
 ## Documentation
 
 - [FILE_FORMATS.md](FILE_FORMATS.md) gives the Markdown, metadata, and asset conventions for pages.
+- [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md) covers protein illustrations and 3D views.
 - [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md) covers previews for pages and cards.
 - [CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md) explains navigation, rendering, and credits.
 - [INSTALL.md](INSTALL.md) covers Python dependencies. [USAGE.md](USAGE.md) covers edits and previews.

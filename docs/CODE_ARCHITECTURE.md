@@ -31,6 +31,21 @@ The sidebar uses the same navigation tree. Material's page table of contents lin
 the current page. The [subject_index.md](../books/biochem/back/subject_index.md) offers another
 route to pages and headings.
 
+## Molecular models
+
+At `on_files`, [textbook_models.py](../devel/textbook_models.py) validates annotated PDB
+links, generates a viewer beside each model and expands the lesson controls before Markdown
+resolves links. The [template](../overrides/partials/molecule.html) receives only the named
+scenes selected from [molecular_views.yml](../devel/molecular_views.yml). New models can
+share a view or supply new selections without changing the browser code.
+
+The [viewer controller](../books/assets/molecules/viewer.js) loads the pinned runtime from
+the same site. One HTML5 canvas owns the coordinates for the lifetime of the page. A scene
+change resets its camera and representations. Switching to the still hides the canvas and
+preserves its current orientation. The static links work without scripting. The viewer
+opens at a relative URL and returns to the model anchor in the originating lesson.
+[JSmol and PDB imaging](JSMOL_AND_PDB_IMAGING.md).
+
 ## Works and credits
 
 [devel/textbook_credits.py](../devel/textbook_credits.py) reads each book's `sources.yml` at `on_nav`
