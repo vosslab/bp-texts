@@ -56,17 +56,21 @@ These offer clear advantages over static graphs (which we also choose to incorpo
 
 ![Ligand-macromolecule complex concentration (ML) plotted against free ligand concentration (L), showing a rising hyperbolic curve.](preface_assets/ligand_binding_curve.webp)
 
-If L<sub>0</sub> &lt;&lt; M<sub>0</sub>, then the equation simplifies to:
+Using the free ligand concentration \(L\), the [binding equation in section 7.5](../ch07/07.05.md) gives
 
-ML = (M<sub>0</sub>)(L<sub>0</sub>) / (K<sub>D</sub> + L)
+$$
+[ML]=\frac{M_0 L}{K_D+L}
+$$
 
-This is a graph for a hyperbola. If K<sub>D</sub> &gt;&gt; L (equivalent to L &lt;&lt; K<sub>D</sub>), then the equation becomes:
+This curve is a hyperbola. When \(L\ll K_D\), the denominator is approximately \(K_D\), so
 
-[ML] = (M<sub>0</sub> / K<sub>D</sub>)L (1)
+$$
+[ML]\approx\frac{M_0}{K_D}L\tag{1}
+$$
 
-Under these conditions, ML is a linear function of L. Now change the slider for K<sub>D</sub> in the interactive graph and see how the initial hyperbola changes into an apparently linear function when L &lt;&lt; K<sub>D</sub>.
+In the graph above, look at the region near the origin. When \(L\ll K_D\), the complex concentration \([ML]\) is nearly proportional to \(L\).
 
-Now if a reader who had fully explored this interactive graph conducted an actual binding analysis in the lab and got a linear plot of ML vs L, they might immediately recognize that they need to increase the ligand concentration to cover the full binding curve.
+If the data from a binding experiment look linear, try measuring at higher ligand concentrations to see more of the binding curve.
 
 ## Use of iCn3D
 

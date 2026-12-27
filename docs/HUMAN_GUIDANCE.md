@@ -82,6 +82,7 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   the lesson text. Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - I want fully justified paragraphs in all textbooks. Share the extra space between
   letters and words. Aim for fewer than 10% of lines ending in a hyphen.
+- Center textbook illustrations horizontally in the reading column.
 - I want all figure captions indented equally on both sides, with type about one point
   smaller than the body text. See [FILE_FORMATS.md](FILE_FORMATS.md#figure-captions).
 - Use my Biochemistry Lecture purple `#6B638F` as the base, with bright `#A719DB` for small

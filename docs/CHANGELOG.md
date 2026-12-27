@@ -19,6 +19,11 @@
   and added a test for card coverage and placement. [Lesson authoring guide](FILE_FORMATS.md#learning-cards)
 
 ### Behavior or Interface Changes
+- Centered textbook figures in the reading column and table images in their cells.
+  Documented how to group panels and added a browser test for wide and narrow screens.
+- Audited the textbook for rendering errors. Restored subscripts, powers, reaction arrows,
+  captions and two worked-answer tables. Aligned the preface binding equation with the
+  free ligand concentration plotted in its graph and explained in section 7.5.
 - Made the nanodisc browser test wait for the molecular view controls before counting atoms.
 - Distributed extra space in justified textbook paragraphs across letters and words.
   Browsers without inter-character justification use a small increase in letter spacing.

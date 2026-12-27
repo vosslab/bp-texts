@@ -40,6 +40,36 @@ test("students follow a section thumbnail from the book home and return by bread
   ).toBeVisible();
 });
 
+test("paired figure panels stay centered side by side and when stacked", async ({ page }) => {
+  await page.goto("/biochem/ch07/07.02.01/");
+  const pair = page.locator(".bp-textbook > p:has(> img + img)");
+  await pair.scrollIntoViewIfNeeded();
+  await pair.evaluate(async (row) => {
+    await Promise.all([...row.querySelectorAll("img")].map((img) => img.decode()));
+  });
+  for (const width of [1366, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    const { first, second, center } = await pair.evaluate((row) => {
+      const column = row.closest(".bp-textbook")!.getBoundingClientRect();
+      const panels = row.querySelectorAll("img");
+      return {
+        first: panels.item(0).getBoundingClientRect().toJSON(),
+        second: panels.item(1).getBoundingClientRect().toJSON(),
+        center: column.left + column.width / 2,
+      };
+    });
+    if (width === 1366) {
+      expect(first.right).toBeLessThan(second.left);
+      expect((first.left + second.right) / 2).toBeCloseTo(center, 0);
+    } else {
+      expect(first.bottom).toBeLessThan(second.top);
+      for (const panel of [first, second]) {
+        expect(panel.left + panel.width / 2).toBeCloseTo(center, 0);
+      }
+    }
+  }
+});
+
 test("keyboard: students can reach mobile navigation, search, and page content", async ({
   page,
 }) => {
@@ -129,10 +159,15 @@ for (const [width, colorScheme] of [
   });
 }
 
-test("equilibrium fractions keep their indices and wide reactions scroll locally", async ({ page }) => {
+test("equilibrium fractions keep their indices and wide reactions scroll locally", async ({
+  page,
+}) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/biochem/ch01/01.03/");
-  const equilibrium = page.locator(".bp-equation math mfrac").filter({ has: page.locator("msubsup") }).first();
+  const equilibrium = page
+    .locator(".bp-equation math mfrac")
+    .filter({ has: page.locator("msubsup") })
+    .first();
   await expect(equilibrium).toBeVisible();
   await expect(equilibrium.locator("msubsup")).toHaveCount(4);
 

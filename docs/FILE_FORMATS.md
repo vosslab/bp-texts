@@ -172,6 +172,12 @@ summary: >-
 
 ## Figure captions
 
+Put each illustration in its own paragraph to center it in the reading column. For two
+panels that share a caption, put both images in one paragraph, separated by a space.
+They sit side by side when space permits and stack in source order on narrow screens.
+Refer to the panels by label or order so the caption works in both layouts. Images
+in tables are centered within their cells.
+
 Put the caption in its own paragraph and add `{: .bp-caption }` on the next line, with no
 blank line between them. Mark each paragraph of a longer caption, including separate panel
 descriptions. The class works with numbered captions and unnumbered ones like this example
