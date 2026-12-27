@@ -4,8 +4,12 @@
 
 ### Highlights
 
+- Chapter 5 now has five sections. Find chromatography in 5.3 and gel electrophoresis in
+  5.4. The [reading guide](CHAPTER_5_MAP.md) maps previous assignments to the new lessons.
+- Find Buffer Systems under section 2.5. Lesson numbers now start with the chapter.
+  Units still group related chapters in the book and its navigation.
 - Browse biochemistry topics on cards with short previews, jump back to the unit from the
-  breadcrumbs, or look up a concept in the subject index with 213 terms.
+  breadcrumbs, or look up a concept in the subject index with 218 terms.
 - Assign two new lessons and seven worked problems. The adoption guide shows
   how to assign a section and pair it with optional Biology Problems homework.
   [../README.md](../README.md)

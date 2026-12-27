@@ -1,5 +1,19 @@
 # Thumbnail overhaul workstream
 
+## Chapter 5 update on 2026-12-26
+
+The original 115 illustrations remain in use. The [gallery](../../gallery.md) now includes
+a [packed chromatography column](../../../books/biochem/ch05/thumbnails/chromatography_column.svg)
+for 5.3. The pellet and supernatant moved to 5.2.1. Blue leads amber down the column, matching
+the elution order in the chapter overview. The lesson embeds the SVG as a decorative image
+beside the summary. The standalone SVG names both bands and the direction of travel.
+
+Checked the XML, the shared vertical axis of the rim and bed, the outlet, and band separation
+at 48, 160 and 320 px and in the phone and laptop lesson views. The construction references
+were Robertson's *How to Draw*, "Drawing an ellipse and adding the minor axis" (lines 423-439),
+and *Mastering SVG*, "viewBox and viewport in SVG" (lines 635-642). The updated contact
+sheet follows the 116 illustrated pages in navigation order.
+
 ## Shared brief
 
 Replace all 115 biochemistry thumbnails with fresh, professional SVG compositions. Start each
@@ -18,7 +32,7 @@ before-and-after review. Preserve each page's `thumbnail` path. Apply
 ## Review by stream
 
 The baseline inventory in `tests/_temp/icon-review/pages.json` matches all 115 SVG files and
-their owning pages' thumbnail paths. It contains 4 unit, 14 chapter and 97 section illustrations.
+their owning pages' thumbnail paths. It contains 4 unit, 14 chapter and 97 lesson illustrations.
 The table covers every illustration in each stream. Scientific review assignments were
 `spec_a` (Chapters 1-3), `spec_b` (Chapters 4-9), `spec_c` (Chapters 10-13 and Units 3-4),
 and `spec_d` (Chapter 14 and Units 1-2). Scientific rechecks were `spec_intro`, `spec_repairs`,
@@ -104,14 +118,14 @@ separate silhouette and surface layers.
 ## Binding and transport review
 
 The [nine phone review decisions](../active/biochemistry_thumbnail_revision.md#phone-review-and-revisions)
-supersede the earlier section notes for 5.8, 5.10, 7.5, 10.6, 13.8, 13.10, 14.1, 14.3 and
+supersede the earlier section notes for 5.3.4, 5.3.5, 7.5, 10.6, 13.8, 13.10, 14.1, 14.3 and
 14.4. The [comparison sheet](../../screenshots/binding_thumbnails.webp) shows each previous
 image, its scientific reference, the replacement and color and grayscale phone previews.
 The [rebuild instructions](../../THUMBNAIL_ART.md#binding-and-transport-views) explain how
 to regenerate the eight coordinate views and edit the nickel site.
 
 - Checked the projected endpoints of 33 ATP, 17 biotin and 23 estradiol bonds against the
-  deposited connectivity. The ribose spacer in 5.8 is illustrative. In 5.10 two histidine
+  deposited connectivity. The ribose spacer in 5.3.4 is illustrative. In 5.3.5 two histidine
   nitrogens and four chelator donors surround the nickel. At phone size the ligand outlines
   and metal center carry the meaning. Use the larger views to count bonds and donors.
 - Kept the galactose C1 to GlcNAc O3 connection in the galectin view. The sugar pair
@@ -140,7 +154,7 @@ to regenerate the eight coordinate views and edit the nickel site.
 The [comparison sheet](../../screenshots/overview_thumbnails.webp) pairs each of the 18
 previous overviews with its revision and 72 and 48 px previews. The
 [composition tables](../active/biochemistry_thumbnail_revision.md#unit-illustrations)
-describe the subjects. The 97 section illustrations retain their close focus.
+describe the subjects. The 97 lesson illustrations retain their close focus.
 
 - Connected structure to experimental evidence in the protein and enzyme units. The gel
   lanes and rate plot are illustrative. The purification column, peaks and tubes preserve

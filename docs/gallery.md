@@ -1,8 +1,8 @@
 # Biochemistry artwork gallery
 
-Browse the 4 units, 14 chapters and 97 sections in book order. Select an image to open its SVG
-and a title to open its page. Each chapter starts with its overview image, followed by the
-sections in the same order as the links below. The images come directly from the textbook.
+Browse 116 illustrations in book order across 4 units, 14 chapters, 90 sections and 8 illustrated
+subsections. Select an image to open its SVG or a title to open the lesson. Each chapter starts
+with its overview image. Chapter 5 includes individual methods under their broader sections.
 
 [Contact sheet, December 26, 2026](screenshots/thumbnail_overhaul.webp) |
 [Overlapping sectors at card and phone sizes](screenshots/sector_thumbnails.webp) |
@@ -195,54 +195,58 @@ Jump to [Proteins](#unit-1-proteins), [Enzymes](#unit-2-enzymes),
   alt="5 Protein Purification | Protein fractionation and chromatography" title="5 Protein Purification"></a>
 <a href="../books/biochem/ch05/thumbnails/purification_workflow.svg"><img
   src="../books/biochem/ch05/thumbnails/purification_workflow.svg" width="96" height="96"
-  alt="5.1 Purification Workflow | Collecting eluted fractions" title="5.1 Purification Workflow"></a>
+  alt="5.1 Purification Strategy | Collecting eluted fractions" title="5.1 Purification Strategy"></a>
 <a href="../books/biochem/ch05/thumbnails/cell_disruption.svg"><img
   src="../books/biochem/ch05/thumbnails/cell_disruption.svg" width="96" height="96"
-  alt="5.2 Cell Disruption | Sonicator probe in a sample beaker" title="5.2 Cell Disruption"></a>
+  alt="5.2 Sample Preparation | Sonicator probe in a sample beaker" title="5.2 Sample Preparation"></a>
 <a href="../books/biochem/ch05/thumbnails/centrifugal_fractionation.svg"><img
   src="../books/biochem/ch05/thumbnails/centrifugal_fractionation.svg" width="96" height="96"
-  alt="5.3 Fractionation | Pellet and supernatant" title="5.3 Fractionation"></a>
+  alt="5.2.1 Initial Fractionation | Pellet and supernatant" title="5.2.1 Initial Fractionation"></a>
+<a href="../books/biochem/ch05/thumbnails/chromatography_column.svg"><img
+  src="../books/biochem/ch05/thumbnails/chromatography_column.svg" width="96" height="96"
+  alt="5.3 Chromatography | Separated bands in a chromatography column" title="5.3 Chromatography"></a>
+<a href="../books/biochem/ch05/thumbnails/size_exclusion_chromatography.svg"><img
+  src="../books/biochem/ch05/thumbnails/size_exclusion_chromatography.svg" width="96" height="96"
+  alt="5.3.2 Size Exclusion Chromatography | Access to pores in a gel bead" title="5.3.2 Size Exclusion Chromatography"></a>
+<a href="../books/biochem/ch05/thumbnails/ion_exchange_chromatography.svg"><img
+  src="../books/biochem/ch05/thumbnails/ion_exchange_chromatography.svg" width="96" height="96"
+  alt="5.3.3 Ion Exchange Chromatography | A cation on a negative exchanger" title="5.3.3 Ion Exchange Chromatography"></a>
+<a href="../books/biochem/ch05/thumbnails/affinity_chromatography.svg"><img
+  src="../books/biochem/ch05/thumbnails/affinity_chromatography.svg" width="96" height="96"
+  alt="5.3.4 Affinity Chromatography | ATP tethered to an affinity bead" title="5.3.4 Affinity Chromatography"></a>
+<a href="../books/biochem/ch05/thumbnails/histidine_tag_purification.svg"><img
+  src="../books/biochem/ch05/thumbnails/histidine_tag_purification.svg" width="96" height="96"
+  alt="5.3.5 Histidine Tagging | Two histidine rings coordinate immobilized nickel" title="5.3.5 Histidine Tagging"></a>
+<a href="../books/biochem/ch05/thumbnails/high_performance_liquid_chromatography.svg"><img
+  src="../books/biochem/ch05/thumbnails/high_performance_liquid_chromatography.svg" width="96" height="96"
+  alt="5.3.6 HPLC | High-pressure chromatography column" title="5.3.6 HPLC"></a>
 <a href="../books/biochem/ch05/thumbnails/gel_electrophoresis_apparatus.svg"><img
   src="../books/biochem/ch05/thumbnails/gel_electrophoresis_apparatus.svg" width="96" height="96"
   alt="5.4 Gel Electrophoresis | Vertical gel electrophoresis tank" title="5.4 Gel Electrophoresis"></a>
 <a href="../books/biochem/ch05/thumbnails/protein_gel_bands.svg"><img
   src="../books/biochem/ch05/thumbnails/protein_gel_bands.svg" width="96" height="96"
-  alt="5.5 Reading Gels | Two-dimensional protein gel" title="5.5 Reading Gels"></a>
-<a href="../books/biochem/ch05/thumbnails/size_exclusion_chromatography.svg"><img
-  src="../books/biochem/ch05/thumbnails/size_exclusion_chromatography.svg" width="96" height="96"
-  alt="5.6 Size Exclusion Chromatography | Access to pores in a gel bead" title="5.6 Size Exclusion Chromatography"></a>
-<a href="../books/biochem/ch05/thumbnails/ion_exchange_chromatography.svg"><img
-  src="../books/biochem/ch05/thumbnails/ion_exchange_chromatography.svg" width="96" height="96"
-  alt="5.7 Ion Exchange Chromatography | A cation on a negative exchanger" title="5.7 Ion Exchange Chromatography"></a>
-<a href="../books/biochem/ch05/thumbnails/affinity_chromatography.svg"><img
-  src="../books/biochem/ch05/thumbnails/affinity_chromatography.svg" width="96" height="96"
-  alt="5.8 Affinity Chromatography | ATP tethered to an affinity bead" title="5.8 Affinity Chromatography"></a>
-<a href="../books/biochem/ch05/thumbnails/high_performance_liquid_chromatography.svg"><img
-  src="../books/biochem/ch05/thumbnails/high_performance_liquid_chromatography.svg" width="96" height="96"
-  alt="5.9 HPLC | High-pressure chromatography column" title="5.9 HPLC"></a>
-<a href="../books/biochem/ch05/thumbnails/histidine_tag_purification.svg"><img
-  src="../books/biochem/ch05/thumbnails/histidine_tag_purification.svg" width="96" height="96"
-  alt="5.10 Histidine Tagging | Two histidine rings coordinate immobilized nickel" title="5.10 Histidine Tagging"></a>
+  alt="5.4.2 Reading Gels | Two-dimensional protein gel" title="5.4.2 Reading Gels"></a>
 <a href="../books/biochem/ch05/thumbnails/protein_concentration_assay.svg"><img
   src="../books/biochem/ch05/thumbnails/protein_concentration_assay.svg" width="96" height="96"
-  alt="5.11 Protein Concentration | Absorbance cuvette" title="5.11 Protein Concentration"></a>
+  alt="5.5 Protein Assays | Absorbance cuvette" title="5.5 Protein Assays"></a>
 <a href="../books/biochem/ch05/thumbnails/elisa_binding.svg"><img
   src="../books/biochem/ch05/thumbnails/elisa_binding.svg" width="96" height="96"
-  alt="5.12 ELISA and Antibody Binding | Enzyme-linked antibody at a coated well" title="5.12 ELISA and Antibody Binding"></a>
+  alt="5.5.2 Immunoassays | Enzyme-linked antibody at a coated well" title="5.5.2 Immunoassays"></a>
 
 [5 Protein Purification](../books/biochem/ch05/index.md) /
-[5.1 Purification Workflow](../books/biochem/ch05/05.01.md) /
-[5.2 Cell Disruption](../books/biochem/ch05/05.02.md) /
-[5.3 Fractionation](../books/biochem/ch05/05.03.md) /
+[5.1 Purification Strategy](../books/biochem/ch05/05.01.md) /
+[5.2 Sample Preparation](../books/biochem/ch05/05.02.md) /
+[5.2.1 Initial Fractionation](../books/biochem/ch05/05.02.01.md) /
+[5.3 Chromatography](../books/biochem/ch05/05.03.md) /
+[5.3.2 Size Exclusion Chromatography](../books/biochem/ch05/05.03.02.md) /
+[5.3.3 Ion Exchange Chromatography](../books/biochem/ch05/05.03.03.md) /
+[5.3.4 Affinity Chromatography](../books/biochem/ch05/05.03.04.md) /
+[5.3.5 Histidine Tagging](../books/biochem/ch05/05.03.05.md) /
+[5.3.6 HPLC](../books/biochem/ch05/05.03.06.md) /
 [5.4 Gel Electrophoresis](../books/biochem/ch05/05.04.md) /
-[5.5 Reading Gels](../books/biochem/ch05/05.05.md) /
-[5.6 Size Exclusion Chromatography](../books/biochem/ch05/05.06.md) /
-[5.7 Ion Exchange Chromatography](../books/biochem/ch05/05.07.md) /
-[5.8 Affinity Chromatography](../books/biochem/ch05/05.08.md) /
-[5.9 HPLC](../books/biochem/ch05/05.09.md) /
-[5.10 Histidine Tagging](../books/biochem/ch05/05.10.md) /
-[5.11 Protein Concentration](../books/biochem/ch05/05.11.md) /
-[5.12 ELISA and Antibody Binding](../books/biochem/ch05/05.12.md)
+[5.4.2 Reading Gels](../books/biochem/ch05/05.04.02.md) /
+[5.5 Protein Assays](../books/biochem/ch05/05.05.md) /
+[5.5.2 Immunoassays](../books/biochem/ch05/05.05.02.md)
 
 [Back to units](#units)
 

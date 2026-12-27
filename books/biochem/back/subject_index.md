@@ -19,7 +19,7 @@
 - **adhesion**
     - [2.1 Water Is Cohesive](../ch02/02.01.md#water-is-cohesive)
 - **affinity chromatography**
-    - [5.8 Affinity Chromatography](../ch05/05.08.md)
+    - [5.3.4 Affinity Chromatography](../ch05/05.03.04.md)
 - **aldoses**
     - [10.2 Carbonyl type](../ch10/10.02.md#carbonyl-type)
 - **allostery**
@@ -103,7 +103,7 @@
     - [10.1 Cellulose](../ch10/10.01.md#cellulose)
     - [10.4.3 &beta; 1,4 links](../ch10/10.04.md#31043-14-links)
 - **centrifugation**
-    - [5.1.4 Centrifugation](../ch05/05.01.04.md#1513-centrifugation)
+    - [5.2.1 Centrifugation](../ch05/05.02.01.md#1513-centrifugation)
 - **chemical bond**
     - [1.6 Chemical Bonds](../ch01/01.06.md#chemical-bonds)
 - **chitin**
@@ -111,6 +111,9 @@
 - **cholesterol**
     - [12.3 Cholesterol](../ch12/12.03.md#cholesterol)
     - [13.2.4 Cholesterol and Membrane Fluidity](../ch13/13.02.md#31324-cholesterol-and-membrane-fluidity)
+- **chromatography**
+    - [5.3 Chromatography](../ch05/05.03.md)
+    - [5.3.1 How Chromatography Separates Proteins](../ch05/05.03.01.md)
 - **chymotrypsin**
     - [8.1 Chymotrypsin](../ch08/08.01.md#chymotrypsin)
 - **cofactor**
@@ -161,15 +164,15 @@
     - [1.6 Ionic Bonds](../ch01/01.06.md#ionic-bonds)
     - [6.6 Oxidation vs. Reduction in Metabolism](../ch06/06.06.md#oxidation-vs-reduction-in-metabolism)
 - **electrophoresis**
-    - [5.1.2 Gel Electrophoresis and Protein Analysis](../ch05/05.01.02.md)
-    - [5.4 Gel Electrophoresis and SDS-PAGE](../ch05/05.04.md)
+    - [5.4 Gel Electrophoresis](../ch05/05.04.md)
+    - [5.4.1 Electrophoretic Mobility and Protein Analysis](../ch05/05.04.01.md)
 - **electroporation**
     - [13.9.1 Pores and Pore-Forming Proteins (PFPs)](../ch13/13.09.md#31391-pores-and-pore-forming-proteins-pfps)
 - **element**
     - [1.6 Atoms](../ch01/01.06.md#atoms)
 - **ELISA**
-    - [5.12 Binding in Enzyme-Linked Immunosorbent Assays (ELISAs)](../ch05/05.12.md)
-    - [5.12.2 ELISA Data Analysis](../ch05/05.12.md#15122-elisa-data-analysis)
+    - [5.5.2 ELISA and Lateral Flow Immunoassays](../ch05/05.05.02.md)
+    - [5.5.2 ELISA Data Analysis](../ch05/05.05.02.md#15122-elisa-data-analysis)
 - **enantiomers**
     - [10.2.4 Isomers](../ch10/10.02.md#31024-isomers)
 - **endergonic reactions**
@@ -222,7 +225,7 @@
 - **Fischer projections**
     - [10.2.3 Monosaccharides Structures](../ch10/10.02.md#31023-monosaccharides-structures)
 - **fractionation**
-    - [5.3 Fractionation](../ch05/05.03.md)
+    - [5.2.1 Initial Fractionation](../ch05/05.02.01.md)
 
 ## G
 
@@ -230,10 +233,10 @@
     - [14.4 What are G-protein coupled receptors?](../ch14/14.04.md#what-are-g-protein-coupled-receptors)
     - [14.8.1 G Protein-Coupled Receptors in Taste Physiology and Pharmacology](../ch14/14.08.md#41481-g-protein-coupled-receptors-in-taste-physiology-and-pharmacology)
 - **gel electrophoresis**
-    - [5.4 Gel Electrophoresis and SDS-PAGE](../ch05/05.04.md)
-    - [5.5 Reading Protein Gels and Two-Dimensional Separations](../ch05/05.05.md)
+    - [5.4 Gel Electrophoresis](../ch05/05.04.md)
+    - [5.4.2 Reading Protein Gels and Two-Dimensional Separations](../ch05/05.04.02.md)
 - **gel filtration chromatography**
-    - [5.6 Gel Exclusion Chromatography](../ch05/05.06.md)
+    - [5.3.2 Size Exclusion Chromatography (Gel Filtration)](../ch05/05.03.02.md)
 - **Gibbs free energy**
     - [6.3 Endergonic and Exergonic Reactions](../ch06/06.03.md)
     - [6.5 Thermodynamics](../ch06/06.05.md)
@@ -268,13 +271,15 @@
     - [2.4.2 The Henderson-Hasselbalch Equation](../ch02/02.04.md#1242-the-henderson-hasselbalch-equation)
     - [2.4.4 Worked Examples on pH and Buffers](../ch02/02.04.04.md)
 - **Hill coefficient**
-    - [5.12.2 ELISA Data Analysis](../ch05/05.12.md#15122-elisa-data-analysis)
+    - [5.5.2 ELISA Data Analysis](../ch05/05.05.02.md#15122-elisa-data-analysis)
 - **Hill model**
-    - [5.12.2 ELISA Data Analysis](../ch05/05.12.md#15122-elisa-data-analysis)
+    - [5.5.2 ELISA Data Analysis](../ch05/05.05.02.md#15122-elisa-data-analysis)
 - **histidine tagging**
-    - [5.10 Histidine Tagging](../ch05/05.10.md)
+    - [5.3.5 Histidine Tagging](../ch05/05.03.05.md)
 - **hormone**
     - [1.7 Types of Biological Molecules](../ch01/01.07.md)
+- **HPLC**
+    - [5.3.6 High Performance Liquid Chromatography (HPLC)](../ch05/05.03.06.md)
 - **hydrogen bond**
     - [1.6 Hydrogen Bonds](../ch01/01.06.md#hydrogen-bonds)
     - [2.6.3 Hydrogen Bond (H-bond)](../ch02/02.06.md#1263-hydrogen-bond-h-bond)
@@ -286,6 +291,8 @@
     - [3.1.4 Nonpolar (Hydrophobic) Amino Acids](../ch03/03.01.md#1314-nonpolar-hydrophobic-amino-acids)
 - **hydrophobic effect**
     - [2.7.3 Introduction to the Hydrophobic Effect](../ch02/02.07.md#1273-introduction-to-the-hydrophobic-effect)
+- **hydrophobic interaction chromatography**
+    - [5.3.1 Hydrophobic Interaction Chromatography (HIC)](../ch05/05.03.01.md#hydrophobic-interaction-chromatography-hic)
 - **hydroxynitrile lyase**
     - [4.1.4 Quaternary Structure](../ch04/04.01.md#1414-quaternary-structure)
 
@@ -305,7 +312,7 @@
     - [13.8 Diffusion Across a Membrane - Channels](../ch13/13.08.md)
     - [14.6 Gated Ion Channels - Neural Signaling](../ch14/14.06.md)
 - **ion exchange chromatography**
-    - [5.7 Ion Exchange Chromatography](../ch05/05.07.md)
+    - [5.3.3 Ion Exchange Chromatography](../ch05/05.03.03.md)
 - **ionic bond**
     - [1.6 Ionic Bonds](../ch01/01.06.md#ionic-bonds)
 - **ionophores**
@@ -314,7 +321,7 @@
     - [8.2 Irreversible Covalent Inhibition](../ch08/08.02.md#irreversible-covalent-inhibition)
 - **isoelectric focusing**
     - [5.4 Isoelectric focusing](../ch05/05.04.md#isoelectric-focusing)
-    - [5.5 Isoelectric Focusing](../ch05/05.05.md#isoelectric-focusing)
+    - [5.4.2 Isoelectric Focusing](../ch05/05.04.02.md#isoelectric-focusing)
 - **isoelectric point (pI)**
     - [3.1.10 Isoelectric Point](../ch03/03.01.md#13110-isoelectric-point)
     - [3.2 Isoelectric Point](../ch03/03.02.md#isoelectric-point)
@@ -498,10 +505,16 @@
     - [4.1.1 Peptide Bond Formation and Primary Protein Structure](../ch04/04.01.md#1411-peptide-bond-formation-and-primary-protein-structure)
 - **prions**
     - [4.7.10 Transmissible spongiform encephalopathies (TSEs) - Prion Diseases](../ch04/04.07.10.md#transmissible-spongiform-encephalopathies-tses-prion-diseases)
+- **protein concentration**
+    - [5.5 Protein Quantification and Immunoassays](../ch05/05.05.md)
+    - [5.5.1 Quantification of Protein Concentration](../ch05/05.05.01.md)
 - **protein folding**
     - [4.4 Protein folding](../ch04/04.04.md)
     - [4.7.8 Protein Folding In Vitro](../ch04/04.07.08.md#protein-folding-in-vitro)
     - [4.7.8 Protein Folding In Vivo](../ch04/04.07.08.md#protein-folding-in-vivo)
+- **protein purification**
+    - [5.1 Purification Strategy and Yield](../ch05/05.01.md)
+    - [5.1 Purification Scheme](../ch05/05.01.md#1516-purification-scheme)
 - **proteins**
     - [1.7 Proteins](../ch01/01.07.md#proteins)
 - **proteoglycans**
@@ -541,7 +554,7 @@
     - [12.1.2 Fatty Acids](../ch12/12.01.md#31212-fatty-acids)
 - **SDS-PAGE**
     - [5.4 Charge alteration by SDS](../ch05/05.04.md#charge-alteration-by-sds)
-    - [5.5 SDS-PAGE](../ch05/05.05.md#sds-page)
+    - [5.4.2 SDS-PAGE](../ch05/05.04.02.md#sds-page)
 - **second law of thermodynamics**
     - [6.4 The Laws of Thermodynamics](../ch06/06.04.md)
     - [6.5 The Second Law of Thermodynamics](../ch06/06.05.md#the-second-law-of-thermodynamics)
@@ -555,7 +568,7 @@
     - [14.1 Cell Signaling](../ch14/14.01.md)
     - [14.7.1 Sensory Transduction in Photoreceptors and Olfactory Sensory Neurons](../ch14/14.07.md#41471-sensory-transduction-in-photoreceptors-and-olfactory-sensory-neurons)
 - **size-exclusion chromatography**
-    - [5.6 Gel Exclusion Chromatography](../ch05/05.06.md)
+    - [5.3.2 Size Exclusion Chromatography (Gel Filtration)](../ch05/05.03.02.md)
 - **solvent**
     - [2.1 Water Is an Excellent Solvent](../ch02/02.01.md#water-is-an-excellent-solvent)
     - [2.2.1 Water as a solvent](../ch02/02.02.md#1221-water-as-a-solvent)

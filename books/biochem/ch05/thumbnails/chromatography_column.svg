@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Separated bands in a chromatography column</title>
+  <desc id="desc">A blue band leads an amber band down the packed column toward the outlet valve.</desc>
+  <!-- Subject: ch05/05.03.md and 05.03.01.md. Original schematic of a gravity column.
+       Color and distances are illustrative. Flow is downward as in the Chapter 5 overview.
+       Parallel projection. The horizontal circles share a 0.23 minor-to-major axis ratio. -->
+  <defs>
+    <linearGradient id="glass">
+      <stop stop-color="#86b4c4"/>
+      <stop offset=".16" stop-color="#f1fafc"/>
+      <stop offset=".68" stop-color="#d5edf3"/>
+      <stop offset="1" stop-color="#79a7b8"/>
+    </linearGradient>
+    <linearGradient id="resin">
+      <stop stop-color="#aacac0"/>
+      <stop offset=".32" stop-color="#f1f5e9"/>
+      <stop offset=".7" stop-color="#d6e7da"/>
+      <stop offset="1" stop-color="#92b7ae"/>
+    </linearGradient>
+    <linearGradient id="blue">
+      <stop stop-color="#226e96"/>
+      <stop offset=".32" stop-color="#64bce1"/>
+      <stop offset="1" stop-color="#1b608d"/>
+    </linearGradient>
+    <linearGradient id="amber">
+      <stop stop-color="#d68436"/>
+      <stop offset=".32" stop-color="#ffd179"/>
+      <stop offset="1" stop-color="#cf692e"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#304f60" stroke-width="2.4" stroke-linejoin="round">
+    <g id="outlet">
+      <path fill="url(#glass)" d="M73 128v12l4 12a3 .69 0 0 0 6 0l4-12v-12Z"/>
+      <path fill="url(#glass)" d="M45 99Q45 106 57 110L73 119V129H87V119L103 110Q115 106 115 99Z"/>
+      <path fill="#658994" d="M65 125v8a15 3.45 0 0 0 30 0v-8"/>
+      <ellipse fill="#cee1e6" cx="80" cy="125" rx="15" ry="3.45"/>
+      <path fill="#458394" d="M82 124l43-8 1 8-43 7Z"/>
+    </g>
+    <g id="barrel">
+      <path fill="url(#glass)" d="M45 16V99a35 8.05 0 0 0 70 0V16"/>
+      <ellipse fill="#cee6ec" cx="80" cy="16" rx="35" ry="8.05"/>
+      <ellipse fill="#eefafd" stroke="#668b9b" stroke-width="1.4" cx="80" cy="16" rx="30" ry="6.9"/>
+      <ellipse fill="#aedce7" stroke="#6397aa" stroke-width="1.3" cx="80" cy="30" rx="30" ry="6.9"/>
+    </g>
+    <g id="packed-bed" stroke-width="1.4" stroke="#638a84">
+      <path fill="url(#resin)" d="M50 41V97a30 6.9 0 0 0 60 0V41"/>
+      <ellipse fill="#c3d9ce" cx="80" cy="41" rx="30" ry="6.9"/>
+      <path fill="url(#amber)" stroke="#af6427" d="M50 52a30 6.9 0 0 0 60 0v11a30 6.9 0 0 1-60 0Z"/>
+      <path fill="url(#blue)" stroke="#265d84" d="M50 78a30 6.9 0 0 0 60 0v11a30 6.9 0 0 1-60 0Z"/>
+      <path stroke="#86aba1" stroke-linecap="round" stroke-width="3"
+            d="M67 42h.1m10-3h.1m11 4h.1m9-3h.1M63 73h.1m11 5h.1m9-4h.1m10 3h.1m9-6h.1"/>
+    </g>
+    <path id="reflection" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"
+          opacity=".8" d="M55 27v43m0 7v20"/>
+  </g>
+</svg>

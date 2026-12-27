@@ -15,6 +15,8 @@ Neil Voss wrote the new teaching material and edited this edition.
 His original text, figures, and other non-code material use
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 Credit Neil Voss and identify any changes when reusing this material.
+His original sections include [Worked Examples on pH and Buffers](ch02/02.04.04.md) and
+[Enzyme Commission Number](ch06/06.02.md).
 
 The source code uses the
 [GNU Affero General Public License, version 3](https://www.gnu.org/licenses/agpl-3.0.html).
@@ -24,7 +26,7 @@ and uses the [SIL Open Font License 1.1](../assets/fonts/OFL.txt).
 
 ## Thumbnail artwork
 
-The 115 original unit, chapter, and section illustrations use
+The 116 original unit, chapter, section, and subsection illustrations use
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Neil Voss and identify any
 changes when reusing an illustration. Each SVG includes a source note explaining how the
 structure, apparatus, or scientific relationship was drawn.
@@ -73,10 +75,10 @@ and links to their publication. The coordinate data carry the
   [MGYP001363004432](https://esmatlas.com/explore/detail/MGYP001363004432).
   The [original Atlas dataset](https://registry.opendata.aws/biohub-esm-atlas/) uses CC BY 4.0.
 - **Purification and kinetics in Chapters 5-7.** The apparatus and sample illustrations depict
-  the methods in [Chapter 5](ch05/index.md). The [affinity bead](ch05/05.08.md) combines
+  the methods in [Chapter 5](ch05/index.md). The [affinity bead](ch05/05.03.04.md) combines
   ATP from [1ATP](https://www.rcsb.org/structure/1ATP) with a schematic
   [ribose spacer and support](https://d1lqgfmy9cwjff.cloudfront.net/bio/literature/je03.pdf#page=15).
-  The [histidine tag](ch05/05.10.md) shows idealized nickel coordination based on
+  The [histidine tag](ch05/05.03.05.md) shows idealized nickel coordination based on
   [QIAGEN's Ni-NTA handbook, Figure 1](https://www.qiagen.com/en-us/resources/download/kithandbook/en-ni-nta-superflow-biorobot-handbook#page=10).
   The [trypsin pocket](ch06/06.01.md) shows Asp189
   contacting bound benzamidine in [3PTB](https://www.rcsb.org/structure/3PTB). The
@@ -130,7 +132,7 @@ and links to their publication. The coordinate data carry the
 
 ## Myoglobin artwork
 
-The myoglobin heme still and animation in [section 1.4.6](ch04/04.06.md) are by Voss Lab
+The myoglobin heme still and animation in [section 4.6](ch04/04.06.md) are by Voss Lab
 and are based on [PDB 1MBN](https://www.rcsb.org/structure/1MBN). The source project is
 [protein-structure-animator](https://github.com/vosslab/protein-structure-animator). Both files are
 shared unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -139,11 +141,18 @@ shared unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/
 
 The credits below name the authors of source works and give the terms for each cited section.
 A figure, model, or other item may have its own reuse terms. Licenses with a NonCommercial
-condition restrict reuse to noncommercial purposes. For material marked "license not stated,"
-ask the rights holder about reuse.
+condition restrict reuse to noncommercial purposes. When a source section gives no license,
+its entry says "license not stated in the source section." Check with the rights holder
+before reusing that material.
+
+Henry Jakubowski and Patricia Flatt list [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+on Volume I of *Fundamentals of Biochemistry* and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+on Volume IV. Their [description of the project](https://doi.org/10.1096/fasebj.2022.36.S1.R4590)
+explains how instructors can assemble custom texts. The volumes include contributions from
+other sources. Check each section and figure for its own terms.
 
 Thirteen cited adaptations of Kevin Ahern and Indira Rajagopal's *Biochemistry Free and Easy*,
-including [Ion Exchange Chromatography](ch05/05.07.md), carry reported CC BY-NC-SA 4.0 notices.
+including [Ion Exchange Chromatography](ch05/05.03.03.md), carry reported CC BY-NC-SA 4.0 notices.
 Ahern's PDF states "All rights reserved." Permission from the original rights holders remains
 unresolved. [Kevin Ahern's biochemistry resources](https://kevingahern.com/biochemistry-resources/).
 

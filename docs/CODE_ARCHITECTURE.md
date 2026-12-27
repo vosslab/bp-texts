@@ -7,9 +7,14 @@ folders. [USAGE.md](USAGE.md) shows how to preview edits.
 ## Structure and rendering
 
 [mkdocs.yml](../mkdocs.yml) defines the navigation tree, theme, Markdown extensions, and shared
-assets. At `on_env`, after MkDocs reads the page metadata, the structure hook classifies pages by
-their source paths and walks the navigation tree in order. It combines the unit from navigation
-with the chapter, section, and subsection numbers from the path. It validates that each numbered
+assets. At `on_files`, the structure hook turns `extra.lesson_redirects` into static HTML links
+to moved lessons in the same book. It checks for path conflicts and uses relative URLs for
+both web and offline builds. These files stay out of navigation and search.
+
+At `on_env`, after MkDocs reads the page metadata, the structure hook classifies pages by
+their source paths and walks the navigation tree in order. The path supplies the displayed
+number, so `ch02/02.05.md` gives section 2.5. The hook tracks the unit separately through
+navigation for grouping, breadcrumbs, and colors. It validates that each numbered
 page is in the correct branch and reports the source path when required metadata is missing.
 [devel/textbook_structure.py](../devel/textbook_structure.py).
 

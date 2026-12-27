@@ -4,7 +4,7 @@ A reader should recognize the subject and see the feature that distinguishes the
 neighbors at phone size. Use a dimensional illustration for physical objects and a clear planar
 diagram when the page is about a formula, plot or relationship.
 
-Apply these rules to every new or revised unit, chapter and section thumbnail. Compare neighbors
+Apply these rules to every new or revised textbook thumbnail. Compare neighbors
 in [gallery.md](gallery.md). Keep its entries in book order when adding a page or changing a
 path or title. Replacing an SVG in place updates its preview directly.
 See [the biochemistry revision plan](active_plans/active/biochemistry_thumbnail_revision.md).
@@ -21,7 +21,8 @@ view is unclear, compare rough alternatives at the current phone size.
 - **Chapter.** Show a relationship that runs through the sections. Pair an apparatus with
   its output, compare related structures or reveal another scale with a cutaway. Follow the
   blue and amber bands from the column to the peaks and collection tubes in Chapter 5.
-- **Section.** Move closer. For affinity chromatography, show how the ligand is tethered to the bead.
+- **Section or subsection.** Move closer. For affinity chromatography, show how the ligand
+  is tethered to the bead.
   A full instrument is useful when the lesson is about the instrument.
 
 ### Overlapping sectors
@@ -174,7 +175,7 @@ source source_me.sh && PATH="$HOME/nsh/RUST/goodsell-oxillustrate-rs/target/rele
 ```
 
 The script writes eight review copies. It keeps the book SVG above the projection marker,
-including source and accessibility notes and the hand-drawn resin in 5.8. Update those
+including source and accessibility notes and the hand-drawn resin in 5.3.4. Update those
 notes when changing the view. The ninth image, the [nickel site](../books/biochem/ch05/thumbnails/histidine_tag_purification.svg),
 is an editable coordination diagram. Its dashed contacts identify the two ring nitrogens
 and four chelator donors. It represents idealized geometry.

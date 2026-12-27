@@ -4,6 +4,9 @@ Use these answers when assigning or adapting a section of Upper-Level Introducto
 
 ## Links for students
 
+- **Where did the Chapter 5 methods go?** The [assignment map](CHAPTER_5_MAP.md) lists
+  each former reading and its new link. Use 5.3 for chromatography, 5.4 for gel
+  electrophoresis and 5.4.2 for the gel reading lesson formerly assigned as 5.5.
 - **Which section link should I assign?** Read the unit and chapter cards to browse topics, or
   find a concept in the subject index. Copy the published URL of the section or heading you want
   students to read. For buffer capacity, link to the worked example that explains the titration
@@ -17,14 +20,21 @@ Use these answers when assigning or adapting a section of Upper-Level Introducto
 
 ## Numbers and reuse terms
 
+- **How do I cite a lesson?** Start with the chapter number. For example, assign
+  [section 2.5, Buffer Systems](https://vosslab.github.io/bp-texts/biochem/ch02/02.05/).
+  Unit 1 groups the protein chapters. Its number appears separately in the breadcrumb.
+  For a specific subsection, use its full number, such as 2.5.2 for Biological Buffering Agents.
 - **Why is a figure number different from the section number?** Captions can retain their source
-  numbers. For example, section 1.5.8 shows a figure labeled 9.5.1 from the original material.
-  Use section 1.5.8 and its published link in your assignment. Use the caption and the
+  numbers. For example, subsection 5.3.4 shows a figure labeled 9.5.1 from the original material.
+  Use subsection 5.3.4 and its published link in your assignment. Use the caption and the
   section's entry on the credits page to identify the original figure.
-  [Affinity chromatography](https://vosslab.github.io/bp-texts/biochem/ch05/05.08/)
+  [Affinity chromatography](https://vosslab.github.io/bp-texts/biochem/ch05/05.03.04/)
 - **Where do I check the terms for a figure or exercise?** Open Credits and licenses and look
   under Sources by page for the chapter or section. Check the item credit for terms that can
   differ from the lesson text. Some sources carry noncommercial terms specific to a section or
-  edition. `license not stated` marks terms that remain unresolved. The credits also list terms
-  for original material and thumbnail artwork.
+  edition. `license not stated` refers to the source section. The
+  [source review](active_plans/reports/biochemistry_source_review.md) links each unresolved
+  lesson to its LibreTexts source and distinguishes volume notices from section terms.
+  The [Restacker comparison](active_plans/reports/biochemistry_course_licenses.md)
+  shows the source evidence beside each course page license.
   [Credits and licenses](https://vosslab.github.io/bp-texts/biochem/credits/)

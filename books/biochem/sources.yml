@@ -26,16 +26,33 @@ hallee_jakubowski_structure_prediction:
   authors: Logan Hallee and Henry Jakubowski
   url: https://lhallee.github.io/
   license: license not stated
+  license_note: The Volume I notice lists CC BY-SA 4.0.
 jakubowski_biochemistry_online:
   title: 'Biochemistry Online: An Approach Based on Chemical Logic'
   authors: Henry Jakubowski
   url: https://employees.csbsju.edu/hjakubowski/classes/ch331/bcintro/default.html
   license: CC BY-NC 4.0
+  license_note: >-
+    The source section lists CC BY-NC-SA. The March 2026 export specifies version 4.0.
+    The author's original book lists CC BY-NC 4.0.
 jakubowski_flatt_fundamentals:
-  title: Fundamentals of Biochemistry
+  title: 'Fundamentals of Biochemistry, Vol. I: Structure and Catalysis'
   authors: Henry Jakubowski and Patricia Flatt
   url: https://employees.csbsju.edu/hjakubowski/
   license: license not stated
+  license_note: The Volume I notice lists CC BY-SA 4.0.
+jakubowski_flatt_special_topics:
+  title: 'Fundamentals of Biochemistry, Vol. IV: Signaling, Integration of Metabolism, and Special Topics'
+  authors: Henry Jakubowski and Patricia Flatt
+  url: https://employees.csbsju.edu/hjakubowski/
+  license: license not stated
+  license_note: The Volume IV notice lists CC BY 4.0.
+jakubowski_flatt_outlines:
+  title: Course outlines for Upper-Level Introductory Biochemistry
+  authors: Henry Jakubowski and Patricia Flatt
+  url: null
+  license: CC BY-SA 4.0
+  license_note: This credit covers the earlier outline only. The new teaching material uses CC BY 4.0.
 openstax_biology:
   title: Biology
   authors: Yael Avissar, Jung Choi, Jean DeSaix, Vladimir Jurukovski, Robert Wise, and Connie Rye (OpenStax)
@@ -47,15 +64,16 @@ openstax_concepts_of_biology:
   url: https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/ConceptsBiology-OP.pdf
   license: CC BY 4.0
 unnamed_questions:
-  title: Fundamentals of Biochemistry
+  title: 'Fundamentals of Biochemistry, Vol. I: Structure and Catalysis'
   authors: author not identified
   url: https://employees.csbsju.edu/hjakubowski/
   license: license not stated
-unnamed_early_material:
+  license_note: Henry Jakubowski and Patricia Flatt compiled Volume I, which lists CC BY-SA 4.0.
+voss_enzyme_commission:
   title: Upper-Level Introductory Biochemistry
-  authors: author not identified
+  authors: Neil Voss
   url: null
-  license: license not stated
+  license: CC BY 4.0
 voss_ph_and_buffers:
   title: Worked Examples on pH and Buffers
   authors: Neil Voss
@@ -93,3 +111,4 @@ procko_jakubowski_how_enzymes_work:
   authors: Kristen Procko and Henry Jakubowski
   url: https://employees.csbsju.edu/hjakubowski/
   license: license not stated
+  license_note: The Volume I notice lists CC BY-SA 4.0.

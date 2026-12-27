@@ -22,12 +22,14 @@ books/
    |  +- NN.NN_assets/       Lesson figures and model downloads
    |  +- NN.NN.NN.md         Standalone subsection
    |  +- NN.NN.NN_assets/
-   |  `- thumbnails/*.svg    Chapter and section thumbnails
+   |  `- thumbnails/*.svg    Chapter, section and subsection illustrations
    +- front/
    +- back/
    `- credits.md
 ```
 
+- Units group chapters in [mkdocs.yml](../mkdocs.yml). The path `ch02/02.05.md` gives
+  Buffer Systems its section number, 2.5. See [FILE_FORMATS.md](FILE_FORMATS.md).
 - Unit thumbnails live with their overview. The enzyme unit uses
   [books/biochem/unit02/thumbnails/enzyme_catalysis.svg](../books/biochem/unit02/thumbnails/enzyme_catalysis.svg)
   in [books/biochem/unit02/index.md](../books/biochem/unit02/index.md).
@@ -71,7 +73,10 @@ figures under [books/biochem/](../books/biochem/).
 
 ## Documentation
 
-- [gallery.md](gallery.md) shows all unit, chapter and section artwork in book order.
+- [CHAPTER_5_MAP.md](CHAPTER_5_MAP.md) matches previous assignments and lecture topics
+  to the current protein purification lessons.
+
+- [gallery.md](gallery.md) shows all textbook thumbnails in book order.
 - [THUMBNAIL_ART.md](THUMBNAIL_ART.md) sets the drawing and review standards for thumbnails.
 - [FILE_FORMATS.md](FILE_FORMATS.md) gives the Markdown, metadata, and asset conventions for pages.
 - [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md) covers protein illustrations and 3D views.

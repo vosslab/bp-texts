@@ -8,7 +8,9 @@ Python dependencies in [INSTALL.md](INSTALL.md) to build and preview changes.
 - Start with the book's [subject_index.md](../books/biochem/back/subject_index.md) to find a topic.
   Use the unit, chapter, and section cards to browse nearby topics. The order comes from
   [mkdocs.yml](../mkdocs.yml).
-- Edit lessons and exercises in Markdown. For example, the buffer worked examples live in
+- Start lesson numbers with the chapter. Buffer Systems is section 2.5 in Unit 1.
+  When you change a heading, check its links in the subject index and keep its existing ID.
+- Edit lessons and exercises in Markdown. The buffer worked examples in subsection 2.4.4 live in
   [books/biochem/ch02/02.04.04.md](../books/biochem/ch02/02.04.04.md) and use a local titration
   figure in `02.04.04_assets/`.
 - Add or update a lesson's `description` when its scope changes. Check the preview on its page

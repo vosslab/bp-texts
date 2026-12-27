@@ -107,16 +107,33 @@ is ready. Keep chapter directories alongside unit directories so a chapter move 
 ### Textbook structure hook
 
 **Decision.** Classify book pages by source path and derive their hierarchy from MkDocs navigation
-in one hook. Templates use the resulting records to display labels and links.
+in one hook. Use chapter-first numbering throughout the book. For example, the breadcrumb
+for Buffer Systems reads `Unit 1: Proteins > Ch 2: Chemistry of Water > 2.5: Buffer Systems`.
 
 **Why.** Keeping the hierarchy in one place lets cards, breadcrumbs, and book-level styling use
-the same interpretation of a page. Authors can revise titles as prose.
+the same interpretation of a page. Moving a chapter between units leaves its lesson numbers
+and URLs stable.
 
 **Consequence.** Use the numbered paths in [FILE_FORMATS.md](FILE_FORMATS.md). Put an overview
 first in its branch and order its children in [mkdocs.yml](../mkdocs.yml). Build errors identify
 paths and required metadata to fix.
 
 **Owner.** [devel/textbook_structure.py](../devel/textbook_structure.py).
+
+### Protein purification
+
+**Decision.** Organize Chapter 5 around strategy and yield, sample preparation,
+chromatography, gel electrophoresis, and assays.
+
+**Why.** The opening defines what counts as a successful purification. Each separation
+method belongs with the principles that explain its results. Assays close the chapter
+because they let students check how much active protein they recovered.
+
+**Consequence.** Keep individual column and gel methods available as assignable subsections.
+Use the [reading and assignment guide](CHAPTER_5_MAP.md) to match the lecture order or
+update an older reading list.
+
+**Owner.** [Chapter 5](../books/biochem/ch05/index.md) and [mkdocs.yml](../mkdocs.yml).
 
 ### Cards and unit-first breadcrumbs
 
@@ -152,8 +169,9 @@ in each theme. Keep unit context in the text labels. [REPO_COLOR_PALETTE.md](REP
 ### Works registry and item credits
 
 **Decision.** Give each book a works registry of titles, authors, URLs, and documented license
-terms. Cite the work and section in page front matter, using a section license override when
-supported by that source. Keep standalone `<!-- credit` comments beside retained figures,
+terms. Cite the work and section in page front matter. Record the source section's own
+license there when verified, even when it matches the work. Keep standalone
+`<!-- credit` comments beside retained figures,
 exercises, and other individual items. Collect both forms on the book's Credits and licenses page.
 
 **Why.** Shared work metadata keeps attribution consistent across pages. Section overrides and
@@ -164,6 +182,12 @@ Preserve noncommercial labels and their versions. Record `license not stated` an
 terms for review. Retain attribution as long as the source material remains in the book. Keep
 teaching references near their scientific discussion. Name artwork for its subject. Scientific
 notation and PDB identifiers can appear in artwork names when they describe the content.
+
+Use materials that permit sharing adaptations throughout the repository. For existing
+sources with missing or conflicting terms, distinguish the volume notice from the
+individual section's status. Keep links to the corresponding LibreTexts pages in the
+[source review](active_plans/reports/biochemistry_source_review.md) so instructors can
+check them without depending on the former host to read the book.
 
 **Owner.** [devel/textbook_credits.py](../devel/textbook_credits.py),
 [books/biochem/sources.yml](../books/biochem/sources.yml), and [FILE_FORMATS.md](FILE_FORMATS.md).

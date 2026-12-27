@@ -10,8 +10,9 @@ assembled textbook under `LOCAL_ONLY/student-assembly/candidate/`.
 The [JSmol workstream](jsmol.md) covers local molecular views, static artwork and the
 student controls for exploring structures from these lessons.
 
-- **M1 Navigation.** The structure hook supplies cards for 4 units, 14 chapters, 97 sections, and
-  30 subsections. The 141 numbered pages below units start their breadcrumbs at the unit. The
+- **M1 Navigation.** The initial assembly had 97 sections and 30 standalone subsections.
+  The [Chapter 5 revision](../../CHAPTER_5_MAP.md) brings the totals to 90 sections and
+  37 standalone subsections. The 141 numbered pages below units start their breadcrumbs at the unit. The
   assembly removed 23 old contents headings and 8 saved-anchor lists.
 - **M2 Theme.** The masthead uses Biochemistry Lecture purple, and each unit has light and dark
   accents. The 115 thumbnails use the unit palettes. The palette audit checked 40 text pairs and

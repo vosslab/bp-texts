@@ -79,8 +79,8 @@ recheck these at the start.
 | Marc Facciotti | 3 |
 | OpenStax | 3 |
 | Michael Blaber | 2 |
-| Neil Voss (section 1.2.4.4) | 1 |
-| No page-level author named (1.1.5, 1.4.7.13, 1.4.7.15, 2.6.2) | 4 |
+| Neil Voss (section 2.4.4) | 1 |
+| No page-level author named (1.5, 4.7.13, 4.7.15, 6.2) | 4 |
 
 - **License conflict.** 36 pages say CC BY-SA 4.0 but adapt Ahern/Rajagopal or Wong material marked
   CC BY-NC-SA. The CC BY-SA label came from the LibreTexts page wrapper. The authors' noncommercial
@@ -110,7 +110,7 @@ front or back matter fails the build with its path.
 - Cards collapse to one column on phones. The title is the link and the heading, and images are decorative.
 - Images on section pages stay on those pages, not in the section list.
 
-**Breadcrumbs.** `Unit 1: Proteins > Ch 5: Protein Purification > 1.5.8: Affinity Chromatography`.
+**Breadcrumbs.** `Unit 1: Proteins > Ch 5: Protein Purification > 5.3: Chromatography > 5.3.4: Affinity Chromatography`.
 Unit pages, the book home, and front and back matter show none. The header logo links to the book home,
 and the catalog stays in the sidebar.
 
@@ -195,7 +195,7 @@ sources:
   `docs/active_plans/active/student_first_independent_textbook.md` and rerun the counts above.
 - Deliverables: hook, card partial and breadcrumbs. Remove the 23 magic H2s, the 8 `previous_anchors`
   lists and their template code.
-- Exit criteria: strict build passes. All 4 units, 14 chapters and 97 sections appear as cards with
+- Exit criteria: strict build passes. All 4 units, 14 chapters and 90 sections appear as cards with
   descriptions, with images on unit and chapter cards. Every numbered page below a unit has a trail
   starting with its unit.
 - Parallel-plan ready: no. One shared contract comes first.
@@ -231,7 +231,7 @@ sources:
 - Deliverables, by kind of mention:
   - **Topic also in this book:** link to the local section.
   - **Original source elsewhere:** link there.
-  - **Bibliography entry:** keep author, title and year; drop the host. Section 3.11.5 has the most.
+  - **Bibliography entry:** keep author, title and year; drop the host. Section 11.5 has the most.
   - **LibreTexts-only further reading:** drop the link and keep the sentence if it still makes sense.
   - **Model files:** save in the page's `_assets/` folder. Extract the iCn3D coordinates and saved
     view before converting the picture to WebP at quality 95 or 90. Check both downloads in iCn3D.
@@ -254,7 +254,7 @@ sources:
   revised descriptions where needed.
 - Current summaries are 15-38 words, close to the genetics ones, so expect targeted edits. The main
   thing to fix is descriptions that teach a fact instead of saying what the page covers. For example,
-  1.2.1 explains why ice floats but never says what the section develops.
+  2.1 explains why ice floats but never says what the section develops.
 - Exit criteria: each of the 145 was checked against its page and the guide.
 - Parallel-plan ready: yes, by chapter.
 
@@ -279,7 +279,7 @@ sources:
 - Compare author names per page before and after M3.
 - Check local links and fragments. Adapt `LOCAL_ONLY/student-review/reference.py`.
 - Screenshot home, unit, chapter, section and subsection at 375, 768 and 1280 px, light and dark. Check
-  keyboard focus, 200% zoom and overflow, with chapter 5 (12 sections) as the long case.
+  keyboard focus, 200% zoom and overflow, with Chapter 13 (10 sections) as the long case.
 
 **Commands**
 

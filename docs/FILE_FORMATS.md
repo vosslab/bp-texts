@@ -6,31 +6,41 @@ Edit textbook pages directly in Markdown under [books/biochem/](../books/biochem
 
 Pad every numeric component of unit and chapter folders, page filenames, and asset directories
 with two digits. Display unit, chapter, section, and subsection numbers without padding.
+Units group chapters. Start each lesson number with the chapter and use the same number
+in the heading, navigation label, subject index, gallery, and cross-references.
 The first numeric component in a section or subsection filename matches its chapter folder.
 
 | Item | Path relative to `books/biochem/` | Displayed number |
 | --- | --- | --- |
 | Unit | `unit01/index.md` | 1 |
-| Chapter | `ch02/index.md` | 1.2 |
-| Section | `ch02/02.04.md` | 1.2.4 |
-| Standalone subsection | `ch02/02.04.04.md` | 1.2.4.4 |
+| Chapter | `ch02/index.md` | 2 |
+| Section | `ch02/02.04.md` | 2.4 |
+| Standalone subsection | `ch02/02.04.04.md` | 2.4.4 |
+| Buffer Systems | `ch02/02.05.md` | 2.5 |
+| Biological Buffering Agents | H2 in `ch02/02.05.md` | 2.5.2 |
 | Subsection illustration | `ch02/02.04.04_assets/titration.svg` | |
 
-Chapter and section paths stay stable when a chapter moves between units. The unit comes from the
-page's position in [mkdocs.yml](../mkdocs.yml). Put each overview page first in its navigation
-branch, followed by its children. The build uses those children for cards. Use H2 headings for
-lesson content and the native page table of contents.
+Moving a chapter between units preserves its numbers and paths. The unit comes from the page's
+position in [mkdocs.yml](../mkdocs.yml). Put each overview page first in its navigation branch,
+followed by its children. The build uses those children for cards. Use H2 headings for lesson
+content and the native page table of contents.
+
+When a lesson moves, update links to its new Markdown path. Keep working asset paths and
+explicit heading IDs. List vacated page paths and their replacements under
+`extra.lesson_redirects` in [mkdocs.yml](../mkdocs.yml). If a number is reused, link to
+the moved topics from that page. See the [Chapter 5 map](CHAPTER_5_MAP.md).
 
 ## Page titles and summaries
 
 - Put YAML front matter at the top of the file between two lines containing `---`. Keep the
   numbered page heading as a Markdown H1 below it.
 - Use a topic-only `short_title`. The breadcrumb combines it with the displayed number, as in
-  `1.2.4: Weak Acids and Bases`.
+  `2.4: Weak Acids and Bases`.
 - Use `description: >-` with indented text for the preview below the heading and on cards.
   Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - Set `thumbnail` to a square SVG on unit, chapter, and section pages. The path is relative to
-  the Markdown file. Section thumbnails appear on the lesson itself. Apply the drawing and
+  the Markdown file. A standalone subsection can keep its own illustration when a method
+  moves under a broader section. Add it to the [gallery](gallery.md). Apply the drawing and
   acceptance rules in [THUMBNAIL_ART.md](THUMBNAIL_ART.md) to new and revised thumbnails.
 
 The [weak acids and bases lesson](../books/biochem/ch02/02.04.md) starts with metadata like this.
@@ -44,7 +54,7 @@ description: >-
   compare the amounts of the protonated and deprotonated forms.
 ---
 
-# 1.2.4 Weak Acids and Bases, pH and pKa
+# 2.4 Weak Acids and Bases, pH and pKa
 ```
 
 ## Headings and assets
@@ -52,8 +62,10 @@ description: >-
 - Keep inline subsections in the section's Markdown file. Put a short summary below the subsection
   heading and place `{: .bp-subsummary }` immediately after the summary paragraph.
 - Use paths relative to the Markdown file for page links and figures. Give figures descriptive
-  filenames and useful alt text. Preserve heading IDs where inbound links target those headings.
-  [Worked examples on pH and buffers](../books/biochem/ch02/02.04.04.md).
+  filenames and useful alt text. Preserve explicit heading IDs when editing numbered headings.
+  For example, `## 2.5.2 Biological Buffering Agents {#1252-biological-buffering-agents}`
+  keeps the published link to this topic working in
+  [Buffer Systems](../books/biochem/ch02/02.05.md).
 - Use WebP at quality 95 or 90 for local raster illustrations and animations in `books/`.
   Encode still images from their originals with `cwebp -q 95` or `cwebp -q 90`. Use SVG for
   vector artwork.
@@ -69,6 +81,17 @@ description: >-
   illustration from its PDB and reproduce the binding-site selection in JSmol.
 
 ## Works and page sources
+
+Add only material that allows others to share adaptations. This applies across the
+repository, including documentation, code, artwork and bundled third-party files.
+Check the license of each lesson, figure, table and exercise separately. A parent
+work's license can differ from the terms on an individual item.
+
+Exclude NoDerivatives material. Replace a restricted item with original material or
+remove its asset, credit and dependent passages. Preserve the surrounding lesson and
+the credits for retained material. A link to an outside resource can remain when the
+repository contains no copy. Keep source archives for research outside the published
+sources. Check new imports before copying text or assets into the repository.
 
 Record each source work once in the book's [sources.yml](../books/biochem/sources.yml). Use a
 stable key and provide a `title`, `authors`, `url`, and `license`. The title, authors, and license
@@ -88,13 +111,14 @@ ahern_rajagopal_free_and_easy:
 
 Cite each source in a `sources` list in the adapted page's YAML front matter. `work` matches a
 key in the registry and `section` names the passage the page draws from. Both are required.
-Use the optional `license` field when the specific source section documents different terms.
+Use the optional `license` field to record a verified section license, even when it matches
+the work's current terms. This keeps the citation accurate if the work record changes.
 An unknown work key fails the build with the page path.
 
 The registry example records the "All rights reserved" notice in Kevin Ahern's PDF. The cited
 ion exchange section is one of 13 adaptations of *Biochemistry Free and Easy* with a reported
 CC BY-NC-SA 4.0 notice. Permission from the original rights holders remains unresolved.
-[Ion exchange chromatography](../books/biochem/ch05/05.07.md).
+[Ion exchange chromatography](../books/biochem/ch05/05.03.03.md).
 
 ```yaml
 sources:
@@ -104,10 +128,29 @@ sources:
 ```
 
 Check the terms for the section and edition used. If the section has no explicit terms, use the
-verified terms of that edition. If research leaves the terms unresolved, record
-`license not stated` and flag the page for review. If known notices conflict, retain both and
+verified terms of that edition. For existing material with unresolved terms, record
+`license not stated` and flag the page for review. A missing license establishes neither
+local authorship nor permission to share adaptations. Confirm authorship before crediting
+original work. If known notices conflict, retain both and
 describe the unresolved permission in the work's `license_note`. Keep noncommercial labels and
 version numbers as supplied.
+
+For a collection with multiple licenses, use a separate work record for each volume.
+Keep the volume notice in `license_note` and use the section's own terms when available.
+Record the local page and its exact LibreTexts source in the
+[source review](active_plans/reports/biochemistry_source_review.md) for unresolved cases.
+The book credits the original authors and identifies where the terms are missing.
+
+In the [Restacker comparison](active_plans/reports/biochemistry_course_licenses.md),
+`Source License` describes the underlying material and `Page License` describes the
+course copy. Follow the source link to verify the license and version before updating
+the citation. If the source column is empty or clipped, check the original section and
+the export for that edition. Keep any conflicting notices visible.
+
+The build rejects explicit ND notices. The repository test also checks documentation,
+source files, media metadata and bundled ZIP contents. Inspect the flagged item, verify
+its terms and replace restricted material before rebuilding. These checks cannot
+establish permission for unlabeled material.
 
 ## Item credits
 
@@ -117,7 +160,7 @@ before and after the comment. Identify the item, its author, and its applicable 
 absolute URLs for license links.
 
 This example records the figure author when its credit gives no separate terms.
-[Gel electrophoresis and SDS-PAGE](../books/biochem/ch05/05.04.md).
+[Gel electrophoresis](../books/biochem/ch05/05.04.md).
 
 ```markdown
 <!-- credit

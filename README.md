@@ -30,7 +30,7 @@ syllabus includes a unit on metabolic pathways, plan to supplement the book for 
 
 1. Browse the unit cards on the book home, then use the chapter and section cards to find a
    topic. For a direct route, look up **buffers** in the subject index and choose
-   **1.2.4.4 How a buffer responds**.
+   **2.4.4 How a buffer responds**.
    [Subject index](https://vosslab.github.io/bp-texts/biochem/back/subject_index/#b)
 2. Use the breadcrumbs to jump to Unit 1 (Proteins), Chapter 2 (Chemistry of Water), or
    Weak Acids and Bases. To assign the full subsection, copy its URL into your slides,

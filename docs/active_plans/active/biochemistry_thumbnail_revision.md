@@ -1,8 +1,9 @@
 # Biochemistry thumbnail revision plan
 
-The full redraw supersedes the pilot and its selective retention plan. All 115 illustrations
-have new geometry across 4 units, 14 chapters and 97 sections. Each page keeps its thumbnail
-path and uses the existing layout. Physical subjects use dimensional views where depth helps
+The full redraw supersedes the pilot and its selective retention plan. The 116 current illustrations
+span 4 units, 14 chapters, 90 sections and 8 illustrated subsections. The
+[Chapter 5 map](../../CHAPTER_5_MAP.md) tracks the regrouped lessons.
+Physical subjects use dimensional views where depth helps
 explain them. Plots and structural diagrams use a planar view.
 
 Browse the final compositions in [gallery.md](../../gallery.md). The
@@ -11,7 +12,7 @@ proof. Use [THUMBNAIL_ART.md](../../THUMBNAIL_ART.md) for drawing and acceptance
 and [credits.md](../../../books/biochem/credits.md#thumbnail-artwork) for sources.
 
 The [sector comparison](../../screenshots/sector_thumbnails.webp) shows how the four
-units and fourteen chapters connect ideas across their lessons. The 97 section views retain
+units and fourteen chapters connect ideas across their lessons. The 98 lesson views retain
 their narrower focus. Inspect the relationship at card size and the main subject at phone size.
 
 The [enzyme surface revision](../../screenshots/enzyme_thumbnails.webp) replaces five
@@ -58,20 +59,20 @@ through the structures, contacts and plots below.
 
 | Chapter | Composition and distinguishing features |
 | --- | --- |
-| [1. Molecules](../../gallery.md#11-molecules-of-life) | Pyramidal ammonia, tetrahedral methane, linear carbon dioxide and bent water compare molecular shapes alongside a salt lattice, a mitochondrion and a model protocell. Formaldehyde keeps its carbonyl double bond. The phospholipid shows the glycerol, phosphate and two ester-linked chains as connectivity, with hydrogens and bond orders omitted. |
-| [2. Water](../../gallery.md#12-chemistry-of-water) | Two enlarged water molecules over a drop show a donor H aligned with an acceptor O. Separate waters orient their oxygens toward a cation. The buffer pair sits inside a conical flask with an open mouth and level liquid surface. The titration uses a planar curve. |
-| [3. Amino acids](../../gallery.md#13-amino-acids-and-peptides) | L-alanyl-L-serine contrasts two side chains around a planar peptide bond. A separate curve shows glycine charge versus pH. A methylene group separates each sulfur from its alpha carbon in cystine. The peptide-plane detail isolates the carbonyl and the C-N bond. |
-| [4. Protein structure](../../gallery.md#14-protein-structure-and-folding) | Crambin shows its atomic envelope, fold and three disulfide bridges beside a helix and an independent contact map. Section views distinguish a right-handed alpha helix, a collagen triple helix, insulin disulfides, a dimer interface and a contact map of a predicted fold. |
-| [5. Purification](../../gallery.md#15-protein-purification) | Two colored bands in a column correspond to successive peaks and collected fractions. A separate conical tube shows a pellet. Section details distinguish access to a porous bead, capture by opposite charges, and capture by an immobilized ligand. |
-| [6. Thermodynamics](../../gallery.md#26-enzyme-thermodynamics) | Catalyzed and uncatalyzed energy profiles share reactant and product levels and compare barrier heights with the net free energy change. Melting ice and a heated gas lifting a piston illustrate changes in energy. |
-| [7. Kinetics](../../gallery.md#27-enzyme-kinetics) | A four-well assay, stopwatch, initial tangent and common sampling time compare three progress curves. The Michaelis-Menten construction places half the limiting initial rate at the Michaelis constant. |
-| [8. Inhibition](../../gallery.md#28-enzyme-inhibition) | [1CHO](https://www.rcsb.org/structure/1CHO) shows ovomucoid bound to chymotrypsin and a detail of Ser195 facing the inhibitor carbonyl. The cleavage detail marks the bond after phenylalanine. Competitive lines share the reciprocal-rate intercept. [6PFK](https://www.rcsb.org/structure/6PFK) locates phosphoglycolate at the chain A/B regulatory pocket. |
-| [9. Allostery](../../gallery.md#29-enzyme-allostery) | [1ZA1](https://www.rcsb.org/structure/1ZA1) shows catalytic tiers and lateral regulatory subunits in ATCase above the shifted ATP and CTP response curves. The heme detail shows bent oxygen bound to iron opposite the proximal histidine. |
-| [10. Carbohydrates](../../gallery.md#310-carbohydrates) | A wheat ear and glucose chair accompany the branched glycan. SNFG symbols trace both arms of a complex N-glycan from the Man3GlcNAc2 core to terminal sialic acids. The section views distinguish a D-glucose Fischer projection, a beta-D-glucopyranose chair, and the alpha(1 to 4) oxygen bridge of maltose. |
-| [11. Nucleic acids](../../gallery.md#311-nucleic-acids) | The oblique B-DNA surface exposes unequal grooves beside a separate RNA hairpin and a G-C base pair. Section details show a deoxyguanosine nucleotide, three G-C contacts, H versus OH at sugar C2', and a continuous stem-loop backbone. |
-| [12. Lipids](../../gallery.md#312-lipids) | A round micelle and curved bilayer compare single-tail and double-tail packing. Tricaprylin has three eight-carbon acyl chains. A cylindrical micelle shows a single layer around its hydrophobic core. |
-| [13. Membranes](../../gallery.md#313-membranes-and-membrane-proteins) | A schematic ion channel spans the cut face of a two-belt nanodisc beside a liposome and transport curves. The sections distinguish a nested bilayer, a phospholipid monolayer around oil, a continuous aqueous channel and inward-open lactose permease. |
-| [14. Signaling](../../gallery.md#414-cell-signaling-and-the-senses) | [1U19](https://www.rcsb.org/structure/1U19) places retinal within the seven rhodopsin spans. A wave marks the incoming light. Other sectors show a taste bud and a neuronal action potential. The GPCR complex places its G protein on the cytoplasmic face. The temperature section depicts TRPV1 observed with capsaicin at 48 degrees Celsius. |
+| [1. Molecules](../../gallery.md#1-molecules-of-life) | Pyramidal ammonia, tetrahedral methane, linear carbon dioxide and bent water compare molecular shapes alongside a salt lattice, a mitochondrion and a model protocell. Formaldehyde keeps its carbonyl double bond. The phospholipid shows the glycerol, phosphate and two ester-linked chains as connectivity, with hydrogens and bond orders omitted. |
+| [2. Water](../../gallery.md#2-chemistry-of-water) | Two enlarged water molecules over a drop show a donor H aligned with an acceptor O. Separate waters orient their oxygens toward a cation. The buffer pair sits inside a conical flask with an open mouth and level liquid surface. The titration uses a planar curve. |
+| [3. Amino acids](../../gallery.md#3-amino-acids-and-peptides) | L-alanyl-L-serine contrasts two side chains around a planar peptide bond. A separate curve shows glycine charge versus pH. A methylene group separates each sulfur from its alpha carbon in cystine. The peptide-plane detail isolates the carbonyl and the C-N bond. |
+| [4. Protein structure](../../gallery.md#4-protein-structure-and-folding) | Crambin shows its atomic envelope, fold and three disulfide bridges beside a helix and an independent contact map. Section views distinguish a right-handed alpha helix, a collagen triple helix, insulin disulfides, a dimer interface and a contact map of a predicted fold. |
+| [5. Purification](../../gallery.md#5-protein-purification) | Two colored bands in a column correspond to successive peaks and collected fractions. A separate conical tube shows a pellet. Section details distinguish access to a porous bead, capture by opposite charges, and capture by an immobilized ligand. |
+| [6. Thermodynamics](../../gallery.md#6-enzyme-thermodynamics) | Catalyzed and uncatalyzed energy profiles share reactant and product levels and compare barrier heights with the net free energy change. Melting ice and a heated gas lifting a piston illustrate changes in energy. |
+| [7. Kinetics](../../gallery.md#7-enzyme-kinetics) | A four-well assay, stopwatch, initial tangent and common sampling time compare three progress curves. The Michaelis-Menten construction places half the limiting initial rate at the Michaelis constant. |
+| [8. Inhibition](../../gallery.md#8-enzyme-inhibition) | [1CHO](https://www.rcsb.org/structure/1CHO) shows ovomucoid bound to chymotrypsin and a detail of Ser195 facing the inhibitor carbonyl. The cleavage detail marks the bond after phenylalanine. Competitive lines share the reciprocal-rate intercept. [6PFK](https://www.rcsb.org/structure/6PFK) locates phosphoglycolate at the chain A/B regulatory pocket. |
+| [9. Allostery](../../gallery.md#9-enzyme-allostery) | [1ZA1](https://www.rcsb.org/structure/1ZA1) shows catalytic tiers and lateral regulatory subunits in ATCase above the shifted ATP and CTP response curves. The heme detail shows bent oxygen bound to iron opposite the proximal histidine. |
+| [10. Carbohydrates](../../gallery.md#10-carbohydrates) | A wheat ear and glucose chair accompany the branched glycan. SNFG symbols trace both arms of a complex N-glycan from the Man3GlcNAc2 core to terminal sialic acids. The section views distinguish a D-glucose Fischer projection, a beta-D-glucopyranose chair, and the alpha(1 to 4) oxygen bridge of maltose. |
+| [11. Nucleic acids](../../gallery.md#11-nucleic-acids) | The oblique B-DNA surface exposes unequal grooves beside a separate RNA hairpin and a G-C base pair. Section details show a deoxyguanosine nucleotide, three G-C contacts, H versus OH at sugar C2', and a continuous stem-loop backbone. |
+| [12. Lipids](../../gallery.md#12-lipids) | A round micelle and curved bilayer compare single-tail and double-tail packing. Tricaprylin has three eight-carbon acyl chains. A cylindrical micelle shows a single layer around its hydrophobic core. |
+| [13. Membranes](../../gallery.md#13-membranes-and-membrane-proteins) | A schematic ion channel spans the cut face of a two-belt nanodisc beside a liposome and transport curves. The sections distinguish a nested bilayer, a phospholipid monolayer around oil, a continuous aqueous channel and inward-open lactose permease. |
+| [14. Signaling](../../gallery.md#14-cell-signaling-and-the-senses) | [1U19](https://www.rcsb.org/structure/1U19) places retinal within the seven rhodopsin spans. A wave marks the incoming light. Other sectors show a taste bud and a neuronal action potential. The GPCR complex places its G protein on the cytoplasmic face. The temperature section depicts TRPV1 observed with capsaicin at 48 degrees Celsius. |
 
 ## DNA correction and redraw
 
@@ -102,8 +103,8 @@ recreate the views. The comparison sheet includes enlarged views for checking ch
 
 | Section | What changed | What to look for at reading size |
 | --- | --- | --- |
-| [5.8](../../../books/biochem/ch05/05.08.md) | Projected ATP from 1ATP and attached a schematic spacer to the ribose on a curved support. | The ligand stands clear of the bead. |
-| [5.10](../../../books/biochem/ch05/05.10.md) | Drew an idealized Ni-NTA site with two histidine rings and four chelator donors. | The two rings converge on one metal center. |
+| [5.3.4](../../../books/biochem/ch05/05.03.04.md) | Projected ATP from 1ATP and attached a schematic spacer to the ribose on a curved support. | The ligand stands clear of the bead. |
+| [5.3.5](../../../books/biochem/ch05/05.03.05.md) | Drew an idealized Ni-NTA site with two histidine rings and four chelator donors. | The two rings converge on one metal center. |
 | [7.5](../../../books/biochem/ch07/07.05.md) | Cut the avidin pocket in 2AVI and overlaid the deposited biotin bonds. | The fused rings and bent tail separate from the pale wall. |
 | [10.6](../../../books/biochem/ch10/10.06.md) | Framed 4XBL around the disaccharide on galectin-1. | A light, two-part ligand lies on a dark, exposed surface. |
 | [13.8](../../../books/biochem/ch13/13.08.md) | Viewed two opposite Kv1.2 pore domains from 3LUT in profile. | Follow the potassium sites along the passage between the two aqueous sides. |

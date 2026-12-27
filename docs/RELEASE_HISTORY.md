@@ -4,6 +4,8 @@
 
 ### Highlights
 
+- Start lesson numbers with the chapter. Buffer Systems is section 2.5 in Unit 1.
+  The cards, breadcrumbs, subject index, and credits use the same numbering.
 - Added 21 local JSmol models in five lessons. Students can rotate a structure, compare
   aligned proteins, inspect membrane components and locate sucrose in its predicted
   binding pocket. [JSmol and PDB imaging](JSMOL_AND_PDB_IMAGING.md).
@@ -12,11 +14,11 @@
 - Added unit-first breadcrumbs and navigation cards with short summaries. Unit and chapter
   cards show square illustrations and links to all the topics below them. The muted purple
   theme uses a distinct accent for each unit.
-- Reviewed previews for 145 numbered pages. Lessons include summaries for 475 inline headings.
+- Reviewed previews for 145 numbered pages. Lessons include summaries for 476 inline headings.
   [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
-- Split sections 1.4.5 and 1.5.1 into four topic pages each, bringing the book to 30 standalone
-  subsections.
-- Expanded the subject index to 213 terms with 345 links. It has 276 heading links and 69 page-top
+- Grouped Chapter 5 into five sections with eleven standalone subsections. The book now
+  has 90 sections and 37 standalone subsections.
+- Expanded the subject index to 218 terms with 353 links. It has 278 heading links and 75 page-top
   links.
 - Replaced four link-only sections and an empty problem page with two lessons and seven Markdown
   practice problems with answers. The pH and buffers lesson includes an animated titration curve.
@@ -24,7 +26,8 @@
   Credits and licenses page identifies the source authors, works, and applicable section and
   item terms, including noncommercial restrictions and unresolved terms.
   [FILE_FORMATS.md](FILE_FORMATS.md).
-- Replaced all 115 unit, chapter, and section thumbnails with original illustrations. The
+- Replaced all 115 unit, chapter, and section thumbnails with original illustrations.
+  The new chromatography column brings the gallery to 116 illustrations. The
   [artwork credits](../books/biochem/credits.md#thumbnail-artwork) identify the structure
   records, chemical models, and lesson examples behind the drawings.
 - Revised the adoption guide with assignable examples and optional Biology Problems homework.
@@ -44,13 +47,16 @@
 
 ### Compatibility notes
 
+- Drop the leading unit number from lesson references in syllabi and slides. This numbering
+  change preserves existing lesson URLs and heading links.
 - Split the former Enzyme Regulation chapter into Chapter 8, Enzyme Inhibition, and Chapter 9,
   Enzyme Allostery, to match Biology Problems. Former Chapters 9-13 become Chapters 10-14.
 - Check existing course and bookmark links by topic. Page and asset URLs now use two digits per
   numeric component, as in `ch07/07.02.03/` and `ch07/07.02.03_assets/`. The subject index links
   to current destinations.
   [../books/biochem/back/subject_index.md](../books/biochem/back/subject_index.md)
-- Use the standalone subsection URLs for topics split from sections 1.4.5 and 1.5.1. The parent
-  sections link to each topic page on their cards. [FILE_FORMATS.md](FILE_FORMATS.md).
+- Use 5.4.2 for reading protein gels. The old 5.5 address now opens the assays overview.
+  See the [Chapter 5 assignment map](CHAPTER_5_MAP.md). Section 4.5 still links to its four
+  standalone topic pages.
 - Biology Problems homework is available as a separate collection. The textbook retains its
   existing Markdown exercises.

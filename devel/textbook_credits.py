@@ -5,6 +5,7 @@ import re
 import html
 import textwrap
 import posixpath
+import urllib.parse
 
 # PIP3 modules
 import yaml
@@ -22,7 +23,12 @@ SOURCE_COMMENT = re.compile(
 	r"|<!--.*?-->",
 	re.MULTILINE | re.DOTALL,
 )
-CC_LICENSE = re.compile(r"CC (BY(?:-NC)?(?:-SA|-ND)?) (1\.0|2\.0|2\.5|3\.0|4\.0)")
+CC_LICENSE = re.compile(r"CC (BY(?:-NC)?(?:-SA)?) (1\.0|2\.0|2\.5|3\.0|4\.0)")
+RESTRICTED_TERMS = re.compile(
+	r"\b(?:BY[\s_\u2010-\u2015-]+(?:NC[\s_\u2010-\u2015-]+)?ND|"
+	r"(?P<term>No[\s_-]?Deriv(?:s|atives|ative Works)?)|may\s+not\s+be\s+sublicensed)\b",
+	re.IGNORECASE,
+)
 WEB_URL = re.compile(r"https?://[^/\s<>?#]+(?:[/?#][^\s<>]*)?")
 
 
@@ -121,6 +127,8 @@ def _license_label(license_name: str) -> str:
 	if match:
 		kind, version = match.groups()
 		label = f"[{license_name}](https://creativecommons.org/licenses/{kind.lower()}/{version}/)"
+	elif license_name == "license not stated":
+		label = "license not stated in the source section"
 	else:
 		label = _markdown_text(license_name)
 	return label
@@ -224,7 +232,14 @@ def on_files(
 	*,
 	config: mkdocs.config.defaults.MkDocsConfig,
 ) -> None:
-	"""Keep sources.yml available to the hook without publishing it as an asset."""
+	"""Reject explicit restrictions before publication and keep registries private."""
+	for file in files:
+		if file.src_uri.endswith((".md", ".svg", ".yml", ".yaml", ".txt", ".html")):
+			notice = RESTRICTED_TERMS.search(html.unescape(urllib.parse.unquote(file.content_string)))
+			if notice:
+				raise mkdocs.exceptions.BuildError(
+					f"{file.src_uri}: {notice[0]!r} restricts reuse. Replace the item and its assets."
+				)
 	for file in files.documentation_pages():
 		book, _, name = file.src_uri.partition("/")
 		if name == "index.md":

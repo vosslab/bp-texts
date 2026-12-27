@@ -12,9 +12,9 @@ import urllib.parse
 import defusedxml.common
 import defusedxml.ElementTree as ET
 import jinja2
-from mkdocs import exceptions
+from mkdocs import exceptions, utils
 from mkdocs.config import defaults
-from mkdocs.structure.files import Files
+from mkdocs.structure.files import File, Files
 from mkdocs.structure import nav
 from mkdocs.structure import pages
 
@@ -52,6 +52,31 @@ class TextbookPage:
 	description: str | None = None
 	thumbnail: str | None = None
 	children: list["TextbookPage"] = dataclasses.field(default_factory=list)
+
+
+#============================================
+def on_files(files: Files, *, config: defaults.MkDocsConfig) -> Files:
+	"""Keep former lesson URLs usable without adding duplicate pages to nav or search."""
+	for source, destination in config.extra.get("lesson_redirects", {}).items():
+		book, _, relative = source.partition("/")
+		target = files.get_file_from_path(destination)
+		if book in ("", ".", "..") or not LESSON.fullmatch(relative):
+			raise exceptions.BuildError(f"Invalid former lesson path: {source}")
+		if not target or not target.is_documentation_page() or not destination.startswith(f"{book}/"):
+			raise exceptions.BuildError(f"Invalid lesson redirect: {source} to {destination}")
+		former = File.generated(config, source, content="")
+		if files.get_file_from_path(source) or files.get_file_from_path(former.dest_uri):
+			raise exceptions.BuildError(f"{source}: redirect would replace an existing page")
+		url = html.escape(utils.get_relative_url(target.url, former.url))
+		content = (
+			'<!doctype html><html lang="en"><meta charset="utf-8"><title>Lesson moved</title>'
+			'<meta name="robots" content="noindex">'
+			f'<noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>'
+			f'<p><a href="{url}">Open the relocated lesson</a></p>'
+			'<script>location.replace(document.links[0].href + location.search + location.hash)</script></html>'
+		)
+		files.append(File.generated(config, former.dest_uri, content=content))
+	return files
 
 
 #============================================

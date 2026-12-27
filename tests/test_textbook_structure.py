@@ -7,7 +7,7 @@ import runpy
 # PIP3 modules
 import jinja2
 import pytest
-from mkdocs import exceptions
+from mkdocs import exceptions, plugins
 from mkdocs.config import defaults
 from mkdocs.structure import files
 from mkdocs.structure import nav
@@ -67,3 +67,30 @@ def test_textbook_structure_rejects_mismatched_chapter_path(tmp_path: pathlib.Pa
 	hook = runpy.run_path(str(HOOK_PATH))["on_env"]
 	with pytest.raises(exceptions.BuildError, match="Invalid textbook page path: sample/ch07/08.01.md"):
 		hook(env, config=config, files=page_files)
+
+
+#============================================
+@pytest.mark.parametrize("directories", [True, False])
+def test_lesson_redirects_follow_build_urls(tmp_path: pathlib.Path, directories: bool) -> None:
+	"""A retired lesson leads to its new location in both site and offline builds."""
+	config = defaults.MkDocsConfig()
+	config.site_dir = str(tmp_path)
+	config.plugins = plugins.PluginCollection()
+	config.use_directory_urls = directories
+	old = "sample/ch05/05.08.md"
+	new = "sample/ch05/05.03.04.md"
+	config.extra = {"lesson_redirects": {old: new}}
+	target = files.File(new, str(tmp_path), str(tmp_path), use_directory_urls=directories)
+	page_files = files.Files([target])
+	hook = runpy.run_path(str(HOOK_PATH))["on_files"]
+	config.plugins.events["files"].append(hook)
+	config.plugins.on_files(page_files, config=config)
+	path = "sample/ch05/05.08/index.html" if directories else "sample/ch05/05.08.html"
+	redirect = page_files.get_file_from_path(path)
+	assert redirect is not None
+	url = "../05.03.04/" if directories else "05.03.04.html"
+	assert f'href="{url}"' in redirect.content_string
+	assert page_files.documentation_pages() == [target]
+	config.extra = {"lesson_redirects": {new: new}}
+	with pytest.raises(exceptions.BuildError, match="replace an existing page"):
+		config.plugins.on_files(page_files, config=config)

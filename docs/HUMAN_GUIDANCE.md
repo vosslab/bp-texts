@@ -14,6 +14,10 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want `/bp-texts/` to be the catalog, with the book at `/bp-texts/biochem/`.
 - I want the textbook to be CC BY 4.0 as much as possible. Credit the authors who wrote the
   material, with the license they gave for that section or edition. Keep unstated terms visible.
+- I want all content in this repository to allow derivatives. Exclude NoDerivatives (ND)
+  material, including individual figures and tables.
+- I want about four or five sections in Chapter 5. Electrophoresis and chromatography each
+  deserve a section of their own.
 - I want to publish with MkDocs Material on GitHub Pages.
 - I prefer the MkDocs site to build with Python tooling alone.
 - The base setup in `~/nsh/PROBLEMS/biology-problems-website/` and `~/nsh/LEGO/nilbc-web/` is a good example.
@@ -40,18 +44,19 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   PDB identifiers may remain in artwork names.
 - I test content locally and publish working content in the editable textbook.
 - I use short book paths such as `/bp-texts/biochem/` and `/bp-texts/genetics/`. Chapter numbers
-  continue across units, and section and subsection numbering restarts within each chapter.
+  continue across units. Sections restart within each chapter and subsections within each section.
 - I want Biology Problems (BPW) to remain an independent homework collection that courses can
   pair with the textbook. Course slides point students to the textbook.
 - Keep textbook exercises in Markdown and each book's source credits and license terms with that book.
 - I want the README to help professors evaluate whether to adopt the textbook. Put setup details in
   developer documentation.
-- I keep biochemistry chapter URLs under stable `ch01` through `ch14` folders. Unit numbers belong
-  in navigation and displayed references. Section filenames retain their chapter numbering.
-  Unit 4 remains provisionally named Other and includes `4.14 Cell Signaling and the Senses`.
+- I want numbering to start with the chapter. Units organize chapters and keep their own labels
+  in navigation. Buffer Systems is section 2.5 in Chapter 2, under Unit 1.
+- I keep biochemistry chapter URLs under stable `ch01` through `ch14` folders. Unit 4 remains
+  provisionally named Other and includes Chapter 14, Cell Signaling and the Senses.
 - I want the textbook and BPW chapters matched as follows: chapters 1-5 cover Proteins, 6-9 cover
-  Enzymes, and 10-13 cover Macromolecules. Enzymes includes 2.8 Enzyme Inhibition and 2.9 Enzyme
-  Allostery. Keep paths padded to two digits and displayed labels unpadded.
+  Enzymes, and 10-13 cover Macromolecules. Chapter 8 covers Enzyme Inhibition and Chapter 9
+  covers Enzyme Allostery. Keep paths padded to two digits and displayed labels unpadded.
 - I want breadcrumbs to start at the unit and show the path to the chapter, section, or
   subsection, with an icon at each level. Use numbers and short topic titles such as
   `Ch 5: Protein Purification`.

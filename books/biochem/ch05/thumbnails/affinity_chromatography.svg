@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title description">
   <title id="title">ATP tethered to an affinity bead</title>
   <desc id="description">ATP extends from the curved face of a porous support. A spacer connects the ribose to the bead, leaving the base and phosphate chain exposed.</desc>
-  <!-- Original illustration for books/biochem/ch05/05.08.md.
+  <!-- Original illustration for books/biochem/ch05/05.03.04.md.
   https://www.rcsb.org/structure/1ATP (wwPDB coordinates, CC0).
   ATP E 355 only. The adenine base is on the left. The spacer at O2' and the resin are schematic.
   The original complex does not contain the support. See the ATP affinity resin example on page 15 of

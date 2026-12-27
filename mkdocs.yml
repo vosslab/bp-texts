@@ -101,23 +101,26 @@ nav:
         - "biochem/ch04/04.08.md"
       - "5 Protein Purification":
         - "biochem/ch05/index.md"
-        - "5.1 Protein Purification":
-          - "biochem/ch05/05.01.md"
-          - "biochem/ch05/05.01.01.md"
-          - "biochem/ch05/05.01.02.md"
-          - "biochem/ch05/05.01.03.md"
-          - "biochem/ch05/05.01.04.md"
-        - "biochem/ch05/05.02.md"
-        - "biochem/ch05/05.03.md"
-        - "biochem/ch05/05.04.md"
-        - "biochem/ch05/05.05.md"
-        - "biochem/ch05/05.06.md"
-        - "biochem/ch05/05.07.md"
-        - "biochem/ch05/05.08.md"
-        - "biochem/ch05/05.09.md"
-        - "biochem/ch05/05.10.md"
-        - "biochem/ch05/05.11.md"
-        - "biochem/ch05/05.12.md"
+        - "biochem/ch05/05.01.md"
+        - "5.2 Sample Preparation and Cell Disruption":
+          - "biochem/ch05/05.02.md"
+          - "biochem/ch05/05.02.01.md"
+        - "5.3 Chromatography":
+          - "biochem/ch05/05.03.md"
+          - "biochem/ch05/05.03.01.md"
+          - "biochem/ch05/05.03.02.md"
+          - "biochem/ch05/05.03.03.md"
+          - "biochem/ch05/05.03.04.md"
+          - "biochem/ch05/05.03.05.md"
+          - "biochem/ch05/05.03.06.md"
+        - "5.4 Gel Electrophoresis":
+          - "biochem/ch05/05.04.md"
+          - "biochem/ch05/05.04.01.md"
+          - "biochem/ch05/05.04.02.md"
+        - "5.5 Protein Quantification and Immunoassays":
+          - "biochem/ch05/05.05.md"
+          - "biochem/ch05/05.05.01.md"
+          - "biochem/ch05/05.05.02.md"
     - "Unit 2. Enzymes":
       - "biochem/unit02/index.md"
       - "6 Enzyme Thermodynamics":
@@ -212,6 +215,20 @@ nav:
     - Back matter:
       - Glossary: "biochem/back/glossary.md"
       - Credits: "biochem/credits.md"
+
+extra:
+  lesson_redirects:
+    biochem/ch05/05.01.01.md: biochem/ch05/05.01.md
+    biochem/ch05/05.01.02.md: biochem/ch05/05.04.01.md
+    biochem/ch05/05.01.03.md: biochem/ch05/05.03.01.md
+    biochem/ch05/05.01.04.md: biochem/ch05/05.02.01.md
+    biochem/ch05/05.06.md: biochem/ch05/05.03.02.md
+    biochem/ch05/05.07.md: biochem/ch05/05.03.03.md
+    biochem/ch05/05.08.md: biochem/ch05/05.03.04.md
+    biochem/ch05/05.09.md: biochem/ch05/05.03.06.md
+    biochem/ch05/05.10.md: biochem/ch05/05.03.05.md
+    biochem/ch05/05.11.md: biochem/ch05/05.05.01.md
+    biochem/ch05/05.12.md: biochem/ch05/05.05.02.md
 
 extra_css:
   - "assets/textbook.css"

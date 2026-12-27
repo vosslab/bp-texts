@@ -1,5 +1,48 @@
 # Biochemistry textbook workstream ledger
 
+## Chapter 5 consolidation on 2026-12-26
+
+The December 25 split grouped the material inside 5.1 into an introduction, gels,
+chromatography and sample preparation. It left twelve sections in Chapter 5. The
+[assignment map](../../CHAPTER_5_MAP.md) covers the whole chapter, including the four
+former 5.1 subsections. It also records the different reading order for Lecture 04B-H.
+
+- The five sections follow a sample from the initial purification strategy to the final
+  assays. Chromatography and gel electrophoresis each have their own section. The fifth
+  section ties assay results to yield and specific activity with a worked example.
+- Compared the 16 earlier lesson files with the revised pages. All 62 Markdown images,
+  19 item credit blocks and 62 heading IDs survive at their mapped destinations.
+  The introduction and 5.1 shared one source, now cited once on the combined page.
+- Checked the 353 subject-index links and the numbering, breadcrumbs and search entries
+  for 141 pages below units. In each strict build, checked 4,205 local references and
+  517 fragments from Chapter 5, back matter and credits. Chromium followed all eleven
+  retired URLs and the old 5.5 isoelectric focusing link to the lesson in 5.4.2.
+- Compared phone and laptop screenshots at baseline, after grouping the cards, after
+  revising the titles and after tightening the previews. The first card is the first
+  lesson link. The laptop now fits the whole chapter list. Both widths retained the
+  original type size and had no horizontal overflow.
+
+| Viewport | First card and link, all passes | Complete cards, baseline to final | Persistent navigation |
+| --- | --- | --- | --- |
+| 390 x 844 | 274 px (32%) | 3 / 3 / 3 / 3 | 5.7% |
+| 1366 x 768 | 220 px (29%) | 8 / 5 / 5 / 5 | 21.1% to 21.0% |
+
+## Chapter numbering on 2026-12-26
+
+- Units organize chapters. The lesson number comes from its path, so Buffer Systems is
+  [2.5](../../../books/biochem/ch02/02.05.md) in Unit 1. Existing lesson URLs and heading
+  IDs still work. Source figures and exercises retain their own identifiers.
+- Checked the titles, breadcrumbs and search entries for 141 pages, all 407 renumbered
+  headings, 345 subject-index links and the 14 chapter links into the artwork gallery.
+- Compared the earlier labels with three passes shortening chapter, section and subsection
+  labels in turn. On the Chapter 2 page the first card title is also the first lesson link.
+  The shorter numbers fit the existing layout at both sizes.
+
+| Viewport | First card and link | Complete cards | Persistent navigation |
+| --- | --- | --- | --- |
+| 390 x 844 | 274 px (32%) | 3 | 5.7% |
+| 1366 x 768 | 220 px (29%) | 6 | 21.1% |
+
 ## Local fork cleanup on 2026-12-25
 
 - Removed 15 broken Biology Problems embeds and the HTML snippets, JavaScript, and CSS that
@@ -27,7 +70,7 @@
   The final correction restores the source for 6SDZ and corrects the HET-s model links. The
   optional LibreTexts importer records the license origin, such as a PDF footer, in the same credit
   comment as the source.
-- Sections 1.4.5 and 1.5.1 each have four topic pages. The split preserved 96 figures, summaries,
+- Sections 4.5 and 5.1 originally had four topic pages each. The split preserved 96 figures, summaries,
   and learning goals. Both builds preserved all 32 saved fragments. In desktop Chromium, two
   sample bookmarks highlighted their corresponding topic links.
 - The book home, 145 numbered pages, and 475 inline headings have summaries. The inline headings
@@ -40,8 +83,8 @@
 - The final credits check found 841 records and 1,167 links, counting each destination once per
   page, with zero mismatches. The original external destinations were retained, with four
   damaged URLs repaired.
-- Editorial follow-up for 1.5.1.2. The isoelectric focusing paragraph gives pH below the pI for
-  both cases. The negatively charged case requires pH above the pI.
+- The Chapter 5 consolidation resolved the isoelectric focusing correction in 5.4.1.
+  Proteins have a net negative charge above their pI.
 - One helper ran `git status --short` in violation of the owner-only Git instruction. No staging,
   commit, or publication occurred.
 
@@ -92,7 +135,7 @@ matches between Markdown and HTML.
 Students can follow the unit, chapter, section, and subsection hierarchy or go straight to the
 subject index. Simple numbered lists appear at contents headings. The theme uses the MkDocs
 navigation tree for the links and the native table of contents for headings within each page.
-Section 1.2.4 also links from its text to the worked examples in 1.2.4.4 and their practice
+Section 2.4 also links from its text to the worked examples in 2.4.4 and their practice
 problems. The destination page shows its summary and, for units, chapters, and sections,
 its square thumbnail.
 
@@ -100,8 +143,8 @@ its square thumbnail.
   headings and 345 links, including 277 direct heading links and 68 links to page tops.
 - All 137 unit, chapter, section, and standalone subsection pages have topic-only
   `short_title` metadata. Breadcrumbs add numbers automatically, for example `Unit 1: Proteins`,
-  `Ch 5: Protein Purification`, and `1.5.8: Affinity Chromatography`. Page headings retain
-  their full titles.
+  `Ch 5: Protein Purification`, `5.3: Chromatography`, and `5.3.4: Affinity Chromatography`.
+  Page headings retain their full titles.
 
 ### Source ownership
 
@@ -116,7 +159,7 @@ its square thumbnail.
 ### Earlier layout verification
 
 - Specification, quality, and independent integration reviews passed after the index corrections.
-  The integration review checked the chapter 5 breadcrumb, the full path to subsection 1.2.4.4,
+  The integration review checked the chapter 5 breadcrumb, the full path to subsection 2.4.4,
   and all 345 index destinations in both builds.
 - The strict MkDocs build, the production Pages build, and the local file-URL build passed. The
   verifier checked 154 HTML files in each of the production and local builds, including 31,802

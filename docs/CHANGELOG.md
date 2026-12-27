@@ -3,10 +3,19 @@
 ## 2026-12-26
 
 ### Additions and New Features
+- Added a [chromatography column](../books/biochem/ch05/thumbnails/chromatography_column.svg)
+  for 5.3 and moved the centrifuge tube to 5.2.1. The gallery now contains 116 illustrations.
 - Added a [single-page artwork gallery](gallery.md) linking every unit, chapter and section
   thumbnail to its source SVG and textbook page, with a contact sheet for comparison.
 
 ### Behavior or Interface Changes
+- Consolidated Chapter 5 from twelve sections to five with eleven standalone subsections.
+  Added a [reading and assignment guide](CHAPTER_5_MAP.md), updated navigation, the subject
+  index, credits, source review and illustrated gallery, and preserved the eleven retired
+  lesson addresses in both web and offline builds. Reading gels moved from 5.5 to 5.4.2.
+- Started lesson numbers at the chapter across headings, navigation, credits, the subject index,
+  and the artwork gallery. Buffer Systems is now section 2.5. Kept unit labels in navigation,
+  preserved lesson URLs and heading links, and updated the instructor and author guides.
 - Composed the 18 unit and chapter overviews with [overlapping sectors](screenshots/sector_thumbnails.webp)
   to show related lesson topics together. Preserved the 97 individual section drawings.
 - Expanded the 4 unit and 14 chapter illustrations to connect related concepts at card and
@@ -23,6 +32,23 @@
   topology, and ligand binding to make the distinguishing features visible at thumbnail size.
 
 ### Fixes and Maintenance
+- Recorded the source licenses directly in three OpenStax and four Wong lesson citations.
+  All 45 verified Restacker CC entries now have explicit section licenses. Clarified the
+  source of version 4.0 for six Jakubowski adaptations in the book credits.
+- Matched the [151 Restacker pages](active_plans/reports/biochemistry_course_licenses.md)
+  against the current book and checked all 45 clipped CC entries against source records.
+  Documented where source and course licenses differ, including the version for Wong's text.
+- Credited Neil Voss for 6.2, identified the terms for six imported outlines and recorded
+  the separate volume notices for Jakubowski and Flatt. Linked each unresolved lesson to
+  its source in the [biochemistry source review](active_plans/reports/biochemistry_source_review.md).
+- Replaced six figures with restricted or permission-only credits with explanations,
+  comparisons and links in Chapters 4, 11, 13 and 14. Replaced a quoted lecture and an
+  orphaned photo caption in 11.5 with an explanation of Smith and Wilcox's experiment.
+  Specified CC BY 4.0 for Figures 10.4.1 and 12.8.25.
+- Distinguished the two externally hosted simulations from bundled material and repaired
+  the links for the aquaporin simulation and the MFS transporter article.
+- Corrected the sign of protein charge above the isoelectric point in 5.4.1 and repaired
+  transcription errors in the cell disruption and HPLC lessons.
 - Scoped enzyme rendering to the gradients beside the molecular silhouette so it preserves
   independent color definitions for inset illustrations.
 - Added type annotations to the thumbnail renderers and page hook. Switched SVG parsing to
@@ -36,7 +62,14 @@
   including 1BNA, alongside the other scientific sources.
   [Artwork credits](../books/biochem/credits.md#thumbnail-artwork)
 
+### Removals and Deprecations
+- Removed two NoDerivatives lipoprotein items from 13.2 and the TREK-1 anesthetic example
+  from 13.8, including the three WebP files, dependent text and credits. Kept both sections
+  and aligned the remaining HDL description with its illustration.
+
 ### Developer Tests and Notes
+- Added checks for explicit NoDerivatives notices in the book build and repository tests.
+  Documented the policy in [FILE_FORMATS.md](FILE_FORMATS.md).
 - Focused thumbnail review on scientific meaning, visibility at reading size and accessible
   delivery. Recorded the [rendering steps](THUMBNAIL_ART.md#binding-and-transport-views)
   and the decisions for each illustration in the
@@ -97,7 +130,7 @@
 - Added simple numbered links at contents headings and used the native MkDocs table of contents
   for headings within pages. Breadcrumbs combine numbered prefixes with topic-only short titles
   on all 145 numbered pages.
-- Split 1.4.5 Analyses of Protein Structure and 1.5.1 Protein Purification into four topic pages
+- Split 4.5 Analyses of Protein Structure and 5.1 Protein Purification into four topic pages
   each, preserving 96 figures, summaries, and learning goals. Saved fragments for 32 moved
   headings now highlight the corresponding topic link in the parent contents list.
 - Added `.bp-subsummary` paragraphs beneath numbered and unnumbered subsection headings,
@@ -142,8 +175,8 @@
 - Reworded six subject-index labels with slashes so they pass the Markdown link path check.
 - Refined subject-index links for protein structure, epitopes, matter, and the periodic table so
   they open the relevant discussion, exercise, or figure.
-- Corrected the salting-out explanation in section 1.4.7.9, updated the review ledger and saved a local proofreading list.
-- Corrected the acid dissociation expression in section 1.2.4.
+- Corrected the salting-out explanation in section 4.7.9, updated the review ledger and saved a local proofreading list.
+- Corrected the acid dissociation expression in section 2.4.
 - Restored the sequencing exercise, the enzyme class table and the Hofmeister comparison as editable text.
 - Reassembled protein figure captions and fatty acid labels, and replaced a clipped lipid panel with the original molecular models.
 - Cleaned up source links and stray PDF references, and corrected scientific notation in the earlier subsection previews.
