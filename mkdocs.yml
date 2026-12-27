@@ -231,6 +231,7 @@ extra:
     biochem/ch05/05.12.md: biochem/ch05/05.05.02.md
 
 extra_css:
+  - "assets/textbook-navigation.css"
   - "assets/textbook.css"
 
 extra_javascript:

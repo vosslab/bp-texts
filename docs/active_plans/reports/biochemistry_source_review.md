@@ -2,17 +2,18 @@
 
 The [section-by-section Restacker comparison](biochemistry_course_licenses.md) links the
 151 course pages to this edition and separates source terms from course page notices.
-Each of the 45 rows with a clipped Creative Commons source label has a verified
-`sources[].license` in the corresponding lesson. A dash in the source column
-requires a separate check.
+Of the 45 clipped Creative Commons rows, 32 still supply the cited section and 13 now
+point to lessons adapted directly from the authors' PDF. A dash in the original source
+column requires a separate check.
 
 71 local pages have at least one source with unstated terms (73 source records).
 Of these, 69 trace to course copies labeled CC BY-SA 4.0. The course lists
 [10.3](../../../books/biochem/ch10/10.03.md) as "Not set" and the earlier course page
 for [9.2](../../../books/biochem/ch09/09.02.md) has retired. Across these 71 pages,
 70 cite named authors and one cites an unsigned worksheet.
-Separately, 36 pages cite material with stated noncommercial terms. These include
-13 adaptations of *Biochemistry Free and Easy* with conflicting notices.
+Separately, 36 pages cite material with stated noncommercial terms. Of these, 25 use
+*Biochemistry Free For All*. Thirteen draw on the authors' CC BY-NC PDF and twelve on
+sections carrying CC BY-NC-SA 4.0.
 
 Counts come from page front matter and the [works registry](../../../books/biochem/sources.yml),
 using a section's terms where the source record specifies them. The lists cover page-level sources
@@ -193,11 +194,22 @@ and a parent work credit. Four Chapter 14 pages also credit CC BY 4.0 articles s
 These 36 pages have a source citation marked noncommercial. The group notes distinguish
 the terms on the adapted sections from those on the original works.
 
-### Kevin Ahern, Indira Rajagopal, and Taralyn Tan, *Biochemistry Free For All* (12)
+[Oregon State](https://biochem.oregonstate.edu/undergraduate/educational-resources)
+distributes the authors' PDFs. The book credits use the license on the specific source
+section adapted here. [Creative Commons explains that its licenses are nonexclusive](https://creativecommons.org/faq/#can-i-enter-into-separate-or-supplemental-agreements-with-users-of-my-work).
+A reservation of rights in a PDF alone does not establish a conflict with a grant for
+another edition. The records document the published notices. They do not establish what
+arrangements the authors made with the platform. Check third-party images individually.
 
-The adapted sections state CC BY-NC-SA 4.0. The original PDF lists CC BY-NC without a version
-alongside an all-rights-reserved line. Its foreword allows adaptation for free educational purposes.
-[Original copyright page](https://lib.haui.edu.vn/Trailer/Biochemistry%20Free%20For%20All%201%203_%20Kevin%20Ahern_Oregon%20State%20University_2018.T.pdf#page=7)
+### Free For All adapted sections (12)
+
+The [LibreTexts edition](https://bio.libretexts.org/Bookshelves/Biochemistry/Book%3A_Biochemistry_Free_For_All_%28Ahern_Rajagopal_and_Tan%29)
+labels the adapted sections CC BY-NC-SA 4.0. The authors' 2018 PDF is book version 1.3.
+It lists CC BY-NC without a license version alongside "All rights reserved."
+The [foreword on PDF page 4](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=4)
+expressly allows adaptation for free educational purposes and excludes use for profit
+or with a required fee. The [copyright page](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=7)
+directs readers to the appendix for image licenses and credits.
 
 [ch02/02.03.md](../../../books/biochem/ch02/02.03.md),
 [ch04/04.02.md](../../../books/biochem/ch04/04.02.md),
@@ -212,26 +224,37 @@ alongside an all-rights-reserved line. Its foreword allows adaptation for free e
 [ch13/13.01.md](../../../books/biochem/ch13/13.01.md),
 [ch13/13.04.md](../../../books/biochem/ch13/13.04.md).
 
-### Kevin Ahern and Indira Rajagopal, *Biochemistry Free and Easy* (13)
+### Free For All original PDF (13)
 
-The adapted sections state CC BY-NC-SA 4.0. The author's standalone PDF says all rights reserved.
-[Author's materials](https://kevingahern.com/biochemistry-resources/)
+Kevin Ahern, Indira Rajagopal and Taralyn Tan, *Biochemistry Free For All* (2018),
+version 1.3. The local file `LOCAL_ONLY/Biochemistry_Free_for_All_1.3_compressed.pdf`
+matches Oregon State's download. The numbers below count from the PDF cover.
+The authors specify CC BY-NC without a numbered license version. These lessons retell
+the source material with revised explanations, worked examples and captions.
+The [image appendix](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=1124)
+on PDF pages 1124-1127 identifies separate terms for illustrations. The 27 figures
+include 23 extracted from the PDF and four matching gel images already in 5.4.
 
-| Local page | LibreTexts adaptation with conflicting original terms |
-| --- | --- |
-| [5.2](../../../books/biochem/ch05/05.02.md) | [Section 9.1](https://bio.libretexts.org/@go/page/3072) |
-| [5.3.2](../../../books/biochem/ch05/05.03.02.md) | [Section 9.4](https://bio.libretexts.org/@go/page/3075) |
-| [5.3.3](../../../books/biochem/ch05/05.03.03.md) | [Section 9.3](https://bio.libretexts.org/@go/page/3074) |
-| [5.3.4](../../../books/biochem/ch05/05.03.04.md) | [Section 9.5](https://bio.libretexts.org/@go/page/3076) |
-| [5.3.5](../../../books/biochem/ch05/05.03.05.md) | [Section 9.7](https://bio.libretexts.org/@go/page/3084) |
-| [5.3.6](../../../books/biochem/ch05/05.03.06.md) | [Section 9.6](https://bio.libretexts.org/@go/page/3083) |
-| [5.3](../../../books/biochem/ch05/05.03.md) | [Section 9.2](https://bio.libretexts.org/@go/page/3073) |
-| [5.4.2](../../../books/biochem/ch05/05.04.02.md) | [Section 9.8](https://bio.libretexts.org/@go/page/3085) |
-| [14.1](../../../books/biochem/ch14/14.01.md) | [Section 8.1](https://bio.libretexts.org/@go/page/3066) |
-| [14.2](../../../books/biochem/ch14/14.02.md) | [Section 8.2](https://bio.libretexts.org/@go/page/3067) |
-| [14.3](../../../books/biochem/ch14/14.03.md) | [Section 8.3](https://bio.libretexts.org/@go/page/3068) |
-| [14.4](../../../books/biochem/ch14/14.04.md) | [Section 8.4](https://bio.libretexts.org/@go/page/3069) |
-| [14.5](../../../books/biochem/ch14/14.05.md) | [Section 8.5](https://bio.libretexts.org/@go/page/3070) |
+| Local page | Topic in the PDF | PDF pages |
+| --- | --- | --- |
+| [5.2](../../../books/biochem/ch05/05.02.md) | Breaking cells open | [858-860](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=858) |
+| [5.3](../../../books/biochem/ch05/05.03.md) | Fractionation and column chromatography | [860-861](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=860) |
+| [5.3.2](../../../books/biochem/ch05/05.03.02.md) | Size exclusion | [862-863](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=862) |
+| [5.3.3](../../../books/biochem/ch05/05.03.03.md) | Ion exchange chromatography | [861-862](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=861) |
+| [5.3.4](../../../books/biochem/ch05/05.03.04.md) | Affinity chromatography | [863-864](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=863) |
+| [5.3.5](../../../books/biochem/ch05/05.03.05.md) | Histidine tagging | [864-865](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=864) |
+| [5.3.6](../../../books/biochem/ch05/05.03.06.md) | High performance liquid chromatography | [865-866](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=865) |
+| [5.4.2](../../../books/biochem/ch05/05.04.02.md) | Gel electrophoresis and protein profiles | [866-872](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=866) |
+| [14.1](../../../books/biochem/ch14/14.01.md) | Signaling, cellular communication and signal properties | [829-832](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=829) |
+| [14.2](../../../books/biochem/ch14/14.02.md) | Ligand-gated ion channel receptors and neuromuscular signaling | [831-833](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=831) |
+| [14.3](../../../books/biochem/ch14/14.03.md) | Nuclear hormone receptors and the glucocorticoid receptor | [833-836](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=833) |
+| [14.4](../../../books/biochem/ch14/14.04.md) | G-protein coupled receptors, enzyme activation and signal termination | [837-844](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=837) |
+| [14.5](../../../books/biochem/ch14/14.05.md) | Receptor tyrosine kinases, insulin and EGF signaling | [844-853](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=844) |
+
+These 13 lessons previously used *Biochemistry Free and Easy*. The former source pages
+remain in the [historical comparison](biochemistry_course_licenses.md). The 3.0 PDF of that
+book retained version 2.0 copyright notices. Its separate image terms applied to the
+individual images. No lesson now uses that edition as its source.
 
 ### Henry Jakubowski, *Biochemistry Online: An Approach Based on Chemical Logic* (6)
 

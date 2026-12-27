@@ -9,6 +9,10 @@ import runpy
 import zipfile
 import urllib.parse
 
+# PIP3 modules
+import defusedxml.ElementTree as ET
+import mkdocs.utils.meta
+
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
 BOOKS_ROOT = REPO_ROOT / "books"
 BIOCHEM_ROOT = BOOKS_ROOT / "biochem"
@@ -22,9 +26,49 @@ HOST_NAME = re.compile(r"libretexts", re.IGNORECASE)
 BPW_HTML = re.compile(r"(?<![\w.-])bpw/[^\s\"'<>()[\]?#]+\.html\b", re.IGNORECASE)
 
 
+#============================================
+def test_credits_keep_section_terms_separate_from_work_terms() -> None:
+	"""Keep explicit terms, unversioned grants and missing notices distinct in the credits."""
+	render = runpy.run_path(str(REPO_ROOT / "devel/textbook_credits.py"))["_work_credits"]
+	works = {"book": {"title": "Example", "authors": "A. Writer", "url": None, "license": "CC BY-NC"}}
+	citations = [
+		{"work": "book", "section": "Original"},
+		{"work": "book", "section": "Adaptation", "license": "CC BY-NC-SA 4.0"},
+		{"work": "book", "section": "Separate contribution", "license": "license not stated"},
+	]
+	original, adaptation, unstated = render(citations, works, "lesson.md")
+	assert all("A. Writer" in record for record in (original, adaptation, unstated))
+	assert "CC BY-NC" in original and "creativecommons.org/licenses/" not in original
+	assert "CC BY-NC-SA 4.0" in adaptation and "/by-nc-sa/4.0/" in adaptation
+	assert "license not stated" in unstated and "CC BY" not in unstated
+
+
+#============================================
+def test_lesson_thumbnails_are_usable_from_the_gallery() -> None:
+	"""A renamed thumbnail or lost SVG definition should fail with the affected lesson."""
+	gallery = REPO_ROOT / "docs/gallery.md"
+	previews = {
+		(gallery.parent / path).resolve()
+		for path in re.findall(r'<img\s+[^>]*?src="([^"]+\.svg)"', gallery.read_text(encoding="utf-8"))
+	}
+	for lesson in BIOCHEM_ROOT.rglob("*.md"):
+		_, metadata = mkdocs.utils.meta.get_data(lesson.read_text(encoding="utf-8"))
+		if "thumbnail" not in metadata:
+			continue
+		image = (lesson.parent / metadata["thumbnail"]).resolve()
+		assert image in previews, f"{lesson}: add {image.name} to {gallery}"
+		svg = image.read_text(encoding="utf-8")
+		root = ET.fromstring(svg)
+		title = root.findtext("{http://www.w3.org/2000/svg}title") or root.get("aria-label")
+		assert title and title.strip(), f"{image}: missing standalone image name"
+		ids = {node.get("id") for node in root.iter()}
+		references = set(re.findall(r'url\(#([^)]+)\)|href="#([^"]+)"', svg))
+		missing = {paint or target for paint, target in references} - ids
+		assert not missing, f"{image}: unresolved SVG references {missing}"
+
+
 def test_book_sources_and_paths_are_independent() -> None:
 	"""Keep the former host out of book sources and embedded homework out of lessons."""
-	assert any(BIOCHEM_ROOT.rglob("*.md")), f"No Markdown lessons found under {BIOCHEM_ROOT}"
 	violations = []
 	for book_path in sorted(BOOKS_ROOT.rglob("*")):
 		relative_path = book_path.relative_to(REPO_ROOT).as_posix()

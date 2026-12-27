@@ -53,4 +53,7 @@ Use the right column for new links. The old numbers below refer to the twelve-se
 
 **Update old 5.5 assignments to 5.4.2.** The 5.5 address now opens the assay overview.
 Saved links to gel headings on that page point to matching topics in 5.4.2. The eleven retired
-page addresses forward to the corresponding lessons. Figures keep their source numbers.
+page addresses forward to the corresponding lessons. For figures adapted from
+*Biochemistry Free For All* 1.3, use the source numbers in the
+[lesson credits](../books/biochem/credits.md). The [source review](active_plans/reports/biochemistry_source_review.md#free-for-all-original-pdf-13)
+lists the PDF pages for each replacement lesson.

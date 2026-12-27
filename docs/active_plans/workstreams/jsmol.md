@@ -1,7 +1,7 @@
 # Molecular views in the textbook
 
 This work completes model viewing for the local coordinates identified in
-[fix_the_repo.md](../fix_the_repo.md). A student can open a structure from a figure, explore it
+[the textbook plan](../active/student_first_independent_textbook.md#m4-independent-reading-and-models). A student can open a structure from a figure, explore it
 and return to that exact place in the lesson. The ordinary reading path needs no molecular
 runtime. The book retains downloads and the original views used by iCn3D exercises.
 
@@ -35,7 +35,7 @@ runtime. The book retains downloads and the original views used by iCn3D exercis
 
 ## Local verification
 
-The clean preview follows the [historical page handoff](student_first.md#retire-the-historical-pages).
+The clean preview follows the [historical page record](student_first.md#historical-pages).
 It builds with strict link checking. Its 176 HTML documents include 21 viewer pages.
 Each viewer uses one PDB request across its scenes. Chromium rendered all 51 scenes under
 `/bp-texts/` with off-site requests blocked. The check included nonempty canvases and
@@ -45,5 +45,7 @@ and 18 atoms from three residues.
 
 Checked the taste lesson and viewer at 320, 375, 768 and 1160 CSS pixels and with 200% text.
 The [guide](../../JSMOL_AND_PDB_IMAGING.md) includes the built screenshot, reproduction
-commands, and the runtime update procedure. Public deployment and the original iCn3D
-downloads on the deployed site remain with the owner.
+commands, and the runtime update procedure. The [download test](../../../tests/playwright/molecular_viewer.spec.ts)
+opens the local lesson, downloads both the TAS1R3 PDB and its saved view, and checks
+the selected atom against the ligand coordinates. This verifies the pair locally.
+It makes no claim about playback in the external iCn3D application.

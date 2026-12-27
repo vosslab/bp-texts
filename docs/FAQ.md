@@ -25,10 +25,13 @@ Use these answers when assigning or adapting a section of Upper-Level Introducto
   Unit 1 groups the protein chapters. Its number appears separately in the breadcrumb.
   For a specific subsection, use its full number, such as 2.5.2 for Biological Buffering Agents.
 - **Why is a figure number different from the section number?** Captions can retain their source
-  numbers. For example, subsection 5.3.4 shows a figure labeled 9.5.1 from the original material.
-  Use subsection 5.3.4 and its published link in your assignment. Use the caption and the
-  section's entry on the credits page to identify the original figure.
-  [Affinity chromatography](https://vosslab.github.io/bp-texts/biochem/ch05/05.03.04/)
+  numbers. For example, [5.4 Gel Electrophoresis](https://vosslab.github.io/bp-texts/biochem/ch05/05.04/)
+  labels the two-dimensional gel as Figure 8.20. Assign section 5.4 and use the figure
+  number to find the image credit under that section.
+- **Why does *Biochemistry Free For All* have two license labels?** Thirteen lessons
+  use the authors' version 1.3 PDF, which states CC BY-NC. Twelve use previously adapted
+  sections carrying CC BY-NC-SA 4.0. The [source review](active_plans/reports/biochemistry_source_review.md#sources-with-noncommercial-terms)
+  lists the lessons by edition. Individual figures have separate credits.
 - **Where do I check the terms for a figure or exercise?** Open Credits and licenses and look
   under Sources by page for the chapter or section. Check the item credit for terms that can
   differ from the lesson text. Some sources carry noncommercial terms specific to a section or

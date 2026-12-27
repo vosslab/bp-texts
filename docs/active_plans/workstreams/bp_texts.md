@@ -1,5 +1,8 @@
 # Biochemistry textbook workstream ledger
 
+These dated results describe earlier builds. Use the [current milestones and local checks](../active/student_first_independent_textbook.md)
+for new work.
+
 ## Chapter 5 consolidation on 2026-12-26
 
 The December 25 split grouped the material inside 5.1 into an introduction, gels,
@@ -123,7 +126,7 @@ retained assets. Numbers that appeared as separate images are now text.
 | README and faculty review | Accepted | All 10 README links returned HTTP 200. The editorial estimate for faculty adoption rose from 43/100 to 94/100. Concrete sample lessons made the largest difference. |
 | Site integration | Accepted | Python-only strict and production builds passed with `source source_me.sh && python3 -m mkdocs build --strict` and `./devel/build_github_pages.sh` without Node on PATH. Checks covered 153 navigation entries, 154 HTML files including 404, 28,495 internal links, and 729 breadcrumb links. |
 | Test integration | Accepted | Pytest used temporary filesystem discovery to avoid Git. Results were 3,729 passed and one empty parametrization skipped. The missing-include negative check detected both paths. |
-| Proofreading review | Review lead | 134 of 1,332 eligible PDF pages had under 75 percent seven-word phrase matches. Review tables, images, and edits using `LOCAL_ONLY/biochemistry-import-review/proofreading.tsv`. |
+| Proofreading review | Review lead | 134 of 1,332 eligible PDF pages had under 75 percent seven-word phrase matches. Review tables, images, and edits using `LOCAL_ONLY/extracted/biochemistry-import-review/proofreading.tsv`. |
 | Browser and deployment | Not performed | The local build was verified. No browser review, push, or deployment was performed. The owner manually installs the root workflow. |
 
 The specification, quality and integration reviews passed. The proofreading list includes
@@ -184,9 +187,9 @@ its square thumbnail.
 
 - The source recovery agent checked 138 pages after finding that the PDF import omitted web
   descriptions from the overview. The comparison records 81 recovered LibreTexts descriptions
-  and 57 gaps. See `LOCAL_ONLY/student-sources/comparison.html`,
-  `LOCAL_ONLY/student-sources/libretexts_summaries.json`, and
-  `LOCAL_ONLY/student-sources/libretexts_summary_gaps.json`.
+  and 57 gaps. See `LOCAL_ONLY/extracted/student-sources/comparison.html`,
+  `LOCAL_ONLY/extracted/student-sources/libretexts_summaries.json`, and
+  `LOCAL_ONLY/extracted/student-sources/libretexts_summary_gaps.json`.
 - Five pairs of artwork and editorial agents covered chapters 1-3, 4-5, 6-9, 10-12, and 13-14 in
   parallel. The corresponding artwork slices included unit 1 with chapters 1-3, unit 2 with
   chapters 6-9, unit 3 with chapters 10-12, and unit 4 with chapters 13-14.

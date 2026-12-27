@@ -26,11 +26,13 @@ metadata to the templates in `textbook_pages`, keyed by source path.
   to its home. The catalog remains in the sidebar.
 - [overrides/partials/textbook-cards.html](../overrides/partials/textbook-cards.html) renders
   direct children in navigation order. Unit and chapter cards include images and links to
-  every child of the card's page. Section and subsection cards use titles and descriptions.
+  every child of the card's page. Section cards reuse the lesson thumbnail inside the
+  title link. Subsection cards keep the level icon. Both include the lesson description.
 - [overrides/partials/path.html](../overrides/partials/path.html) renders the unit-first trail
   for chapter, section, and subsection pages.
-- [books/assets/textbook.css](../books/assets/textbook.css) controls the card layout, the
-  unit accents, and the light and dark presentation. [REPO_COLOR_PALETTE.md](REPO_COLOR_PALETTE.md).
+- [textbook-navigation.css](../books/assets/textbook-navigation.css) lays out the cards and
+  breadcrumbs. [textbook.css](../books/assets/textbook.css) supplies unit accents, light and
+  dark themes, print styles and focus indicators. [REPO_COLOR_PALETTE.md](REPO_COLOR_PALETTE.md).
 
 The sidebar uses the same navigation tree. Material's page table of contents links to headings on
 the current page. The [subject_index.md](../books/biochem/back/subject_index.md) offers another

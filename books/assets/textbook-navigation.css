@@ -1,0 +1,239 @@
+/* Contents cards */
+.md-typeset .bp-cards {
+	display: grid;
+	/* At most two columns, with room for each card's title and description. */
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, max(13rem, 40%)), 1fr));
+	align-items: start;
+	gap: 0.4rem 0.85rem;
+	margin-block: 0.35rem;
+}
+
+@media screen and (max-width: 30em) {
+	.md-typeset .bp-cards {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.md-typeset .bp-card {
+	--bp-card-icon-size: 1.2rem;
+
+	min-inline-size: 0;
+	display: grid;
+	gap: 0.12rem;
+	padding-block: 0.25rem 0;
+	border-block-start: 1px solid var(--bp-line);
+}
+
+.md-typeset .bp-card > h2,
+.md-typeset .bp-card > p {
+	margin: 0;
+}
+
+.md-typeset .bp-card > h2 {
+	font-size: 1rem;
+	font-weight: 750;
+	line-height: 1.24;
+	overflow-wrap: anywhere;
+}
+
+.md-typeset .bp-card h2 > a {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	align-items: start;
+	gap: 0.3rem;
+	padding-block: 0.09rem;
+	color: var(--bp-accent);
+}
+
+.bp-card__icon,
+.bp-path__icon {
+	display: inline-grid;
+	place-items: center;
+	color: var(--bp-accent);
+}
+
+.bp-card__icon {
+	inline-size: var(--bp-card-icon-size);
+	block-size: var(--bp-card-icon-size);
+}
+
+.bp-card__icon > svg,
+.bp-path__icon > svg {
+	inline-size: 100%;
+	block-size: 100%;
+	fill: currentColor;
+}
+
+.md-typeset .bp-card > p {
+	color: var(--bp-muted);
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+}
+
+.md-typeset .bp-card--illustrated {
+	grid-template-columns: minmax(0, 1fr) min(24%, 3.6rem);
+	gap: 0.25rem 0.45rem;
+	padding: 0.4rem;
+	border: 1px solid var(--bp-line);
+	border-block-start: 0.18rem solid var(--bp-accent);
+	border-radius: var(--bp-radius);
+	background: var(--bp-surface);
+}
+
+.md-typeset .bp-card--illustrated > h2 {
+	align-self: center;
+	font-size: clamp(1.07rem, 1rem + 0.35vw, 1.25rem);
+}
+
+.md-typeset .bp-card__image {
+	inline-size: 100%;
+	block-size: auto;
+	align-self: start;
+	background: var(--bp-wash);
+}
+
+.md-typeset .bp-card--illustrated > :is(p, ul) {
+	grid-column: 1 / -1;
+}
+
+.md-typeset .bp-card--section {
+	display: flow-root;
+	padding-block-start: 0.2rem;
+}
+
+.md-typeset .bp-card--section h2 > a {
+	display: block;
+	padding-block: 0;
+	text-wrap: balance;
+}
+
+/* The thumbnail extends below a short heading. Outline the whole entry instead. */
+.md-typeset .bp-card--section h2 > a:focus-visible {
+	outline: none;
+}
+
+.md-typeset .bp-card--section .bp-card__image {
+	float: inline-start;
+	inline-size: min(18%, 3.2rem);
+	margin-inline-end: 0.35rem;
+}
+
+.md-typeset .bp-card > .bp-card__children {
+	margin: 0;
+	padding-block-start: 0.3rem;
+	padding-inline-start: 1rem;
+	border-block-start: 1px solid var(--bp-line);
+	font-size: 0.77rem;
+	line-height: 1.4;
+}
+
+.md-typeset .bp-card__children > li {
+	margin: 0 0 0.08rem;
+}
+
+.md-typeset .bp-card__children > li::marker {
+	color: var(--bp-accent);
+}
+
+.md-typeset .bp-card__children a {
+	display: inline-block;
+	padding-block: 0.15rem;
+	color: var(--bp-accent);
+	overflow-wrap: anywhere;
+}
+
+.md-typeset .bp-card :is(h2, .bp-card__children) a:is(:hover, :focus-visible) {
+	color: var(--bp-active);
+	text-decoration-thickness: 0.11em;
+}
+
+/* Material places the breadcrumb path immediately before the article. */
+.bp-path {
+	margin: 0 0.8rem 0.25rem;
+	color: var(--bp-muted);
+	font-size: 0.74rem;
+	line-height: 1.4;
+}
+
+@media screen and (min-width: 76.25em) {
+	.md-main__inner .md-sidebar {
+		padding-block-start: 0.25rem;
+	}
+
+	.md-sidebar--primary:not([hidden]) ~ .md-content > .bp-path {
+		margin-inline-start: 1.2rem;
+	}
+
+	.md-sidebar--secondary:not([hidden]) ~ .md-content > .bp-path {
+		margin-inline-end: 1.2rem;
+	}
+}
+
+.bp-path > ol {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0 0.28rem;
+	margin: 0;
+	padding: 0 0 0.15rem;
+	border-block-end: 1px solid var(--bp-line);
+	list-style: none;
+}
+
+.bp-path > ol > li {
+	min-inline-size: 0;
+	display: flex;
+	align-items: center;
+	gap: 0.3rem;
+}
+
+.bp-path > ol > li + li::before {
+	content: "";
+	inline-size: 0.28rem;
+	block-size: 0.28rem;
+	flex: 0 0 0.28rem;
+	border-block-start: 1px solid currentColor;
+	border-inline-end: 1px solid currentColor;
+	transform: rotate(45deg);
+}
+
+[dir="rtl"] .bp-path > ol > li + li::before {
+	transform: rotate(-45deg);
+}
+
+.bp-path > ol > li > :where(a, [aria-current="page"]) {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	align-items: start;
+	gap: 0.28rem;
+	padding-block: 0.12rem;
+	color: var(--bp-accent);
+	overflow-wrap: anywhere;
+}
+
+.bp-path__icon {
+	inline-size: 0.82rem;
+	block-size: 0.82rem;
+	margin-block-start: 0.08rem;
+}
+
+.bp-path a {
+	text-decoration: underline;
+	text-underline-offset: 0.16em;
+}
+
+.bp-path a:is(:hover, :focus-visible) {
+	color: var(--bp-active);
+}
+
+.bp-path > ol > li > [aria-current="page"] {
+	padding-inline: 0.28rem;
+	border-radius: 0.25rem;
+	color: var(--bp-active);
+	background: var(--bp-current);
+	font-weight: 750;
+}
+
+.bp-path [aria-current="page"] .bp-path__icon {
+	color: inherit;
+}

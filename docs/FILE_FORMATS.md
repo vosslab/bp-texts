@@ -101,30 +101,30 @@ Use `url: null` when a work has no suitable link. Add an optional nonempty, sing
 to the work, including citations that give a section-level license.
 
 ```yaml
-ahern_rajagopal_free_and_easy:
-  title: Biochemistry Free and Easy
-  authors: Kevin Ahern and Indira Rajagopal
-  url: https://kevingahern.com/wp-content/uploads/2022/09/Biochemistry-Free-and-Easy.zip
-  license: All rights reserved
-  license_note: The author's PDF reserves all rights. Reuse permission remains unconfirmed.
+ahern_rajagopal_tan_pdf_13:
+  title: Biochemistry Free For All, version 1.3 (2018 PDF)
+  authors: Kevin Ahern, Indira Rajagopal, and Taralyn Tan
+  url: https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf
+  license: CC BY-NC
+  license_note: Adapted directly from the authors' PDF for free educational use.
 ```
 
 Cite each source in a `sources` list in the adapted page's YAML front matter. `work` matches a
 key in the registry and `section` names the passage the page draws from. Both are required.
 Use the optional `license` field to record a verified section license, even when it matches
-the work's current terms. This keeps the citation accurate if the work record changes.
-An unknown work key fails the build with the page path.
+the work's current terms. An unknown work key fails the build with the page path.
 
-The registry example records the "All rights reserved" notice in Kevin Ahern's PDF. The cited
-ion exchange section is one of 13 adaptations of *Biochemistry Free and Easy* with a reported
-CC BY-NC-SA 4.0 notice. Permission from the original rights holders remains unresolved.
-[Ion exchange chromatography](../books/biochem/ch05/05.03.03.md).
+The [ion exchange lesson](../books/biochem/ch05/05.03.03.md) uses the authors' PDF.
+Record PDF viewer pages, counting from the cover. Book version 1.3 is independent of
+the license version. Leave the latter unspecified when the source omits it.
+The twelve earlier adaptations retain their own CC BY-NC-SA 4.0 citations under
+`ahern_rajagopal_tan_free_for_all`. Keep each notice with its edition.
 
 ```yaml
 sources:
-  - work: ahern_rajagopal_free_and_easy
-    section: Ion Exchange Chromatography
-    license: CC BY-NC-SA 4.0
+  - work: ahern_rajagopal_tan_pdf_13
+    section: Ion exchange chromatography (PDF pages 861-862)
+    license: CC BY-NC
 ```
 
 Check the terms for the section and edition used. If the section has no explicit terms, use the
@@ -159,12 +159,12 @@ with `<!-- credit` on its own line and close it with `-->` on its own line. Leav
 before and after the comment. Identify the item, its author, and its applicable license. Use
 absolute URLs for license links.
 
-This example records the figure author when its credit gives no separate terms.
-[Gel electrophoresis](../books/biochem/ch05/05.04.md).
+This example from [Gel electrophoresis](../books/biochem/ch05/05.04.md) records the artist
+and the terms listed in the PDF image appendix.
 
 ```markdown
 <!-- credit
-**Figure 8.19.** Two-dimensional gel workflow by Aleia Kim. License not stated.
+**Two-dimensional separation.** Aleia Kim, *Biochemistry Free For All* 1.3, figure 8.19. Public domain. Converted to WebP.
 -->
 ```
 

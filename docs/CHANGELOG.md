@@ -9,6 +9,17 @@
   thumbnail to its source SVG and textbook page, with a contact sheet for comparison.
 
 ### Behavior or Interface Changes
+- Set full justification as the default for paragraphs in every textbook. Enabled
+  automatic hyphenation to reduce wide gaps between words on narrow screens.
+- Added linked section thumbnails to all 14 chapter pages. Each section uses the same
+  illustration in the list and on its lesson page. Grouped card and breadcrumb styles
+  in `books/assets/textbook-navigation.css`.
+- Switched eight Chapter 5 lessons and five Chapter 14 lessons to direct adaptations of
+  [Biochemistry Free For All 1.3](active_plans/reports/biochemistry_source_review.md#free-for-all-original-pdf-13).
+  Preserved lesson addresses, headings and summaries. Recorded CC BY-NC separately from
+  the twelve earlier CC BY-NC-SA adaptations. Added 23 PDF illustrations, credited four
+  shared gel figures and replaced the earlier size-exclusion diagram in 5.3.1. Corrected
+  captions, individual figure credits and the explanation of the pH axis in 5.4.
 - Consolidated Chapter 5 from twelve sections to five with eleven standalone subsections.
   Added a [reading and assignment guide](CHAPTER_5_MAP.md), updated navigation, the subject
   index, credits, source review and illustrated gallery, and preserved the eleven retired
@@ -32,8 +43,22 @@
   topology, and ligand binding to make the distinguishing features visible at thumbnail size.
 
 ### Fixes and Maintenance
+- Combined the thumbnail and breadcrumb browser journeys, reduced routine layout
+  captures to two Chapter 13 views and shared the checks for molecular viewer failures.
+  Simplified MkDocs test setup and removed redundant checks of internal page records.
+- Documented the five Jakubowski and Flatt LibreTexts downloads in a local README
+  with links to each volume and its licensing page.
+- Replaced commit, preview and publication prerequisites in the
+  [textbook plan](active_plans/active/student_first_independent_textbook.md) with independent
+  agent reviews and local checks. Added tests for light and dark reading layouts, paired PDB
+  and saved-view downloads, section license overrides and thumbnail gallery coverage.
+- Consolidated textbook extractions and their review files under `LOCAL_ONLY/extracted/`.
+  Updated the [batch importer defaults and usage](USAGE.md#recover-a-pdf-for-review).
+- Documented the distinction between the copyright notices in *Free and Easy* and
+  the terms on the former adapted sections. Preserved the earlier source links in the
+  [course comparison](active_plans/reports/biochemistry_course_licenses.md).
 - Recorded the source licenses directly in three OpenStax and four Wong lesson citations.
-  All 45 verified Restacker CC entries now have explicit section licenses. Clarified the
+  Verified section terms for the 45 clipped Restacker CC entries. Clarified the
   source of version 4.0 for six Jakubowski adaptations in the book credits.
 - Matched the [151 Restacker pages](active_plans/reports/biochemistry_course_licenses.md)
   against the current book and checked all 45 clipped CC entries against source records.

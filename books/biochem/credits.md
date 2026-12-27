@@ -151,10 +151,20 @@ on Volume IV. Their [description of the project](https://doi.org/10.1096/fasebj.
 explains how instructors can assemble custom texts. The volumes include contributions from
 other sources. Check each section and figure for its own terms.
 
-Thirteen cited adaptations of Kevin Ahern and Indira Rajagopal's *Biochemistry Free and Easy*,
-including [Ion Exchange Chromatography](ch05/05.03.03.md), carry reported CC BY-NC-SA 4.0 notices.
-Ahern's PDF states "All rights reserved." Permission from the original rights holders remains
-unresolved. [Kevin Ahern's biochemistry resources](https://kevingahern.com/biochemistry-resources/).
+Kevin Ahern, Indira Rajagopal and Taralyn Tan wrote *Biochemistry Free For All*.
+The source of each lesson determines which notice appears below.
+
+- Thirteen lessons in Chapters 5 and 14 draw directly from the
+  [2018 PDF, version 1.3](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=7).
+  The authors specify CC BY-NC without a license version. Their
+  [foreword](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=4)
+  permits free educational adaptation and excludes use for profit or with a required fee.
+- Twelve lessons use previously adapted sections that carry
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) notices.
+
+The PDF page numbers below count from the cover. The
+[image appendix](https://biochem.oregonstate.edu/sites/biochem.oregonstate.edu/files/2022-04/Biochemistry%20Free%20For%20All%201.3_compressed.pdf#page=1124)
+gives separate terms for illustrations. See the individual figure credits below.
 
 </div>
 

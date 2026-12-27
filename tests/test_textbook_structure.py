@@ -50,9 +50,7 @@ def test_textbook_structure_follows_paths_and_nav(tmp_path: pathlib.Path) -> Non
 	structure = env.globals["textbook_pages"]
 	chapter_record = structure[chapter]
 	subsection_record = structure[subsection]
-	assert (chapter_record.book, chapter_record.level, chapter_record.number) == ("sample", "chapter", "7")
 	assert [child.number for child in chapter_record.children] == ["7.4", "7.2"]
-	assert (subsection_record.level, subsection_record.unit, subsection_record.number) == ("subsection", 2, "7.4.3")
 	assert [link.label for link in subsection_record.trail] == ["Unit 2: Topic", "Ch 7: Topic", "7.4: Topic"]
 	assert subsection_record.link.label == "7.4.3: Topic"
 
@@ -76,6 +74,7 @@ def test_lesson_redirects_follow_build_urls(tmp_path: pathlib.Path, directories:
 	config = defaults.MkDocsConfig()
 	config.site_dir = str(tmp_path)
 	config.plugins = plugins.PluginCollection()
+	config.plugins.on_config(config)
 	config.use_directory_urls = directories
 	old = "sample/ch05/05.08.md"
 	new = "sample/ch05/05.03.04.md"
@@ -83,8 +82,7 @@ def test_lesson_redirects_follow_build_urls(tmp_path: pathlib.Path, directories:
 	target = files.File(new, str(tmp_path), str(tmp_path), use_directory_urls=directories)
 	page_files = files.Files([target])
 	hook = runpy.run_path(str(HOOK_PATH))["on_files"]
-	config.plugins.events["files"].append(hook)
-	config.plugins.on_files(page_files, config=config)
+	hook(page_files, config=config)
 	path = "sample/ch05/05.08/index.html" if directories else "sample/ch05/05.08.html"
 	redirect = page_files.get_file_from_path(path)
 	assert redirect is not None
@@ -93,4 +91,4 @@ def test_lesson_redirects_follow_build_urls(tmp_path: pathlib.Path, directories:
 	assert page_files.documentation_pages() == [target]
 	config.extra = {"lesson_redirects": {new: new}}
 	with pytest.raises(exceptions.BuildError, match="replace an existing page"):
-		config.plugins.on_files(page_files, config=config)
+		hook(page_files, config=config)

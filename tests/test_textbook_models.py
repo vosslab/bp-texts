@@ -26,9 +26,7 @@ LINK = '[Sugar](03.04_assets/sugar.pdb){: .bp-model data-view="sucrose" }'
 def test_invalid_model_link(tmp_path: pathlib.Path, source: str, error: str) -> None:
 	"""Authors need the source lesson and reason before publishing a broken activity."""
 	config = defaults.MkDocsConfig()
-	config.docs_dir = str(tmp_path / "books")
 	config.site_dir = str(tmp_path / "dist")
-	config.site_name = "Example"
 	config.plugins = plugins.PluginCollection()
 	config.plugins.on_config(config)
 	lesson = "sample/ch03/03.04.md"

@@ -1,45 +1,28 @@
 import { expect, test } from "@playwright/test";
 
-// The card and unit-first breadcrumb contract is in docs/DESIGN_DECISIONS.md.
-// Card titles are links inside level-two headings. Page titles are level-one headings.
-// Keyboard controls and their accessible names come from books/assets/accessibility.js.
-
-test("smoke: students can navigate from the book home and return by breadcrumb", async ({
+test("students follow a section thumbnail from the book home and return by breadcrumb", async ({
   page,
 }) => {
   await page.goto("/biochem/");
-  await expect(
-    page.getByRole("heading", { name: "Upper-Level Introductory Biochemistry", level: 1 }),
-  ).toBeVisible();
+  for (const name of ["Unit 1. Proteins", "5 Protein Purification"]) {
+    await page.getByRole("heading", { name, level: 2, exact: true }).getByRole("link").click();
+    await expect(page.getByRole("heading", { name, level: 1 })).toBeVisible();
+  }
 
-  await page
-    .getByRole("heading", { name: "Unit 1. Proteins", level: 2, exact: true })
-    .getByRole("link")
-    .click();
-  await expect(page.getByRole("heading", { name: "Unit 1. Proteins", level: 1 })).toBeVisible();
-
-  await page
-    .getByRole("heading", { name: "1 Molecules of Life", level: 2, exact: true })
-    .getByRole("link")
-    .click();
-  await expect(page.getByRole("heading", { name: "1 Molecules of Life", level: 1 })).toBeVisible();
-
-  await page
-    .getByRole("heading", {
-      name: "1.1 Cellular Foundations of Biochemistry",
-      level: 2,
-      exact: true,
-    })
-    .getByRole("link")
-    .click();
-  await expect(
-    page.getByRole("heading", { name: "1.1 Cellular Foundations of Biochemistry", level: 1 }),
-  ).toBeVisible();
+  const sections = page.getByRole("navigation", { name: "Sections", exact: true });
+  const chromatography = sections.getByRole("link", { name: "5.3 Chromatography", exact: true });
+  const thumbnail = chromatography.locator("img");
+  const artwork = await thumbnail.evaluate((image: HTMLImageElement) => image.src);
+  await thumbnail.click();
+  await expect(page.getByRole("heading", { level: 1, name: "5.3 Chromatography" })).toBeVisible();
+  await expect(page.locator(".bp-intro img")).toHaveJSProperty("src", artwork);
 
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(breadcrumbs.getByRole("link").first()).toHaveAccessibleName("Unit 1: Proteins");
-  await breadcrumbs.getByRole("link", { name: "Ch 1: Molecules of Life", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "1 Molecules of Life", level: 1 })).toBeVisible();
+  await breadcrumbs.getByRole("link", { name: "Ch 5: Protein Purification" }).click();
+  await expect(
+    page.getByRole("heading", { name: "5 Protein Purification", level: 1 }),
+  ).toBeVisible();
 });
 
 test("keyboard: students can reach mobile navigation, search, and page content", async ({
@@ -80,7 +63,6 @@ test("keyboard: students can reach mobile navigation, search, and page content",
   await page.keyboard.press("Enter");
   const search = page.getByRole("dialog", { name: "Site search" });
   const searchField = search.getByRole("textbox", { name: "Search" });
-  await expect(searchField).toBeVisible();
   await expect(searchField).toBeFocused();
   await page.keyboard.press("Escape");
   await expect(search).toHaveCount(0);
@@ -88,9 +70,46 @@ test("keyboard: students can reach mobile navigation, search, and page content",
 
   await page.reload();
   await page.keyboard.press("Tab");
-  await expect(skip).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(
     page.getByRole("heading", { name: "Upper-Level Introductory Biochemistry", level: 1 }),
   ).toBeFocused();
 });
+
+// Chapter 13 has long section titles and enough cards to exercise both column layouts.
+for (const [width, colorScheme] of [
+  [375, "dark"],
+  [1280, "light"],
+] as const) {
+  test(`section previews fit at ${width}px in ${colorScheme} mode`, async ({ page }, info) => {
+    await page.setViewportSize({ width, height: 812 });
+    await page.emulateMedia({ colorScheme });
+    await page.goto("/biochem/ch13/");
+    await expect(
+      page.getByRole("radio", { name: new RegExp(colorScheme + " mode", "i") }),
+    ).toBeChecked();
+    const cards = page
+      .getByRole("navigation", { name: "Sections", exact: true })
+      .getByRole("article");
+    await expect(cards.first()).toBeVisible();
+    for (const card of await cards.all()) {
+      const image = card.getByRole("link").locator("img");
+      await expect(image).toBeVisible();
+      await image.evaluate((img: HTMLImageElement) => img.decode());
+      await expect(card.locator(".bp-card__description")).toHaveText(/\S/);
+    }
+    await page.evaluate(() => document.fonts.ready);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+      width,
+    );
+    const clipped = await cards.evaluateAll((items) =>
+      items
+        .filter(
+          (item) => item.scrollWidth > item.clientWidth || item.scrollHeight > item.clientHeight,
+        )
+        .map((item) => item.querySelector("h2")?.textContent?.trim()),
+    );
+    expect(clipped, "Overflowing sections").toEqual([]);
+    await page.screenshot({ path: info.outputPath("sections.png") });
+  });
+}

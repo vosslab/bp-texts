@@ -138,7 +138,8 @@ update an older reading list.
 ### Cards and unit-first breadcrumbs
 
 **Decision.** Use illustrated cards for units and chapters, with a preview and a full list of
-chapter or section links. Use compact text cards for sections and subsections. Place the child
+chapter or section links. On chapter pages, link each section thumbnail and title together
+above a short summary. Keep subsection cards compact with a title and summary. Place the child
 cards before the lesson text. Start breadcrumbs at the unit on chapter and deeper pages. Keep
 unit numbers and names visible and send the book header logo to the book home.
 

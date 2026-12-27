@@ -54,14 +54,16 @@ A successful build prints `Built dist/ for GitHub Pages.` Look for the catalog a
 
 The optional [PDF converter](../devel/libretexts_pdf.py) recovers Markdown and WebP figures.
 The [batch importer](../devel/import_libretexts.py) knows the original biochemistry export's
-catalog and numbering. Run it from the repository root with the local export in
-`LOCAL_ONLY/Upper-Level_Introductory_Biochemistry/`.
+catalog and numbering. Keep original single PDFs in `LOCAL_ONLY/`. Group split exports,
+recovered text, figures and review files by source under `LOCAL_ONLY/extracted/`.
+The importer reads `Upper-Level_Introductory_Biochemistry/` there and writes drafts to
+`biochemistry-import-review/` alongside it. Run it from the repository root.
 
 ```bash
-source source_me.sh && python3 devel/import_libretexts.py --output LOCAL_ONLY/biochemistry-import-review
+source source_me.sh && python3 devel/import_libretexts.py
 ```
 
-Use `--pdf-dir` to point to an export stored elsewhere. Keep the review output outside `books/`.
+Use `--pdf-dir` for another export and `--output` for another review folder outside `books/`.
 Existing Markdown is preserved. WebP quality defaults to 95. Use `-q 90` for smaller figures.
 Check the source authors, terms, illustrations and links before adapting a passage to the
 [book's Markdown format](FILE_FORMATS.md). The site builds from the edited pages in `books/`.

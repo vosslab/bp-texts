@@ -14,8 +14,9 @@ import pymupdf
 
 
 PROJECT_DIR = pathlib.Path(__file__).resolve().parents[1]
-PDF_DIR = PROJECT_DIR / "LOCAL_ONLY/Upper-Level_Introductory_Biochemistry"
-REVIEW_DIR = PROJECT_DIR / "LOCAL_ONLY/biochemistry-import-review"
+EXTRACTED_DIR = PROJECT_DIR / "LOCAL_ONLY" / "extracted"
+PDF_DIR = EXTRACTED_DIR / "Upper-Level_Introductory_Biochemistry"
+REVIEW_DIR = EXTRACTED_DIR / "biochemistry-import-review"
 BOOK_URL = (
 	"https://bio.libretexts.org/Courses/Roosevelt_University/"
 	"BCHM_355_455_Biochemistry_%28Roosevelt_University%29"

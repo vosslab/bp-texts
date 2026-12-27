@@ -35,11 +35,14 @@ worked examples pages. The 1 px border on each side leaves 46 px for drawing in 
 | --- | ---: | ---: | --- |
 | Unit, chapter or section summary | 48 | 64 | [overrides/main.html](../../../overrides/main.html) |
 | Unit or chapter card | 72 | 72 | [textbook-cards.html](../../../overrides/partials/textbook-cards.html) |
+| Section card on a chapter page | 64 | 64 | [textbook-cards.html](../../../overrides/partials/textbook-cards.html) |
 | Card heading symbol | 24 | 24 | Inline Material icon |
 | Breadcrumb symbol | 16.4 | 16.4 | [path.html](../../../overrides/partials/path.html) |
 | Subsection summary symbol | 20 | 20 | [subsection.svg](../../../books/assets/icons/subsection.svg) mask |
 
-Keep compact text lists, decorative image semantics and [the current sizing](../../../books/assets/textbook.css).
+Section thumbnails share the title link. Keep their empty alt text so the link name
+comes from the title. Check the [responsive sizing](../../../books/assets/textbook-navigation.css)
+when reviewing narrow cards.
 The small hierarchy symbols remain flat and single-color. The live mapping of layers, open
 book, document and paragraph is in [textbook_structure.py](../../../devel/textbook_structure.py).
 
@@ -125,6 +128,13 @@ can change the framing, colors, paths and file size. Byte or pixel equality with
 drawing is unnecessary. Use the measurements above to reproduce the current reading context.
 If the layout changes, use the new display sizes.
 
+The manager assigns an illustrator and an independent review agent. The reviewer checks
+the scientific evidence and rendered result. Run the [local textbook checks](student_first_independent_textbook.md#local-verification)
+for SVG references, gallery previews, card rendering and both themes. For a lesson outside
+the browser samples, the reviewing agent opens its local route at the affected sizes.
+Record the lesson, feature checked, observed result and any correction in the
+[workstream record](../workstreams/thumbnail_overhaul.md).
+
 1. Check the scientific relationship the drawing conveys. For a named structure, compare
    the relevant feature with the source in the chosen orientation. For a plot, check the
    relationship against its equation or data. The
@@ -133,15 +143,17 @@ If the layout changes, use the new display sizes.
    [the derivation](../../../books/biochem/ch07/07.04.md).
 2. Inspect the changed image beside its heading at the smallest size readers encounter.
    Check that the defining feature survives. Use a larger view to inspect an overlap or
-   grayscale to diagnose a color distinction. Record any unresolved issue and its effect.
+   grayscale to diagnose a color distinction. If the subject is ambiguous, the
+   illustrator revises it and the independent agent repeats the comparison.
 3. Check the edited SVG's validity, accessible name, references and placement on its page
    and in the gallery. Expand review to the affected set when a shared renderer, layout or
    navigation change could affect multiple pages. Use the strict build for site integration.
 4. Reconcile any externally sourced geometry with the book's credits. The
    [Servier beaker](https://smart.servier.com/smart_image/smart-beaker/) informs treatment of
    depth, glass and liquid. Subject evidence is recorded with each drawing.
-5. Apply the [three compression passes](../../HUMAN_GUIDANCE.md#final-compression-pass) when
-   making a layout revision.
+5. The layout agent runs the [three compression passes](../../HUMAN_GUIDANCE.md#final-compression-pass) when
+   making a layout revision. The reviewer compares the measurements and screenshots
+   with the reading task, and the manager closes the change after corrections pass.
 
 ## Construction references
 

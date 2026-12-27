@@ -9,6 +9,7 @@ books/
 |  +- icons/
 |  +- fonts/
 |  +- molecules/             Molecular viewer controls and styles
+|  +- textbook-navigation.css  Contents cards and breadcrumbs
 |  `- textbook.css
 `- biochem/
    +- index.md               Book overview

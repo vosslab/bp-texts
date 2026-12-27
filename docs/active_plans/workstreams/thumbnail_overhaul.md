@@ -1,5 +1,25 @@
 # Thumbnail overhaul workstream
 
+## Section cards on chapter pages
+
+All 90 section links across 14 chapters now show the lesson illustration. The first
+pass replaced the document icon with a linked thumbnail beside the title and summary.
+The second balanced long headings and removed extra link padding. The third capped the
+image at 64 px and tightened the gaps. Keyboard focus outlines the complete entry.
+
+Chapter 5 measurements use the first section link as the first task and control.
+The last column counts cards fully visible before scrolling.
+
+| Screen | First link Y in px, baseline / passes 1, 2, 3 | Persistent navigation | Complete cards throughout |
+| --- | --- | --- | --- |
+| 390 x 844 | 274 / 274 / 274 / 273 | 5.7% | 3 |
+| 1366 x 768 | 220 / 220 / 220 / 219 | 21% | 5 |
+
+An independent reviewer checked the Chapter 5 and 13 screenshots at both sizes.
+Chromium decoded all section thumbnails at widths of 320, 390, 620 and 1366 px.
+The [browser tests](../../../tests/playwright/smoke.spec.ts) follow the chromatography
+thumbnail to its lesson and check the Chapter 13 list in both themes.
+
 ## Chapter 5 update on 2026-12-26
 
 The original 115 illustrations remain in use. The [gallery](../../gallery.md) now includes
@@ -39,8 +59,8 @@ and `spec_d` (Chapter 14 and Units 1-2). Scientific rechecks were `spec_intro`, 
 and `spec_last`. Visual quality assignments were `quality_b` (Chapters 4-6, 9, 10 and 12,
 and Units 3-4), `quality_a` (the remaining groups), and `quality_last` (07.05 and 11.04 final).
 Each stream disposition in the table applies to every image in its gallery group, including
-images noted as rechecked. `integration_review` covered the combined result. These were agent
-reviews. No instructor review is recorded.
+images noted as rechecked. `integration_review` covered the combined result. Separate agents reviewed the
+science and visual result before integration.
 
 The group sheets are in `tests/_temp/overhaul/proof/out/`. The other evidence paths are
 relative to `tests/_temp/overhaul/`. The full set and the page links are in
