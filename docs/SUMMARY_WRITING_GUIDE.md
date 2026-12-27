@@ -1,7 +1,12 @@
-# Writing textbook summaries
+# Writing textbook page descriptions
 
-Help students find the right lesson by telling them what it covers and what they can learn.
-The same summary appears on a navigation card and under the page title.
+Help students decide which page to open. Write one or two short sentences in the YAML
+`description` field of each numbered page. The same text appears on the parent's navigation
+card and under the page title.
+
+The description answers "Is this the page I need?" Once students open a lesson, the
+objectives tell them what to practice and the takeaways give them results they can use.
+See [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
 
 ## Check the lesson
 
@@ -20,19 +25,36 @@ The same summary appears on a navigation card and under the page title.
 - For a chapter, name its central theme and the main skills or explanations it develops.
 - For a section or subsection, name the concept and preview the comparison, calculation,
   prediction, or explanation that the lesson provides.
-- Aim for one or two short sentences. Include an example when it helps students decide whether
-  to open the page.
+- For an exercise or answer page, name the kind of problem students can practice or check.
+  Save the solution for the page.
+- For a subsection within a longer page, put its preview under the subsection heading.
+  See [FILE_FORMATS.md](FILE_FORMATS.md#headings-and-assets) for the markup.
 
 ## Keep the preview direct
 
 - Start with the topic. Use concrete verbs such as compare, calculate, interpret, or predict.
 - Give enough detail to help students choose a page. Keep the lesson's explanation on the page.
-- Write each summary so it stands on its own. Use topic names in place of section numbers or
+- Write each description so it stands on its own. Use topic names in place of section numbers or
   references to what the student has already read.
-- Use ASCII punctuation and plain wording for scientific symbols where possible. See
-  [FILE_FORMATS.md](FILE_FORMATS.md) for the `description` field and inline subsection markup.
+- Use ASCII punctuation and plain wording for scientific symbols where possible.
 
-## Example
+## Choose between nearby lessons
+
+"Compare ways to separate proteins" could describe several pages in the chromatography
+section. The [ion exchange lesson](../books/biochem/ch05/05.03.03.md) names the property
+that matters and the prediction students can make.
+
+```yaml
+description: >-
+  Ion exchange chromatography separates proteins by charge. Distinguish anion and cation
+  exchange columns and predict how added salt helps release retained proteins.
+```
+
+A student looking for separation by size can choose the
+[size exclusion lesson](../books/biochem/ch05/05.03.02.md) instead. Its description names
+the pores in the beads and asks which molecules elute first.
+
+## Show the lesson's scope
 
 A fact about water gives the student little sense of the section's scope.
 
@@ -43,7 +65,8 @@ A preview of the discussion connects water's molecular structure to the properti
 > Water's polarity and hydrogen bonds explain how it dissolves solutes, changes state, and forms
 > ice. These properties help explain how water behaves in living systems.
 
-## Review the summary
+## Review the description
 
-Check whether a student can identify the topic and the lesson's scope from the card alone. Open
-its page and check that the lesson delivers the preview. Cut any words that do neither job.
+- [ ] Read the card beside its neighbors. Can a student tell which page answers their question?
+- [ ] Open the page. Does the first sentence add information to the title?
+- [ ] Find the passage, figure, or problem that supports each promise in the preview.

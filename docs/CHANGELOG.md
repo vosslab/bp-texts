@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-27
+
+### Additions and New Features
+- Expanded the page description guide [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md)
+  and added [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
+  Both use the ion exchange lesson to show how to write for students.
+- Added compact Learning Objectives and Key Takeaways cards to all 119 numbered terminal
+  lessons with written content across 14 chapters. Replaced collapsible goals where present
+  and added a test for card coverage and placement. [Lesson authoring guide](FILE_FORMATS.md#learning-cards)
+
 ## 2026-12-26
 
 ### Additions and New Features

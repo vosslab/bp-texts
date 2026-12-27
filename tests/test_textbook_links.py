@@ -67,6 +67,50 @@ def test_lesson_thumbnails_are_usable_from_the_gallery() -> None:
 		assert not missing, f"{image}: unresolved SVG references {missing}"
 
 
+#============================================
+def test_terminal_lessons_open_with_objectives_and_close_with_takeaways() -> None:
+	"""Give students a task before each written lesson and its main findings at the end."""
+	lesson_path = runpy.run_path(str(REPO_ROOT / "devel/textbook_structure.py"))["LESSON"]
+	lessons = {
+		path for path in BIOCHEM_ROOT.glob("ch*/*.md")
+		if lesson_path.fullmatch(path.relative_to(BIOCHEM_ROOT).as_posix())
+	}
+	# MkDocs requires every subsection to be nested under its numbered section.
+	parents = {
+		path.with_name(path.stem.rsplit(".", 1)[0] + ".md")
+		for path in lessons if path.stem.count(".") == 2
+	}
+	card_pattern = re.compile(
+		r'^<section\b[^>]*\smarkdown="1"[^>]*>[ \t]*\n'
+		r"(?:[ \t]*\n)*## (Learning Objectives|Key Takeaways)[ \t]*\n(?:[ \t]*\n)*"
+		r"(.*?)^</section>[ \t]*$",
+		re.MULTILINE | re.DOTALL,
+	)
+	bullet = re.compile(r" {0,3}[-+*][ \t]+\S")
+	violations = []
+	assert lessons, "No numbered biochemistry lessons found"
+	for path in sorted(lessons - parents):
+		markdown, _ = mkdocs.utils.meta.get_data(path.read_text(encoding="utf-8"))
+		content = re.sub(r"<!--.*?-->", "", markdown, flags=re.DOTALL).strip()
+		title, _, body = content.partition("\n")
+		body = body.strip()
+		if not body and (not title or title.startswith("# ")):
+			continue
+		cards = list(card_pattern.finditer(body))
+		if (
+			not title.startswith("# ")
+			or [card[1] for card in cards] != ["Learning Objectives", "Key Takeaways"]
+			or cards[0].start() != 0
+			or cards[-1].end() != len(body)
+			or not all(bullet.match(card[2]) for card in cards)
+		):
+			violations.append(path.relative_to(REPO_ROOT).as_posix())
+	assert not violations, (
+		"Add a bulleted Learning Objectives section after the title and a bulleted Key Takeaways "
+		"section at the end. See docs/FILE_FORMATS.md.\n" + "\n".join(violations)
+	)
+
+
 def test_book_sources_and_paths_are_independent() -> None:
 	"""Keep the former host out of book sources and embedded homework out of lessons."""
 	violations = []

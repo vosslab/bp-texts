@@ -5,15 +5,48 @@ Use this guide for lesson text, illustrations, source records and item credits.
 
 ## Markdown in the textbook
 
-- Use [MARKDOWN_STYLE.md](MARKDOWN_STYLE.md) for repository documentation. For textbook
-  pages, MkDocs reads the YAML front matter before Python-Markdown renders the lesson.
-  [YAML_FILE_FORMAT.md](YAML_FILE_FORMAT.md) maps each field to its source file.
-- [mkdocs.yml](../mkdocs.yml) enables pipe tables (`tables`), explicit heading IDs and
-  classes (`attr_list`), and Markdown inside HTML blocks marked `markdown="1"` (`md_in_html`).
-  For example, a learning goals list can live inside a collapsible `<details>` block.
-- Check the [local preview](USAGE.md#preview-the-book-locally) for the final appearance.
-  GitHub's Markdown preview can display `{#heading-id}` as text and omits generated
-  cards, molecular viewers and collected credits.
+Use [MARKDOWN_STYLE.md](MARKDOWN_STYLE.md) for repository documentation. For textbook
+pages, MkDocs reads YAML front matter before Python-Markdown renders the lesson.
+[YAML_FILE_FORMAT.md](YAML_FILE_FORMAT.md) maps each field to its source file.
+[mkdocs.yml](../mkdocs.yml) enables pipe tables (`tables`), explicit heading IDs and
+classes (`attr_list`), and Markdown inside HTML blocks marked `markdown="1"` (`md_in_html`).
+
+Check the [local preview](USAGE.md#preview-the-book-locally) for the final appearance.
+GitHub's Markdown preview can display `{#heading-id}` as text and omits generated
+cards, molecular viewers and collected credits.
+
+### Learning cards
+
+Add short Learning Objectives immediately after the H1 and Key Takeaways at the end of each
+numbered terminal lesson with written content. Use a `section` with Markdown enabled for each
+card. For help writing and matching the bullets, see
+[LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
+Use ASCII source with HTML entities or `<sub>` and `<sup>` for notation.
+
+```markdown
+<section class="bp-bookend bp-bookend--objectives" markdown="1">
+
+## Learning Objectives
+
+- Use buffer pH and protein pI to choose an ion exchanger.
+
+</section>
+
+At pH 7, a protein with a pI of 5 has a net negative charge and can bind an anion exchanger.
+
+<section class="bp-bookend bp-bookend--takeaways" markdown="1">
+
+## Key Takeaways
+
+- Above its pI, a protein is net negative and can bind an anion exchanger.
+- Below its pI, a protein is net positive and can bind a cation exchanger.
+
+</section>
+```
+
+Apply the same convention to standalone subsections, exercises and answer pages when they are
+numbered terminal lessons. Keep overview pages, navigation parents and front or back matter
+outside it.
 
 ## Paths and displayed numbers
 

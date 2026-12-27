@@ -92,7 +92,10 @@ plan stages PDF and EPUB editions under `LOCAL_ONLY/` for upload to GitHub Relea
 - [YAML_FILE_FORMAT.md](YAML_FILE_FORMAT.md) maps the configuration and metadata a lesson uses.
 - [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) covers PDF and EPUB editions.
 - [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md) covers protein illustrations and 3D views.
-- [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md) covers previews for pages and cards.
+- [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md) covers page descriptions on navigation
+  cards and under page titles.
+- [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md)
+  shows how to write and review the two lesson cards.
 - [CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md) explains navigation, rendering, and credits.
 - [INSTALL.md](INSTALL.md) covers Python dependencies. [USAGE.md](USAGE.md) covers edits and previews.
 - [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md), [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md), and

@@ -86,6 +86,10 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   requiring students to follow a lesson sequence.
 - I consider density a design quality and want websites to use compact spacing by default. Empty
   space adds scrolling and has an aesthetics cost.
+- I want each numbered terminal lesson with written content to open with a dedicated Learning
+  Objectives card and close with a dedicated Key Takeaways card. Use short, matching bullets
+  in the style of my Djot slides. Follow
+  [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
 
 ## Final compression pass
 
