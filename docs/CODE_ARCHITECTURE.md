@@ -27,16 +27,31 @@ metadata to the templates in `textbook_pages`, keyed by source path.
 - [overrides/partials/textbook-cards.html](../overrides/partials/textbook-cards.html) renders
   direct children in navigation order. Unit and chapter cards include images and links to
   every child of the card's page. Section cards reuse the lesson thumbnail inside the
-  title link. Subsection cards keep the level icon. Both include the lesson description.
+  title link. Subsection cards use the same layout when artwork is available. Every card
+  includes the page number, title and description.
 - [overrides/partials/path.html](../overrides/partials/path.html) renders the unit-first trail
   for chapter, section, and subsection pages.
-- [textbook-navigation.css](../books/assets/textbook-navigation.css) lays out the cards and
-  breadcrumbs. [textbook.css](../books/assets/textbook.css) supplies unit accents, light and
-  dark themes, print styles and focus indicators. [REPO_COLOR_PALETTE.md](REPO_COLOR_PALETTE.md).
 
 The sidebar uses the same navigation tree. Material's page table of contents links to headings on
 the current page. The [subject_index.md](../books/biochem/back/subject_index.md) offers another
 route to pages and headings.
+
+## Textbook styles
+
+[mkdocs.yml](../mkdocs.yml) loads the stylesheets in order through `extra_css`.
+
+- [textbook.css](../books/assets/textbook.css) sets the font, shared dimensions, link
+  defaults, thumbnail frame and keyboard focus indicators.
+- [textbook-navigation.css](../books/assets/textbook-navigation.css) handles the header,
+  search, sidebar and breadcrumbs.
+- [textbook-catalog.css](../books/assets/textbook-catalog.css) lays out book covers and descriptions.
+- [textbook-reading.css](../books/assets/textbook-reading.css) handles page introductions,
+  lesson text, learning goals and molecular model links.
+- [textbook-cards.css](../books/assets/textbook-cards.css) shares the grid and typography
+  across levels and groups each level's layout rules together.
+- [textbook-colors.css](../books/assets/textbook-colors.css) defines the light, dark and
+  unit palettes and applies forced-color overrides after the component styles.
+- [textbook-print.css](../books/assets/textbook-print.css) sets print colors and page breaks.
 
 ## Molecular models
 

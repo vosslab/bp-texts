@@ -1,13 +1,16 @@
 # Biochemistry source review
 
+Neil Voss considers source documentation complete for the December 26, 2026 edition.
+The label `license not stated` means the cited source omits its license type.
+The [source tables](#sources-with-unstated-terms) link all 73 such citations on 71 local
+pages to 63 distinct LibreTexts pages. Several lessons draw on the same source.
+
 The [section-by-section Restacker comparison](biochemistry_course_licenses.md) links the
 151 course pages to this edition and separates source terms from course page notices.
 Of the 45 clipped Creative Commons rows, 32 still supply the cited section and 13 now
-point to lessons adapted directly from the authors' PDF. A dash in the original source
-column requires a separate check.
+point to lessons adapted directly from the authors' PDF.
 
-71 local pages have at least one source with unstated terms (73 source records).
-Of these, 69 trace to course copies labeled CC BY-SA 4.0. The course lists
+Of the 71 local pages, 69 trace to course copies labeled CC BY-SA 4.0. The course lists
 [10.3](../../../books/biochem/ch10/10.03.md) as "Not set" and the earlier course page
 for [9.2](../../../books/biochem/ch09/09.02.md) has retired. Across these 71 pages,
 70 cite named authors and one cites an unsigned worksheet.

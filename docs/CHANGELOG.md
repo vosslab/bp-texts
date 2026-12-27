@@ -9,6 +9,12 @@
   thumbnail to its source SVG and textbook page, with a contact sheet for comparison.
 
 ### Behavior or Interface Changes
+- Enlarged textbook introduction images, unit and chapter illustrations, subsection thumbnails
+  and catalog covers. Matched illustrated subsection cards to the 96 px section cards.
+  Increased preview sizes across the [artwork gallery](gallery.md).
+- Gave unit, chapter and section cards distinct layouts with tinted borders and backgrounds.
+  Replaced generic card icons with linked artwork, separated numbers from titles and kept
+  summaries clear of the images. Chapter 5 section thumbnails grew from 64 to 96 px.
 - Set full justification as the default for paragraphs in every textbook. Enabled
   automatic hyphenation to reduce wide gaps between words on narrow screens.
 - Added linked section thumbnails to all 14 chapter pages. Each section uses the same
@@ -43,6 +49,12 @@
   topology, and ligand binding to make the distinguishing features visible at thumbnail size.
 
 ### Fixes and Maintenance
+- Added [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) for building, checking
+  and publishing PDF and EPUB editions of whole books, units and chapters.
+- Split the [textbook styles](CODE_ARCHITECTURE.md#textbook-styles) by responsibility.
+  Kept card layouts together and moved screen colors and print rules into their own files.
+- Recorded completion of [source documentation](active_plans/reports/biochemistry_source_review.md)
+  for the current biochemistry edition. Preserved the license labels for all cited sources.
 - Combined the thumbnail and breadcrumb browser journeys, reduced routine layout
   captures to two Chapter 13 views and shared the checks for molecular viewer failures.
   Simplified MkDocs test setup and removed redundant checks of internal page records.

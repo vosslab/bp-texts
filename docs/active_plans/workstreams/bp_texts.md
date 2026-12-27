@@ -152,7 +152,7 @@ its square thumbnail.
 ### Source ownership
 
 - Layout and styling live in [main.html](../../../overrides/main.html) and
-  [textbook.css](../../../books/assets/textbook.css). MkDocs provides the navigation and page metadata.
+  the [textbook stylesheets](../../CODE_ARCHITECTURE.md#textbook-styles). MkDocs provides the navigation and page metadata.
 - Reference links live in [subject_index.md](../../../books/biochem/back/subject_index.md),
   the book home and lesson Markdown, and [mkdocs.yml](../../../mkdocs.yml).
 - Breadcrumb topic titles live in page front matter, and [path.html](../../../overrides/partials/path.html)

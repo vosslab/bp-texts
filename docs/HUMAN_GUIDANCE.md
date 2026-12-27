@@ -14,11 +14,14 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want `/bp-texts/` to be the catalog, with the book at `/bp-texts/biochem/`.
 - I want the textbook to be CC BY 4.0 as much as possible. Credit the authors who wrote the
   material, with the license they gave for that section or edition. Keep unstated terms visible.
+- I consider all sources documented for the December 26, 2026 version of the biochemistry book.
 - I want all content in this repository to allow derivatives. Exclude NoDerivatives (ND)
   material, including individual figures and tables.
 - I want about four or five sections in Chapter 5. Electrophoresis and chromatography each
   deserve a section of their own.
 - I want to publish with MkDocs Material on GitHub Pages.
+- I want PDF and EPUB downloads for whole books, units and chapters. Compile them locally
+  and publish them as GitHub Release assets. Keep generated editions out of repository history.
 - I prefer the MkDocs site to build with Python tooling alone.
 - The base setup in `~/nsh/PROBLEMS/biology-problems-website/` and `~/nsh/LEGO/nilbc-web/` is a good example.
 - I want editable Markdown and teaching references near their scientific discussion. List each
@@ -64,6 +67,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   child page. Keep subsection lists compact and use one column on phones.
 - Show section thumbnails on the chapter page where students choose a section and on
   the lessons themselves.
+- Give unit, chapter and section cards distinct layouts. Use the artwork in place of generic
+  card icons. Separate numbers from titles, use subtle backgrounds and borders, and keep
+  the summary clear of the thumbnail.
 - I want professional scientific illustrations for unit, chapter, and section thumbnails. Use
   [Servier Medical Art's beaker](https://smart.servier.com/smart_image/smart-beaker/) as a visual
   reference. Keep perspective consistent and biomolecular structures accurate.

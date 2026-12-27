@@ -51,11 +51,15 @@ if [ ! -f playwright.config.ts ]; then
 	exit 1
 fi
 
-if [ "$FORCE_BUILD" -eq 1 ]; then
-	echo "==> --build flag set: rebuilding dist/..."
-	bash devel/build_github_pages.sh
-elif [ ! -f dist/index.html ] || [ ! -f dist/assets/textbook.css ]; then
-	echo "==> dist/index.html or dist/assets/textbook.css missing: running devel/build_github_pages.sh..."
+for stylesheet in books/assets/textbook*.css; do
+	if [ ! -f "dist/assets/${stylesheet##*/}" ]; then
+		FORCE_BUILD=1
+		break
+	fi
+done
+
+if [ "$FORCE_BUILD" -eq 1 ] || [ ! -f dist/index.html ]; then
+	echo "==> Building dist/ for Playwright..."
 	bash devel/build_github_pages.sh
 fi
 

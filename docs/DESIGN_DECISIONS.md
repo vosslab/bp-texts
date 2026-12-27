@@ -58,6 +58,23 @@ and saved views in their documented separate files.
 
 **Owner.** [books/biochem/](../books/biochem/) and [FILE_FORMATS.md](FILE_FORMATS.md).
 
+### Downloadable textbook editions
+
+**Decision.** Compile PDF and EPUB 3 editions locally from the same Markdown, navigation,
+illustrations and credits as the website. Publish each edition as versioned
+[GitHub Release assets](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases).
+GitHub Pages serves the reading interface and links to the files.
+
+**Why.** A trial PDF of the complete biochemistry book occupied about 240 MiB. Building once
+per edition keeps large binaries out of repository history and the Pages deployment. Students
+can download a ready-to-read copy without rendering thousands of illustrations on their devices.
+
+**Consequence.** Keep publication separate from routine site builds. Link each book, unit and
+chapter to the corresponding files for a published edition. Preserve earlier releases so an
+instructor can keep assigning a particular edition as the web text evolves.
+
+**Owner.** [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md).
+
 ### WebP local raster artwork
 
 **Decision.** Use WebP at quality 95 or 90 for local raster illustrations and animations in
@@ -137,17 +154,21 @@ update an older reading list.
 
 ### Cards and unit-first breadcrumbs
 
-**Decision.** Use illustrated cards for units and chapters, with a preview and a full list of
-chapter or section links. On chapter pages, link each section thumbnail and title together
-above a short summary. Keep subsection cards compact with a title and summary. Place the child
-cards before the lesson text. Start breadcrumbs at the unit on chapter and deeper pages. Keep
-unit numbers and names visible and send the book header logo to the book home.
+**Decision.** Give each level a distinct card in the [card stylesheet](../books/assets/textbook-cards.css).
+Unit cards pair a large title with a chapter list. Chapter cards put the artwork on the
+right and align the chapter label with the section list. Section cards put the artwork on
+the left and the number above the title. Each heading links the artwork, number and full
+title together. The summary has its own row. A final unpaired section can use the adjacent
+column for its summary on wide screens. Subsections use a compact number and optional image.
+
+Place child cards before the lesson text. Start breadcrumbs at the unit on chapter and deeper
+pages. Keep unit numbers and names visible and send the book header logo to the book home.
 
 **Why.** Students use the book to look up a topic. Card summaries help them choose a page. The
 breadcrumbs and subject index give direct routes among related topics.
 
 **Consequence.** Keep child cards in navigation order and adapt their columns to the viewport.
-Use a topic-only `short_title` for card and breadcrumb labels. Set thumbnails on unit, chapter,
+Use the full page title on cards and a topic-only `short_title` for breadcrumbs. Set thumbnails on unit, chapter,
 and section pages and write their `description` previews for students. Use Material's table of
 contents for headings within each page. [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 
@@ -165,7 +186,7 @@ numbered labels and help students recognize where they are when browsing.
 **Consequence.** Change the CSS tokens to revise shared colors and retain readable combinations
 in each theme. Keep unit context in the text labels. [REPO_COLOR_PALETTE.md](REPO_COLOR_PALETTE.md).
 
-**Owner.** [books/assets/textbook.css](../books/assets/textbook.css).
+**Owner.** [books/assets/textbook-colors.css](../books/assets/textbook-colors.css).
 
 ### Works registry and item credits
 

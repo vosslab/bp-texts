@@ -17,16 +17,16 @@ Background `#ffffff`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #272334 | 15.26:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #4d5189 | 7.36:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 8.41:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 7.73:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #5f587e | 6.60:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #6b638f | 5.52:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #794d89 | 6.49:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #7a486d | 7.06:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 8.01:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 5.52:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #272334 | 15.26:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #4d5189 | 7.36:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 8.41:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 7.73:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #5f587e | 6.60:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #6b638f | 5.52:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #794d89 | 6.49:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #7a486d | 7.06:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 8.01:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 5.52:1 | PASS |
 
 ### Textbook light, page (controls and focus)
 
@@ -34,9 +34,9 @@ Background `#ffffff`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 7.73:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 8.01:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 5.52:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 7.73:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 8.01:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 5.52:1 | PASS |
 
 ### Textbook light, cards and learning goals (text)
 
@@ -44,14 +44,14 @@ Background `#fcfbfe`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #272334 | 14.80:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #4d5189 | 7.14:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 8.16:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 7.49:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #5f587e | 6.40:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #794d89 | 6.29:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #7a486d | 6.85:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 7.77:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #272334 | 14.80:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #4d5189 | 7.14:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 8.16:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 7.49:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #5f587e | 6.40:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #794d89 | 6.29:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #7a486d | 6.85:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 7.77:1 | PASS |
 
 ### Textbook light, cards and learning goals (controls and focus)
 
@@ -59,7 +59,7 @@ Background `#fcfbfe`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 5.35:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 5.35:1 | PASS |
 
 ### Textbook light, general lesson callouts (text)
 
@@ -67,10 +67,10 @@ Background `#f1edf7`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #272334 | 13.22:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 7.29:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 6.70:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 6.94:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #272334 | 13.22:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 7.29:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 6.70:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 6.94:1 | PASS |
 
 ### Textbook light, general lesson callouts (controls and focus)
 
@@ -78,8 +78,8 @@ Background `#f1edf7`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 7.29:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 4.78:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 7.29:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 4.78:1 | PASS |
 
 ### Textbook light, unit 1 callouts (text)
 
@@ -87,10 +87,10 @@ Background `#efedf8`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #272334 | 13.18:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #4d5189 | 6.36:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 6.67:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 6.92:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #272334 | 13.18:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #4d5189 | 6.36:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 6.67:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 6.92:1 | PASS |
 
 ### Textbook light, unit 1 callouts (controls and focus)
 
@@ -98,8 +98,8 @@ Background `#efedf8`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 7.26:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 4.77:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 7.26:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 4.77:1 | PASS |
 
 ### Textbook light, unit 2 callouts (text)
 
@@ -107,10 +107,10 @@ Background `#f2eff8`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #272334 | 13.43:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 6.80:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #5f587e | 5.80:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 7.05:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #272334 | 13.43:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 6.80:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #5f587e | 5.80:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 7.05:1 | PASS |
 
 ### Textbook light, unit 2 callouts (controls and focus)
 
@@ -118,8 +118,8 @@ Background `#f2eff8`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 7.40:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 4.86:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 7.40:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 4.86:1 | PASS |
 
 ### Textbook light, unit 3 callouts (text)
 
@@ -127,10 +127,10 @@ Background `#f6eff8`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #272334 | 13.53:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 6.85:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #794d89 | 5.75:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 7.10:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #272334 | 13.53:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 6.85:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #794d89 | 5.75:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 7.10:1 | PASS |
 
 ### Textbook light, unit 3 callouts (controls and focus)
 
@@ -138,8 +138,8 @@ Background `#f6eff8`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 7.46:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 4.89:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 7.46:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 4.89:1 | PASS |
 
 ### Textbook light, unit 4 callouts (text)
 
@@ -147,10 +147,10 @@ Background `#f8eef5`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #272334 | 13.47:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #555064 | 6.82:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #7a486d | 6.23:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 7.07:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #272334 | 13.47:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #555064 | 6.82:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #7a486d | 6.23:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 7.07:1 | PASS |
 
 ### Textbook light, unit 4 callouts (controls and focus)
 
@@ -158,8 +158,8 @@ Background `#f8eef5`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #51486d | 7.42:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #a719db | 4.87:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #51486d | 7.42:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #a719db | 4.87:1 | PASS |
 
 ### Textbook light, current breadcrumb (text)
 
@@ -167,7 +167,7 @@ Background `#f2e8fa`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #8215a8 | 6.75:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #8215a8 | 6.75:1 | PASS |
 
 ### Textbook light, molecule exploration button (text)
 
@@ -175,7 +175,7 @@ Background `#51486d`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #ffffff | 8.41:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #ffffff | 8.41:1 | PASS |
 
 ### Textbook dark, page (text)
 
@@ -183,15 +183,15 @@ Background `#211e2b`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #b3b6e6 | 8.36:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #bcb3e6 | 8.35:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 8.99:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 9.25:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #d8b3e6 | 8.96:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 8.83:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e6b3d8 | 9.18:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 10.17:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #eeebf5 | 13.88:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #b3b6e6 | 8.36:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #bcb3e6 | 8.35:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 8.99:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 9.25:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #d8b3e6 | 8.96:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 8.83:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e6b3d8 | 9.18:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 10.17:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #eeebf5 | 13.88:1 | PASS |
 
 ### Textbook dark, page (controls and focus)
 
@@ -199,9 +199,9 @@ Background `#211e2b`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 8.99:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 8.83:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 10.17:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 8.99:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 8.83:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 10.17:1 | PASS |
 
 ### Textbook dark, cards and learning goals (text)
 
@@ -209,14 +209,14 @@ Background `#292536`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #b3b6e6 | 7.61:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #bcb3e6 | 7.60:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 8.18:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 8.41:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #d8b3e6 | 8.15:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e6b3d8 | 8.36:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 9.25:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #eeebf5 | 12.63:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #b3b6e6 | 7.61:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #bcb3e6 | 7.60:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 8.18:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 8.41:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #d8b3e6 | 8.15:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e6b3d8 | 8.36:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 9.25:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #eeebf5 | 12.63:1 | PASS |
 
 ### Textbook dark, cards and learning goals (controls and focus)
 
@@ -224,7 +224,7 @@ Background `#292536`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 8.04:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 8.04:1 | PASS |
 
 ### Textbook dark, general lesson callouts (text)
 
@@ -232,10 +232,10 @@ Background `#332d43`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 7.24:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 7.44:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 8.18:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #eeebf5 | 11.17:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 7.24:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 7.44:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 8.18:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #eeebf5 | 11.17:1 | PASS |
 
 ### Textbook dark, general lesson callouts (controls and focus)
 
@@ -243,8 +243,8 @@ Background `#332d43`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 7.44:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 7.11:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 7.44:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 7.11:1 | PASS |
 
 ### Textbook dark, unit 1 callouts (text)
 
@@ -252,10 +252,10 @@ Background `#302d43`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #b3b6e6 | 6.80:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 7.30:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 8.26:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #eeebf5 | 11.27:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #b3b6e6 | 6.80:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 7.30:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 8.26:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #eeebf5 | 11.27:1 | PASS |
 
 ### Textbook dark, unit 1 callouts (controls and focus)
 
@@ -263,8 +263,8 @@ Background `#302d43`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 7.51:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 7.18:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 7.51:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 7.18:1 | PASS |
 
 ### Textbook dark, unit 2 callouts (text)
 
@@ -272,10 +272,10 @@ Background `#352d45`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #bcb3e6 | 6.65:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 7.17:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 8.10:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #eeebf5 | 11.06:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #bcb3e6 | 6.65:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 7.17:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 8.10:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #eeebf5 | 11.06:1 | PASS |
 
 ### Textbook dark, unit 2 callouts (controls and focus)
 
@@ -283,8 +283,8 @@ Background `#352d45`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 7.37:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 7.04:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 7.37:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 7.04:1 | PASS |
 
 ### Textbook dark, unit 3 callouts (text)
 
@@ -292,10 +292,10 @@ Background `#3b2d45`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 7.02:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #d8b3e6 | 6.99:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 7.93:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #eeebf5 | 10.83:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 7.02:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #d8b3e6 | 6.99:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 7.93:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #eeebf5 | 10.83:1 | PASS |
 
 ### Textbook dark, unit 3 callouts (controls and focus)
 
@@ -303,8 +303,8 @@ Background `#3b2d45`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 7.21:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 6.89:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 7.21:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 6.89:1 | PASS |
 
 ### Textbook dark, unit 4 callouts (text)
 
@@ -312,10 +312,10 @@ Background `#3e2d3e`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c4bdd2 | 7.01:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e6b3d8 | 7.16:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 7.92:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #eeebf5 | 10.81:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c4bdd2 | 7.01:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e6b3d8 | 7.16:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 7.92:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #eeebf5 | 10.81:1 | PASS |
 
 ### Textbook dark, unit 4 callouts (controls and focus)
 
@@ -323,8 +323,8 @@ Background `#3e2d3e`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #c9bde4 | 7.20:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #e4a9fa | 6.88:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #c9bde4 | 7.20:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #e4a9fa | 6.88:1 | PASS |
 
 ### Textbook dark, current breadcrumb (text)
 
@@ -332,7 +332,7 @@ Background `#412c4c`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #edbaff | 7.74:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #edbaff | 7.74:1 | PASS |
 
 ### Textbook dark, molecule exploration button (text)
 
@@ -340,7 +340,7 @@ Background `#c9bde4`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #211e2b | 9.25:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #211e2b | 9.25:1 | PASS |
 
 ### Textbook, header (text)
 
@@ -348,7 +348,7 @@ Background `#6b638f`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #ffffff | 5.52:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #ffffff | 5.52:1 | PASS |
 
 ### Textbook, header (controls and focus)
 
@@ -356,7 +356,7 @@ Background `#6b638f`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #ffffff | 5.52:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #ffffff | 5.52:1 | PASS |
 
 ### Textbook, desktop search field (text)
 
@@ -364,7 +364,7 @@ Background `#554c75`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #ffffff | 7.84:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #ffffff | 7.84:1 | PASS |
 
 ### Textbook, desktop search field (controls and focus)
 
@@ -372,7 +372,7 @@ Background `#554c75`, target 3.0:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #ffffff | 7.84:1 | PASS |
+| [books/assets/textbook-colors.css](../books/assets/textbook-colors.css) | #ffffff | 7.84:1 | PASS |
 
 ### Textbook print, page (text)
 
@@ -380,8 +380,8 @@ Background `#ffffff`, target 5.5:1.
 
 | Source file | Hex | Ratio vs background | Status |
 | --- | --- | --- | --- |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #000000 | 21.00:1 | PASS |
-| [books/assets/textbook.css](../books/assets/textbook.css) | #222222 | 15.91:1 | PASS |
+| [books/assets/textbook-print.css](../books/assets/textbook-print.css) | #000000 | 21.00:1 | PASS |
+| [books/assets/textbook-print.css](../books/assets/textbook-print.css) | #222222 | 15.91:1 | PASS |
 
 ### Molecule viewer light, page (text)
 

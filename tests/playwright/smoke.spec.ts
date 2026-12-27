@@ -4,9 +4,15 @@ test("students follow a section thumbnail from the book home and return by bread
   page,
 }) => {
   await page.goto("/biochem/");
-  for (const name of ["Unit 1. Proteins", "5 Protein Purification"]) {
-    await page.getByRole("heading", { name, level: 2, exact: true }).getByRole("link").click();
-    await expect(page.getByRole("heading", { name, level: 1 })).toBeVisible();
+  for (const [card, title] of [
+    ["Unit 1 Proteins", "Unit 1. Proteins"],
+    ["Chapter 5 Protein Purification", "5 Protein Purification"],
+  ] as const) {
+    await page
+      .getByRole("heading", { name: card, level: 2, exact: true })
+      .getByRole("link")
+      .click();
+    await expect(page.getByRole("heading", { name: title, level: 1 })).toBeVisible();
   }
 
   const sections = page.getByRole("navigation", { name: "Sections", exact: true });

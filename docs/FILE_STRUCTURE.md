@@ -9,8 +9,13 @@ books/
 |  +- icons/
 |  +- fonts/
 |  +- molecules/             Molecular viewer controls and styles
-|  +- textbook-navigation.css  Contents cards and breadcrumbs
-|  `- textbook.css
+|  +- textbook-cards.css       Unit, chapter, section and subsection cards
+|  +- textbook-catalog.css     Book selection
+|  +- textbook-colors.css      Themes, unit colors and forced colors
+|  +- textbook-navigation.css  Header, search, sidebar and breadcrumbs
+|  +- textbook-print.css       Print layout
+|  +- textbook-reading.css     Introductions and lesson content
+|  `- textbook.css             Shared styles and dimensions
 `- biochem/
    +- index.md               Book overview
    +- sources.yml            Works registry
@@ -80,6 +85,7 @@ figures under [books/biochem/](../books/biochem/).
 - [gallery.md](gallery.md) shows all textbook thumbnails in book order.
 - [THUMBNAIL_ART.md](THUMBNAIL_ART.md) sets the drawing and review standards for thumbnails.
 - [FILE_FORMATS.md](FILE_FORMATS.md) gives the Markdown, metadata, and asset conventions for pages.
+- [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) covers PDF and EPUB editions.
 - [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md) covers protein illustrations and 3D views.
 - [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md) covers previews for pages and cards.
 - [CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md) explains navigation, rendering, and credits.

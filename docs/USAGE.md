@@ -50,6 +50,11 @@ A successful build prints `Built dist/ for GitHub Pages.` Look for the catalog a
 `dist/.nojekyll`. The build output also includes the generated credits at
 `dist/biochem/credits/index.html`.
 
+## PDF and EPUB editions
+
+See [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) for the planned workflow
+to build, check and publish downloadable books, units and chapters.
+
 ## Recover a PDF for review
 
 The optional [PDF converter](../devel/libretexts_pdf.py) recovers Markdown and WebP figures.

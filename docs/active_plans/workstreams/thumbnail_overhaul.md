@@ -1,5 +1,11 @@
 # Thumbnail overhaul workstream
 
+## Current thumbnail sizes
+
+The [display measurements](../active/biochemistry_thumbnail_revision.md#display-measurements)
+cover the larger cards and page introductions. The earlier measurements below document
+the initial rollout.
+
 ## Section cards on chapter pages
 
 All 90 section links across 14 chapters now show the lesson illustration. The first

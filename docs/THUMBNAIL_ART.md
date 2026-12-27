@@ -225,8 +225,9 @@ see, or fails to display accessibly in the book. Identify the concrete problem a
 that feature after the fix. Preserve attribution and verify credits when sources change.
 
 Check the edited SVG's markup, viewBox, accessible name and local references. Inspect it with
-the page heading and neighboring artwork. The current phone summary uses 48 px, the laptop
-summary 64 px and the larger cards 72 px. These sizes explain where detail can disappear.
+the page heading and neighboring artwork. At default text size, the page introduction uses
+72 px on a 390 px phone and 96 px on a laptop. Unit and chapter cards allow up to 128 px.
+Section and illustrated subsection cards allow up to 96 px. Narrow cards scale the image down.
 A student can use the heading to identify a particular protein. The drawing should make the
 relevant pocket, partner or shape visible.
 

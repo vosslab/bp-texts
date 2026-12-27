@@ -28,20 +28,19 @@ the revised artwork, gallery and built pages.
 ## Display measurements
 
 The page's `thumbnail` field selects an editable SVG with a 160-unit square viewBox. These
-baseline measurements in CSS pixels come from the book, Unit 1, Chapter 2, weak acids and
-worked examples pages. The 1 px border on each side leaves 46 px for drawing in a phone summary.
+measurements in CSS pixels come from the book, Unit 1, Chapter 5 and the chromatography
+lesson. The 1 px border on each side leaves 70 px for drawing in a phone summary.
 
 | Placement | 390 x 844 | 1366 x 768 | Source |
 | --- | ---: | ---: | --- |
-| Unit, chapter or section summary | 48 | 64 | [overrides/main.html](../../../overrides/main.html) |
-| Unit or chapter card | 72 | 72 | [textbook-cards.html](../../../overrides/partials/textbook-cards.html) |
-| Section card on a chapter page | 64 | 64 | [textbook-cards.html](../../../overrides/partials/textbook-cards.html) |
-| Card heading symbol | 24 | 24 | Inline Material icon |
+| Illustrated page summary | 72 | 96 | [textbook-reading.css](../../../books/assets/textbook-reading.css) |
+| Unit or chapter card | 122 | 128 | [textbook-cards.css](../../../books/assets/textbook-cards.css) |
+| Section or illustrated subsection card | 96 | 96 | [textbook-cards.css](../../../books/assets/textbook-cards.css) |
 | Breadcrumb symbol | 16.4 | 16.4 | [path.html](../../../overrides/partials/path.html) |
 | Subsection summary symbol | 20 | 20 | [subsection.svg](../../../books/assets/icons/subsection.svg) mask |
 
 Section thumbnails share the title link. Keep their empty alt text so the link name
-comes from the title. Check the [responsive sizing](../../../books/assets/textbook-navigation.css)
+comes from the title. Check the [responsive sizing](../../../books/assets/textbook-cards.css)
 when reviewing narrow cards.
 The small hierarchy symbols remain flat and single-color. The live mapping of layers, open
 book, document and paragraph is in [textbook_structure.py](../../../devel/textbook_structure.py).

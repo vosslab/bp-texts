@@ -35,8 +35,8 @@ Use these answers when assigning or adapting a section of Upper-Level Introducto
 - **Where do I check the terms for a figure or exercise?** Open Credits and licenses and look
   under Sources by page for the chapter or section. Check the item credit for terms that can
   differ from the lesson text. Some sources carry noncommercial terms specific to a section or
-  edition. `license not stated` refers to the source section. The
-  [source review](active_plans/reports/biochemistry_source_review.md) links each unresolved
+  edition. `license not stated` means the cited section omits its license type. The
+  [source review](active_plans/reports/biochemistry_source_review.md) links each affected
   lesson to its LibreTexts source and distinguishes volume notices from section terms.
   The [Restacker comparison](active_plans/reports/biochemistry_course_licenses.md)
   shows the source evidence beside each course page license.

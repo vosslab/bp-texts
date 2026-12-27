@@ -1,0 +1,148 @@
+:root {
+	--bp-brand: #6b638f;
+	--bp-brand-field: #554c75;
+	--bp-highlight: #a719db;
+	--bp-on-chrome: #fff;
+	--bp-paper: var(--bp-on-chrome);
+	--bp-ink: #272334;
+	--bp-muted: #555064;
+	--bp-link: #51486d;
+	--bp-active: #8215a8;
+	--bp-heading: var(--bp-brand);
+	--bp-focus: var(--bp-highlight);
+	--bp-line: #ddd6e7;
+	--bp-surface: #fcfbfe;
+	--bp-wash: #f1edf7;
+	--bp-current: #f2e8fa;
+	--bp-accent: var(--bp-link);
+}
+
+[data-md-color-scheme="slate"] {
+	--bp-paper: #211e2b;
+	--bp-ink: #eeebf5;
+	--bp-muted: #c4bdd2;
+	--bp-link: #c9bde4;
+	--bp-active: #edbaff;
+	--bp-heading: var(--bp-link);
+	--bp-focus: #e4a9fa;
+	--bp-line: #554c65;
+	--bp-surface: #292536;
+	--bp-wash: #332d43;
+	--bp-current: #412c4c;
+	/* Resolve these aliases on the body, where Material applies its palette. */
+	--bp-accent: var(--bp-link);
+}
+
+:root:has(body[data-md-color-scheme="slate"]) {
+	color-scheme: dark;
+}
+
+/* Material chrome and ordinary text share the book's color roles. */
+body[data-md-color-scheme][data-md-color-primary] {
+	--md-hue: 260deg;
+	--md-default-bg-color: var(--bp-paper);
+	--md-default-fg-color: var(--bp-ink);
+	--md-default-fg-color--light: var(--bp-muted);
+	--md-primary-fg-color: var(--bp-brand);
+	--md-primary-fg-color--light: var(--bp-brand);
+	--md-primary-fg-color--dark: var(--bp-brand-field);
+	--md-primary-bg-color: var(--bp-on-chrome);
+	--md-primary-bg-color--light: var(--bp-on-chrome);
+	--md-accent-fg-color: var(--bp-active);
+	--md-accent-fg-color--transparent: #a719db1a;
+	--md-accent-bg-color: var(--bp-paper);
+	--md-accent-bg-color--light: var(--bp-paper);
+	--md-typeset-color: var(--bp-ink);
+	--md-typeset-a-color: var(--bp-link);
+	--md-typeset-mark-color: #a719db2b;
+	--md-footer-fg-color--lighter: var(--md-footer-fg-color--light);
+}
+
+/* Unit colors depend on the book, even when displayed together on its home page. */
+[data-book="biochem"] {
+	--bp-unit-1: #4d5189;
+	--bp-unit-2: #5f587e;
+	--bp-unit-3: #794d89;
+	--bp-unit-4: #7a486d;
+	--bp-unit-1-wash: #efedf8;
+	--bp-unit-2-wash: #f2eff8;
+	--bp-unit-3-wash: #f6eff8;
+	--bp-unit-4-wash: #f8eef5;
+}
+
+[data-md-color-scheme="slate"] [data-book="biochem"] {
+	--bp-unit-1: #b3b6e6;
+	--bp-unit-2: #bcb3e6;
+	--bp-unit-3: #d8b3e6;
+	--bp-unit-4: #e6b3d8;
+	--bp-unit-1-wash: #302d43;
+	--bp-unit-2-wash: #352d45;
+	--bp-unit-3-wash: #3b2d45;
+	--bp-unit-4-wash: #3e2d3e;
+}
+
+:where([data-book="biochem"], [data-book="biochem"] .bp-card)[data-unit="1"] {
+	--bp-accent: var(--bp-unit-1);
+	--bp-wash: var(--bp-unit-1-wash);
+}
+
+:where([data-book="biochem"], [data-book="biochem"] .bp-card)[data-unit="2"] {
+	--bp-accent: var(--bp-unit-2);
+	--bp-wash: var(--bp-unit-2-wash);
+}
+
+:where([data-book="biochem"], [data-book="biochem"] .bp-card)[data-unit="3"] {
+	--bp-accent: var(--bp-unit-3);
+	--bp-wash: var(--bp-unit-3-wash);
+}
+
+:where([data-book="biochem"], [data-book="biochem"] .bp-card)[data-unit="4"] {
+	--bp-accent: var(--bp-unit-4);
+	--bp-wash: var(--bp-unit-4-wash);
+}
+
+@media screen and (forced-colors: active) {
+	body[data-md-color-scheme] {
+		--bp-focus: Highlight;
+		--bp-on-chrome: CanvasText;
+	}
+
+	:is(.bp-textbook, .bp-path, .bp-card)[data-unit] {
+		--bp-accent: CanvasText;
+		--bp-active: LinkText;
+	}
+
+	.md-header .md-header__button:focus-visible,
+	.md-header .md-option:focus-visible + label,
+	.md-nav--primary .md-nav__title[for="__drawer"] :is(a, button):focus-visible,
+	.md-skip:focus-visible,
+	.md-footer a:focus-visible {
+		outline-color: Highlight;
+	}
+
+	.md-typeset .bp-card,
+	.md-typeset .bp-card > .bp-card__children,
+	.md-typeset details.bp-goals,
+	.bp-path > ol {
+		border-color: CanvasText;
+	}
+
+	.md-typeset .bp-card h2 > a,
+	.md-typeset .bp-card__children a,
+	.md-typeset details.bp-goals > summary,
+	.bp-path a {
+		color: LinkText;
+	}
+
+	.md-typeset .bp-model a.bp-explore {
+		text-decoration: underline;
+	}
+
+	/* Material chevrons use masked backgrounds for their shape. */
+	.md-nav__icon::after,
+	.md-typeset details > summary::after,
+	.bp-subsection-icon {
+		forced-color-adjust: none;
+		background-color: CanvasText;
+	}
+}

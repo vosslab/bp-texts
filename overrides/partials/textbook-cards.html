@@ -2,26 +2,27 @@
 {% set overview = textbook.level in ("book", "unit") %}
 <nav class="bp-cards" aria-label="{{ labels[textbook.level] }}">
   {% for child in textbook.children %}
-    {% set section_image = textbook.level == "chapter" and child.thumbnail %}
-    <article class="bp-card{% if overview %} bp-card--illustrated{% elif section_image %} bp-card--section{% endif %}" data-unit="{{ child.unit }}">
+    {% set prefix = "Unit " ~ child.number ~ "." if child.level == "unit" else child.number %}
+    <article class="bp-card bp-card--{{ child.level }}" data-unit="{{ child.unit }}">
       <h2>
         <a href="{{ child.link.url | url | e }}">
-          {% if section_image %}
+          {% if child.thumbnail %}
             <img class="bp-card__image" src="{{ child.thumbnail | url | e }}" alt="" width="160" height="160">
-          {% else %}
-            <span class="bp-card__icon" aria-hidden="true">{% include ".icons/material/" ~ child.link.icon ~ ".svg" %}</span>
           {% endif %}
-          {{ child.title | e }}
+          <span class="bp-card__number">{{ {"unit": "Unit ", "chapter": "Chapter "}.get(child.level, "") }}{{ child.number | e }}</span>
+          <span class="bp-card__title">{{ child.title.removeprefix(prefix ~ " ") | e }}</span>
         </a>
       </h2>
-      {% if overview %}
-        <img class="bp-card__image" src="{{ child.thumbnail | url | e }}" alt="" width="160" height="160">
-      {% endif %}
       <p class="bp-card__description">{{ child.description | e }}</p>
       {% if overview and child.children %}
         <ul class="bp-card__children">
           {% for descendant in child.children %}
-            <li><a href="{{ descendant.link.url | url | e }}">{{ descendant.title | e }}</a></li>
+            <li>
+              <a href="{{ descendant.link.url | url | e }}">
+                <span>{{ descendant.number | e }}</span>
+                <span>{{ descendant.title.removeprefix(descendant.number ~ " ") | e }}</span>
+              </a>
+            </li>
           {% endfor %}
         </ul>
       {% endif %}

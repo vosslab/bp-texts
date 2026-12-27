@@ -1,0 +1,94 @@
+@media print {
+	body[data-md-color-scheme] {
+		color-scheme: light;
+
+		--bp-paper: #fff;
+		--bp-ink: #000;
+		--bp-link: #000;
+		--bp-heading: #000;
+		--bp-muted: #222;
+		--bp-active: #000;
+		--bp-line: #777;
+		--bp-surface: #fff;
+		--bp-current: #fff;
+		--bp-wash: var(--bp-paper);
+		--md-code-fg-color: var(--bp-ink);
+		--md-code-bg-color: var(--bp-paper);
+		--md-typeset-mark-color: var(--bp-paper);
+	}
+
+	.md-header,
+	.md-tabs,
+	.md-sidebar,
+	.md-footer,
+	.md-top,
+	.md-search,
+	.md-skip,
+	.md-content__button,
+	.md-source-file {
+		display: none !important;
+	}
+
+	.md-main,
+	.md-content,
+	.md-content__inner,
+	.md-typeset,
+	.bp-page {
+		max-inline-size: none !important;
+		margin: 0 !important;
+		padding: 0 !important;
+		color: var(--bp-ink) !important;
+		background: var(--bp-paper) !important;
+		box-shadow: none !important;
+	}
+
+	:is(.bp-textbook, .bp-path, .bp-card)[data-unit] {
+		--bp-accent: var(--bp-muted);
+		--bp-wash: var(--bp-paper);
+	}
+
+	.md-typeset .bp-model a.bp-explore {
+		color: var(--bp-ink);
+		background: transparent;
+		text-decoration: underline;
+	}
+
+	.md-typeset .bp-textbook {
+		max-inline-size: none;
+	}
+
+	.md-typeset__scrollwrap {
+		margin-inline: 0;
+		overflow: visible;
+	}
+
+	.md-typeset table:not([class]) :is(th, td) {
+		min-width: 0;
+		padding-inline: 0.35em;
+		overflow-wrap: anywhere;
+	}
+
+	.bp-path {
+		margin-inline: 0;
+	}
+
+	.md-typeset .bp-cards {
+		display: block;
+	}
+
+	.md-typeset .bp-card {
+		margin-block: 0.5rem;
+		box-shadow: none;
+	}
+
+	.bp-card .bp-card__number {
+		color: var(--bp-ink);
+		background: transparent;
+	}
+
+	.bp-catalog__book,
+	.bp-intro,
+	.bp-card {
+		break-inside: avoid;
+	}
+}
