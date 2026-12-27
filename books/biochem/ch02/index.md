@@ -8,4 +8,4 @@ description: >-
   buffers resist pH changes.
 ---
 
-# 1.2 Chemistry of Water
+# 2 Chemistry of Water {#12-chemistry-of-water}

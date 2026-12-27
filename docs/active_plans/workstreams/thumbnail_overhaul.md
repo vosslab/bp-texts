@@ -166,3 +166,25 @@ informed lighting and overlaps. The ellipse construction in
 (lines 1566-1578) guided the tube rims. The grouping discussion in
 `svg_authoring/Generative_Art_with_JavaScript_and_SVG-2024.md` (lines 2346-2354)
 guided separation of molecular projections and diagrams.
+
+## Overlapping sectors
+
+The [sector comparison](../../screenshots/sector_thumbnails.webp) shows the next revision
+of the same 18 overviews. The [gallery](../../gallery.md) shows them with the 97 unchanged
+section drawings. Each overview uses curved divisions behind independently scaled views.
+The illustrator can move the named groups in the SVG without changing the page layout.
+
+- Reviewed the boundaries at 160, 72 and 48 px. Shifted the glucose chair away from
+  membrane sugars in Unit 3. Kept the paired bases and RNA loop clear of the DNA surface
+  in Chapter 11. Moved the assay pipette clear of the lysozyme groove in Unit 2.
+- Rechecked both 1BNA sugar traces, the 486 projected atoms and the right-handed steps of
+  both strands. Unit 3 and Chapter 11 use translations and positive uniform scale for DNA.
+- Regenerated all five enzyme views and inspected the results. The independent inset
+  colors in Chapter 8 survive regeneration alongside the reciprocal plot and contact leader.
+- The strict build and SVG validation passed. Chromium loaded all 115 gallery entries,
+  115 summary images and 18 cards across 153 built pages in both themes on phone and laptop.
+  The small previews show the subjects and their arrangement. The linked SVGs show the
+  chemistry in detail.
+
+The same illustration handbook passage on overlap and SVG grouping passage cited above
+guided the continuous foreground edges and independently editable sector views.

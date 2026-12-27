@@ -24,11 +24,24 @@ view is unclear, compare rough alternatives at the current phone size.
 - **Section.** Move closer. For affinity chromatography, show how the ligand is tethered to the bead.
   A full instrument is useful when the lesson is about the instrument.
 
-Compare the [overview examples](screenshots/overview_thumbnails.webp) at card and phone sizes.
-The main subject should read first. Keep the extra detail when it helps a reader explain the
-relationship. Separate independent examples with open space. Use a leader for an enlargement
-and identify illustrative plots or added models in the SVG notes. Check for accidental bonds,
-false scale comparisons and plots that could be mistaken for measurements of the pictured sample.
+### Overlapping sectors
+
+Use the [card and phone comparisons](screenshots/sector_thumbnails.webp) to judge how much
+information fits. Sketch the main subject at its intended size first. Place the junction
+of the sectors behind it, then curve the boundaries toward the available space. Let an
+unbroken foreground contour cross a seam. In Chapter 4 the fold overlaps the corner of
+the contact map. In Chapter 8 the enlarged contact sits in front of the enzyme.
+
+Choose the number and shape of the sectors around the subject. A quiet field and narrow
+light seam can separate scales without boxing in every object. Leave visible air between
+unrelated molecules. Keep bonds, binding sites, graph intercepts and vessel openings clear.
+Use a leader when the detail comes from a specific point on the main object. Identify
+independent examples and illustrative plots in the description.
+
+Keep the background in a `sectors` group and the subjects in separate named groups. When
+bringing in a lesson drawing, carry over its source note and local definitions, qualify
+IDs and references, and scale the whole view uniformly. Inspect the overlap at phone size.
+If two subjects appear bonded, move the drawings or change the seam.
 
 Use the beaker's treatment of depth as the finish reference. The far rim stays visible through
 the opening, the lip turns into the spout, and the pale liquid surface sits above a deeper body of
@@ -69,7 +82,7 @@ adding graduations or labels. Draw original geometry from subject-specific evide
   stroke becomes about 1 px inside a bordered phone thumbnail. Set weight by the rendered result.
   Reinforce essential detail with solid shapes or gaps. If a bond, charge or crossing changes at
   thumbnail size, crop closer or simplify the claim.
-- Use a quiet near-white field (`#F8FAFC`), muted blue or cyan glass and sparing amber or coral
+- Use a quiet near-white field (`#F8FAFC`) or pale overview sectors, muted blue or cyan glass and sparing amber or coral
   accents. Preserve chemical and diagram color conventions across units. Use shape, position or
   value as a second cue and leave clear space between parts. Use unit color as a secondary or
   surrounding accent. Test on light and dark surfaces. [REPO_COLOR_PALETTE.md](REPO_COLOR_PALETTE.md)
@@ -137,9 +150,10 @@ source source_me.sh && PATH="$HOME/nsh/RUST/goodsell-oxillustrate-rs/target/rele
 ```
 
 The [rendering script](../devel/render_enzyme_thumbnails.py) writes the selected coordinates,
-scene JSON, raw SVG and reduced SVG to the review directory. It replaces the first gradient
-definitions through the end of the `molecular-surface` group. Keep overview charts, inset
-definitions and contact details after this group. The containing transform, titles, descriptions
+scene JSON, raw SVG and reduced SVG to the review directory. It replaces the gradient
+definitions immediately before `silhouette` through the end of `molecular-surface`.
+Keep overview charts, inset definitions and contact details outside that span.
+The containing transform, titles, descriptions
 and source notes stay in place. When changing the selection or view, check those notes and
 reposition any leader that points to a particular residue.
 For comparisons restore the raw SVG's full `0 0 640 640` frame before scaling it to 160 px.

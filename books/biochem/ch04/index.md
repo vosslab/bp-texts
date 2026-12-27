@@ -8,4 +8,4 @@ description: >-
   interactions.
 ---
 
-# 1.4 Proteins: Structure and Folding
+# 4 Proteins: Structure and Folding {#14-proteins-structure-and-folding}

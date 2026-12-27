@@ -8,4 +8,4 @@ description: >-
   amino acids.
 ---
 
-# 1.3 Amino Acids and Peptides
+# 3 Amino Acids and Peptides {#13-amino-acids-and-peptides}

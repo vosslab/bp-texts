@@ -7,6 +7,8 @@
   thumbnail to its source SVG and textbook page, with a contact sheet for comparison.
 
 ### Behavior or Interface Changes
+- Composed the 18 unit and chapter overviews with [overlapping sectors](screenshots/sector_thumbnails.webp)
+  to show related lesson topics together. Preserved the 97 individual section drawings.
 - Expanded the 4 unit and 14 chapter illustrations to connect related concepts at card and
   phone sizes. Added a [comparison sheet](screenshots/overview_thumbnails.webp), updated
   the gallery and drawing guide, and preserved charts and insets during enzyme rendering.
@@ -21,6 +23,8 @@
   topology, and ligand binding to make the distinguishing features visible at thumbnail size.
 
 ### Fixes and Maintenance
+- Scoped enzyme rendering to the gradients beside the molecular silhouette so it preserves
+  independent color definitions for inset illustrations.
 - Added type annotations to the thumbnail renderers and page hook. Switched SVG parsing to
   defusedxml and kept dimension detection optional for malformed or unsafe SVGs.
 - Retired seven historical pages and two unused illustrations from the published book.

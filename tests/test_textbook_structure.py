@@ -18,7 +18,7 @@ HOOK_PATH = pathlib.Path(__file__).resolve().parents[1] / "devel" / "textbook_st
 
 #============================================
 def test_textbook_structure_follows_paths_and_nav(tmp_path: pathlib.Path) -> None:
-	"""Derive the chapter's unit from nav and preserve child order."""
+	"""Use the unit for navigation and start lesson numbers at the chapter."""
 	book = "sample/index.md"
 	unit = "sample/unit02/index.md"
 	chapter = "sample/ch07/index.md"
@@ -50,10 +50,11 @@ def test_textbook_structure_follows_paths_and_nav(tmp_path: pathlib.Path) -> Non
 	structure = env.globals["textbook_pages"]
 	chapter_record = structure[chapter]
 	subsection_record = structure[subsection]
-	assert (chapter_record.book, chapter_record.level, chapter_record.number) == ("sample", "chapter", "2.7")
-	assert [child.number for child in chapter_record.children] == ["2.7.4", "2.7.2"]
-	assert (subsection_record.level, subsection_record.unit, subsection_record.number) == ("subsection", 2, "2.7.4.3")
-	assert [link.label for link in subsection_record.trail] == ["Unit 2: Topic", "Ch 7: Topic", "2.7.4: Topic"]
+	assert (chapter_record.book, chapter_record.level, chapter_record.number) == ("sample", "chapter", "7")
+	assert [child.number for child in chapter_record.children] == ["7.4", "7.2"]
+	assert (subsection_record.level, subsection_record.unit, subsection_record.number) == ("subsection", 2, "7.4.3")
+	assert [link.label for link in subsection_record.trail] == ["Unit 2: Topic", "Ch 7: Topic", "7.4: Topic"]
+	assert subsection_record.link.label == "7.4.3: Topic"
 
 
 #============================================

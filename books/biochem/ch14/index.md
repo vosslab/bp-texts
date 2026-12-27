@@ -8,4 +8,4 @@ description: >-
   stimuli into electrical responses.
 ---
 
-# 4.14 Cell Signaling and the Senses
+# 14 Cell Signaling and the Senses {#414-cell-signaling-and-the-senses}

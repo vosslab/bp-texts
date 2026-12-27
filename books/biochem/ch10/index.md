@@ -7,4 +7,4 @@ description: >-
   and glycosidic linkages to compare simple sugars, polysaccharides, and glycoconjugates.
 ---
 
-# 3.10 Carbohydrates
+# 10 Carbohydrates {#310-carbohydrates}

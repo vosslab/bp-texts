@@ -1,7 +1,6 @@
-<?xml version="1.0" ?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Chromatography from column to fractions</title>
-  <desc id="desc">The lower blue band elutes before the amber band. A two-peak trace and four collection tubes show the order of separation.</desc>
+  <title id="title">Protein fractionation and chromatography</title>
+  <desc id="desc">A pellet settles below the clear liquid in a conical tube. The chromatography column, two elution peaks and four collected fractions show blue eluting before amber.</desc>
   <!--
 Subject: ch05/index.md; 05.03.md
 Evidence: Column chromatography of colored sample zones. Parallel axial view; level circles have a 0.23 opening ratio.
@@ -36,79 +35,133 @@ Construction: Original editable schematic. Illustrative proportions. Servier Med
       <stop offset="100%" stop-color="#cf884f"/>
     </linearGradient>
   </defs>
-  <rect width="160" height="160" fill="#f8fafc"/>
   <!-- 05.03. Three stages shown together. Detector response versus elution volume, illustrative fractions in collection order. Rim and liquid ellipse opening 0.23. -->
-  <g id="chromatography" transform="translate(-38 3) scale(.87)">
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g id="glass-barrel">
-      <path d="M51 18v80a29 6.67 0 0 0 58 0v-80" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
-      <ellipse cx="80" cy="18" rx="29" ry="6.67" fill="#dfedf1" stroke="#385467" stroke-width="1.7"/>
-    </g>
-    <g id="packing">
-      <path d="M55 37v61a25 5.75 0 0 0 50 0v-61" fill="url(#resin)" stroke="#719b97" stroke-width="2"/>
-      <ellipse cx="80" cy="37" rx="25" ry="5.75" fill="#c4dcd2" stroke="#719b97" stroke-width="1.7"/>
-      <path d="M55 52q25 11.5 50 0v9q-25 11.5-50 0z" fill="url(#amber)" stroke="#b08857" stroke-width="1.1"/>
-      <path d="M55 77q25 11.5 50 0v8q-25 11.5-50 0z" fill="#6696ac" stroke="#507890" stroke-width="1.1"/>
-    </g>
-    <g id="packing-texture">
-      <ellipse cx="68" cy="46" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="74" cy="48" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="83" cy="45" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="93" cy="48" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="69" cy="72" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="77" cy="69" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="89" cy="73" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="93" cy="92" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="78" cy="95" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-      <ellipse cx="66" cy="91" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
-    </g>
-    <g id="front-wall">
-      <path d="M55 23v71 M60 26v16" fill="none" stroke="#fbffff" stroke-width="2.4"/>
-      <path d="M51 98q1 7 13 10l10 6v9h12v-9l10-6q12-3 13-10q-29 13-58 0z" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
-    </g>
-    <g id="stopcock-and-delivery-tip">
-      <path d="M74 126v10l4 12h4l4-12v-10z" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
-      <path d="M67 120v9a13 3.12 0 0 0 26 0v-9" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
-      <ellipse cx="80" cy="120" rx="13" ry="3.12" fill="#d8e5e8" stroke="#385467" stroke-width="1.7"/>
-      <path d="M84 119l27-4 1 5-28 6z" fill="#49788d" stroke="#385467" stroke-width="2"/>
-    </g>
+  <!-- Sector montage. Each view has its own scale.  -->
+  <g id="sectors">
+    <path d="M88 80 Q56.1 46.3 53 0 L160 0 L160 90 Q125.2 76.4 88 80Z" fill="#cee9e8"/>
+    <path d="M88 80 Q125.2 76.4 160 90 L160 160 L30 160 Q77.4 133.3 88 80Z" fill="#d6e7f4"/>
+    <path d="M88 80 Q77.4 133.3 30 160 L0 160 L0 0 L53 0 Q56.1 46.3 88 80Z" fill="#f8e6ce"/>
+    <path d="M88 80 Q56.1 46.3 53 0" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 80 Q125.2 76.4 160 90" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 80 Q77.4 133.3 30 160" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  </g>  <g id="elution-profile">
+  <g id="elution-profile" transform="translate(40 9) scale(.75)">
     <path d="M68 14 V81 H151" stroke="#304f60" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M73.00 78.11 L75.00 76.89 L77.00 74.51 L79.00 70.36 L81.00 63.96 L83.00 55.33 L85.00 45.32 L87.00 35.68 L89.00 28.60 L91.00 26.00 L93.00 28.60 L95.00 35.68 L97.00 45.32 L99.00 55.33 L101.00 63.96 L103.00 70.36 L105.00 74.51 L107.00 76.89 L109.00 78.11Z" fill="#21768d" opacity=".2"/>
     <path d="M73.00 78.11 L75.00 76.89 L77.00 74.51 L79.00 70.36 L81.00 63.96 L83.00 55.33 L85.00 45.32 L87.00 35.68 L89.00 28.60 L91.00 26.00 L93.00 28.60 L95.00 35.68 L97.00 45.32 L99.00 55.33 L101.00 63.96 L103.00 70.36 L105.00 74.51 L107.00 76.89 L109.00 78.11" stroke="#21768d" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M111.00 75.38 L113.00 73.07 L115.00 69.84 L117.00 65.64 L119.00 60.61 L121.00 55.12 L123.00 49.74 L125.00 45.17 L127.00 42.09 L129.00 41.00 L131.00 42.09 L133.00 45.17 L135.00 49.74 L137.00 55.12 L139.00 60.61 L141.00 65.64 L143.00 69.84 L145.00 73.07 L147.00 75.38Z" fill="#bd592b" opacity=".2"/>
     <path d="M111.00 75.38 L113.00 73.07 L115.00 69.84 L117.00 65.64 L119.00 60.61 L121.00 55.12 L123.00 49.74 L125.00 45.17 L127.00 42.09 L129.00 41.00 L131.00 42.09 L133.00 45.17 L135.00 49.74 L137.00 55.12 L139.00 60.61 L141.00 65.64 L143.00 69.84 L145.00 73.07 L147.00 75.38" stroke="#bd592b" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-  </g>  <g id="collected-fractions">
-  <g id="fraction-1" transform="translate(73 95)">
-    <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
-    <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#639dae"/>
-    <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#99c9d6" stroke="#5c787d" stroke-width="1.4"/>
-    <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
-
-  </g>  <g id="fraction-2" transform="translate(96 95)">
-    <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
-    <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#93bcc9"/>
-    <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#bedee6" stroke="#5c787d" stroke-width="1.4"/>
-    <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
-
-  </g>  <g id="fraction-3" transform="translate(119 95)">
-    <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
-    <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#f4cc8e"/>
-    <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#fce4b8" stroke="#5c787d" stroke-width="1.4"/>
-    <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
-
-  </g>  <g id="fraction-4" transform="translate(142 95)">
-    <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
-    <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#e49d57"/>
-    <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#f6c280" stroke="#5c787d" stroke-width="1.4"/>
-    <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
-
   </g>
+  <g id="pellet" transform="translate(30 1) scale(0.50625)">
+    <!--
+Subject: ch05/05.03.md
+Evidence: Fractionation by centrifugation, pellet and supernatant in the same upright tube. Cap, liquid and tube project on one axis.
+Construction: Original editable schematic. Illustrative proportions. Servier Medical Art beaker used for finish reference only.
+-->
+    <defs>
+      <linearGradient id="pellet-glass">
+        <stop offset="0%" stop-color="#a1c7d2"/>
+        <stop offset="10%" stop-color="#eef8fa"/>
+        <stop offset="30%" stop-color="#e3f3f5"/>
+        <stop offset="77%" stop-color="#c5e4e9"/>
+        <stop offset="100%" stop-color="#85b4c2"/>
+      </linearGradient>
+      <linearGradient id="pellet-water">
+        <stop offset="0%" stop-color="#8cc9d5"/>
+        <stop offset="16%" stop-color="#b4e3e8"/>
+        <stop offset="74%" stop-color="#8ac3d2"/>
+        <stop offset="100%" stop-color="#5796aa"/>
+      </linearGradient>
+    </defs>
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <g id="pellet-conical-tube">
+        <path d="M52 36v57q0 8 5 15l17 27q6 9 12 0l17-27q5-7 5-15V36z" fill="url(#pellet-glass)" stroke="#385467" stroke-width="2"/>
+        <path d="M56 59v33q0 8 4 14l17 27q3 5 6 0l17-27q4-7 4-14V59z" fill="url(#pellet-water)" stroke="none" stroke-width="2"/>
+        <ellipse cx="80" cy="59" rx="24" ry="5.5" fill="#c3e8eb" stroke="#78aebc" stroke-width="1.2"/>
+        <path d="M69 121q10 1 22-3l-8 15q-3 6-6 0z" fill="#ce795c" stroke="#9e644e" stroke-width="1.4"/>
+        <path d="M57 43v43" fill="none" stroke="white" stroke-width="2.6"/>
+        <path d="M91 52q7-1 11-2.5" fill="none" stroke="#597d8d" stroke-width="1.6"/>
+        <path d="M91 65q7-1 11-2.5" fill="none" stroke="#597d8d" stroke-width="1.6"/>
+        <path d="M91 78q7-1 11-2.5" fill="none" stroke="#597d8d" stroke-width="1.6"/>
+        <path d="M91 91q7-1 11-2.5" fill="none" stroke="#597d8d" stroke-width="1.6"/>
+      </g>
+      <g id="pellet-ribbed-screw-cap">
+        <path d="M48 24v15a32 7.36 0 0 0 64 0v-15" fill="#7199ac" stroke="#385467" stroke-width="2"/>
+        <ellipse cx="80" cy="24" rx="32" ry="7.36" fill="#94b7c7" stroke="#385467" stroke-width="1.7"/>
+        <path d="M55 32v9" fill="none" stroke="#507686" stroke-width="1.4"/>
+        <path d="M62 34v9" fill="none" stroke="#507686" stroke-width="1.4"/>
+        <path d="M71 35v9" fill="none" stroke="#507686" stroke-width="1.4"/>
+        <path d="M81 35v9" fill="none" stroke="#507686" stroke-width="1.4"/>
+        <path d="M92 35v9" fill="none" stroke="#507686" stroke-width="1.4"/>
+        <path d="M101 33v9" fill="none" stroke="#507686" stroke-width="1.4"/>
+        <path d="M107 32v9" fill="none" stroke="#507686" stroke-width="1.4"/>
+      </g>
+    </g>
+  </g>
+  <g id="chromatography" transform="translate(-36 4) scale(.785)">
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <g id="glass-barrel">
+        <path d="M51 18v80a29 6.67 0 0 0 58 0v-80" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+        <ellipse cx="80" cy="18" rx="29" ry="6.67" fill="#dfedf1" stroke="#385467" stroke-width="1.7"/>
+      </g>
+      <g id="packing">
+        <path d="M55 37v61a25 5.75 0 0 0 50 0v-61" fill="url(#resin)" stroke="#719b97" stroke-width="2"/>
+        <ellipse cx="80" cy="37" rx="25" ry="5.75" fill="#c4dcd2" stroke="#719b97" stroke-width="1.7"/>
+        <path d="M55 52q25 11.5 50 0v9q-25 11.5-50 0z" fill="url(#amber)" stroke="#b08857" stroke-width="1.1"/>
+        <path d="M55 77q25 11.5 50 0v8q-25 11.5-50 0z" fill="#6696ac" stroke="#507890" stroke-width="1.1"/>
+      </g>
+      <g id="packing-texture">
+        <ellipse cx="68" cy="46" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="74" cy="48" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="83" cy="45" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="93" cy="48" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="69" cy="72" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="77" cy="69" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="89" cy="73" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="93" cy="92" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="78" cy="95" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+        <ellipse cx="66" cy="91" rx="1.45" ry="1.1" fill="#96b7ad" stroke="none" stroke-width="1.7"/>
+      </g>
+      <g id="front-wall">
+        <path d="M55 23v71 M60 26v16" fill="none" stroke="#fbffff" stroke-width="2.4"/>
+        <path d="M51 98q1 7 13 10l10 6v9h12v-9l10-6q12-3 13-10q-29 13-58 0z" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+      </g>
+      <g id="stopcock-and-delivery-tip">
+        <path d="M74 126v10l4 12h4l4-12v-10z" fill="url(#glass)" stroke="#385467" stroke-width="2"/>
+        <path d="M67 120v9a13 3.12 0 0 0 26 0v-9" fill="url(#steel)" stroke="#385467" stroke-width="2"/>
+        <ellipse cx="80" cy="120" rx="13" ry="3.12" fill="#d8e5e8" stroke="#385467" stroke-width="1.7"/>
+        <path d="M84 119l27-4 1 5-28 6z" fill="#49788d" stroke="#385467" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+  <g id="collected-fractions" transform="translate(-15 -17) scale(1.11)">
+    <g id="fraction-1" transform="translate(73 95)">
+      <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
+      <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#639dae"/>
+      <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#99c9d6" stroke="#5c787d" stroke-width="1.4"/>
+      <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
+    </g>
+    <g id="fraction-2" transform="translate(96 95)">
+      <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
+      <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#93bcc9"/>
+      <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#bedee6" stroke="#5c787d" stroke-width="1.4"/>
+      <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
+    </g>
+    <g id="fraction-3" transform="translate(119 95)">
+      <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
+      <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#f4cc8e"/>
+      <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#fce4b8" stroke="#5c787d" stroke-width="1.4"/>
+      <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
+    </g>
+    <g id="fraction-4" transform="translate(142 95)">
+      <path d="M-9 0V46a9 9 0 0 0 18 0V0" fill="url(#glass)" stroke="#385467" stroke-width="1.9"/>
+      <path d="M-7 19V46a7 7 0 0 0 14 0V19Z" fill="#e49d57"/>
+      <ellipse cx="0" cy="19" rx="7" ry="1.61" fill="#f6c280" stroke="#5c787d" stroke-width="1.4"/>
+      <path d="M-5 6 V42" stroke="#f8ffff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="10" ry="2.3" fill="#e4f4f5" stroke="#486878" stroke-width="1.4"/>
+    </g>
   </g>
 </svg>

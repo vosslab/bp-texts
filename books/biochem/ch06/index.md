@@ -7,4 +7,4 @@ description: >-
   direction and explains how coupling to ATP hydrolysis can drive unfavorable reactions.
 ---
 
-# 2.6 Enzyme Thermodynamics
+# 6 Enzyme Thermodynamics {#26-enzyme-thermodynamics}

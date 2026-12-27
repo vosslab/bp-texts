@@ -1,37 +1,169 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-<title id="title">A complex N-glycan with two sialylated arms</title>
-<desc id="desc">Two blue squares and three green circles form the core. Each arm continues through a blue square and yellow circle to a purple diamond representing sialic acid.</desc>
-
-<rect width="160" height="160" fill="#F8FAFC"/>
+  <title id="title">Carbohydrates from glucose to branched chains</title>
+  <desc id="desc">A wheat ear illustrates starch storage. A glucose chair model and a complex N-glycan with two sialylated arms show carbohydrates at different scales.</desc>
   <!-- 10.05, complex N-glycans and terminal sialic acid. SNFG topology. Both arms Neu5Ac-Gal-GlcNAc-Man on the Man3GlcNAc2 core. Reducing end at bottom, linkage labels and protein omitted. -->
-  <g id="glycosidic-links">
-    <path d="M80 141V93" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M80.00 93.00 L49.00 77.00 L33.00 58.00 L24.00 36.00 L39.00 14.00" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M80.00 93.00 L111.00 77.00 L127.00 58.00 L136.00 36.00 L121.00 14.00" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-
-  </g>  <g id="Man">
-    <circle cx="80.00" cy="93.00" r="10.1" fill="#304f60"/>
-    <circle cx="80.00" cy="93.00" r="8.1" fill="#58a864"/>
-    <circle cx="49.00" cy="77.00" r="10.1" fill="#304f60"/>
-    <circle cx="49.00" cy="77.00" r="8.1" fill="#58a864"/>
-    <circle cx="111.00" cy="77.00" r="10.1" fill="#304f60"/>
-    <circle cx="111.00" cy="77.00" r="8.1" fill="#58a864"/>
-
-  </g>  <g id="GlcNAc">
-    <rect x="71.5" y="132.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
-    <rect x="71.5" y="108.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
-    <rect x="24.5" y="49.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
-    <rect x="118.5" y="49.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
-
-  </g>  <g id="Gal">
-    <circle cx="24.00" cy="36.00" r="10.1" fill="#304f60"/>
-    <circle cx="24.00" cy="36.00" r="8.1" fill="#f7ca47"/>
-    <circle cx="136.00" cy="36.00" r="10.1" fill="#304f60"/>
-    <circle cx="136.00" cy="36.00" r="8.1" fill="#f7ca47"/>
-
-  </g>  <g id="Neu5Ac">
-    <path d="M39 3l11 11-11 11-11-11Z" fill="#a67dba" stroke="#64477c" stroke-width="2"/>
-    <path d="M121 3l11 11-11 11-11-11Z" fill="#a67dba" stroke="#64477c" stroke-width="2"/>
-
+  <!-- Sector montage. Each view has its own scale.  -->
+  <g id="sectors">
+    <path d="M75 82 Q54 43.7 56 0 L160 0 L160 87 Q118.3 70.9 75 82Z" fill="#cee9e8"/>
+    <path d="M75 82 Q118.3 70.9 160 87 L160 160 L114 160 Q107 114.8 75 82Z" fill="#d6e7f4"/>
+    <path d="M75 82 Q107 114.8 114 160 L0 160 L0 0 L56 0 Q54 43.7 75 82Z" fill="#f8e6ce"/>
+    <path d="M75 82 Q54 43.7 56 0" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 82 Q118.3 70.9 160 87" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 82 Q107 114.8 114 160" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="wheat" transform="translate(-30 9) scale(0.875)">
+    <!-- Original illustration. Evidence: 10.01.md, plant seeds store glucose as starch. Botanical habit study; individual kernels are enclosed in bracts. -->
+    <defs>
+      <linearGradient id="wheat-husk" x1="0" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+        <stop offset="0.00" stop-color="#fff0ba"/>
+        <stop offset="0.50" stop-color="#e9c17b"/>
+        <stop offset="1.00" stop-color="#d6a452"/>
+      </linearGradient>
+    </defs>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(4 8) scale(.93)">
+        <g id="wheat-wheat-ear">
+          <path d="M58 151Q71 89 87 16" fill="none" stroke="#866936" stroke-width="4"/>
+          <g transform="translate(63 125) scale(1.00)">
+            <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(68 106) scale(0.91)">
+            <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(73 87) scale(0.83)">
+            <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(78 68) scale(0.74)">
+            <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(83 49) scale(0.66)">
+            <path d="M-37 -34Q-47.73 -49 -51.55 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q-31.45 -2 -37 -34Q-5.55 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q-19.98 -13 -37 -34Q-18.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(66 117) scale(1.00)">
+            <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(71 98) scale(0.91)">
+            <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(76 79) scale(0.83)">
+            <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(81 60) scale(0.74)">
+            <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+          <g transform="translate(86 41) scale(0.66)">
+            <path d="M41 -34Q52.89 -49 57.12 -60" fill="none" stroke="#9a804b" stroke-width="1.8"/>
+            <path d="M0 0Q34.85 -2 41 -34Q6.15 -31 0 0Z" fill="url(#wheat-husk)" stroke="#7d653e" stroke-width="2"/>
+            <path d="M0 0Q22.14 -13 41 -34Q20.50 -20 0 0Z" fill="#bd8e45" stroke="none" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="glucose" transform="translate(75 -7) scale(0.5375)">
+    <!-- Original illustration. Evidence: wwPDB Chemical Component Dictionary BGC, https://files.rcsb.org/ligands/download/BGC_ideal.sdf ; ideal heavy-atom coordinates, hydrogen atoms omitted. View: right-handed rotation about x (17 degrees) then z (13 degrees), y up, positive z near. -->
+    <defs>
+      <radialGradient id="glucose-carbon" cx="31%" cy="24%" r="80%">
+        <stop offset="0" stop-color="#c2d5dd"/>
+        <stop offset="0.45" stop-color="#87a4b2"/>
+        <stop offset="0.84" stop-color="#587684"/>
+        <stop offset="1" stop-color="#435964"/>
+      </radialGradient>
+      <radialGradient id="glucose-oxygen" cx="31%" cy="24%" r="80%">
+        <stop offset="0" stop-color="#ffd4bd"/>
+        <stop offset="0.45" stop-color="#e99279"/>
+        <stop offset="0.84" stop-color="#bc5e49"/>
+        <stop offset="1" stop-color="#954f46"/>
+      </radialGradient>
+    </defs>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g id="glucose-ideal-heavy-atom-model">
+        <path d="M90.20 98.96L107.35 122.25" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M90.20 98.96L107.35 122.25" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M61.81 105.80L50.00 126.61" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M61.81 105.80L50.00 126.61" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M61.81 105.80L90.20 98.96" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M61.81 105.80L90.20 98.96" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M90.20 98.96L102.06 75.57" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M90.20 98.96L102.06 75.57" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M44.10 80.27L61.81 105.80" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M44.10 80.27L61.81 105.80" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M102.06 75.57L129.92 67.80" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M102.06 75.57L129.92 67.80" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M129.92 67.80L142.00 47.63" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M129.92 67.80L142.00 47.63" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M44.10 80.27L18.00 86.04" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M44.10 80.27L18.00 86.04" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M102.06 75.57L84.29 52.69" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M102.06 75.57L84.29 52.69" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M44.10 80.27L57.73 57.61" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M44.10 80.27L57.73 57.61" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M57.73 57.61L84.29 52.69" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M57.73 57.61L84.29 52.69" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M57.73 57.61L41.88 33.39" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M57.73 57.61L41.88 33.39" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <circle cx="50.00" cy="126.61" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="90.20" cy="98.96" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="107.35" cy="122.25" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="129.92" cy="67.80" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="44.10" cy="80.27" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="61.81" cy="105.80" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="84.29" cy="52.69" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="102.06" cy="75.57" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="18.00" cy="86.04" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="142.00" cy="47.63" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="41.88" cy="33.39" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="57.73" cy="57.61" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+      </g>
+    </g>
+  </g>
+  <g id="n-glycan" transform="translate(68 73) scale(0.54375)">
+    <g id="glycosidic-links">
+      <path d="M80 141V93" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M80.00 93.00 L49.00 77.00 L33.00 58.00 L24.00 36.00 L39.00 14.00" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M80.00 93.00 L111.00 77.00 L127.00 58.00 L136.00 36.00 L121.00 14.00" stroke="#304f60" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="Man">
+      <circle cx="80.00" cy="93.00" r="10.1" fill="#304f60"/>
+      <circle cx="80.00" cy="93.00" r="8.1" fill="#58a864"/>
+      <circle cx="49.00" cy="77.00" r="10.1" fill="#304f60"/>
+      <circle cx="49.00" cy="77.00" r="8.1" fill="#58a864"/>
+      <circle cx="111.00" cy="77.00" r="10.1" fill="#304f60"/>
+      <circle cx="111.00" cy="77.00" r="8.1" fill="#58a864"/>
+    </g>
+    <g id="GlcNAc">
+      <rect x="71.5" y="132.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+      <rect x="71.5" y="108.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+      <rect x="24.5" y="49.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+      <rect x="118.5" y="49.5" width="17" height="17" rx=".6" fill="#287db4" stroke="#304f60" stroke-width="2"/>
+    </g>
+    <g id="Gal">
+      <circle cx="24.00" cy="36.00" r="10.1" fill="#304f60"/>
+      <circle cx="24.00" cy="36.00" r="8.1" fill="#f7ca47"/>
+      <circle cx="136.00" cy="36.00" r="10.1" fill="#304f60"/>
+      <circle cx="136.00" cy="36.00" r="8.1" fill="#f7ca47"/>
+    </g>
+    <g id="Neu5Ac">
+      <path d="M39 3l11 11-11 11-11-11Z" fill="#a67dba" stroke="#64477c" stroke-width="2"/>
+      <path d="M121 3l11 11-11 11-11-11Z" fill="#a67dba" stroke="#64477c" stroke-width="2"/>
+    </g>
   </g>
 </svg>

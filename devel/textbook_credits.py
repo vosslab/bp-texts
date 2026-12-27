@@ -16,7 +16,7 @@ import mkdocs.structure.pages
 import mkdocs.config.defaults
 
 CREDITS_MARKER = "<!-- page-credits -->"
-HEADING = re.compile(r"^#[ \t]+(.+?)(?:[ \t]+#+)?[ \t]*$", re.MULTILINE)
+HEADING = re.compile(r"^#[ \t]+(.+?)(?:[ \t]+#+)?(?:[ \t]+\{#[^}\s]+\})?[ \t]*$", re.MULTILINE)
 SOURCE_COMMENT = re.compile(
 	r"^[ \t]*<!-- credit[ \t]*\n(?P<credit>(?:(?!-->).)*?)^[ \t]*-->[ \t]*$"
 	r"|<!--.*?-->",

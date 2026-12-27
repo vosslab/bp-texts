@@ -7,4 +7,4 @@ description: >-
   signaling lipids act. Compare these roles and trace lipid transport through blood.
 ---
 
-# 3.12 Lipids
+# 12 Lipids {#312-lipids}

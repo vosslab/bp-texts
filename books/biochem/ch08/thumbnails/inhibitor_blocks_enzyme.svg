@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Inhibition at the chymotrypsin active site</title>
-  <desc id="desc">Peach ovomucoid occupies the blue chymotrypsin cleft. An enlarged view shows the close approach of the active serine oxygen to the inhibitor peptide carbonyl carbon.</desc>
+  <title id="title">An inhibitor complex, its contact and competitive kinetics</title>
+  <desc id="desc">The enlarged inset shows the approach of the chymotrypsin serine oxygen to an ovomucoid carbonyl. The separate reciprocal plot illustrates the shared vertical intercept of competitive inhibition.</desc>
   <!--
   Source: https://www.rcsb.org/structure/1CHO (wwPDB coordinates, CC0).
   Assembly 1, model 1. Bovine chymotrypsin E, F and G plus turkey ovomucoid third domain I.
@@ -9,9 +9,39 @@
   Illustrative radii in angstroms: 1.68 per protein heavy atom. Solvent omitted.
   Goodsell vector projection simplified with devel/render_enzyme_thumbnails.py.
   -->
-  <rect width="160" height="160" fill="#F8FAFC"/>
   <!-- 1CHO. Reoriented inset. I Leu18 CA C O and Glu19 N CA, G Ser195 OG CB CA. Dots show a 2.95 angstrom contact, no covalent bond. Inset axes right and down [[-0.643, 0.72832, -0.23687], [-0.65225, -0.68286, -0.32905]]. Main scale precedes group transform. -->
-  <g id="complex" transform="translate(23 -2) scale(.85)">
+  <defs>
+    <radialGradient id="contactO" cx=".30" cy=".24" r=".82">
+      <stop stop-color="#ffb7a0"/>
+      <stop offset=".55" stop-color="#da5745"/>
+      <stop offset="1" stop-color="#8c3432"/>
+    </radialGradient>
+    <radialGradient id="contactN" cx=".30" cy=".24" r=".82">
+      <stop stop-color="#accaf9"/>
+      <stop offset=".55" stop-color="#426da7"/>
+      <stop offset="1" stop-color="#244d84"/>
+    </radialGradient>
+    <radialGradient id="contactI" cx=".30" cy=".24" r=".82">
+      <stop stop-color="#ffe6b9"/>
+      <stop offset=".55" stop-color="#f8b775"/>
+      <stop offset="1" stop-color="#b66d41"/>
+    </radialGradient>
+    <radialGradient id="contactG" cx=".30" cy=".24" r=".82">
+      <stop stop-color="#a2dfee"/>
+      <stop offset=".55" stop-color="#4892a7"/>
+      <stop offset="1" stop-color="#346074"/>
+    </radialGradient>
+  </defs>
+  <!-- Sector montage. Each view has its own scale.  -->
+  <g id="sectors">
+    <path d="M77 90 Q114.5 62.7 160 72 L160 160 L79 160 Q94.1 124.5 77 90Z" fill="#e4e0f1"/>
+    <path d="M77 90 Q94.1 124.5 79 160 L0 160 L0 92 Q39 110.2 77 90Z" fill="#f8e6ce"/>
+    <path d="M77 90 Q39 110.2 0 92 L0 0 L160 0 L160 72 Q114.5 62.7 77 90Z" fill="#d6e7f4"/>
+    <path d="M77 90 Q114.5 62.7 160 72" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M77 90 Q94.1 124.5 79 160" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M77 90 Q39 110.2 0 92" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="complex" transform="translate(26 -3) scale(.71)">
   <defs>
     <radialGradient id="copper0" cx=".33" cy=".27" r=".76">
       <stop offset="0" stop-color="#9c7655"/>
@@ -1478,17 +1508,27 @@
     <circle cx="51.2" cy="52.1" r="4.5" fill="url(#copper1)"/>
     <circle cx="48.0" cy="51.1" r="4.5" fill="url(#copper4)"/>
   </g>
-  </g>  <defs>
-    <radialGradient id="contactO" cx=".30" cy=".24" r=".82"><stop stop-color="#ffb7a0"/><stop offset=".55" stop-color="#da5745"/><stop offset="1" stop-color="#8c3432"/></radialGradient>
-    <radialGradient id="contactN" cx=".30" cy=".24" r=".82"><stop stop-color="#accaf9"/><stop offset=".55" stop-color="#426da7"/><stop offset="1" stop-color="#244d84"/></radialGradient>
-    <radialGradient id="contactI" cx=".30" cy=".24" r=".82"><stop stop-color="#ffe6b9"/><stop offset=".55" stop-color="#f8b775"/><stop offset="1" stop-color="#b66d41"/></radialGradient>
-    <radialGradient id="contactG" cx=".30" cy=".24" r=".82"><stop stop-color="#a2dfee"/><stop offset=".55" stop-color="#4892a7"/><stop offset="1" stop-color="#346074"/></radialGradient>
-  </defs>
-  <g id="contact-detail">
-    <path d="M86 60L63 89" stroke="#fff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M86 60L63 89" stroke="#304f60" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="86.00" cy="60.00" r="6" fill="#304f60"/>
-    <circle cx="86.00" cy="60.00" r="4" fill="white"/>
+  </g>
+  <g id="competition" transform="translate(83 96) scale(0.475)">
+    <!-- Original quantitative plot from 08.02, Competitive Inhibition, Lineweaver-Burk figure. With normalized Vmax=1, Km=1 the reciprocal rate is 1+x without inhibitor or 1+2x with inhibitor. Origin (67,115), 46 px per horizontal unit, 28 px per vertical unit. Lines include extrapolation on the negative horizontal axis. -->
+    <g id="competition-axes" fill="none" stroke="#607887" stroke-width="2.5" stroke-linecap="round">
+      <path d="M12 115H148m-5-3.2 5 3.2-5 3.2M67 134V14m-3.2 5 3.2-5 3.2 5"/>
+    </g>
+    <g id="competition-extrapolated-intercepts" fill="none" stroke-width="3" stroke-dasharray="3 4">
+      <path d="M21 115 67 87" stroke="#43808d"/>
+      <path d="M44 115 67 87" stroke="#c57943"/>
+    </g>
+    <g id="competition-positive-substrate-range" fill="none" stroke-width="5" stroke-linecap="round">
+      <path d="M67 87 143 40.74" stroke="#297682"/>
+      <path d="M67 87 123 18.83" stroke="#b66535"/>
+    </g>
+    <circle id="competition-shared-intercept" cx="67" cy="87" r="4.7" fill="#f8fafc" stroke="#334f61" stroke-width="2.8"/>
+  </g>
+  <g id="contact-detail" transform="translate(1 2) scale(.90)">
+    <path d="M86 52L63 89" stroke="#fff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M86 52L63 89" stroke="#304f60" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="86.00" cy="52.00" r="6" fill="#304f60"/>
+    <circle cx="86.00" cy="52.00" r="4" fill="white"/>
     <circle cx="41.00" cy="117.00" r="38.5" fill="#304f60"/>
     <circle cx="41.00" cy="117.00" r="36" fill="#f2f8f9"/>
     <path d="M34.19 134.86 L27.72 124.00" stroke="#304f60" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1513,6 +1553,5 @@
     <circle cx="54.28" cy="124.00" r="5.45" fill="url(#contactO)" stroke="#304f60" stroke-width="1.15"/>
     <circle cx="51.15" cy="110.43" r="5.45" fill="url(#contactG)" stroke="#304f60" stroke-width="1.15"/>
     <circle cx="60.92" cy="100.57" r="5.45" fill="url(#contactG)" stroke="#304f60" stroke-width="1.15"/>
-
   </g>
 </svg>

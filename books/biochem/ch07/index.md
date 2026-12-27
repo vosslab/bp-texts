@@ -7,4 +7,4 @@ description: >-
   analyses and protein-ligand binding curves show how to interpret rate and binding data.
 ---
 
-# 2.7 Enzyme Kinetics
+# 7 Enzyme Kinetics {#27-enzyme-kinetics}

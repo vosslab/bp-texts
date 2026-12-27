@@ -36,7 +36,8 @@ Each Protein Data Bank (PDB) entry below identifies the scientists who deposited
 and links to their publication. The coordinate data carry the
 [wwPDB CC0 public domain dedication](https://www.wwpdb.org/about/usage-policies).
 
-- **Unit introductions.** [Unit 1](unit01/index.md) shows the backbone fold of ubiquitin
+- **Unit introductions.** The sectors combine independent views from the lessons at different
+  scales. [Unit 1](unit01/index.md) shows the backbone fold of ubiquitin
   ([1UBQ](https://www.rcsb.org/structure/1UBQ)). [Unit 2](unit02/index.md) shows a three-sugar
   inhibitor in the cleft of hen egg-white lysozyme ([1HEW](https://www.rcsb.org/structure/1HEW)).
   OpenStax's [cell membrane section](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane)
@@ -46,10 +47,12 @@ and links to their publication. The coordinate data carry the
   informed the [Unit 4](unit04/index.md) eye section. The [gel lanes](ch05/05.04.md) and
   [saturation curve](ch07/07.04.md) illustrate general principles. The lipid-linked sugars
   use the glycan symbols described below. The enlarged rod follows the
-  [photoreceptor lesson](ch14/14.07.md).
-- **DNA in Chapters 1 and 11.** The B-DNA crystal structure determined by Drew and colleagues
-  supplies four views. [Genetic foundations](ch01/01.04.md) traces paired backbone sugar
-  positions. The [Chapter 11 introduction](ch11/index.md) shows the duplex as packed atoms.
+  [photoreceptor lesson](ch14/14.07.md). The receptor, rhodopsin and Piezo1 views use
+  the Chapter 14 coordinates listed below.
+- **DNA in Unit 3 and Chapters 1 and 11.** The B-DNA crystal structure determined by Drew and
+  colleagues supplies four views. [Genetic foundations](ch01/01.04.md) and the Unit 3
+  overview trace paired backbone sugar positions. The [Chapter 11 introduction](ch11/index.md)
+  shows the duplex as packed atoms beside a G-C pair and a schematic RNA stem-loop.
   [Nucleotide structure](ch11/11.01.md) isolates a guanine nucleotide, and
   [base pairing](ch11/11.02.md) isolates one guanine-cytosine pair and its three hydrogen-bond
   contacts. [PDB 1BNA](https://www.rcsb.org/structure/1BNA) and

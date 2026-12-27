@@ -19,30 +19,30 @@ test("smoke: students can navigate from the book home and return by breadcrumb",
   await expect(page.getByRole("heading", { name: "Unit 1. Proteins", level: 1 })).toBeVisible();
 
   await page
-    .getByRole("heading", { name: "1.1 Molecules of Life", level: 2, exact: true })
+    .getByRole("heading", { name: "1 Molecules of Life", level: 2, exact: true })
     .getByRole("link")
     .click();
   await expect(
-    page.getByRole("heading", { name: "1.1 Molecules of Life", level: 1 }),
+    page.getByRole("heading", { name: "1 Molecules of Life", level: 1 }),
   ).toBeVisible();
 
   await page
     .getByRole("heading", {
-      name: "1.1.1 Cellular Foundations of Biochemistry",
+      name: "1.1 Cellular Foundations of Biochemistry",
       level: 2,
       exact: true,
     })
     .getByRole("link")
     .click();
   await expect(
-    page.getByRole("heading", { name: "1.1.1 Cellular Foundations of Biochemistry", level: 1 }),
+    page.getByRole("heading", { name: "1.1 Cellular Foundations of Biochemistry", level: 1 }),
   ).toBeVisible();
 
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(breadcrumbs.getByRole("link").first()).toHaveAccessibleName("Unit 1: Proteins");
   await breadcrumbs.getByRole("link", { name: "Ch 1: Molecules of Life", exact: true }).click();
   await expect(
-    page.getByRole("heading", { name: "1.1 Molecules of Life", level: 1 }),
+    page.getByRole("heading", { name: "1 Molecules of Life", level: 1 }),
   ).toBeVisible();
 });
 

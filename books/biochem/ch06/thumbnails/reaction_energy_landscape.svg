@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Activation barriers and the net energy change</title>
-  <desc id="desc">Amber and blue arrows measure the two barriers from a common reactant level. A short downward arrow shows the same overall decrease in free energy for either path.</desc>
+  <title id="title">Activation energy, heat and work</title>
+  <desc id="desc">The reaction profiles compare two barriers with the same overall free energy change. An ice cube melts and heat entering a cylinder raises a piston.</desc>
   <!-- Original vector construction. Source: ch06/index.md and ch06/06.04.md, ideal reaction-coordinate profiles. View: Gibbs energy increases upward; progress to the right. The filled interval distinguishes pathways, not statistical uncertainty. Endpoints (24,98) and (144,118) agree. Curves illustrative; no experimental values. -->
   <defs>
     <linearGradient id="barrier" x2="0%" y2="100%">
@@ -8,24 +8,107 @@
       <stop offset="100%" stop-color="#f7eadc"/>
     </linearGradient>
   </defs>
-  <rect width="160" height="160" fill="#F8FAFC"/>
   <!-- Guide lines track reactant and transition-state levels. Reaction coordinate increases to the right. -->
-  <g id="axes">
-    <path d="M18 29 V132 H145" fill="none" stroke="#344f62" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M14 33 L18 25 L22 33 M139 128 L147 132 L139 136" fill="none" stroke="#344f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="11" y="19" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#344f62">G</text>
+  <!-- Sector montage. Each view has its own scale.  -->
+  <g id="sectors">
+    <path d="M85 89 Q72.8 41.8 98 0 L160 0 L160 133 Q129.1 99.8 85 89Z" fill="#f8e6ce"/>
+    <path d="M85 89 Q129.1 99.8 160 133 L160 160 L0 160 L0 97 Q44.7 116 85 89Z" fill="#cee9e8"/>
+    <path d="M85 89 Q44.7 116 0 97 L0 0 L98 0 Q72.8 41.8 85 89Z" fill="#e4e0f1"/>
+    <path d="M85 89 Q72.8 41.8 98 0" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M85 89 Q129.1 99.8 160 133" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M85 89 Q44.7 116 0 97" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g id="activation-barriers">
-    <path d="M24 98 C35 98 40 95 48 76 C55 57 60 27 73 27 C88 27 94 68 104 90 C113 110 120 118 144 118 C132 118 120 118 110 106 C101 95 96 80 85 72 C77 66 68 73 56 84 C44 95 39 98 24 98 Z" fill="url(#barrier)" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M24 98 C35 98 40 95 48 76 C55 57 60 27 73 27 C88 27 94 68 104 90 C113 110 120 118 144 118" fill="none" stroke="#b86235" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M24 98 C39 98 44 95 56 84 C68 73 77 66 85 72 C96 80 101 95 110 106 C120 118 132 118 144 118" fill="none" stroke="#328497" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-    <ellipse cx="24" cy="98" rx="3.8" ry="3.8" fill="#344f62" stroke="none" stroke-width="2"/>
-    <ellipse cx="144" cy="118" rx="3.8" ry="3.8" fill="#344f62" stroke="none" stroke-width="2"/>
-  </g>  <g id="barrier-and-net-changes">
-    <path d="M25 98H143 M73 27H129 M80 70H114" stroke="#718796" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
-    <path d="M127 97 V27 m-4 6 l4 -6 4 6" stroke="#bd592b" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M114 97 V70 m-4 6 l4 -6 4 6" stroke="#21768d" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M138 99V115m-4 -5 4 5 4 -5" stroke="#304f60" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-
+  <g id="energy-profile" transform="translate(-1 -1) scale(0.64375)">
+    <g id="axes">
+      <path d="M18 29 V132 H145" fill="none" stroke="#344f62" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M14 33 L18 25 L22 33 M139 128 L147 132 L139 136" fill="none" stroke="#344f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="11" y="19" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#344f62">G</text>
+    </g>
+    <g id="activation-barriers">
+      <path d="M24 98 C35 98 40 95 48 76 C55 57 60 27 73 27 C88 27 94 68 104 90 C113 110 120 118 144 118 C132 118 120 118 110 106 C101 95 96 80 85 72 C77 66 68 73 56 84 C44 95 39 98 24 98 Z" fill="url(#barrier)" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M24 98 C35 98 40 95 48 76 C55 57 60 27 73 27 C88 27 94 68 104 90 C113 110 120 118 144 118" fill="none" stroke="#b86235" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M24 98 C39 98 44 95 56 84 C68 73 77 66 85 72 C96 80 101 95 110 106 C120 118 132 118 144 118" fill="none" stroke="#328497" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="24" cy="98" rx="3.8" ry="3.8" fill="#344f62" stroke="none" stroke-width="2"/>
+      <ellipse cx="144" cy="118" rx="3.8" ry="3.8" fill="#344f62" stroke="none" stroke-width="2"/>
+    </g>
+    <g id="barrier-and-net-changes">
+      <path d="M25 98H143 M73 27H129 M80 70H114" stroke="#718796" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+      <path d="M127 97 V27 m-4 6 l4 -6 4 6" stroke="#bd592b" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M114 97 V70 m-4 6 l4 -6 4 6" stroke="#21768d" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M138 99V115m-4 -5 4 5 4 -5" stroke="#304f60" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="heat-and-work" transform="translate(73 47) scale(0.625)">
+    <!-- Original vector construction. Source: ch06/06.04.md, sealed gas expansion. Idealized frictionless gas cylinder with moving gas boundary. Parallel view: all horizontal circular faces share vertical axis and opening ratio 0.23. Heat enters the gas and work leaves it. Piston drawn at one position. -->
+    <defs>
+      <linearGradient id="heat-and-work-wall" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#c1e3e8"/>
+        <stop offset="18%" stop-color="#eff8f8"/>
+        <stop offset="70%" stop-color="#d7eaec"/>
+        <stop offset="100%" stop-color="#84b7c4"/>
+      </linearGradient>
+      <linearGradient id="heat-and-work-gas" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff0cb"/>
+        <stop offset="100%" stop-color="#dfb579"/>
+      </linearGradient>
+      <linearGradient id="heat-and-work-steel" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#a2b7c2"/>
+        <stop offset="35%" stop-color="#eef4f5"/>
+        <stop offset="64%" stop-color="#9aacb4"/>
+        <stop offset="100%" stop-color="#698692"/>
+      </linearGradient>
+    </defs>
+    <g id="heat-and-work-cylinder">
+      <path d="M45 61 C45 48 130 48 130 61 V124 C130 140 45 140 45 124 Z" fill="url(#heat-and-work-wall)" stroke="#344f62" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="87.5" cy="61" rx="42.5" ry="9.8" fill="#7695a0" stroke="#344f62" stroke-width="1.6"/>
+    </g>
+    <g id="heat-and-work-gas-space">
+      <path d="M51 79 Q86 92 124 79 V123 C124 135 51 135 51 123 Z" fill="url(#heat-and-work-gas)" stroke="#a0805c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M53 122 C61 131 109 133 122 123" fill="none" stroke="#fff1ce" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="heat-and-work-moving-piston">
+      <path d="M49 66 C49 54 126 54 126 66 V78 C126 90 49 90 49 78 Z" fill="url(#heat-and-work-steel)" stroke="#344f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="87.5" cy="66" rx="38.5" ry="8.8" fill="#cbdce0" stroke="#344f62" stroke-width="1.7"/>
+      <path d="M51 75 C64 85 112 85 124 75" fill="none" stroke="#344f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M80 28 H95 V64 C95 67 80 67 80 64 Z" fill="url(#heat-and-work-steel)" stroke="#344f62" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="87.5" cy="28" rx="7.5" ry="1.8" fill="#d6e0e3" stroke="#344f62" stroke-width="1.4"/>
+    </g>
+    <g id="heat-and-work-energy-crossing-boundary">
+      <path d="M13 99 H49 V92 L64 104 L49 116 V109 H13 Z" fill="#dd9c66" stroke="#b86235" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M108 44 V25 H101 L113 11 L125 25 H118 V44 Z" fill="#82c1c8" stroke="#328497" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="melting" transform="translate(-1 86) scale(0.5)">
+    <!-- Original vector construction. Source: ch06/06.05.md, Figure 1 and the ice-melting example. Original macroscopic view; the puddle and the solid are two phases of water. -->
+    <defs>
+      <linearGradient id="melting-ice-top" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f9ffff"/>
+        <stop offset="100%" stop-color="#a8d8e6"/>
+      </linearGradient>
+      <linearGradient id="melting-ice-front" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#d5f3f5"/>
+        <stop offset="100%" stop-color="#78b8cc"/>
+      </linearGradient>
+      <linearGradient id="melting-ice-side" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9bccd9"/>
+        <stop offset="100%" stop-color="#518ba5"/>
+      </linearGradient>
+      <linearGradient id="melting-water" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#b9e7ea"/>
+        <stop offset="100%" stop-color="#80bed1"/>
+      </linearGradient>
+    </defs>
+    <g id="melting-meltwater">
+      <path d="M18 106 C23 98 42 101 49 95 C58 87 88 88 97 91 C107 93 115 88 125 93 C133 98 130 104 140 108 C150 113 144 121 131 123 C114 126 111 136 94 134 C76 133 69 140 50 136 C39 133 26 136 21 128 C17 122 8 119 13 112 Z" fill="url(#melting-water)" stroke="#558b9e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M28 125 C36 131 47 126 56 131 M115 119 Q134 117 137 113" fill="none" stroke="#e1f6f8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="melting-ice-crystal">
+      <path d="M34 45 Q32 42 38 38 L78 21 Q83 19 89 22 L119 37 Q125 39 125 47 L120 95 Q120 101 114 104 L82 119 Q77 122 70 119 L38 105 Q32 103 32 96 Z" fill="url(#melting-ice-front)" stroke="#344f62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M77 66 Q78 60 84 58 L123 42 L119 96 Q119 101 115 103 L81 118 Q78 119 77 115 Z" fill="url(#melting-ice-side)" stroke="#6895a6" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M37 40 L78 23 Q83 21 88 23 L119 38 Q123 40 118 43 L82 59 Q78 61 73 59 L39 45 Q33 43 37 40 Z" fill="url(#melting-ice-top)" stroke="#8cbac8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M38 51 Q37 72 37 91 Q38 98 43 100 L53 104" fill="none" stroke="#e9fbfc" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M82 66 L80 106" fill="none" stroke="#c4e5eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M47 43 L78 29 Q83 26 88 29" fill="none" stroke="#f6ffff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
   </g>
 </svg>

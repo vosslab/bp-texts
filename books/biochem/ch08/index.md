@@ -7,4 +7,4 @@ description: >-
   irreversible inhibition, and use rate changes to distinguish how reversible inhibitors bind.
 ---
 
-# 2.8 Enzyme Inhibition
+# 8 Enzyme Inhibition {#28-enzyme-inhibition}

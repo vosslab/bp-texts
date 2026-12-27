@@ -83,8 +83,7 @@ def _page_label(level: str, number: str, short_title: str) -> str:
 	if level == "unit":
 		prefix = f"Unit {number}"
 	elif level == "chapter":
-		chapter = number.split(".")[1]
-		prefix = f"Ch {chapter}"
+		prefix = f"Ch {number}"
 	label = f"{prefix}: {short_title}"
 	return label
 
@@ -144,8 +143,7 @@ def _record_branch(
 		if expected_level != parent.level:
 			raise exceptions.BuildError(f"{source}: place the page under its {expected_level} in nav")
 		unit = local_number[0] if level == "unit" else parent.unit
-		displayed = local_number if level == "unit" else (unit, *local_number)
-		number = ".".join(str(part) for part in displayed)
+		number = ".".join(str(part) for part in local_number)
 		if level in ("section", "subsection") and number.rsplit(".", 1)[0] != parent.number:
 			raise exceptions.BuildError(f"{source}: its path does not match its {expected_level} in nav")
 		label = _page_label(level, number, _required_metadata(page, "short_title"))

@@ -7,4 +7,4 @@ description: >-
   covalent modification and enzyme cleavage, and use hemoglobin to explain cooperative binding.
 ---
 
-# 2.9 Enzyme Allostery
+# 9 Enzyme Allostery {#29-enzyme-allostery}

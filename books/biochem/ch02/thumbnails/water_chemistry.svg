@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 160 160" stroke-linejoin="round" stroke-linecap="round">
-  <title id="title">A drop of water and a hydrogen bond</title>
-  <desc id="desc">Two enlarged, bent water molecules cross the face of a drop. Dots connect a donor hydrogen to the oxygen of the second molecule.</desc>
+  <title id="title">Water, hydrogen bonding and buffers</title>
+  <desc id="desc">Water molecules surround a cation. A second view shows a hydrogen bond. A flask holds a buffer pair beside a titration curve with its half-neutralization point marked.</desc>
   <!-- Subject: books/biochem/ch02/index.md. Evidence: Conceptual macroscopic view of liquid water, surface tension and a disturbed free surface. Original vector construction. -->
   <defs>
     <radialGradient id="drop" cx="30%" cy="23%" r="83%">
@@ -15,45 +15,166 @@
       <stop offset="100%" stop-color="#c5e8ed"/>
     </linearGradient>
   </defs>
-  <rect width="160" height="160" fill="#F8FAFC"/>
   <!-- Chapter 2, 02.01 and 02.06. Separate molecular scale. Each idealized water angle is 104.5 degrees. The hydrogen bond follows the donor O-H direction. -->
-  <g id="ripples" transform="translate(0 15)">
-  <g id="water-surface">
-    <path d="M10 109 Q35 94 64 97 Q93 101 118 98 Q139 95 150 100 C147 117 128 137 82 140 C42 141 21 126 10 109Z" fill="url(#surface)" stroke="none" stroke-width="1.8"/>
-    <path d="M13 109 Q39 94 63 97 M112 99 Q137 95 148 100" fill="none" stroke="#87b8c5" stroke-width="1.4"/>
-    <path d="M23 109 C42 126 116 129 140 109 M35 106 C49 118 103 122 127 108" fill="none" stroke="#528fa2" stroke-width="2.0"/>
-    <path d="M42 111 C60 119 98 119 116 112 M57 104 C69 109 92 110 104 105" fill="none" stroke="#f0fcfc" stroke-width="2.0"/>
-    <ellipse cx="81" cy="103" rx="17" ry="3.4" fill="#67acbd" stroke="none" stroke-width="1.6"/>
-  </g>
-
-  </g>  <g id="water-drop" transform="translate(-49 -10) scale(1.6 1.32)">
-  <g id="falling-drop">
-    <path d="M81 15 C79 34 57 53 57 69 C57 84 68 93 81 93 C96 93 106 82 105 69 C104 53 88 38 81 15Z" fill="url(#drop)" stroke="#355267" stroke-width="2.2"/>
-    <path d="M76 42 C70 54 62 63 64 72" fill="none" stroke="#d5f3f5" stroke-width="3.7"/>
-    <path d="M86 87 Q100 82 100 69" fill="none" stroke="#4a91a7" stroke-width="1.8"/>
-  </g>
-  </g>
   <defs>
-    <radialGradient id="oxygen" cx=".30" cy=".24" r=".82"><stop stop-color="#ffceb1"/><stop offset=".55" stop-color="#dd6752"/><stop offset="1" stop-color="#933d38"/></radialGradient>
-    <radialGradient id="hydrogen" cx=".30" cy=".24" r=".82"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#edf5fa"/><stop offset="1" stop-color="#a9c2ce"/></radialGradient>
+    <radialGradient id="oxygen" cx=".30" cy=".24" r=".82">
+      <stop stop-color="#ffceb1"/>
+      <stop offset=".55" stop-color="#dd6752"/>
+      <stop offset="1" stop-color="#933d38"/>
+    </radialGradient>
+    <radialGradient id="hydrogen" cx=".30" cy=".24" r=".82">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#edf5fa"/>
+      <stop offset="1" stop-color="#a9c2ce"/>
+    </radialGradient>
   </defs>
-  <g id="water-dimer">
-    <path d="M76 77.7 L97 84.1" stroke="#f2fbfd" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M76 77.7 L97 84.1" stroke="#263d58" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
-    <path d="M41.00 67.00 L63.95 74.02" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M41.00 67.00 L63.95 74.02" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M41.00 67.00 L42.05 43.02" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M41.00 67.00 L42.05 43.02" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="41.00" cy="67.00" r="14.00" fill="url(#oxygen)" stroke="#753937" stroke-width="2"/>
-    <circle cx="63.95" cy="74.02" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
-    <circle cx="42.05" cy="43.02" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
-    <path d="M113.00 89.00 L128.75 107.11" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M113.00 89.00 L128.75 107.11" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M113.00 89.00 L126.59 69.22" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M113.00 89.00 L126.59 69.22" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="113.00" cy="89.00" r="14.00" fill="url(#oxygen)" stroke="#753937" stroke-width="2"/>
-    <circle cx="128.75" cy="107.11" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
-    <circle cx="126.59" cy="69.22" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
-
+  <!-- Sector montage. Each view has its own scale.  -->
+  <g id="sectors">
+    <path d="M75 79 Q49.3 43.6 52 0 L160 0 L160 84 Q118.2 68.8 75 79Z" fill="#d6e7f4"/>
+    <path d="M75 79 Q118.2 68.8 160 84 L160 160 L80 160 Q93.7 118.5 75 79Z" fill="#f8e6ce"/>
+    <path d="M75 79 Q93.7 118.5 80 160 L0 160 L0 58 Q33.9 81.2 75 79Z" fill="#e4e0f1"/>
+    <path d="M75 79 Q33.9 81.2 0 58 L0 0 L52 0 Q49.3 43.6 75 79Z" fill="#cee9e8"/>
+    <path d="M75 79 Q49.3 43.6 52 0" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 79 Q118.2 68.8 160 84" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 79 Q93.7 118.5 80 160" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 79 Q33.9 81.2 0 58" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="hydration" transform="translate(0 -1) scale(0.375)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subject: books/biochem/ch02/02.02.md. Evidence: Schematic equatorial sample of an ion hydration shell. Oxygen bears partial negative charge. No coordination number is implied. Original vector construction. -->
+    <defs>
+      <radialGradient id="hydration-oxygen" cx="30%" cy="23%" r="83%">
+        <stop offset="0%" stop-color="#ffb297"/>
+        <stop offset="50%" stop-color="#df7767"/>
+        <stop offset="100%" stop-color="#ac4e51"/>
+      </radialGradient>
+      <radialGradient id="hydration-hydrogen" cx="30%" cy="23%" r="83%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="50%" stop-color="#f0f6f6"/>
+        <stop offset="100%" stop-color="#acbdc7"/>
+      </radialGradient>
+      <radialGradient id="hydration-sodium" cx="30%" cy="23%" r="83%">
+        <stop offset="0%" stop-color="#ccdfed"/>
+        <stop offset="50%" stop-color="#93bdd9"/>
+        <stop offset="100%" stop-color="#558aaa"/>
+      </radialGradient>
+    </defs>
+    <g id="hydration-hydrated-cation">
+      <ellipse cx="80" cy="80" rx="22" ry="22" fill="url(#hydration-sodium)" stroke="#355267" stroke-width="1.5"/>
+      <path d="M72 80h16 M80 72v16" fill="none" stroke="#264b64" stroke-width="2.8"/>
+    </g>
+    <g id="hydration-water-1">
+      <ellipse cx="67.86" cy="24.56" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="79.18" cy="33.01" rx="10.7" ry="10.7" fill="url(#hydration-oxygen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="90.19" cy="24.17" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+    </g>
+    <g id="hydration-water-2">
+      <ellipse cx="128.98" cy="51.32" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="124.44" cy="64.7" rx="10.7" ry="10.7" fill="url(#hydration-oxygen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="136.25" cy="72.44" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+    </g>
+    <g id="hydration-water-3">
+      <ellipse cx="122.41" cy="117.72" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="108.29" cy="117.54" rx="10.7" ry="10.7" fill="url(#hydration-oxygen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="104.57" cy="131.16" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+    </g>
+    <g id="hydration-water-4">
+      <ellipse cx="57.23" cy="131.99" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="53.04" cy="118.5" rx="10.7" ry="10.7" fill="url(#hydration-oxygen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="38.93" cy="119.18" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+    </g>
+    <g id="hydration-water-5">
+      <ellipse cx="23.52" cy="74.41" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="35.05" cy="66.26" rx="10.7" ry="10.7" fill="url(#hydration-oxygen)" stroke="#355267" stroke-width="1.5"/>
+      <ellipse cx="30.05" cy="53.05" rx="6.53" ry="6.53" fill="url(#hydration-hydrogen)" stroke="#355267" stroke-width="1.5"/>
+    </g>
+  </g>
+  <g id="titration" transform="translate(73 79) scale(0.54375)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subject: books/biochem/ch02/02.04.md. Evidence: Ideal 25 degrees C titration of 0.10 M acetic acid (pKa 4.76) with 0.10 M strong base. Charge balance includes dilution and water autoionization. x=31+92*base equivalents, y=127-8*pH. Cubic Hermite segments approximate base equivalents as a function of pH to within 0.025 SVG units horizontally. Exact half-equivalence and equivalence are segment endpoints. -->
+    <g id="titration-plot-axes">
+      <path d="M31 18v109h115" fill="none" stroke="#355267" stroke-width="2.2"/>
+    </g>
+    <g id="titration-buffer-point">
+      <path d="M31 88.92H77V127" fill="none" stroke="#af8952" stroke-width="1.6" stroke-dasharray="3 4"/>
+    </g>
+    <g id="titration-calculated-titration">
+      <path d="M31.0000 103.9371         C31.8513 102.6854 32.6935 101.4336 34.0402 100.1819         C35.3868 98.9302 37.2331 97.6785 40.3548 96.4267         C43.4765 95.1750 47.9762 93.9233 54.2673 92.6716         C57.4129 92.0457 60.9877 91.4198 64.8492 90.7940         C68.7107 90.1681 72.8532 89.5422 77.0000 88.9164         C81.3830 88.2549 85.7571 87.5934 89.7989 86.9318         C93.8407 86.2703 97.5436 85.6088 100.7556 84.9473         C107.1794 83.6243 111.5687 82.3012 114.5050 80.9782         C117.4414 79.6552 119.0412 78.3322 120.1079 77.0091         C121.1746 75.6861 121.7018 74.3631 122.0572 73.0400         C122.7680 70.3940 122.8297 67.7479 122.9041 65.1019         C122.9786 62.4558 122.9850 59.8098 123.0000 57.1637         C123.0122 55.0110 123.0216 52.8583 123.0618 50.7056         C123.1020 48.5528 123.1540 46.4001 123.4070 44.2474         C123.5335 43.1711 123.7125 42.0947 124.0350 41.0184         C124.3574 39.9420 124.8135 38.8656 125.6445 37.7893         C126.4756 36.7129 127.6486 35.6366 129.8496 34.5602         C130.9501 34.0220 132.3156 33.4839 134.1468 32.9457         C135.9781 32.4075 138.2648 31.8693 141.4000 31.3311" fill="none" stroke="#367c94" stroke-width="3.6"/>
+      <ellipse cx="77" cy="88.91638124790201" rx="5.3" ry="5.3" fill="#e8b155" stroke="#355267" stroke-width="1.5"/>
+    </g>
+  </g>
+  <g id="droplet" transform="translate(57 -3) scale(0.61875)">
+    <g id="ripples" transform="translate(0 15)">
+      <g id="water-surface">
+        <path d="M10 109 Q35 94 64 97 Q93 101 118 98 Q139 95 150 100 C147 117 128 137 82 140 C42 141 21 126 10 109Z" fill="url(#surface)" stroke="none" stroke-width="1.8"/>
+        <path d="M13 109 Q39 94 63 97 M112 99 Q137 95 148 100" fill="none" stroke="#87b8c5" stroke-width="1.4"/>
+        <path d="M23 109 C42 126 116 129 140 109 M35 106 C49 118 103 122 127 108" fill="none" stroke="#528fa2" stroke-width="2.0"/>
+        <path d="M42 111 C60 119 98 119 116 112 M57 104 C69 109 92 110 104 105" fill="none" stroke="#f0fcfc" stroke-width="2.0"/>
+        <ellipse cx="81" cy="103" rx="17" ry="3.4" fill="#67acbd" stroke="none" stroke-width="1.6"/>
+      </g>
+    </g>
+    <g id="water-drop" transform="translate(-49 -10) scale(1.6 1.32)">
+      <g id="falling-drop">
+        <path d="M81 15 C79 34 57 53 57 69 C57 84 68 93 81 93 C96 93 106 82 105 69 C104 53 88 38 81 15Z" fill="url(#drop)" stroke="#355267" stroke-width="2.2"/>
+        <path d="M76 42 C70 54 62 63 64 72" fill="none" stroke="#d5f3f5" stroke-width="3.7"/>
+        <path d="M86 87 Q100 82 100 69" fill="none" stroke="#4a91a7" stroke-width="1.8"/>
+      </g>
+    </g>
+    <g id="water-dimer">
+      <path d="M76 77.7 L97 84.1" stroke="#f2fbfd" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M76 77.7 L97 84.1" stroke="#263d58" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+      <path d="M41.00 67.00 L63.95 74.02" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M41.00 67.00 L63.95 74.02" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M41.00 67.00 L42.05 43.02" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M41.00 67.00 L42.05 43.02" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="41.00" cy="67.00" r="14.00" fill="url(#oxygen)" stroke="#753937" stroke-width="2"/>
+      <circle cx="63.95" cy="74.02" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+      <circle cx="42.05" cy="43.02" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+      <path d="M113.00 89.00 L128.75 107.11" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M113.00 89.00 L128.75 107.11" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M113.00 89.00 L126.59 69.22" stroke="#304f60" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M113.00 89.00 L126.59 69.22" stroke="#b6d0d5" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="113.00" cy="89.00" r="14.00" fill="url(#oxygen)" stroke="#753937" stroke-width="2"/>
+      <circle cx="128.75" cy="107.11" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+      <circle cx="126.59" cy="69.22" r="8.70" fill="url(#hydrogen)" stroke="#3b5562" stroke-width="1.7"/>
+    </g>
+  </g>
+  <g id="buffer" transform="translate(-8 51) scale(0.65625)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subject: books/biochem/ch02/02.03.md. Evidence: A buffer contains a weak acid and conjugate base. The formula labels are a planar annotation on the front of the solution. Axial glass projection, ellipse height about one fifth of diameter. Original vector construction. -->
+    <defs>
+      <linearGradient id="buffer-glass" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0%" stop-color="#badce1"/>
+        <stop offset="25%" stop-color="#f4fcfd"/>
+        <stop offset="50%" stop-color="#e4f4f6"/>
+        <stop offset="75%" stop-color="#cde7eb"/>
+        <stop offset="100%" stop-color="#9ccbd3"/>
+      </linearGradient>
+      <linearGradient id="buffer-liquid" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0%" stop-color="#64b6c8"/>
+        <stop offset="33.3333%" stop-color="#9ddce5"/>
+        <stop offset="66.6667%" stop-color="#77cad8"/>
+        <stop offset="100%" stop-color="#4199ad"/>
+      </linearGradient>
+    </defs>
+    <g id="buffer-flask-body">
+      <path d="M65 23 L65 54 Q65 59 61 65 L28 118 Q23 126 29 132 C44 146 113 146 131 132 Q137 127 133 119 L99 65 Q95 59 95 54 L95 23Z" fill="url(#buffer-glass)" stroke="#355267" stroke-width="2.15"/>
+      <path d="M88 31v24q0 7 4 13l32 53" fill="none" stroke="#9ecbd4" stroke-width="3.6"/>
+    </g>
+    <g id="buffer-buffer-solution">
+      <path d="M46 94 C58 101 104 101 115 94 L130 119 Q134 126 127 130 C110 140 49 140 32 130 Q27 127 31 119Z" fill="url(#buffer-liquid)" stroke="#5192a4" stroke-width="1.4"/>
+      <ellipse cx="80.5" cy="94" rx="34.5" ry="6.9" fill="#bceaf0" stroke="#66a6b5" stroke-width="1.4"/>
+      <path d="M47 94c6 7 57 9 67 0" fill="none" stroke="#e6f8f9" stroke-width="1.6"/>
+    </g>
+    <g id="buffer-glass-reflection">
+      <path d="M71 33v20q0 6-5 15l-25 44" fill="none" stroke="#fff" stroke-width="3.6"/>
+      <path d="M36 129 C52 138 106 139 124 130" fill="none" stroke="#e8f8f9" stroke-width="2"/>
+    </g>
+    <g id="buffer-rolled-lip">
+      <ellipse cx="80" cy="23" rx="18" ry="4.2" fill="#dcf2f4" stroke="#355267" stroke-width="1.9"/>
+      <ellipse cx="80" cy="23" rx="14" ry="2.55" fill="#81b9c5" stroke="#72a5b4" stroke-width="1"/>
+      <path d="M63 24q15 7 34 0" fill="none" stroke="#f6ffff" stroke-width="1.5"/>
+    </g>
+    <g id="buffer-buffer-pair" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#173a4b">
+      <text x="45" y="126">HA</text>
+      <text x="89" y="126">A<tspan dy="-10" font-size="19">&#8722;</tspan></text>
+    </g>
   </g>
 </svg>

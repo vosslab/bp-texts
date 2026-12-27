@@ -7,4 +7,4 @@ description: >-
   target. Choose separation methods and use gels and assays to judge purity and recovery.
 ---
 
-# 1.5 Protein Purification
+# 5 Protein Purification {#15-protein-purification}

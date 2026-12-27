@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">Sugars attached to a lipid and a protein</title>
-  <desc id="desc">A short sugar chain rises from a membrane lipid on the left. Beside it a spanning protein carries a branching sugar chain on the same extracellular side.</desc>
+  <title id="title">DNA, carbohydrates and a cell membrane</title>
+  <desc id="desc">A DNA duplex and a glucose ring occupy the upper sectors. Across the foreground, a glycolipid and a glycoprotein carry different sugars on the outer surface of a membrane.</desc>
   <!-- Original conceptual section. Extracellular side above. Protein silhouette represents a generic
     single-pass protein, not an experimental molecular surface. Source: OpenStax Anatomy and Physiology 2e,
     https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane
@@ -39,81 +39,205 @@
     <circle id="mannose" r="6.5" fill="#58a75d" stroke="#3f694e" stroke-width="1.65"/>
     <rect id="glcnac" x="-5.55" y="-5.55" width="11.1" height="11.1" rx=".45" fill="#408ac1" stroke="#365f85" stroke-width="1.65"/>
   </defs>
-  <rect width="160" height="160" fill="#F8FAFC"/>
   <!-- Chapters 10 and 12. GM3 beside a glycoprotein. SNFG blue circle Glc, yellow circle Gal, purple diamond Neu5Ac. Ceramide shown as paired chains. Linkage details omitted. -->
-  <g id="membrane-section" stroke-linejoin="round">
-    <path d="M13 96 Q15 92 21 89 C60 102 99 81 142 83 L145 111 L138 118 C90 113 61 139 13 126Z" fill="#a1bfc1" stroke="#77959b" stroke-width="1.2"/>
-    <path d="M13 96 C62 112 96 82 142 90 L142 119 C97 113 57 141 13 126Z" fill="url(#lipid-interior)"/>
-    <g id="rear-headgroups" opacity=".79">
-      <use href="#head" x="21" y="91"/>
-      <use href="#head" x="32" y="93"/>
-      <use href="#head" x="43" y="94"/>
-      <use href="#head" x="54" y="95"/>
-      <use href="#head" x="65" y="95"/>
-      <use href="#head" x="76" y="93"/>
-      <use href="#head" x="87" y="91"/>
-      <use href="#head" x="98" y="89"/>
-      <use href="#head" x="109" y="87"/>
-      <use href="#head" x="120" y="84"/>
-      <use href="#head" x="131" y="83"/>
-      <use href="#head" x="142" y="83"/>
+  <!-- Sector montage. Each view has its own scale.  -->
+  <g id="sectors">
+    <path d="M84 74 Q73.7 35.9 90 0 L160 0 L160 72 Q121.7 61.6 84 74Z" fill="#f8e6ce"/>
+    <path d="M84 74 Q121.7 61.6 160 72 L160 160 L0 160 L0 72 Q41.7 85.6 84 74Z" fill="#cee9e8"/>
+    <path d="M84 74 Q41.7 85.6 0 72 L0 0 L90 0 Q73.7 35.9 84 74Z" fill="#e4e0f1"/>
+    <path d="M84 74 Q73.7 35.9 90 0" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84 74 Q121.7 61.6 160 72" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84 74 Q41.7 85.6 0 72" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="dna" transform="translate(2 -3) scale(0.475)">
+    <!-- Evidence: PDB 1BNA, https://www.rcsb.org/structure/1BNA . Chains A1 to A12 and B24 to B13; paired C4-prime sugar positions. Fit the paired-coordinate mean to offset, axial rise, and a sinusoid of period 10.4; side-on azimuth 37 degrees relative to x = world Y cross fitted upward axis, 3.12 units/angstrom, page rotation -30 degrees. No sequence or individual atom chemistry depicted. -->
+    <defs>
+
+</defs>
+    <g id="dna-far-backbones">
+      <path d="M72.93 18.65 C74.42 20.73 77.07 21.72 77.39 24.89" fill="none" stroke="#476775" stroke-width="10.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M72.93 18.65 C74.42 20.73 77.07 21.72 77.39 24.89" fill="none" stroke="#6d98a2" stroke-width="7.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <g transform="translate(-.7 -.8)">
+        <path d="M72.93 18.65 C74.42 20.73 77.07 21.72 77.39 24.89" fill="none" stroke="#6d98a2" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <path d="M59.86 89.86 C62.72 92.28 66.28 94.60 70.88 95.69 C75.48 96.78 81.61 95.40 87.48 96.43 C93.34 97.46 100.66 100.98 106.05 101.88 C111.43 102.78 115.81 100.33 119.78 101.81 C123.75 103.30 126.50 107.78 129.86 110.77" fill="none" stroke="#476775" stroke-width="10.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M59.86 89.86 C62.72 92.28 66.28 94.60 70.88 95.69 C75.48 96.78 81.61 95.40 87.48 96.43 C93.34 97.46 100.66 100.98 106.05 101.88 C111.43 102.78 115.81 100.33 119.78 101.81 C123.75 103.30 126.50 107.78 129.86 110.77" fill="none" stroke="#6d98a2" stroke-width="7.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <g transform="translate(-.7 -.8)">
+        <path d="M59.86 89.86 C62.72 92.28 66.28 94.60 70.88 95.69 C75.48 96.78 81.61 95.40 87.48 96.43 C93.34 97.46 100.66 100.98 106.05 101.88 C111.43 102.78 115.81 100.33 119.78 101.81 C123.75 103.30 126.50 107.78 129.86 110.77" fill="none" stroke="#6d98a2" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <path d="M40.69 59.15 C43.13 62.88 47.81 67.92 52.33 70.65 C56.85 73.37 62.23 74.36 67.82 75.49 C73.40 76.62 80.14 76.63 85.83 77.43 C91.51 78.24 97.56 78.98 101.91 80.33 C106.26 81.67 110.34 83.13 111.92 85.53" fill="none" stroke="#956d68" stroke-width="10.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M40.69 59.15 C43.13 62.88 47.81 67.92 52.33 70.65 C56.85 73.37 62.23 74.36 67.82 75.49 C73.40 76.62 80.14 76.63 85.83 77.43 C91.51 78.24 97.56 78.98 101.91 80.33 C106.26 81.67 110.34 83.13 111.92 85.53" fill="none" stroke="#bd8c84" stroke-width="7.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <g transform="translate(-.7 -.8)">
+        <path d="M40.69 59.15 C43.13 62.88 47.81 67.92 52.33 70.65 C56.85 73.37 62.23 74.36 67.82 75.49 C73.40 76.62 80.14 76.63 85.83 77.43 C91.51 78.24 97.56 78.98 101.91 80.33 C106.26 81.67 110.34 83.13 111.92 85.53" fill="none" stroke="#bd8c84" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
     </g>
-    <g id="outer-leaflet">
-      <use href="#tails" x="17" y="96"/>
-      <use href="#top-lipid" x="28" y="98"/>
-      <use href="#top-lipid" x="39" y="99"/>
-      <use href="#top-lipid" x="50" y="100"/>
-      <use href="#top-lipid" x="61" y="100"/>
-      <use href="#top-lipid" x="72" y="98"/>
-      <use href="#top-lipid" x="83" y="96"/>
-      <use href="#top-lipid" x="94" y="94"/>
-      <use href="#top-lipid" x="105" y="92"/>
-      <use href="#top-lipid" x="116" y="89"/>
-      <use href="#top-lipid" x="127" y="88"/>
-      <use href="#top-lipid" x="138" y="88"/>
+    <g id="dna-pairing-planes">
+      <path d="M72.93 18.65 L41.97 32.04" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M77.39 24.89 L37.71 48.31" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M74.90 37.70 L40.69 59.15" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M67.87 52.81 L52.33 70.65" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M58.44 67.80 L67.82 75.49" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M53.67 81.20 L85.83 77.43" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M59.86 89.86 L101.91 80.33" fill="none" stroke="#bc844c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M70.88 95.69 L111.92 85.53" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M87.48 96.43 L111.39 94.73" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M106.05 101.88 L105.87 111.21" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M119.78 101.81 L101.38 128.57" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M129.86 110.77 L97.17 143.02" fill="none" stroke="#a1acb8" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
-    <g id="inner-leaflet">
-      <use href="#base-lipid" x="17" y="125"/>
-      <use href="#base-lipid" x="28" y="127"/>
-      <use href="#base-lipid" x="39" y="128"/>
-      <use href="#base-lipid" x="50" y="129"/>
-      <use href="#base-lipid" x="61" y="129"/>
-      <use href="#base-lipid" x="72" y="127"/>
-      <use href="#base-lipid" x="83" y="125"/>
-      <use href="#base-lipid" x="94" y="123"/>
-      <use href="#base-lipid" x="105" y="121"/>
-      <use href="#base-lipid" x="116" y="118"/>
-      <use href="#base-lipid" x="127" y="117"/>
-      <use href="#base-lipid" x="138" y="117"/>
+    <g id="dna-near-backbones">
+      <path d="M77.39 24.89 C77.72 28.07 76.49 33.05 74.90 37.70 C73.31 42.35 70.61 47.79 67.87 52.81 C65.13 57.83 60.80 63.07 58.44 67.80 C56.07 72.54 53.44 77.52 53.67 81.20 C53.91 84.88 56.99 87.45 59.86 89.86" fill="none" stroke="#476775" stroke-width="10.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M77.39 24.89 C77.72 28.07 76.49 33.05 74.90 37.70 C73.31 42.35 70.61 47.79 67.87 52.81 C65.13 57.83 60.80 63.07 58.44 67.80 C56.07 72.54 53.44 77.52 53.67 81.20 C53.91 84.88 56.99 87.45 59.86 89.86" fill="none" stroke="#71b6bf" stroke-width="7.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <g transform="translate(-.7 -.8)">
+        <path d="M77.39 24.89 C77.72 28.07 76.49 33.05 74.90 37.70 C73.31 42.35 70.61 47.79 67.87 52.81 C65.13 57.83 60.80 63.07 58.44 67.80 C56.07 72.54 53.44 77.52 53.67 81.20 C53.91 84.88 56.99 87.45 59.86 89.86" fill="none" stroke="#a4d6d9" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <path d="M41.97 32.04 C40.55 37.46 37.92 43.79 37.71 48.31 C37.50 52.82 38.26 55.43 40.69 59.15" fill="none" stroke="#956d68" stroke-width="10.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M41.97 32.04 C40.55 37.46 37.92 43.79 37.71 48.31 C37.50 52.82 38.26 55.43 40.69 59.15" fill="none" stroke="#e99b85" stroke-width="7.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <g transform="translate(-.7 -.8)">
+        <path d="M41.97 32.04 C40.55 37.46 37.92 43.79 37.71 48.31 C37.50 52.82 38.26 55.43 40.69 59.15" fill="none" stroke="#f3c1ac" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <path d="M111.92 85.53 C113.50 87.93 112.40 90.45 111.39 94.73 C110.38 99.01 107.54 105.57 105.87 111.21 C104.20 116.85 102.83 123.26 101.38 128.57 C99.92 133.87 98.57 138.20 97.17 143.02" fill="none" stroke="#956d68" stroke-width="10.7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M111.92 85.53 C113.50 87.93 112.40 90.45 111.39 94.73 C110.38 99.01 107.54 105.57 105.87 111.21 C104.20 116.85 102.83 123.26 101.38 128.57 C99.92 133.87 98.57 138.20 97.17 143.02" fill="none" stroke="#e99b85" stroke-width="7.9" stroke-linejoin="round" stroke-linecap="round"/>
+      <g transform="translate(-.7 -.8)">
+        <path d="M111.92 85.53 C113.50 87.93 112.40 90.45 111.39 94.73 C110.38 99.01 107.54 105.57 105.87 111.21 C104.20 116.85 102.83 123.26 101.38 128.57 C99.92 133.87 98.57 138.20 97.17 143.02" fill="none" stroke="#f3c1ac" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
     </g>
   </g>
-  <g id="spanning-protein" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M68 48 C66 42 57 42 53 47 C44 46 38 51 39 59 C32 64 36 74 44 76
-       C45 84 52 88 60 86 Q67 84 68 93 L69 116 Q70 124 65 128
-       C59 132 61 139 67 140 C68 146 77 147 81 142 C89 142 94 135 89 130
-       Q82 125 82 119 L83 93 C83 86 88 81 92 77 C98 74 98 67 95 63
-       C102 56 97 47 89 46 C86 39 77 39 73 45 Q70 44 68 48Z" fill="url(#peptide)" stroke="#805e5a" stroke-width="1.9"/>
-    <path d="M44 75 C50 79 54 76 56 73 C57 83 66 83 71 80 C73 84 73 88 73 93 L74 119
-       Q76 129 68 133 Q64 137 68 140 C60 138 62 132 66 129 Q71 125 70 116
-       L68 93 Q67 84 60 86 C52 88 46 84 44 75Z" fill="#cf8978"/>
-    <path d="M57 56 C57 49 65 47 70 51 C75 49 80 51 81 55 Q86 56 88 60
-       C84 57 80 59 78 60 C75 54 69 55 66 58 C63 55 60 55 57 56Z" fill="#ffdec3"/>
-    <path d="M64 72 C69 74 72 71 73 68 C76 73 82 72 85 68 C85 73 82 76 77 77 Q68 79 64 72Z" fill="#c27b6e"/>
-    <path d="M41 59 Q41 52 49 51 M76 46 Q81 42 85 46 M63 132 Q66 129 68 131" fill="none" stroke="#fff0d8" stroke-width="1.75"/>
-    <path d="M76 92 Q78 104 76 118" fill="none" stroke="#f7c4a9" stroke-width="2.75"/>
+  <g id="glucose" transform="translate(89 -8) scale(0.41875)">
+    <!-- Original illustration. Evidence: wwPDB Chemical Component Dictionary BGC, https://files.rcsb.org/ligands/download/BGC_ideal.sdf ; ideal heavy-atom coordinates, hydrogen atoms omitted. View: right-handed rotation about x (17 degrees) then z (13 degrees), y up, positive z near. -->
+    <defs>
+      <radialGradient id="glucose-carbon" cx="31%" cy="24%" r="80%">
+        <stop offset="0" stop-color="#c2d5dd"/>
+        <stop offset="0.45" stop-color="#87a4b2"/>
+        <stop offset="0.84" stop-color="#587684"/>
+        <stop offset="1" stop-color="#435964"/>
+      </radialGradient>
+      <radialGradient id="glucose-oxygen" cx="31%" cy="24%" r="80%">
+        <stop offset="0" stop-color="#ffd4bd"/>
+        <stop offset="0.45" stop-color="#e99279"/>
+        <stop offset="0.84" stop-color="#bc5e49"/>
+        <stop offset="1" stop-color="#954f46"/>
+      </radialGradient>
+    </defs>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g id="glucose-ideal-heavy-atom-model">
+        <path d="M90.20 98.96L107.35 122.25" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M90.20 98.96L107.35 122.25" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M61.81 105.80L50.00 126.61" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M61.81 105.80L50.00 126.61" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M61.81 105.80L90.20 98.96" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M61.81 105.80L90.20 98.96" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M90.20 98.96L102.06 75.57" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M90.20 98.96L102.06 75.57" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M44.10 80.27L61.81 105.80" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M44.10 80.27L61.81 105.80" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M102.06 75.57L129.92 67.80" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M102.06 75.57L129.92 67.80" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M129.92 67.80L142.00 47.63" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M129.92 67.80L142.00 47.63" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M44.10 80.27L18.00 86.04" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M44.10 80.27L18.00 86.04" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M102.06 75.57L84.29 52.69" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M102.06 75.57L84.29 52.69" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M44.10 80.27L57.73 57.61" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M44.10 80.27L57.73 57.61" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M57.73 57.61L84.29 52.69" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M57.73 57.61L84.29 52.69" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <path d="M57.73 57.61L41.88 33.39" fill="none" stroke="#344958" stroke-width="7.3107275846779824"/>
+        <path d="M57.73 57.61L41.88 33.39" fill="none" stroke="#a6b9be" stroke-width="4.264591091062156"/>
+        <circle cx="50.00" cy="126.61" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="90.20" cy="98.96" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="107.35" cy="122.25" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="129.92" cy="67.80" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="44.10" cy="80.27" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="61.81" cy="105.80" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="84.29" cy="52.69" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="102.06" cy="75.57" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="18.00" cy="86.04" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="142.00" cy="47.63" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="41.88" cy="33.39" r="8.12" fill="url(#glucose-oxygen)" stroke="#344958" stroke-width="1.1"/>
+        <circle cx="57.73" cy="57.61" r="7.31" fill="url(#glucose-carbon)" stroke="#344958" stroke-width="1.1"/>
+      </g>
+    </g>
   </g>
-  <g id="glycan-core" stroke-linejoin="round">
-    <path d="M91 51 L102 47 L114 35 L124 24 L111 11 M124 24 L142 18" fill="none" stroke="#475d65" stroke-width="2.45"/>
-    <use href="#glcnac" x="102" y="47"/>
-    <use href="#glcnac" x="114" y="35"/>
-    <use href="#mannose" x="124" y="24"/>
-    <use href="#mannose" x="111" y="11"/>
-    <use href="#mannose" x="142" y="18"/>
-  </g>  <g id="ganglioside">
-    <path d="M17 98L22 81L16 59L26 35" stroke="#304f60" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="22.00" cy="81.00" r="8.2" fill="#316da3"/>
-    <circle cx="16.00" cy="59.00" r="8.2" fill="#8f681f"/>
-    <circle cx="16.00" cy="59.00" r="6.4" fill="#ffcf50"/>
-    <path d="M26 24 L36 35 26 46 16 35Z" fill="#a77aba" stroke="#684a85" stroke-width="2"/>
+  <g id="membrane" transform="translate(2 29) scale(.875)">
+    <g id="membrane-section" stroke-linejoin="round">
+      <path d="M13 96 Q15 92 21 89 C60 102 99 81 142 83 L145 111 L138 118 C90 113 61 139 13 126Z" fill="#a1bfc1" stroke="#77959b" stroke-width="1.2" transform="translate(-12 0) scale(1.20 1)"/>
+      <path d="M13 96 C62 112 96 82 142 90 L142 119 C97 113 57 141 13 126Z" fill="url(#lipid-interior)" transform="translate(-12 0) scale(1.20 1)"/>
+      <g id="rear-headgroups" opacity=".79">
+        <use href="#head" x="21" y="91"/>
+        <use href="#head" x="32" y="93"/>
+        <use href="#head" x="43" y="94"/>
+        <use href="#head" x="54" y="95"/>
+        <use href="#head" x="65" y="95"/>
+        <use href="#head" x="76" y="93"/>
+        <use href="#head" x="87" y="91"/>
+        <use href="#head" x="98" y="89"/>
+        <use href="#head" x="109" y="87"/>
+        <use href="#head" x="120" y="84"/>
+        <use href="#head" x="131" y="83"/>
+        <use href="#head" x="142" y="83"/>
+        <use href="#head" x="10" y="91"/>
+        <use href="#head" x="153" y="83"/>
+        <use href="#head" x="164" y="83"/>
+      </g>
+      <g id="outer-leaflet">
+        <use href="#tails" x="17" y="96"/>
+        <use href="#top-lipid" x="28" y="98"/>
+        <use href="#top-lipid" x="39" y="99"/>
+        <use href="#top-lipid" x="50" y="100"/>
+        <use href="#top-lipid" x="61" y="100"/>
+        <use href="#top-lipid" x="72" y="98"/>
+        <use href="#top-lipid" x="83" y="96"/>
+        <use href="#top-lipid" x="94" y="94"/>
+        <use href="#top-lipid" x="105" y="92"/>
+        <use href="#top-lipid" x="116" y="89"/>
+        <use href="#top-lipid" x="127" y="88"/>
+        <use href="#top-lipid" x="138" y="88"/>
+        <use href="#top-lipid" x="6" y="96"/>
+        <use href="#top-lipid" x="149" y="88"/>
+        <use href="#top-lipid" x="160" y="88"/>
+      </g>
+      <g id="inner-leaflet">
+        <use href="#base-lipid" x="17" y="125"/>
+        <use href="#base-lipid" x="28" y="127"/>
+        <use href="#base-lipid" x="39" y="128"/>
+        <use href="#base-lipid" x="50" y="129"/>
+        <use href="#base-lipid" x="61" y="129"/>
+        <use href="#base-lipid" x="72" y="127"/>
+        <use href="#base-lipid" x="83" y="125"/>
+        <use href="#base-lipid" x="94" y="123"/>
+        <use href="#base-lipid" x="105" y="121"/>
+        <use href="#base-lipid" x="116" y="118"/>
+        <use href="#base-lipid" x="127" y="117"/>
+        <use href="#base-lipid" x="138" y="117"/>
+        <use href="#base-lipid" x="6" y="125"/>
+        <use href="#base-lipid" x="149" y="117"/>
+        <use href="#base-lipid" x="160" y="117"/>
+      </g>
+    </g>
+    <g id="spanning-protein" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M68 48 C66 42 57 42 53 47 C44 46 38 51 39 59 C32 64 36 74 44 76        C45 84 52 88 60 86 Q67 84 68 93 L69 116 Q70 124 65 128        C59 132 61 139 67 140 C68 146 77 147 81 142 C89 142 94 135 89 130        Q82 125 82 119 L83 93 C83 86 88 81 92 77 C98 74 98 67 95 63        C102 56 97 47 89 46 C86 39 77 39 73 45 Q70 44 68 48Z" fill="url(#peptide)" stroke="#805e5a" stroke-width="1.9"/>
+      <path d="M44 75 C50 79 54 76 56 73 C57 83 66 83 71 80 C73 84 73 88 73 93 L74 119        Q76 129 68 133 Q64 137 68 140 C60 138 62 132 66 129 Q71 125 70 116        L68 93 Q67 84 60 86 C52 88 46 84 44 75Z" fill="#cf8978"/>
+      <path d="M57 56 C57 49 65 47 70 51 C75 49 80 51 81 55 Q86 56 88 60        C84 57 80 59 78 60 C75 54 69 55 66 58 C63 55 60 55 57 56Z" fill="#ffdec3"/>
+      <path d="M64 72 C69 74 72 71 73 68 C76 73 82 72 85 68 C85 73 82 76 77 77 Q68 79 64 72Z" fill="#c27b6e"/>
+      <path d="M41 59 Q41 52 49 51 M76 46 Q81 42 85 46 M63 132 Q66 129 68 131" fill="none" stroke="#fff0d8" stroke-width="1.75"/>
+      <path d="M76 92 Q78 104 76 118" fill="none" stroke="#f7c4a9" stroke-width="2.75"/>
+    </g>
+    <g id="glycan-core" stroke-linejoin="round">
+      <path d="M91 51 L104 49 L118 48 L134 46 L147 34 M134 46 L150 56" fill="none" stroke="#475d65" stroke-width="2.45"/>
+      <use href="#glcnac" x="104" y="49"/>
+      <use href="#glcnac" x="118" y="48"/>
+      <use href="#mannose" x="134" y="46"/>
+      <use href="#mannose" x="147" y="34"/>
+      <use href="#mannose" x="150" y="56"/>
+    </g>
+    <g id="ganglioside">
+      <path d="M17 98L22 81L16 59L26 35" stroke="#304f60" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="22.00" cy="81.00" r="8.2" fill="#316da3"/>
+      <circle cx="16.00" cy="59.00" r="8.2" fill="#8f681f"/>
+      <circle cx="16.00" cy="59.00" r="6.4" fill="#ffcf50"/>
+      <path d="M26 24 L36 35 26 46 16 35Z" fill="#a77aba" stroke="#684a85" stroke-width="2"/>
+    </g>
   </g>
 </svg>

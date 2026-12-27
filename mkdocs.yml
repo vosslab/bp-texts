@@ -38,7 +38,7 @@ nav:
     - Subject index: "biochem/back/subject_index.md"
     - "Unit 1. Proteins":
       - "biochem/unit01/index.md"
-      - "1.1 Molecules of Life":
+      - "1 Molecules of Life":
         - "biochem/ch01/index.md"
         - "biochem/ch01/01.01.md"
         - "biochem/ch01/01.02.md"
@@ -49,39 +49,39 @@ nav:
         - "biochem/ch01/01.07.md"
         - "biochem/ch01/01.08.md"
         - "biochem/ch01/01.09.md"
-      - "1.2 Chemistry of Water":
+      - "2 Chemistry of Water":
         - "biochem/ch02/index.md"
         - "biochem/ch02/02.01.md"
         - "biochem/ch02/02.02.md"
         - "biochem/ch02/02.03.md"
-        - "1.2.4 Weak Acids and Bases, pH and pKa":
+        - "2.4 Weak Acids and Bases, pH and pKa":
           - "biochem/ch02/02.04.md"
-          - 1.2.4.4 Worked Examples on pH and Buffers: "biochem/ch02/02.04.04.md"
+          - 2.4.4 Worked Examples on pH and Buffers: "biochem/ch02/02.04.04.md"
         - "biochem/ch02/02.05.md"
         - "biochem/ch02/02.06.md"
         - "biochem/ch02/02.07.md"
         - "biochem/ch02/02.08.md"
-      - "1.3 Amino Acids and Peptides":
+      - "3 Amino Acids and Peptides":
         - "biochem/ch03/index.md"
         - "biochem/ch03/03.01.md"
         - "biochem/ch03/03.02.md"
         - "biochem/ch03/03.03.md"
         - "biochem/ch03/03.04.md"
         - "biochem/ch03/03.05.md"
-      - '1.4 Proteins: Structure and Folding':
+      - '4 Proteins: Structure and Folding':
         - "biochem/ch04/index.md"
         - "biochem/ch04/04.01.md"
         - "biochem/ch04/04.02.md"
         - "biochem/ch04/04.03.md"
         - "biochem/ch04/04.04.md"
-        - "1.4.5 Analyses of Protein Structure":
+        - "4.5 Analyses of Protein Structure":
           - "biochem/ch04/04.05.md"
           - "biochem/ch04/04.05.01.md"
           - "biochem/ch04/04.05.02.md"
           - "biochem/ch04/04.05.03.md"
           - "biochem/ch04/04.05.04.md"
         - "biochem/ch04/04.06.md"
-        - "1.4.7 The Three-Dimensional Structure of Proteins":
+        - "4.7 The Three-Dimensional Structure of Proteins":
           - "biochem/ch04/04.07.md"
           - "biochem/ch04/04.07.01.md"
           - "biochem/ch04/04.07.02.md"
@@ -99,9 +99,9 @@ nav:
           - "biochem/ch04/04.07.14.md"
           - "biochem/ch04/04.07.15.md"
         - "biochem/ch04/04.08.md"
-      - "1.5 Protein Purification":
+      - "5 Protein Purification":
         - "biochem/ch05/index.md"
-        - "1.5.1 Protein Purification":
+        - "5.1 Protein Purification":
           - "biochem/ch05/05.01.md"
           - "biochem/ch05/05.01.01.md"
           - "biochem/ch05/05.01.02.md"
@@ -120,7 +120,7 @@ nav:
         - "biochem/ch05/05.12.md"
     - "Unit 2. Enzymes":
       - "biochem/unit02/index.md"
-      - "2.6 Enzyme Thermodynamics":
+      - "6 Enzyme Thermodynamics":
         - "biochem/ch06/index.md"
         - "biochem/ch06/06.01.md"
         - "biochem/ch06/06.02.md"
@@ -128,10 +128,10 @@ nav:
         - "biochem/ch06/06.04.md"
         - "biochem/ch06/06.05.md"
         - "biochem/ch06/06.06.md"
-      - "2.7 Enzyme Kinetics":
+      - "7 Enzyme Kinetics":
         - "biochem/ch07/index.md"
         - "biochem/ch07/07.01.md"
-        - "2.7.2 Enzyme Activity":
+        - "7.2 Enzyme Activity":
           - "biochem/ch07/07.02.md"
           - "biochem/ch07/07.02.01.md"
           - "biochem/ch07/07.02.02.md"
@@ -142,19 +142,19 @@ nav:
         - "biochem/ch07/07.03.md"
         - "biochem/ch07/07.04.md"
         - "biochem/ch07/07.05.md"
-      - "2.8 Enzyme Inhibition":
+      - "8 Enzyme Inhibition":
         - "biochem/ch08/index.md"
         - "biochem/ch08/08.01.md"
         - "biochem/ch08/08.02.md"
         - "biochem/ch08/08.03.md"
-      - "2.9 Enzyme Allostery":
+      - "9 Enzyme Allostery":
         - "biochem/ch09/index.md"
         - "biochem/ch09/09.01.md"
         - "biochem/ch09/09.02.md"
         - "biochem/ch09/09.03.md"
     - "Unit 3. Macromolecules":
       - "biochem/unit03/index.md"
-      - "3.10 Carbohydrates":
+      - "10 Carbohydrates":
         - "biochem/ch10/index.md"
         - "biochem/ch10/10.01.md"
         - "biochem/ch10/10.02.md"
@@ -164,7 +164,7 @@ nav:
         - "biochem/ch10/10.06.md"
         - "biochem/ch10/10.07.md"
         - "biochem/ch10/10.08.md"
-      - "3.11 Nucleic Acids":
+      - "11 Nucleic Acids":
         - "biochem/ch11/index.md"
         - "biochem/ch11/11.01.md"
         - "biochem/ch11/11.02.md"
@@ -173,12 +173,12 @@ nav:
         - "biochem/ch11/11.05.md"
         - "biochem/ch11/11.06.md"
         - "biochem/ch11/11.07.md"
-      - "3.12 Lipids":
+      - "12 Lipids":
         - "biochem/ch12/index.md"
         - "biochem/ch12/12.01.md"
         - "biochem/ch12/12.02.md"
         - "biochem/ch12/12.03.md"
-      - "3.13 Membranes and Membrane Proteins":
+      - "13 Membranes and Membrane Proteins":
         - "biochem/ch13/index.md"
         - "biochem/ch13/13.01.md"
         - "biochem/ch13/13.02.md"
@@ -192,7 +192,7 @@ nav:
         - "biochem/ch13/13.10.md"
     - "Unit 4. Other":
       - "biochem/unit04/index.md"
-      - "4.14 Cell Signaling and the Senses":
+      - "14 Cell Signaling and the Senses":
         - "biochem/ch14/index.md"
         - "biochem/ch14/14.01.md"
         - "biochem/ch14/14.02.md"

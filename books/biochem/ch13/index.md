@@ -8,4 +8,4 @@ description: >-
   and other solutes.
 ---
 
-# 3.13 Membranes and Membrane Proteins
+# 13 Membranes and Membrane Proteins {#313-membranes-and-membrane-proteins}

@@ -1,70 +1,167 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="amino_acids_and_peptides-title amino_acids_and_peptides-desc">
-  <title id="amino_acids_and_peptides-title">Two different side chains on a peptide backbone</title>
-  <desc id="amino_acids_and_peptides-desc">Alanine and serine share a flat amide group with a gold carbon-nitrogen bond. The alanine methyl group contrasts with the oxygen-bearing side chain of serine.</desc>
+  <title id="amino_acids_and_peptides-title">A peptide, a disulfide bridge and amino acid charge</title>
+  <desc id="amino_acids_and_peptides-desc">The gold amide bond joins alanine and serine. A second model shows a sulfur pair in cystine. The curve traces the change in mean charge of glycine as pH increases.</desc>
   <!-- Original molecular illustration. Evidence: ch03/03.01.md and 03.05.md. L-alanyl-L-serine zwitterion, hydrogens on N and O shown. One carboxylate resonance form, charge marks omitted. Model: [NH3+][C@@H](C)C(=O)N[C@@H](CO)C(=O)[O-], RDKit ETKDGv3 seed 301, MMFF94. Atom IDs use zero-based input order including explicit hydrogens. Orthographic projection; screen-right and screen-down axes are (0.4955, -0.5822, -0.6446), (-0.7975, -0.5990, -0.0720). Positive depth points away. Extended conformer. Psi1 130 to 136, omega 179 to 181, phi2 -133 to -127 degrees. -->
-  <rect width="160" height="160" fill="#F8FAFC"/>
   <defs>
-    <radialGradient id="atom-C" cx="30%" cy="24%" r="82%"><stop stop-color="#a2b5c1"/><stop offset=".60" stop-color="#5a7284"/><stop offset="1" stop-color="#374957"/></radialGradient>
-    <radialGradient id="atom-H" cx="30%" cy="24%" r="82%"><stop stop-color="#ffffff"/><stop offset=".60" stop-color="#ecf2f2"/><stop offset="1" stop-color="#bac9cd"/></radialGradient>
-    <radialGradient id="atom-N" cx="30%" cy="24%" r="82%"><stop stop-color="#8cc9ef"/><stop offset=".60" stop-color="#3984bb"/><stop offset="1" stop-color="#235982"/></radialGradient>
-    <radialGradient id="atom-O" cx="30%" cy="24%" r="82%"><stop stop-color="#ffad97"/><stop offset=".60" stop-color="#dc6558"/><stop offset="1" stop-color="#99473f"/></radialGradient>
+    <radialGradient id="atom-C" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#a2b5c1"/>
+      <stop offset=".60" stop-color="#5a7284"/>
+      <stop offset="1" stop-color="#374957"/>
+    </radialGradient>
+    <radialGradient id="atom-H" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".60" stop-color="#ecf2f2"/>
+      <stop offset="1" stop-color="#bac9cd"/>
+    </radialGradient>
+    <radialGradient id="atom-N" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#8cc9ef"/>
+      <stop offset=".60" stop-color="#3984bb"/>
+      <stop offset="1" stop-color="#235982"/>
+    </radialGradient>
+    <radialGradient id="atom-O" cx="30%" cy="24%" r="82%">
+      <stop stop-color="#ffad97"/>
+      <stop offset=".60" stop-color="#dc6558"/>
+      <stop offset="1" stop-color="#99473f"/>
+    </radialGradient>
   </defs>
-  <polygon id="amide-plane" points="79.07,124.86 44.05,110.28 74.06,54.76 102.83,57.54" fill="#E1EFF3" stroke="#9AB7C0" stroke-width="1.4" stroke-linejoin="round"/>
-  <g id="chemical-bonds" stroke-linecap="round">
-    <path d="M31.56 124.08 L50.37 105.46" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M31.56 124.08 L50.37 105.46" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M50.37 105.46 L62.29 117.69" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M50.37 105.46 L62.29 117.69" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M50.37 105.46 L70.99 99.57" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M50.37 105.46 L70.99 99.57" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M74.23 98.24 L81.41 115.69" stroke="#4C6273" stroke-width="4.8"/>
-    <path d="M74.23 98.24 L81.41 115.69" stroke="#C0D1D6" stroke-width="3.1"/>
-    <path d="M67.76 100.90 L74.93 118.35" stroke="#4C6273" stroke-width="4.8"/>
-    <path d="M67.76 100.90 L74.93 118.35" stroke="#C0D1D6" stroke-width="3.1"/>
-    <path d="M70.99 99.57 L77.40 74.29" stroke="#4C6273" stroke-width="8.7"/>
-    <path d="M70.99 99.57 L77.40 74.29" stroke="#E6A64E" stroke-width="7"/>
-    <path d="M77.40 74.29 L97.02 63.59" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M77.40 74.29 L97.02 63.59" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M97.02 63.59 L84.30 46.58" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M97.02 63.59 L84.30 46.58" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M84.30 46.58 L64.60 30.39" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M84.30 46.58 L64.60 30.39" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M97.02 63.59 L114.95 44.66" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M97.02 63.59 L114.95 44.66" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M112.48 47.14 L100.49 35.25" stroke="#4C6273" stroke-width="4.8"/>
-    <path d="M112.48 47.14 L100.49 35.25" stroke="#C0D1D6" stroke-width="3.1"/>
-    <path d="M117.41 42.17 L105.42 30.28" stroke="#4C6273" stroke-width="4.8"/>
-    <path d="M117.41 42.17 L105.42 30.28" stroke="#C0D1D6" stroke-width="3.1"/>
-    <path d="M114.95 44.66 L138.12 43.77" stroke="#4C6273" stroke-width="6.7"/>
-    <path d="M114.95 44.66 L138.12 43.77" stroke="#C0D1D6" stroke-width="5.0"/>
-    <path d="M31.56 124.08 L18.72 131.83" stroke="#4C6273" stroke-width="5.2"/>
-    <path d="M31.56 124.08 L18.72 131.83" stroke="#C0D1D6" stroke-width="3.5"/>
-    <path d="M31.56 124.08 L42.29 138.52" stroke="#4C6273" stroke-width="5.2"/>
-    <path d="M31.56 124.08 L42.29 138.52" stroke="#C0D1D6" stroke-width="3.5"/>
-    <path d="M31.56 124.08 L21.84 115.07" stroke="#4C6273" stroke-width="5.2"/>
-    <path d="M31.56 124.08 L21.84 115.07" stroke="#C0D1D6" stroke-width="3.5"/>
-    <path d="M77.40 74.29 L74.19 61.39" stroke="#4C6273" stroke-width="5.2"/>
-    <path d="M77.40 74.29 L74.19 61.39" stroke="#C0D1D6" stroke-width="3.5"/>
-    <path d="M64.60 30.39 L73.13 21.48" stroke="#4C6273" stroke-width="5.2"/>
-    <path d="M64.60 30.39 L73.13 21.48" stroke="#C0D1D6" stroke-width="3.5"/>
+  <!-- Sector montage. Each view has its own scale.  -->
+  <g id="sectors">
+    <path d="M78 80 Q56.3 42.5 65 0 L160 0 L160 75 Q117.7 56.2 78 80Z" fill="#cee9e8"/>
+    <path d="M78 80 Q117.7 56.2 160 75 L160 160 L90 160 Q104.8 116.9 78 80Z" fill="#e4e0f1"/>
+    <path d="M78 80 Q104.8 116.9 90 160 L0 160 L0 69 Q37.5 85.4 78 80Z" fill="#f8e6ce"/>
+    <path d="M78 80 Q37.5 85.4 0 69 L0 0 L65 0 Q56.3 42.5 78 80Z" fill="#d6e7f4"/>
+    <path d="M78 80 Q56.3 42.5 65 0" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M78 80 Q117.7 56.2 160 75" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M78 80 Q104.8 116.9 90 160" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M78 80 Q37.5 85.4 0 69" stroke="#ffffff" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g id="atoms-far-to-near">
-    <circle id="C7" cx="84.30" cy="46.58" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
-    <circle id="O8" cx="64.60" cy="30.39" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
-    <circle id="C6" cx="97.02" cy="63.59" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
-    <circle id="H23" cx="73.13" cy="21.48" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
-    <circle id="O4" cx="78.17" cy="117.02" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
-    <circle id="O11" cx="138.12" cy="43.77" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
-    <circle id="H14" cx="21.84" cy="115.07" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
-    <circle id="C9" cx="114.95" cy="44.66" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
-    <circle id="N5" cx="77.40" cy="74.29" r="8.30" fill="url(#atom-N)" stroke="#235982" stroke-width="1.5"/>
-    <circle id="H13" cx="42.29" cy="138.52" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
-    <circle id="C3" cx="70.99" cy="99.57" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
-    <circle id="N0" cx="31.56" cy="124.08" r="8.30" fill="url(#atom-N)" stroke="#235982" stroke-width="1.5"/>
-    <circle id="H19" cx="74.19" cy="61.39" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
-    <circle id="O10" cx="102.96" cy="32.77" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
-    <circle id="C1" cx="50.37" cy="105.46" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
-    <circle id="H12" cx="18.72" cy="131.83" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
-    <circle id="C2" cx="62.29" cy="117.69" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+  <g id="glycine" transform="translate(1 1) scale(0.36875)">
+    <!-- Original plot. Evidence: ch03/03.02.md and ch03/03.04.md, glycine pKa 2.35 and 9.78. The ideal diprotic model gives mean charge ([H+]^2 - Ka1 Ka2) / ([H+]^2 + Ka1 [H+] + Ka1 Ka2). Linear pH scale from 0 to 13; zero charge at y=78. -->
+    <g id="glycine-charge-field">
+      <rect x="24" y="25" width="122" height="53" fill="#E7F2F9"/>
+      <rect x="24" y="78" width="122" height="54" fill="#F9EBE5"/>
+      <path d="M24 23 V133 H146" fill="none" stroke="#526874" stroke-width="2"/>
+      <path d="M24 78 H146" stroke="#879BA7" stroke-width="1.4" stroke-dasharray="4 4"/>
+    </g>
+    <g id="glycine-charge-signs" fill="none" stroke-linecap="round" stroke-width="3.4">
+      <path d="M8 38 H18 M13 33 V43" stroke="#3977A3"/>
+      <path d="M8 118 H18" stroke="#A45748"/>
+    </g>
+    <g id="glycine-charge-curve">
+      <path d="M25.00 38.18 L26.24 38.24 L27.48 38.33 L28.72 38.45 L29.96 38.61 L31.20 38.83 L32.44 39.13 L33.68 39.52         L34.92 40.05 L36.16 40.75 L37.40 41.67 L38.64 42.85 L39.88 44.34 L41.11 46.19 L42.35 48.40 L43.59 50.97         L44.83 53.84 L46.07 56.90 L47.31 60.01 L48.55 63.02 L49.79 65.81 L51.03 68.28 L52.27 70.39 L53.51 72.13         L54.75 73.53 L55.99 74.62 L57.23 75.47 L58.47 76.12 L59.71 76.60 L60.95 76.97 L62.19 77.24 L63.43 77.44         L64.67 77.59 L65.91 77.70 L67.15 77.78 L68.39 77.84 L69.62 77.88 L70.86 77.91 L72.10 77.94 L73.34 77.95         L74.58 77.97 L75.82 77.98 L77.06 77.98 L78.30 77.99 L79.54 78.00 L80.78 78.00 L82.02 78.01 L83.26 78.01         L84.50 78.02 L85.74 78.03 L86.98 78.04 L88.22 78.05 L89.46 78.07 L90.70 78.10 L91.94 78.14 L93.18 78.19         L94.42 78.25 L95.66 78.34 L96.90 78.47 L98.14 78.64 L99.38 78.87 L100.61 79.17 L101.85 79.59 L103.09 80.14         L104.33 80.86 L105.57 81.81 L106.81 83.03 L108.05 84.56 L109.29 86.46 L110.53 88.72 L111.77 91.34         L113.01 94.24 L114.25 97.31 L115.49 100.42 L116.73 103.41 L117.97 106.16 L119.21 108.58 L120.45 110.64         L121.69 112.33 L122.93 113.69 L124.17 114.75 L125.41 115.57 L126.65 116.19 L127.89 116.66 L129.12 117.01         L130.36 117.27 L131.60 117.46 L132.84 117.61 L134.08 117.71 L135.32 117.79 L136.56 117.84 L137.80 117.89         L139.04 117.92 L140.28 117.94 L141.52 117.96 L142.76 117.97 L144.00 117.98" fill="none" stroke="#385D79" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="80.52" cy="78" r="5.5" fill="#F6B44D" stroke="#73552E" stroke-width="1.8"/>
+    </g>
+  </g>
+  <g id="cystine" transform="translate(85 85) scale(0.475)">
+    <!-- Original molecular illustration. Evidence: ch03/03.03.md, oxidized cysteine connectivity. Model: N[C@@H](CSSC[C@H](N)C(=O)O)C(=O)O, RDKit ETKDGv3 seed 301, MMFF94. Atom IDs use zero-based input order including explicit hydrogens. Orthographic projection; screen-right and screen-down axes are (0.5890, -0.7893, -0.1735), (-0.7784, -0.4964, -0.3843). Positive depth points away.  -->
+    <defs>
+      <radialGradient id="cystine-atom-C" cx="30%" cy="24%" r="82%">
+        <stop stop-color="#a2b5c1"/>
+        <stop offset=".60" stop-color="#5a7284"/>
+        <stop offset="1" stop-color="#374957"/>
+      </radialGradient>
+      <radialGradient id="cystine-atom-H" cx="30%" cy="24%" r="82%">
+        <stop stop-color="#ffffff"/>
+        <stop offset=".60" stop-color="#ecf2f2"/>
+        <stop offset="1" stop-color="#bac9cd"/>
+      </radialGradient>
+      <radialGradient id="cystine-atom-S" cx="30%" cy="24%" r="82%">
+        <stop stop-color="#ffde7d"/>
+        <stop offset=".60" stop-color="#e8aa3e"/>
+        <stop offset="1" stop-color="#ae7029"/>
+      </radialGradient>
+    </defs>
+    <g id="cystine-chemical-bonds" stroke-linecap="round">
+      <path d="M33.34 96.78 L47.43 119.78" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M33.34 96.78 L47.43 119.78" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M47.43 119.78 L69.26 98.76" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M47.43 119.78 L69.26 98.76" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M69.26 98.76 L113.17 82.78" stroke="#4C6273" stroke-width="8.7"/>
+      <path d="M69.26 98.76 L113.17 82.78" stroke="#E6A64E" stroke-width="7"/>
+      <path d="M113.17 82.78 L103.56 39.63" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M113.17 82.78 L103.56 39.63" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M103.56 39.63 L128.72 25.31" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M103.56 39.63 L128.72 25.31" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M47.43 119.78 L27.10 133.55" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M47.43 119.78 L27.10 133.55" stroke="#C0D1D6" stroke-width="3.5"/>
+      <path d="M47.43 119.78 L63.86 138.87" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M47.43 119.78 L63.86 138.87" stroke="#C0D1D6" stroke-width="3.5"/>
+      <path d="M103.56 39.63 L103.37 24.87" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M103.56 39.63 L103.37 24.87" stroke="#C0D1D6" stroke-width="3.5"/>
+      <path d="M103.56 39.63 L78.53 38.56" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M103.56 39.63 L78.53 38.56" stroke="#C0D1D6" stroke-width="3.5"/>
+    </g>
+    <g id="cystine-atoms-far-to-near">
+      <circle id="cystine-S3" cx="69.26" cy="98.76" r="12.43" fill="url(#cystine-atom-S)" stroke="#ae7029" stroke-width="1.5"/>
+      <circle id="cystine-H19" cx="103.37" cy="24.87" r="6.82" fill="url(#cystine-atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="cystine-S4" cx="113.17" cy="82.78" r="12.43" fill="url(#cystine-atom-S)" stroke="#ae7029" stroke-width="1.5"/>
+      <circle id="cystine-H17" cx="27.10" cy="133.55" r="6.82" fill="url(#cystine-atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="cystine-C5" cx="103.56" cy="39.63" r="11.00" fill="url(#cystine-atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="cystine-C2" cx="47.43" cy="119.78" r="11.00" fill="url(#cystine-atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="cystine-H20" cx="78.53" cy="38.56" r="6.82" fill="url(#cystine-atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="cystine-H18" cx="63.86" cy="138.87" r="6.82" fill="url(#cystine-atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="cystine-C6" cx="128.72" cy="25.31" r="11.00" fill="url(#cystine-atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="cystine-C1" cx="33.34" cy="96.78" r="11.00" fill="url(#cystine-atom-C)" stroke="#374957" stroke-width="1.5"/>
+    </g>
+  </g>
+  <g id="dipeptide" transform="translate(8 5) scale(0.94375)">
+    <polygon id="amide-plane" points="79.07,124.86 44.05,110.28 74.06,54.76 102.83,57.54" fill="#E1EFF3" stroke="#9AB7C0" stroke-width="1.4" stroke-linejoin="round"/>
+    <g id="chemical-bonds" stroke-linecap="round">
+      <path d="M31.56 124.08 L50.37 105.46" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M31.56 124.08 L50.37 105.46" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M50.37 105.46 L62.29 117.69" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M50.37 105.46 L62.29 117.69" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M50.37 105.46 L70.99 99.57" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M50.37 105.46 L70.99 99.57" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M74.23 98.24 L81.41 115.69" stroke="#4C6273" stroke-width="4.8"/>
+      <path d="M74.23 98.24 L81.41 115.69" stroke="#C0D1D6" stroke-width="3.1"/>
+      <path d="M67.76 100.90 L74.93 118.35" stroke="#4C6273" stroke-width="4.8"/>
+      <path d="M67.76 100.90 L74.93 118.35" stroke="#C0D1D6" stroke-width="3.1"/>
+      <path d="M70.99 99.57 L77.40 74.29" stroke="#4C6273" stroke-width="8.7"/>
+      <path d="M70.99 99.57 L77.40 74.29" stroke="#E6A64E" stroke-width="7"/>
+      <path d="M77.40 74.29 L97.02 63.59" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M77.40 74.29 L97.02 63.59" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M97.02 63.59 L84.30 46.58" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M97.02 63.59 L84.30 46.58" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M84.30 46.58 L64.60 30.39" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M84.30 46.58 L64.60 30.39" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M97.02 63.59 L114.95 44.66" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M97.02 63.59 L114.95 44.66" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M112.48 47.14 L100.49 35.25" stroke="#4C6273" stroke-width="4.8"/>
+      <path d="M112.48 47.14 L100.49 35.25" stroke="#C0D1D6" stroke-width="3.1"/>
+      <path d="M117.41 42.17 L105.42 30.28" stroke="#4C6273" stroke-width="4.8"/>
+      <path d="M117.41 42.17 L105.42 30.28" stroke="#C0D1D6" stroke-width="3.1"/>
+      <path d="M114.95 44.66 L138.12 43.77" stroke="#4C6273" stroke-width="6.7"/>
+      <path d="M114.95 44.66 L138.12 43.77" stroke="#C0D1D6" stroke-width="5.0"/>
+      <path d="M31.56 124.08 L18.72 131.83" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M31.56 124.08 L18.72 131.83" stroke="#C0D1D6" stroke-width="3.5"/>
+      <path d="M31.56 124.08 L42.29 138.52" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M31.56 124.08 L42.29 138.52" stroke="#C0D1D6" stroke-width="3.5"/>
+      <path d="M31.56 124.08 L21.84 115.07" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M31.56 124.08 L21.84 115.07" stroke="#C0D1D6" stroke-width="3.5"/>
+      <path d="M77.40 74.29 L74.19 61.39" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M77.40 74.29 L74.19 61.39" stroke="#C0D1D6" stroke-width="3.5"/>
+      <path d="M64.60 30.39 L73.13 21.48" stroke="#4C6273" stroke-width="5.2"/>
+      <path d="M64.60 30.39 L73.13 21.48" stroke="#C0D1D6" stroke-width="3.5"/>
+    </g>
+    <g id="atoms-far-to-near">
+      <circle id="C7" cx="84.30" cy="46.58" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="O8" cx="64.60" cy="30.39" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
+      <circle id="C6" cx="97.02" cy="63.59" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="H23" cx="73.13" cy="21.48" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="O4" cx="78.17" cy="117.02" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
+      <circle id="O11" cx="138.12" cy="43.77" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
+      <circle id="H14" cx="21.84" cy="115.07" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="C9" cx="114.95" cy="44.66" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="N5" cx="77.40" cy="74.29" r="8.30" fill="url(#atom-N)" stroke="#235982" stroke-width="1.5"/>
+      <circle id="H13" cx="42.29" cy="138.52" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="C3" cx="70.99" cy="99.57" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="N0" cx="31.56" cy="124.08" r="8.30" fill="url(#atom-N)" stroke="#235982" stroke-width="1.5"/>
+      <circle id="H19" cx="74.19" cy="61.39" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="O10" cx="102.96" cy="32.77" r="8.30" fill="url(#atom-O)" stroke="#99473f" stroke-width="1.5"/>
+      <circle id="C1" cx="50.37" cy="105.46" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+      <circle id="H12" cx="18.72" cy="131.83" r="5.15" fill="url(#atom-H)" stroke="#bac9cd" stroke-width="1.5"/>
+      <circle id="C2" cx="62.29" cy="117.69" r="8.30" fill="url(#atom-C)" stroke="#374957" stroke-width="1.5"/>
+    </g>
   </g>
 </svg>

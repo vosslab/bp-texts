@@ -227,12 +227,13 @@ def main() -> None:
 		settings, palette = scene(code, angles, chains, frame)
 		chapter, subject = key.split("/")
 		source = pathlib.Path("books/biochem") / chapter / "thumbnails" / f"{subject}.svg"
-		# The generated layer runs from its gradients through the surface group.
-		# Overview charts and contact details follow it in the authored SVG.
-		header, marker, layers = source.read_text().partition("  <defs>")
-		_, surface, atoms = layers.partition('  <g id="molecular-surface">')
+		# Only replace the gradients immediately preceding the enzyme silhouette.
+		# Insets and sector artwork can have their own definitions on either side.
+		layers, surface, atoms = source.read_text().partition('  <g id="molecular-surface">')
+		background, silhouette, _ = layers.rpartition('  <g id="silhouette"')
+		header, marker, _ = background.rpartition("  <defs>")
 		_, closing, suffix = atoms.partition("  </g>")
-		if not (marker and surface and closing):
+		if not (marker and silhouette and surface and closing):
 			raise ValueError(f"Missing molecular surface or gradients in {source}")
 		scale, drawing = project(args.output, code, lines, settings, palette)
 		camera = f"Orthographic view, illustrate XYZ angles {angles} degrees, "
