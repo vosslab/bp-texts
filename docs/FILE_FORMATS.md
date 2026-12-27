@@ -48,6 +48,48 @@ Apply the same convention to standalone subsections, exercises and answer pages 
 numbered terminal lessons. Keep overview pages, navigation parents and front or back matter
 outside it.
 
+## Equations and chemical reactions
+
+Write short formulas inline, as in `\(Q<K_{\mathrm{eq}}\)`. Use a display for a fraction,
+a long reaction or a derivation. Leave a blank line before and after each display and
+put each pair of dollar signs on a line of its own.
+
+```markdown
+The standard free energy change is \(\Delta G^\circ\). At equilibrium,
+
+$$
+\begin{aligned}
+0 &= \Delta G^\circ + RT\ln K_{\mathrm{eq}} \\
+\Delta G^\circ &= -RT\ln K_{\mathrm{eq}}
+\end{aligned}
+$$
+
+For a weak acid in water,
+
+$$
+\ce{HA + H2O <=> H3O+ + A-}
+$$
+
+$$
+K_a = \frac{[\ce{H3O+}][\ce{A-}]}{[\ce{HA}]}
+$$
+```
+
+- Use `\ce{...}` for chemical formulas, charges, states and reaction arrows. Keep
+  mathematical variables outside `\ce`.
+- Use `\tag{7.1.1}` before the closing display delimiter to preserve a numbered reference.
+  In a multiline derivation, put the tag after `\end{aligned}`.
+- Use `\( ... \)` for inline math. Single dollar signs remain available for prices.
+  In ordinary prose, `\[HA\]` prints the concentration [HA].
+- Leave HTML tags and entities outside formulas. Use `_` for subscripts, `^` for superscripts,
+  and braces for groups. For example, `K_{\mathrm{eq}}` keeps both letters in the subscript.
+
+When importing a lesson, compare each fraction, exponent, reaction arrow and equation number
+with the source. Plain text can lose division bars or group the wrong terms. Check the
+[local preview](USAGE.md#preview-the-book-locally) at phone width and in print preview.
+If the build reports invalid TeX, open the named lesson and check the formula and delimiters.
+[Physical-Chemical Foundations](../books/biochem/ch01/01.03.md) has examples.
+
 ## Paths and displayed numbers
 
 Pad every numeric component of unit and chapter folders, page filenames, and asset directories
@@ -143,7 +185,7 @@ and the surrounding solution.*
 {: .bp-caption }
 ```
 
-The caption starts one rem inside the text column on every line and uses type one point
+The caption sits one rem inside both edges of the text column and uses type one point
 smaller than the surrounding text. Keep the image's alt text inside the brackets. Leave
 ordinary paragraphs that refer to the figure at body size. Keep [item credits](#item-credits)
 in their own comments.

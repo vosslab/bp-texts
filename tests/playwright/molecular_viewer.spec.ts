@@ -91,10 +91,12 @@ test("membrane views show both lipid species and both scaffold chains", async ({
   await expect.poll(() => visibleAtoms(page, "[C6D]")).toBe(84);
   await page.getByRole("link", { name: "Back to lesson" }).click();
   await page.getByRole("link", { name: /^Explore in 3D.*nanodisc/i }).click();
+  const scaffold = page.getByRole("button", { name: "Scaffold" });
+  await expect(scaffold).toBeVisible();
   for (const selection of ["[DMP]", "protein and */2", "protein and */3"]) {
     await expect.poll(() => visibleAtoms(page, selection)).toBeGreaterThan(0);
   }
-  await page.getByRole("button", { name: "Scaffold" }).click();
+  await scaffold.click();
   await expect.poll(() => visibleAtoms(page, "[DMP]")).toBe(0);
   await expect.poll(() => visibleAtoms(page, "protein")).toBeGreaterThan(0);
 });

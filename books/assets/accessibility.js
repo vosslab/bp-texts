@@ -249,18 +249,18 @@ function enhanceMaterialAccessibility() {
     syncSearch();
   }
 
-  // Material renders these wrappers before extra_javascript runs.
-  const tables = new ResizeObserver((entries) => {
+  const scrollable = ".md-typeset__scrollwrap, .bp-equation";
+  const scrollAreas = new ResizeObserver((entries) => {
     for (const { target } of entries) {
-      const wrapper = target.closest(".md-typeset__scrollwrap");
+      const wrapper = target.closest(scrollable);
       if (wrapper.scrollWidth > wrapper.clientWidth) wrapper.tabIndex = 0;
       else wrapper.removeAttribute("tabindex");
     }
   });
-  for (const wrapper of document.querySelectorAll(".md-typeset__scrollwrap")) {
-    tables.observe(wrapper);
-    // The wrapper can hold the same width while its table grows or shrinks.
-    tables.observe(wrapper.firstElementChild);
+  for (const wrapper of document.querySelectorAll(scrollable)) {
+    scrollAreas.observe(wrapper);
+    // The contents can change size while the wrapper stays the same width.
+    scrollAreas.observe(wrapper.firstElementChild);
   }
 }
 

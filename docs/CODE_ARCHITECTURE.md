@@ -55,6 +55,22 @@ route to pages and headings.
   unit palettes and applies forced-color overrides after the component styles.
 - [textbook-print.css](../books/assets/textbook-print.css) sets print colors and page breaks.
 
+## Equations
+
+The [Arithmatex configuration](../mkdocs.yml) protects explicit TeX from Markdown parsing.
+At `on_page_content`, [textbook_math.py](../devel/textbook_math.py) converts its inline
+and block wrappers to native MathML. A cached QuickJS context runs Temml and its mhchem
+extension during the build. Invalid TeX stops the build with the lesson path and expression.
+See the [authoring examples](FILE_FORMATS.md#equations-and-chemical-reactions).
+
+The [vendored package](../devel/vendor/temml-0.14.1.tgz) is the unmodified
+[Temml 0.14.1 npm archive](https://registry.npmjs.org/temml/-/temml-0.14.1.tgz).
+It contains the MIT license and the upstream mhchem notices. When updating the archive,
+verify its SHA-512 digest against the registry integrity field and update the hook's path.
+At `on_files` the hook supplies the local stylesheet, font and license under `assets/temml/`.
+The browser displays the math directly. The accessibility script makes wide displays
+keyboard scrollable when they exceed the available width.
+
 ## Molecular models
 
 At `on_files`, [textbook_models.py](../devel/textbook_models.py) validates annotated PDB

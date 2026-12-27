@@ -79,6 +79,11 @@
 		margin-inline: min(1rem, 4vw) min(0.4rem, 2.5vw);
 	}
 
+	.no-js .md-header .md-header__title {
+		min-inline-size: 0;
+		overflow: clip;
+	}
+
 	.md-sidebar--primary {
 		max-inline-size: 100vw;
 	}

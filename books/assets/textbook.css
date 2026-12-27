@@ -28,7 +28,7 @@ body,
 	outline-offset: 2px;
 }
 
-.md-typeset :is(.md-typeset__scrollwrap, pre)[tabindex]:focus-visible,
+.md-typeset :is(.md-typeset__scrollwrap, .bp-equation, pre)[tabindex]:focus-visible,
 .md-nav button.md-nav__title:focus-visible,
 .md-nav--primary .md-nav__title[for="__drawer"] :is(a, button):focus-visible,
 .md-search :is(a, button, input, label[tabindex], summary, .md-search__scrollwrap):focus-visible,

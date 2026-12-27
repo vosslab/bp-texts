@@ -22,6 +22,21 @@ authoritative code or contract document.
 **Owner.** <the authoritative code or contract doc>
 ```
 
+### Build equations as MathML
+
+**Decision.** Write equations in TeX and render them to MathML with local Temml and mhchem
+during the Python Pages build.
+
+**Why.** Fractions, simultaneous indices and aligned derivations lose meaning when flattened
+into prose. Static MathML works offline, in print and with browser scripting disabled.
+
+**Consequence.** Keep delimiters explicit so concentration brackets and prices survive.
+Preview imported equations against the source. A renderer can only typeset the terms that
+survived conversion.
+
+**Owner.** [devel/textbook_math.py](../devel/textbook_math.py),
+[FILE_FORMATS.md](FILE_FORMATS.md#equations-and-chemical-reactions)
+
 ### Python Pages build
 
 **Decision.** Build the MkDocs site with the Python packages in

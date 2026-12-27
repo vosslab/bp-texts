@@ -1,6 +1,8 @@
 /* Reading pages */
 .md-typeset .bp-textbook {
 	--md-typeset-a-color: var(--bp-accent);
+	/* Share the column edges even when captions use smaller type. */
+	--bp-prose-width: 40rem;
 
 	max-inline-size: var(--bp-content-width);
 	margin-inline: auto;
@@ -31,16 +33,70 @@
 
 .bp-textbook p {
 	text-align: justify;
-	hyphens: auto;
+	text-justify: inter-character;
+	hyphens: manual;
+
+	@supports not (text-justify: inter-character) {
+		letter-spacing: 0.01em;
+	}
+
+	@supports (hyphenate-limit-chars: 12 5 4) {
+		hyphens: auto;
+		hyphenate-limit-chars: 12 5 4;
+	}
 }
 
 .md-typeset .bp-textbook > :is(p, ul, ol) {
-	max-inline-size: 72ch;
+	max-inline-size: var(--bp-prose-width);
 	margin-block: 0.5em;
 }
 
+.md-typeset .bp-equation {
+	max-inline-size: var(--bp-prose-width);
+	margin-block: 0.5em;
+	padding-block: 0.2em;
+	break-inside: avoid;
+}
+
+.bp-equation > math {
+	inline-size: max-content;
+	margin-inline: auto;
+	font-size: 1.1em;
+}
+
+.bp-textbook math {
+	text-align: start;
+	hyphens: none;
+}
+
+@media screen {
+	.md-typeset .bp-equation {
+		overflow-x: auto;
+	}
+
+	.md-typeset .bp-equation[tabindex] {
+		/* Covers move with the equation, revealing a shadow at each scrollable edge. */
+		--edge: color-mix(in srgb, currentColor 18%, transparent);
+		background:
+			linear-gradient(to right, var(--md-default-bg-color) 50%, transparent) left / 2rem 100% local,
+			linear-gradient(to left, var(--md-default-bg-color) 50%, transparent) right / 2rem 100% local,
+			linear-gradient(to right, var(--edge), transparent) left / 0.6rem 100% scroll,
+			linear-gradient(to left, var(--edge), transparent) right / 0.6rem 100% scroll;
+		background-repeat: no-repeat;
+	}
+}
+
+@media print {
+	.bp-equation > math {
+		font-size: 1em;
+	}
+}
+
 .md-typeset .bp-textbook p.bp-caption {
-	margin-inline-start: 1rem;
+	--caption-indent: 1rem;
+
+	max-inline-size: calc(var(--bp-prose-width) - 2 * var(--caption-indent));
+	margin-inline: var(--caption-indent);
 	font-size: calc(1em - 1pt);
 	line-height: 1.45;
 	overflow-wrap: anywhere;

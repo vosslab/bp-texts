@@ -58,6 +58,8 @@ books/
 - [books/assets/](../books/assets/) contains shared CSS, fonts, and icons.
 - [devel/illustrations/](../devel/illustrations/) holds editable Goodsell scenes. Their PDB
   inputs and WebP figures live beside the lessons that use them.
+- [devel/textbook_math.py](../devel/textbook_math.py) renders equations and chemical reactions
+  with the versioned Temml archive in [devel/vendor/](../devel/vendor/).
 - [devel/textbook_models.py](../devel/textbook_models.py) reads
   [molecular_views.yml](../devel/molecular_views.yml) and builds a standalone
   [viewer page](../overrides/partials/molecule.html) beside each annotated PDB.

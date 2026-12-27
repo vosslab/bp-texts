@@ -55,6 +55,7 @@ IMPORT_REQUIREMENT_ALIASES = {
 	"pil": "pillow",
 	"pptx": "python-pptx",
 	"pytestqt": "pytest-qt",
+	"quickjs": "quickjs-ng",
 	"rottentomatoes": "rottentomatoes-python",
 	"screencapturekit": "pyobjc-framework-ScreenCaptureKit",
 	"skimage": "scikit-image",

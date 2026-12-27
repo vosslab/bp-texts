@@ -7,6 +7,7 @@ hooks:
   - devel/textbook_structure.py
   - devel/textbook_credits.py
   - devel/textbook_models.py
+  - devel/textbook_math.py
 
 theme:
   name: material
@@ -231,6 +232,7 @@ extra:
     biochem/ch05/05.12.md: biochem/ch05/05.05.02.md
 
 extra_css:
+  - "assets/temml/Temml-Local.css"
   - "assets/textbook.css"
   - "assets/textbook-navigation.css"
   - "assets/textbook-catalog.css"
@@ -246,3 +248,9 @@ markdown_extensions:
   - tables
   - md_in_html
   - attr_list
+  - pymdownx.arithmatex:
+      generic: true
+      inline_syntax: [round]
+      block_syntax: [dollar]
+      tex_inline_wrap: ["", ""]
+      tex_block_wrap: ["", ""]

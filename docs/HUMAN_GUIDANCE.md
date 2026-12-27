@@ -80,8 +80,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Use `summary` for the page preview. Show it only on the parent navigation card. Only
   subsections with their own page need a summary. Start inline subsections directly with
   the lesson text. Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
-- I want full justification as the default paragraph alignment for all textbooks.
-- I want all figure captions to have a fixed paragraph indent and type about one point
+- I want fully justified paragraphs in all textbooks. Share the extra space between
+  letters and words. Aim for fewer than 10% of lines ending in a hyphen.
+- I want all figure captions indented equally on both sides, with type about one point
   smaller than the body text. See [FILE_FORMATS.md](FILE_FORMATS.md#figure-captions).
 - Use my Biochemistry Lecture purple `#6B638F` as the base, with bright `#A719DB` for small
   highlights and a distinct shade for each unit. Keep unit numbers and names visible.

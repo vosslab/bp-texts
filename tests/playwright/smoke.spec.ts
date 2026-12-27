@@ -128,3 +128,20 @@ for (const [width, colorScheme] of [
     await page.screenshot({ path: info.outputPath("sections.png") });
   });
 }
+
+test("equilibrium fractions keep their indices and wide reactions scroll locally", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/biochem/ch01/01.03/");
+  const equilibrium = page.locator(".bp-equation math mfrac").filter({ has: page.locator("msubsup") }).first();
+  await expect(equilibrium).toBeVisible();
+  await expect(equilibrium.locator("msubsup")).toHaveCount(4);
+
+  const reaction = page.locator(".bp-equation[tabindex='0']").first();
+  await reaction.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect.poll(() => reaction.evaluate((node) => node.scrollLeft)).toBeGreaterThan(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+
+  await page.setViewportSize({ width: 1366, height: 768 });
+  await expect(page.locator(".bp-equation[tabindex]")).toHaveCount(0);
+});

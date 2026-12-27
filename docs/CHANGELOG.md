@@ -3,6 +3,14 @@
 ## 2026-12-27
 
 ### Additions and New Features
+- Added [TeX and chemical reaction support](FILE_FORMATS.md#equations-and-chemical-reactions)
+  to the Python build. Local Temml and mhchem generate static MathML for web, offline and print.
+- Typeset 307 display equations and 159 inline formulas in 39 lessons. Restored equilibrium
+  indices and thermodynamic derivations in section 1.3, corrected the Boltzmann constant,
+  and repaired lost fractions in protein unfolding and second-order kinetics.
+- Added keyboard scrolling for wide equations and tests for rendering, invalid TeX,
+  literal concentration brackets, prices and narrow screens. Kept long header titles inside
+  the viewport when reading without JavaScript.
 - Expanded the page summary guide [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md)
   and added [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
   Both use the ion exchange lesson to show how to write for students.
@@ -11,11 +19,16 @@
   and added a test for card coverage and placement. [Lesson authoring guide](FILE_FORMATS.md#learning-cards)
 
 ### Behavior or Interface Changes
+- Made the nanodisc browser test wait for the molecular view controls before counting atoms.
+- Distributed extra space in justified textbook paragraphs across letters and words.
+  Browsers without inter-character justification use a small increase in letter spacing.
 - Renamed the page preview field from `description` to `summary` and kept summaries on
   navigation cards only. Removed 476 inline subsection previews. Lessons now open with
   Learning Objectives directly under the title, with available artwork on the right.
-- Indented figure captions by one rem and reduced their type by one point on screen and in
-  print. Marked captions in the textbook source and documented the paragraph style in
+- Kept full justification and limited automatic hyphenation to words of at least 12
+  characters, with at least five characters before the break and four after it.
+- Indented figure captions by one rem on both sides and reduced their type by one point
+  on screen and in print. Marked captions in the textbook source and documented the style in
   [FILE_FORMATS.md](FILE_FORMATS.md#figure-captions).
 
 ## 2026-12-26

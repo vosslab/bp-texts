@@ -1,6 +1,7 @@
 mkdocs==1.6.1
 mkdocs-material==9.8.3
 pymdown-extensions==14.0
+quickjs-ng==0.18.0.2
 PyYAML==6.0.4
 Jinja2==3.1.6
 defusedxml==0.7.1
