@@ -1,8 +1,21 @@
 # Interactive models and animations
 
-- Follow the [acetic acid titration curve](../ch02/02.04.04.md#how-a-buffer-responds) to see where the solution resists a change in pH.
-- Watch the [myoglobin animation](../ch04/04.06_assets/myoglobin_heme_animation.webp), then compare [oxygen binding in myoglobin and hemoglobin](../ch04/04.06.md#oxygen-binding-in-myoglobin-and-hemoglobin).
-- Compare sodium and potassium permeability with membrane voltage during an [action potential](../ch14/14.06.md#41463-neurotransmitter-activation-of-neurons).
+## Explore a graph
+
+- [Acetic acid titration](../ch02/02.04.04.md#titration) — Compare the pH at 0.50 and 1.00 equivalents of NaOH.
+- [ELISA](../ch05/05.05.02.md#elisa) — Change the steepness without moving the midpoint.
+- [Reversible reactions](../ch07/07.02.02.md#reversible) — Double both rate constants. Do the final concentrations change?
+- [Michaelis–Menten kinetics](../ch07/07.02.03.md#kinetics) — Find the substrate concentration at half the maximum rate.
+- [Ligand binding](../ch07/07.05.md#binding) — Compare the effects of changing affinity and protein concentration.
+- [Competitive inhibition](../ch08/08.02.md#competitive) — Compare product formation with and without inhibitor.
+
+Drag a slider or focus it and use the arrow keys. **Reset** restores the starting values.
+The graphs run locally. The VCell diagrams and parameter tables show selected examples from the original models.
+
+## Watch an animation
+
+- Play the [myoglobin rotation](../ch04/04.06.md#myoglobin) to locate the heme within the protein. [Open the WebP file](../ch04/04.06_assets/myoglobin_heme_animation.webp).
+- Follow the time cursor through an [action potential](../ch14/14.06.md#action-potential) to compare sodium and potassium permeability.
 
 ## Explore a model
 
@@ -33,8 +46,7 @@ with coordinates alone, stop after step 2.
 
 ## More models and simulations
 
-- Compare the [competitive inhibition progress curves](../ch08/08.02.md#progress-curves-for-competitive-inhibition)
-  to see how the inhibitor changes product formation over time.
+- Explore particle movement in the [PhET diffusion simulation](https://phet.colorado.edu/en/simulations/diffusion).
 - Rotate the [human nucleosome model](preface.md#use-of-icn3d) in iCn3D and trace how DNA wraps
   around the histones.
 - Compare the [bicelle and nanodisc models](../ch13/13.06.md#studying-membrane-proteins-in-lipid-aggregates-nmr-applications)

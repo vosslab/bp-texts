@@ -3,6 +3,13 @@
 ## 2026-12-27
 
 ### Additions and New Features
+- Added six [interactive figures](FILE_FORMATS.md#interactive-figures) for titration, ELISA,
+  reversible reactions, Michaelis–Menten kinetics, ligand binding and competitive inhibition.
+  The controls and calculations work offline. Added browser tests for changing parameters,
+  restoring starting values and playing the myoglobin animation.
+- Added one small button below each animation that switches between Play and Stop.
+  Screen readers also get the animation name. The myoglobin WebP and the titration and
+  action potential SVGs start still and remain still in print.
 - Added [TeX and chemical reaction support](FILE_FORMATS.md#equations-and-chemical-reactions)
   to the Python build. Local Temml and mhchem generate static MathML for web, offline and print.
 - Typeset 307 display equations and 159 inline formulas in 39 lessons. Restored equilibrium
@@ -19,6 +26,9 @@
   and added a test for card coverage and placement. [Lesson authoring guide](FILE_FORMATS.md#learning-cards)
 
 ### Behavior or Interface Changes
+- Updated the interactive model guide and linked it from the original authors' preface.
+  Removed obsolete applet prompts, identified simulation stills, repaired the ion diffusion
+  comparison and linked PhET activities directly. Preserved source credits and molecular viewers.
 - Centered textbook figures in the reading column and table images in their cells.
   Documented how to group panels and added a browser test for wide and narrow screens.
 - Audited the textbook for rendering errors. Restored subscripts, powers, reaction arrows,

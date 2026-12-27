@@ -196,6 +196,36 @@ smaller than the surrounding text. Keep the image's alt text inside the brackets
 ordinary paragraphs that refer to the figure at body size. Keep [item credits](#item-credits)
 in their own comments.
 
+## Interactive figures
+
+Start with a question that students can answer by changing one variable. Include a
+readable figure or worked example in the lesson for print and readers without JavaScript.
+Use a stable ID for the link from [Interactive models and animations](../books/biochem/front/interactive_models.md).
+
+Place the attribute list directly below the paragraph it describes. For example,
+[ligand binding](../books/biochem/ch07/07.05.md) uses this markup.
+
+```markdown
+![Bound complex concentration as a function of ligand concentration](07.05_assets/bound_complex_concentration_as_a_function_of_ligand_concentration.webp)
+{: #binding data-curve="binding" }
+```
+
+The [figure script](../books/assets/textbook-figures.js) supplies the equations, axes,
+units and starting values for `binding`, `kinetics`, `reversible`, `competitive` and
+`elisa`. A plot replaces a standalone image on screen or follows a worked example.
+The [titration figure](../books/biochem/ch02/02.04.04.md) uses its original SVG axes.
+Keep its marker coordinates in sync with the plot bounds if you edit the SVG.
+
+Use `data-play` on the image paragraph to name the animation for screen readers.
+One button switches between Play and Stop. Follow the image with a
+link marked `{: .bp-animation }` for an [animated WebP](../books/biochem/ch04/04.06.md).
+For a [timed SVG](../books/biochem/ch14/14.06.md), give the SVG root the ID `play`,
+start its animation only under `:root:target` and set `data-duration` on the image
+paragraph to the duration in milliseconds. Check the still, playback, stop and replay.
+
+Describe VCell exports as diagrams, snapshots or parameter tables. Link external
+simulations directly and explain what to compare.
+
 ## Works and page sources
 
 Add only material that allows others to share adaptations. This applies across the

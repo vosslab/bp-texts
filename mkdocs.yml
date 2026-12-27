@@ -237,12 +237,14 @@ extra_css:
   - "assets/textbook-navigation.css"
   - "assets/textbook-catalog.css"
   - "assets/textbook-reading.css"
+  - "assets/textbook-figures.css"
   - "assets/textbook-cards.css"
   - "assets/textbook-colors.css"
   - "assets/textbook-print.css"
 
 extra_javascript:
   - "assets/accessibility.js"
+  - "assets/textbook-figures.js"
 
 markdown_extensions:
   - tables

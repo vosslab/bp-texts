@@ -8,7 +8,8 @@ sources:
 
 The following preface is preserved from the original authors of *Fundamentals of Biochemistry*.
 Its discussion of that edition's features, organization, and planned content describes their work,
-not promises or content of this independent textbook.
+not promises or content of this independent textbook. See [Interactive models and animations](interactive_models.md)
+for the graphs, molecular viewers and animations available in this edition.
 
 ## Philosophy
 
