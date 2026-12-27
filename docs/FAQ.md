@@ -4,6 +4,9 @@ Use these answers when assigning or adapting a section of Upper-Level Introducto
 
 ## Links for students
 
+- **Can I assign a downloadable chapter?** Use the online chapter or section link for now.
+  PDF and EPUB editions are planned for whole books, units and chapters. The
+  [publishing guide](GITHUB_RELEASE_PUBLISHING.md) describes how editions will be distributed.
 - **Where did the Chapter 5 methods go?** The [assignment map](CHAPTER_5_MAP.md) lists
   each former reading and its new link. Use 5.3 for chromatography, 5.4 for gel
   electrophoresis and 5.4.2 for the gel reading lesson formerly assigned as 5.5.

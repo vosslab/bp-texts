@@ -49,6 +49,13 @@
   topology, and ligand binding to make the distinguishing features visible at thumbnail size.
 
 ### Fixes and Maintenance
+- Refreshed the [instructor guide](../README.md), corrected the *Biochemistry Free For All*
+  edition credits and linked the buffer assignment to its exact heading. Added a
+  [repeatable screenshot workflow](USAGE.md#refresh-documentation-screenshots) for Chapter 5,
+  the subject index, the titration curve and the TAS1R3 model.
+- Added [YAML_FILE_FORMAT.md](YAML_FILE_FORMAT.md) and updated the setup, architecture,
+  troubleshooting and release guides. Documented how the textbook uses Markdown extensions
+  and how the site build differs from the planned PDF and EPUB editions.
 - Added [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) for building, checking
   and publishing PDF and EPUB editions of whole books, units and chapters.
 - Split the [textbook styles](CODE_ARCHITECTURE.md#textbook-styles) by responsibility.

@@ -50,10 +50,44 @@ A successful build prints `Built dist/ for GitHub Pages.` Look for the catalog a
 `dist/.nojekyll`. The build output also includes the generated credits at
 `dist/biochem/credits/index.html`.
 
+## Check the generated site
+
+After installing the optional browser dependencies in [INSTALL.md](INSTALL.md), run the
+repository's browser-test wrapper from the repository root.
+
+```bash
+./devel/run_playwright_tests.sh
+```
+
+Pass `--build` to force a fresh `dist/` build. Use `--grep` to select a test by title.
+This example follows an illustrated section link and returns by breadcrumb.
+
+```bash
+./devel/run_playwright_tests.sh --grep thumbnail
+```
+
+See [PLAYWRIGHT_USAGE.md](PLAYWRIGHT_USAGE.md) for the general browser-test workflow.
+
+## Refresh documentation screenshots
+
+Start the [local preview](#preview-the-book-locally) with `PORT=8123 ./devel/run_web_server.sh`.
+In a second terminal, use the [Chromium setup](INSTALL.md#optional-browser-checks) and
+`cwebp` from the WebP tools. Run this command from the repository root.
+
+```bash
+node tests/playwright/helper_capture_docs.mjs http://127.0.0.1:8123/
+```
+
+[helper_capture_docs.mjs](../tests/playwright/helper_capture_docs.mjs) writes quality-90
+WebPs to [screenshots/](screenshots/). Check the Chapter 5 cards, buffer index entry
+and titration curve in [README.md](../README.md) and the labeled binding site in
+[JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md#explore-the-binding-pocket).
+
 ## PDF and EPUB editions
 
-See [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) for the planned workflow
-to build, check and publish downloadable books, units and chapters.
+See [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) for the planned workflow to
+build, check and publish downloadable books, units and chapters. The website build does not
+produce these download files yet.
 
 ## Recover a PDF for review
 

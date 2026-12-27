@@ -9,7 +9,6 @@
 - Added 21 local JSmol models in five lessons. Students can rotate a structure, compare
   aligned proteins, inspect membrane components and locate sucrose in its predicted
   binding pocket. [JSmol and PDB imaging](JSMOL_AND_PDB_IMAGING.md).
-
 - Separated the collection catalog from the biochemistry book and kept credits with the book.
 - Added unit-first breadcrumbs and navigation cards with short summaries. Unit and chapter
   cards show square illustrations and links to all the topics below them. The muted purple
@@ -18,18 +17,21 @@
   [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - Grouped Chapter 5 into five sections with eleven standalone subsections. The book now
   has 90 sections and 37 standalone subsections.
-- Expanded the subject index to 218 terms with 353 links. It has 278 heading links and 75 page-top
-  links.
+- Expanded the subject index to 218 terms with 278 links to headings and 75 to page tops.
 - Replaced four link-only sections and an empty problem page with two lessons and seven Markdown
   practice problems with answers. The pH and buffers lesson includes an animated titration curve.
 - Maintain the book in Markdown and host molecular model downloads with their lessons. The
   Credits and licenses page identifies the source authors, works, and applicable section and
-  item terms, including noncommercial restrictions and unresolved terms.
+  item terms, including noncommercial restrictions and sources with unstated terms.
   [FILE_FORMATS.md](FILE_FORMATS.md).
 - Replaced all 115 unit, chapter, and section thumbnails with original illustrations.
   The new chromatography column brings the gallery to 116 illustrations. The
   [artwork credits](../books/biochem/credits.md#thumbnail-artwork) identify the structure
   records, chemical models, and lesson examples behind the drawings.
+- Redesigned unit, chapter and section cards with larger thumbnails, distinct layouts and
+  compact summaries. The [gallery](gallery.md) presents all 116 illustrations in book order.
+- Added [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md), which defines future
+  PDF and EPUB edition downloads through GitHub Releases.
 - Revised the adoption guide with assignable examples and optional Biology Problems homework.
   Added an instructor FAQ and a guide to companion resources.
   [../README.md](../README.md), [FAQ.md](FAQ.md), and [RELATED_PROJECTS.md](RELATED_PROJECTS.md)

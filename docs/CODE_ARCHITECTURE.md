@@ -82,5 +82,34 @@ The registry is a build input.
 
 [devel/build_github_pages.sh](../devel/build_github_pages.sh) runs MkDocs and writes `dist/.nojekyll`
 after a successful build. [devel/run_web_server.sh](../devel/run_web_server.sh) builds once and serves
-that output. When installed, the Pages workflow runs the same build script and publishes `dist/`.
-The inactive seed stays at the root. [deploy-pages.yml](../deploy-pages.yml).
+that output. The installed [Pages workflow](../.github/workflows/deploy-pages.yml) runs
+the same build script and publishes `dist/`. The inactive seed stays at the root.
+[deploy-pages.yml](../deploy-pages.yml).
+
+## Testing and verification
+
+[tests/](../tests/) contains Python checks for source layout, textbook navigation, links,
+credit records, Markdown links, style rules and developer scripts. The Playwright journeys in
+[tests/playwright/](../tests/playwright/) exercise the built book, cards and molecular viewer.
+[devel/run_playwright_tests.sh](../devel/run_playwright_tests.sh) starts the static-site
+server needed by those browser checks. The project records temporary test reports under
+`tests/_temp/`, which is ignored.
+
+The local Pages build checks the artifact before deployment.
+[GITHUB_PAGES_STYLE.md](GITHUB_PAGES_STYLE.md) describes the Pages-specific checks.
+
+## Extension points
+
+- Add a book branch and its reading order in [mkdocs.yml](../mkdocs.yml), then give it local
+  Markdown, assets and a `sources.yml` registry under [books/](../books/).
+- Add a textbook page through the path and front-matter conventions in
+  [FILE_FORMATS.md](FILE_FORMATS.md). The structure hook uses these records to supply its card,
+  thumbnail and breadcrumb data.
+- Add source works and page citations through [books/biochem/sources.yml](../books/biochem/sources.yml)
+  and the page's front matter. The credits hook validates and publishes them.
+- Add a molecular scene through [devel/molecular_views.yml](../devel/molecular_views.yml) and the
+  lesson's annotated PDB link. The model hook produces its viewer page during the build.
+- Add an edition download through the release workflow in
+  [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md). PDF and EPUB generation and
+  download buttons remain planned work.
+

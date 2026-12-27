@@ -118,7 +118,9 @@ Students choose a view to answer a question about the same PDB.
 | Space-fill | Rotate the surface to find the pocket. |
 | Binding site | Compare the positions of Cys499, Ser500 and Cys521 with the sugar's oxygen atoms. |
 
-![Binding site in JSmol with three labeled TAS1R3 residues above and beside sucrose](screenshots/tas1r3_jsmol_binding_site.webp)
+<!-- screenshots:begin (managed by screenshot-docs) -->
+[![TAS1R3 binding site showing Cys499, Ser500 and Cys521 near docked sucrose](screenshots/tas1r3_jsmol_binding_site.webp)](screenshots/tas1r3_jsmol_binding_site.webp)
+<!-- screenshots:end -->
 
 To preview the same page locally, build the site and serve the output over HTTP.
 

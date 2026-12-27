@@ -8,7 +8,7 @@ books/
 +- assets/
 |  +- icons/
 |  +- fonts/
-|  +- molecules/             Molecular viewer controls and styles
+|  +- molecules/               Molecular viewer controls and styles
 |  +- textbook-cards.css       Unit, chapter, section and subsection cards
 |  +- textbook-catalog.css     Book selection
 |  +- textbook-colors.css      Themes, unit colors and forced colors
@@ -68,6 +68,8 @@ books/
   [devel/textbook_credits.py](../devel/textbook_credits.py).
 - [tests/](../tests/) contains Python checks and [tests/playwright/](../tests/playwright/) contains
   browser checks. [package.json](../package.json) defines TypeScript and Playwright tooling.
+- [helper_capture_docs.mjs](../tests/playwright/helper_capture_docs.mjs) refreshes textbook
+  views in [screenshots/](screenshots/). See [USAGE.md](USAGE.md#refresh-documentation-screenshots).
 - [source_me.sh](../source_me.sh) initializes the shell for repository Python commands.
   [pip_requirements.txt](../pip_requirements.txt) lists the site dependencies.
 - [deploy-pages.yml](../deploy-pages.yml) is the inactive GitHub Pages workflow seed.
@@ -75,16 +77,19 @@ books/
 ## Build output
 
 The build writes the static site to `dist/`. Edit the textbook Markdown, source records, and
-figures under [books/biochem/](../books/biochem/).
+figures under [books/biochem/](../books/biochem/). `dist/`, `tests/_temp/`, `test-results/`,
+`LOCAL_ONLY/` and `node_modules/` are ignored working or generated material. The publication
+plan stages PDF and EPUB editions under `LOCAL_ONLY/` for upload to GitHub Releases. See
+[GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md).
 
 ## Documentation
 
 - [CHAPTER_5_MAP.md](CHAPTER_5_MAP.md) matches previous assignments and lecture topics
   to the current protein purification lessons.
-
 - [gallery.md](gallery.md) shows all textbook thumbnails in book order.
 - [THUMBNAIL_ART.md](THUMBNAIL_ART.md) sets the drawing and review standards for thumbnails.
 - [FILE_FORMATS.md](FILE_FORMATS.md) gives the Markdown, metadata, and asset conventions for pages.
+- [YAML_FILE_FORMAT.md](YAML_FILE_FORMAT.md) maps the configuration and metadata a lesson uses.
 - [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md) covers PDF and EPUB editions.
 - [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md) covers protein illustrations and 3D views.
 - [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md) covers previews for pages and cards.
@@ -92,3 +97,15 @@ figures under [books/biochem/](../books/biochem/).
 - [INSTALL.md](INSTALL.md) covers Python dependencies. [USAGE.md](USAGE.md) covers edits and previews.
 - [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md), [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md), and
   [CHANGELOG.md](CHANGELOG.md) record project guidance, design decisions, and changes.
+
+## Where to add work
+
+- Put textbook pages, their assets and their source records in the relevant book branch under
+  [books/](../books/). Follow [FILE_FORMATS.md](FILE_FORMATS.md).
+- Put editable illustration inputs in [devel/illustrations/](../devel/illustrations/) and their
+  rendered lesson figures beside the page that uses them.
+- Put build, conversion and maintenance scripts in [devel/](../devel/). Keep an executable's
+  usage in [USAGE.md](USAGE.md).
+- Put Python tests in [tests/](../tests/) and browser journeys in
+  [tests/playwright/](../tests/playwright/). Keep disposable output in `tests/_temp/`.
+- Put documentation in [docs/](./), using the existing topic-specific guide where one applies.

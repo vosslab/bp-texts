@@ -1,26 +1,28 @@
 # Related projects
 
-Use *Upper-Level Introductory Biochemistry* as a course reference. Find topics by unit or in the
-subject index, then link directly to a section from your syllabus or slides.
-[Open the textbook](https://vosslab.github.io/bp-texts/biochem/).
+Pair a biochemistry reading with practice questions or supplement the book's coverage
+of metabolic pathways.
 
-## Biology Problems
+## Confirmed related projects
 
-- **Companion practice.** Pair Chapter 8 with questions on identifying inhibitors from
-  reaction-rate data. [Chapter 8 on enzyme inhibition](https://vosslab.github.io/bp-texts/biochem/ch08/).
-  [Biology Problems enzyme inhibition questions](https://biologyproblems.org/biochemistry/topic08/).
-- Biology Problems is a separate homework collection. Topics 1-14 match the textbook's
-  chapter numbers.
-  [Biology Problems biochemistry index](https://biologyproblems.org/biochemistry/).
+### Biology Problems
 
-## MIT OpenCourseWare Biological Chemistry I
+- [Biology Problems](https://biologyproblems.org/biochemistry/) is the companion homework
+  collection. Choose topics 1 through 14 by textbook chapter number.
+- For example, assign [topic 08](https://biologyproblems.org/biochemistry/topic08/)
+  after [Chapter 8, Enzyme Inhibition](https://vosslab.github.io/bp-texts/biochem/ch08/).
+  Students can use the questions to test their interpretation of reaction rates.
 
-- **Course planning resource.** Compare how the course sequences enzyme kinetics and
-  inhibition before carbohydrate catabolism. The resource index lists lecture notes and
-  problem sets with solutions on enzyme inhibition, glycolysis, and the TCA cycle.
-  [MIT OpenCourseWare resource index](https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/pages/resource-index/).
+## Possible related projects
 
-## Sources and reuse terms
+### MIT OpenCourseWare Biological Chemistry I
 
-Use the book's credits to find the source and reuse terms for a passage, figure, or question.
-[Book credits and licenses](https://vosslab.github.io/bp-texts/biochem/credits/).
+- The [MIT course resource index](https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/pages/resource-index/)
+  lists lecture notes and problem sets on proteins, enzymes and metabolism.
+- The carbohydrate catabolism materials are a likely fit for courses that continue
+  from macromolecular structure into metabolic pathways.
+
+## Evidence notes
+
+[HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) records the chapter alignment with Biology Problems.
+The MIT recommendation is based on topic overlap in its independently published syllabus.

@@ -1,6 +1,19 @@
 # Textbook file formats
 
 Edit textbook pages directly in Markdown under [books/biochem/](../books/biochem/).
+Use this guide for lesson text, illustrations, source records and item credits.
+
+## Markdown in the textbook
+
+- Use [MARKDOWN_STYLE.md](MARKDOWN_STYLE.md) for repository documentation. For textbook
+  pages, MkDocs reads the YAML front matter before Python-Markdown renders the lesson.
+  [YAML_FILE_FORMAT.md](YAML_FILE_FORMAT.md) maps each field to its source file.
+- [mkdocs.yml](../mkdocs.yml) enables pipe tables (`tables`), explicit heading IDs and
+  classes (`attr_list`), and Markdown inside HTML blocks marked `markdown="1"` (`md_in_html`).
+  For example, a learning goals list can live inside a collapsible `<details>` block.
+- Check the [local preview](USAGE.md#preview-the-book-locally) for the final appearance.
+  GitHub's Markdown preview can display `{#heading-id}` as text and omits generated
+  cards, molecular viewers and collected credits.
 
 ## Paths and displayed numbers
 

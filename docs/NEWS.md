@@ -8,13 +8,16 @@
   5.4. The [reading guide](CHAPTER_5_MAP.md) maps previous assignments to the new lessons.
 - Find Buffer Systems under section 2.5. Lesson numbers now start with the chapter.
   Units still group related chapters in the book and its navigation.
-- Browse biochemistry topics on cards with short previews, jump back to the unit from the
-  breadcrumbs, or look up a concept in the subject index with 218 terms.
+- Find a concept in the [subject index](https://vosslab.github.io/bp-texts/biochem/back/subject_index/)
+  or browse illustrated cards with short previews. The [gallery](gallery.md) collects the
+  book's 116 scientific thumbnails.
 - Assign two new lessons and seven worked problems. The adoption guide shows
   how to assign a section and pair it with optional Biology Problems homework.
   [../README.md](../README.md)
-- Check sources and reuse terms for each lesson in the book's Credits and licenses page.
-  [../books/biochem/credits.md](../books/biochem/credits.md)
+- Check sources and reuse terms by lesson on the
+  [Credits and licenses page](https://vosslab.github.io/bp-texts/biochem/credits/).
+- Future offline PDF and EPUB editions will be published through GitHub Releases.
+  [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md)
 
 ### Upgrade notes
 

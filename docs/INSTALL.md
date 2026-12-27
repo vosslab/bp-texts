@@ -39,3 +39,22 @@ those two packages, run this command from the repository root.
 source source_me.sh && python3 -m pip install 'pymupdf>=2.2' pillow
 ```
 
+## Optional browser checks
+
+Browser checks use Node.js, npm and Playwright. Install the dependencies declared in
+[package.json](../package.json), then install Chromium for the configured browser tests
+and [documentation screenshots](USAGE.md#refresh-documentation-screenshots).
+
+```bash
+npm install
+npx playwright install chromium
+```
+
+Run [devel/run_playwright_tests.sh](../devel/run_playwright_tests.sh) after installation.
+The runner rebuilds `dist/` when required. See [PLAYWRIGHT_USAGE.md](PLAYWRIGHT_USAGE.md) for
+browser-test guidance.
+
+## Downloadable editions
+
+The PDF and EPUB exporter is planned. [GITHUB_RELEASE_PUBLISHING.md](GITHUB_RELEASE_PUBLISHING.md)
+defines the local checks and GitHub Release publication process for those editions.
