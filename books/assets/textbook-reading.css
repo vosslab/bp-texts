@@ -39,57 +39,29 @@
 	margin-block: 0.5em;
 }
 
-.md-typeset :is(.bp-intro, .bp-goals, .bp-cards, .bp-bookend) + h2 {
-	margin-block-start: 0.4rem;
-}
-
-.md-typeset .bp-intro {
-	display: flow-root;
-	margin-block-end: 0.35rem;
-	padding: 0.25rem 0.4rem;
-	border-inline-start: 0.2rem solid var(--bp-accent);
-	border-radius: var(--bp-radius);
-	background: var(--bp-wash);
-}
-
-.md-typeset .bp-intro > p {
-	max-inline-size: 74ch;
-	margin: 0;
-	font-size: inherit;
-	line-height: 1.42;
+.md-typeset .bp-textbook p.bp-caption {
+	margin-inline-start: 1rem;
+	font-size: calc(1em - 1pt);
+	line-height: 1.45;
 	overflow-wrap: anywhere;
 }
 
-.md-typeset .bp-textbook > .bp-subsummary {
-	margin-block: 0.35rem 0.65rem;
-	padding: 0.3rem 0.55rem;
-	border-inline-start: 0.15rem solid var(--bp-accent);
-	border-radius: 0.3rem;
-	background: var(--bp-wash);
+/* Keep the picture and its caption closer than two body paragraphs. */
+.md-typeset .bp-textbook > p:has(> img:only-child):has(+ .bp-caption) {
+	margin-block-end: 0;
+	break-after: avoid;
+
+	& > img {
+		display: block;
+	}
+
+	& + .bp-caption {
+		margin-block-start: 0.2rem;
+	}
 }
 
-.md-typeset .bp-intro:has(.bp-thumbnail) {
-	display: flex;
-	align-items: center;
-	gap: 0.4rem;
-	padding-block: 0.2rem;
-}
-
-.md-typeset .bp-thumbnail {
-	flex: none;
-	inline-size: min(26%, clamp(3.6rem, 12vw, var(--bp-thumbnail-size)));
-	block-size: auto;
-}
-
-.bp-subsection-icon {
-	display: block;
-	float: inline-start;
-	inline-size: 1rem;
-	block-size: 1rem;
-	margin-block: 0.15rem 0;
-	margin-inline: 0 0.35rem;
-	background: var(--bp-accent);
-	mask: url("icons/subsection.svg") center / contain no-repeat;
+.md-typeset :is(.bp-goals, .bp-cards, .bp-bookend) + h2 {
+	margin-block-start: 0.4rem;
 }
 
 .md-typeset .bp-bookend {
@@ -100,6 +72,25 @@
 	border-radius: var(--bp-radius);
 	background: var(--bp-surface);
 	overflow-wrap: anywhere;
+}
+
+.md-typeset .bp-bookend--objectives {
+	display: flow-root;
+	margin-block: 0.35rem;
+	padding: 0.3rem 0.5rem;
+	line-height: 1.5;
+}
+
+/* Let later bullets use the whole line below the thumbnail. */
+.md-typeset .bp-bookend--objectives > ul {
+	display: block;
+}
+
+.md-typeset .bp-bookend--objectives > .bp-thumbnail {
+	float: inline-end;
+	inline-size: min(24%, clamp(3.6rem, 12vw, var(--bp-thumbnail-size)));
+	block-size: auto;
+	margin-inline-start: 0.5rem;
 }
 
 .md-typeset .bp-bookend--takeaways {

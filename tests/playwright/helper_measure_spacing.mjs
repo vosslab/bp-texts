@@ -83,10 +83,10 @@ try {
           return true;
         };
         const title = document.querySelector("h1");
-        const summary = document.querySelector(".bp-intro p");
+        const objective = document.querySelector(".bp-bookend--objectives li");
         const cardHeading = document.querySelector(".bp-cards h2 a");
         const lesson = document.querySelector(
-          ".bp-textbook > :not(h1):not(.bp-intro):not(.bp-cards):not(.bp-goals)",
+          ".bp-textbook > :not(h1):not(.bp-cards):not(.bp-goals)",
         );
         const content =
           cardHeading || lesson || document.querySelector("#frame, .bp-catalog__book-details h2 a");
@@ -108,7 +108,7 @@ try {
         ).length;
         return {
           titleY: pageTop(title),
-          summaryY: pageTop(summary),
+          objectiveY: pageTop(objective),
           contentY: pageTop(content),
           lessonY: pageTop(lesson),
           contentKind: cardHeading
@@ -165,7 +165,7 @@ try {
         `/${url.pathname.replace(/^\/+/, "")}`,
         viewport.width,
         initial.titleY,
-        initial.summaryY,
+        initial.objectiveY,
         initial.lessonY,
         initial.contentY === null
           ? "—"
@@ -188,7 +188,7 @@ const headings = [
   "path",
   "width",
   "titleY",
-  "summaryY",
+  "objectiveY",
   "lessonY",
   "firstContent",
   "firstControlY",

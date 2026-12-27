@@ -82,11 +82,13 @@ the moved topics from that page. See the [Chapter 5 map](CHAPTER_5_MAP.md).
   numbered page heading as a Markdown H1 below it.
 - Use a topic-only `short_title`. The breadcrumb combines it with the displayed number, as in
   `2.4: Weak Acids and Bases`.
-- Use `description: >-` with indented text for the preview below the heading and on cards.
+- Use `summary: >-` with indented text for the preview on the parent page's navigation card.
+  The summary appears only there. Give a subsection a summary only if it has its own page.
   Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - Set `thumbnail` to a square SVG on unit, chapter, and section pages. The path is relative to
   the Markdown file. A standalone subsection can keep its own illustration when a method
-  moves under a broader section. Add it to the [gallery](gallery.md). Apply the drawing and
+  moves under a broader section. The build places the thumbnail on the right of the Learning
+  Objectives card when present. Add it to the [gallery](gallery.md). Apply the drawing and
   acceptance rules in [THUMBNAIL_ART.md](THUMBNAIL_ART.md) to new and revised thumbnails.
 
 The [weak acids and bases lesson](../books/biochem/ch02/02.04.md) starts with metadata like this.
@@ -95,7 +97,7 @@ The [weak acids and bases lesson](../books/biochem/ch02/02.04.md) starts with me
 ---
 short_title: Weak Acids and Bases
 thumbnail: thumbnails/weak_acid_titration.svg
-description: >-
+summary: >-
   Weak acids and bases change protonation as pH changes. Use pH and pKa to
   compare the amounts of the protonated and deprotonated forms.
 ---
@@ -105,8 +107,8 @@ description: >-
 
 ## Headings and assets
 
-- Keep inline subsections in the section's Markdown file. Put a short summary below the subsection
-  heading and place `{: .bp-subsummary }` immediately after the summary paragraph.
+- Keep inline subsections in the section's Markdown file. Start the lesson text directly
+  under each subsection heading.
 - Use paths relative to the Markdown file for page links and figures. Give figures descriptive
   filenames and useful alt text. Preserve explicit heading IDs when editing numbered headings.
   For example, `## 2.5.2 Biological Buffering Agents {#1252-biological-buffering-agents}`
@@ -125,6 +127,26 @@ description: >-
 - Keep editable Goodsell scenes in [devel/illustrations/](../devel/illustrations/).
   [JSMOL_AND_PDB_IMAGING.md](JSMOL_AND_PDB_IMAGING.md) shows how to render the TAS1R3
   illustration from its PDB and reproduce the binding-site selection in JSmol.
+
+## Figure captions
+
+Put the caption in its own paragraph and add `{: .bp-caption }` on the next line, with no
+blank line between them. Mark each paragraph of a longer caption, including separate panel
+descriptions. The class works with numbered captions and unnumbered ones like this example
+from [Ion Exchange Chromatography](../books/biochem/ch05/05.03.03.md).
+
+```markdown
+![Close view of rounded amber resin beads of different sizes.](05.03.03_assets/resin_beads.webp)
+
+*The beads carry fixed charges. The counterions that balance them can move between the beads
+and the surrounding solution.*
+{: .bp-caption }
+```
+
+The caption starts one rem inside the text column on every line and uses type one point
+smaller than the surrounding text. Keep the image's alt text inside the brackets. Leave
+ordinary paragraphs that refer to the figure at body size. Keep [item credits](#item-credits)
+in their own comments.
 
 ## Works and page sources
 

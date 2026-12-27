@@ -2,7 +2,7 @@
 hide: [toc]
 short_title: Carbohydrates
 thumbnail: thumbnails/carbohydrate_glycan.svg
-description: >-
+summary: >-
   Carbohydrates store energy, reinforce cell walls, and mark cell surfaces. Use ring shapes
   and glycosidic linkages to compare simple sugars, polysaccharides, and glycoconjugates.
 ---

@@ -17,11 +17,20 @@ test("students follow a section thumbnail from the book home and return by bread
 
   const sections = page.getByRole("navigation", { name: "Sections", exact: true });
   const chromatography = sections.getByRole("link", { name: "5.3 Chromatography", exact: true });
-  const thumbnail = chromatography.locator("img");
+  await chromatography.locator("img").click();
+  await expect(page.getByRole("heading", { level: 1, name: "5.3 Chromatography" })).toBeVisible();
+
+  const subsections = page.getByRole("navigation", { name: "Subsections", exact: true });
+  const ionExchange = subsections.getByRole("article").filter({ hasText: "5.3.3" });
+  const summary = await ionExchange.locator(".bp-card__summary").innerText();
+  expect(summary).toMatch(/\S/);
+  const thumbnail = ionExchange.locator("img");
   const artwork = await thumbnail.evaluate((image: HTMLImageElement) => image.src);
   await thumbnail.click();
-  await expect(page.getByRole("heading", { level: 1, name: "5.3 Chromatography" })).toBeVisible();
-  await expect(page.locator(".bp-intro img")).toHaveJSProperty("src", artwork);
+  const objectives = page.locator(".bp-textbook > h1 + .bp-bookend--objectives");
+  await expect(objectives.getByRole("heading", { name: "Learning Objectives" })).toBeVisible();
+  await expect(objectives.locator("img")).toHaveJSProperty("src", artwork);
+  await expect(page.getByText(summary, { exact: true })).toHaveCount(0);
 
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(breadcrumbs.getByRole("link").first()).toHaveAccessibleName("Unit 1: Proteins");
@@ -102,7 +111,7 @@ for (const [width, colorScheme] of [
       const image = card.getByRole("link").locator("img");
       await expect(image).toBeVisible();
       await image.evaluate((img: HTMLImageElement) => img.decode());
-      await expect(card.locator(".bp-card__description")).toHaveText(/\S/);
+      await expect(card.locator(".bp-card__summary")).toHaveText(/\S/);
     }
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(

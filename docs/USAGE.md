@@ -13,8 +13,8 @@ Python dependencies in [INSTALL.md](INSTALL.md) to build and preview changes.
 - Edit lessons and exercises in Markdown. The buffer worked examples in subsection 2.4.4 live in
   [books/biochem/ch02/02.04.04.md](../books/biochem/ch02/02.04.04.md) and use a local titration
   figure in `02.04.04_assets/`.
-- When a page's scope changes, update its `description` and check it on the page and its
-  parent card. See [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
+- When a page's scope changes, update its `summary` and check the preview on the parent
+  card. See [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - For a written lesson with no child pages, match the opening objectives to the closing
   takeaways. See [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
 - Cite adapted passages in the page's `sources` list and record the work in

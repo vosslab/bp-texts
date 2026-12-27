@@ -7,8 +7,8 @@ lesson set the number of bullets.
 
 Use both cards on numbered pages with written content and no child pages, including
 standalone subsections, exercises, and answer pages. A lesson with several inline
-subsections gets one pair for the whole page. For the preview shared by the page and its
-navigation card, see [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
+subsections gets one pair for the whole page. The summary belongs only on the navigation
+card. See [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 
 ## Write the learning objectives
 
@@ -63,6 +63,6 @@ and which proteins tend to elute later.
 - [ ] Read both lists aloud. Cut lead-ins such as "By the end of this lesson, you will
   be able to" and keep the scientific terms students need.
 - [ ] Check the [local preview](USAGE.md#preview-the-book-locally). The objectives follow
-  the page introduction and the takeaways close the lesson.
+  the title, with any lesson thumbnail on the right. The takeaways close the lesson.
 
 See [FILE_FORMATS.md](FILE_FORMATS.md#learning-cards) for the Markdown to copy.

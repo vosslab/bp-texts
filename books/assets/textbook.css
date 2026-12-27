@@ -84,7 +84,7 @@ body,
 	text-underline-offset: 0.16em;
 }
 
-/* The same square artwork appears in page introductions and contents cards. */
+/* The same square artwork appears in objectives and navigation cards. */
 .md-typeset :is(.bp-thumbnail, .bp-card__image) {
 	display: block;
 	box-sizing: border-box;

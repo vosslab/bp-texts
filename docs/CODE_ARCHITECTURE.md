@@ -21,14 +21,16 @@ page is in the correct branch and reports the source path when required metadata
 The hook passes each page's book, level, number, unit, breadcrumb trail, children, and presentation
 metadata to the templates in `textbook_pages`, keyed by source path.
 
-- [overrides/main.html](../overrides/main.html) uses the record to render the introduction and
-  provide the current book and unit to the stylesheet. Within a book, the header logo returns
+- At `on_page_content`, the structure hook inserts the lesson thumbnail inside Learning
+  Objectives when the page declares artwork. The heading and list come from Markdown.
+- [overrides/main.html](../overrides/main.html) renders the title, child cards and lesson
+  and supplies the book and unit to the stylesheet. Within a book, the header logo returns
   to its home. The catalog remains in the sidebar.
 - [overrides/partials/textbook-cards.html](../overrides/partials/textbook-cards.html) renders
   direct children in navigation order. Unit and chapter cards include images and links to
   every child of the card's page. Section cards reuse the lesson thumbnail inside the
   title link. Subsection cards use the same layout when artwork is available. Every card
-  includes the page number, title and description.
+  includes the page number, title and summary. The summary appears only on this card.
 - [overrides/partials/path.html](../overrides/partials/path.html) renders the unit-first trail
   for chapter, section, and subsection pages.
 
@@ -45,8 +47,8 @@ route to pages and headings.
 - [textbook-navigation.css](../books/assets/textbook-navigation.css) handles the header,
   search, sidebar and breadcrumbs.
 - [textbook-catalog.css](../books/assets/textbook-catalog.css) lays out book covers and descriptions.
-- [textbook-reading.css](../books/assets/textbook-reading.css) handles page introductions,
-  lesson text, learning goals and molecular model links.
+- [textbook-reading.css](../books/assets/textbook-reading.css) handles learning cards,
+  lesson text, captions and molecular model links.
 - [textbook-cards.css](../books/assets/textbook-cards.css) shares the grid and typography
   across levels and groups each level's layout rules together.
 - [textbook-colors.css](../books/assets/textbook-colors.css) defines the light, dark and

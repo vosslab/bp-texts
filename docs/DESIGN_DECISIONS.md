@@ -169,8 +169,10 @@ breadcrumbs and subject index give direct routes among related topics.
 
 **Consequence.** Keep child cards in navigation order and adapt their columns to the viewport.
 Use the full page title on cards and a topic-only `short_title` for breadcrumbs. Set thumbnails on unit, chapter,
-and section pages and write their `description` previews for students. Use Material's table of
-contents for headings within each page. [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
+and section pages. Show each page's `summary` only on its parent card. Inline subsections
+start directly with the content. On lessons, put the thumbnail on the right of Learning
+Objectives. Use Material's table of contents for headings within each page.
+[SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 
 **Owner.** [overrides/main.html](../overrides/main.html), [overrides/partials/](../overrides/partials/),
 and [books/biochem/](../books/biochem/).

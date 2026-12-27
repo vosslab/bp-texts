@@ -20,6 +20,7 @@ These strongly emphasize scientific inquiry and reasoning skills, which are perh
 ![Bloom's taxonomy pyramid from remembering through creating, with a short description of each level.](learning_goals_assets/blooms_taxonomy_pyramid.webp)
 
 Figure adapted from [Expert Learning](https://expertlearn.com/blooms-taxonomy/).
+{: .bp-caption }
 
 <!-- credit
 **Bloom's taxonomy pyramid.** Adapted from the figure credited to [Expert Learning](https://expertlearn.com/blooms-taxonomy/). License not stated.

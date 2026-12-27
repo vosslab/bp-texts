@@ -3,7 +3,7 @@
 ## Current thumbnail sizes
 
 The [display measurements](../active/biochemistry_thumbnail_revision.md#display-measurements)
-cover the larger cards and page introductions. The earlier measurements below document
+cover navigation cards and Learning Objectives cards. The earlier measurements below document
 the initial rollout.
 
 ## Section cards on chapter pages

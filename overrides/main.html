@@ -23,16 +23,6 @@
         <h1>{{ page.title | e }}</h1>
         {% set body = title %}
       {% endif %}
-      {% if textbook.description or textbook.thumbnail %}
-        <div class="bp-intro">
-          {% if textbook.thumbnail %}
-            <img class="bp-thumbnail" src="{{ textbook.thumbnail | url | e }}" alt="" width="160" height="160">
-          {% elif textbook.level == "subsection" %}
-            <span class="bp-subsection-icon" aria-hidden="true"></span>
-          {% endif %}
-          {% if textbook.description %}<p>{{ textbook.description | e }}</p>{% endif %}
-        </div>
-      {% endif %}
       {% if textbook.level == "book" %}{{ body | safe }}{% endif %}
       {% if textbook.children %}{% include "partials/textbook-cards.html" %}{% endif %}
       {% if textbook.level != "book" %}{{ body | safe }}{% endif %}

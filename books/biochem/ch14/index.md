@@ -2,7 +2,7 @@
 hide: [toc]
 short_title: Cell Signaling and the Senses
 thumbnail: thumbnails/cell_signaling_and_senses.svg
-description: >-
+summary: >-
   Cell signaling pathways connect receptor activation to changes in voltage, enzyme activity, or
   gene expression. Compare how receptors relay signals and how sensory cells convert different
   stimuli into electrical responses.

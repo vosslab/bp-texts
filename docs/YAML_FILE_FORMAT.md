@@ -24,7 +24,7 @@ The opening YAML block in the ion exchange lesson supplies the following values.
 ---
 short_title: Ion Exchange Chromatography
 thumbnail: thumbnails/ion_exchange_chromatography.svg
-description: >-
+summary: >-
   Ion exchange chromatography separates proteins by charge. Distinguish anion and cation
   exchange columns and predict how added salt helps release retained proteins.
 sources:
@@ -34,8 +34,9 @@ sources:
 ---
 ```
 
-- Supply `short_title` and `description` for every numbered page. The breadcrumb uses
-  the short title. The introductory paragraph and parent card share the description.
+- Supply `short_title` and `summary` for every numbered page. The breadcrumb uses the short
+  title. Only the parent page's navigation card shows the summary. Inline subsections
+  have no summary.
 - Resolve `thumbnail` relative to the lesson. The build requires it for units and
   chapters and checks every declared image. The book also illustrates each section.
 - Each `sources` entry cites a `work` and a `section`. An explicit `license` takes

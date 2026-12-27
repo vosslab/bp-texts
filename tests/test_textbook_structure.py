@@ -43,7 +43,7 @@ def test_textbook_structure_follows_paths_and_nav(tmp_path: pathlib.Path) -> Non
 	navigation = nav.get_navigation(page_files, config)
 	for page in navigation.pages:
 		page.title = "A nav title without numbers"
-		page.meta = {"description": "A summary.", "short_title": "Topic", "thumbnail": "topic.svg"}
+		page.meta = {"summary": "A summary.", "short_title": "Topic", "thumbnail": "topic.svg"}
 	env = jinja2.Environment(autoescape=True)
 	hook = runpy.run_path(str(HOOK_PATH))["on_env"]
 	hook(env, config=config, files=page_files)
@@ -53,6 +53,7 @@ def test_textbook_structure_follows_paths_and_nav(tmp_path: pathlib.Path) -> Non
 	assert [child.number for child in chapter_record.children] == ["7.4", "7.2"]
 	assert [link.label for link in subsection_record.trail] == ["Unit 2: Topic", "Ch 7: Topic", "7.4: Topic"]
 	assert subsection_record.link.label == "7.4.3: Topic"
+	assert subsection_record.summary == "A summary."
 
 
 #============================================

@@ -49,7 +49,7 @@ class TextbookPage:
 	home: PageLink
 	title: str
 	trail: tuple[PageLink, ...] = ()
-	description: str | None = None
+	summary: str | None = None
 	thumbnail: str | None = None
 	children: list["TextbookPage"] = dataclasses.field(default_factory=list)
 
@@ -123,14 +123,12 @@ def _required_metadata(page: pages.Page, field: str) -> str:
 
 
 #============================================
-def _thumbnail_url(page: pages.Page, level: str, files: Files) -> str | None:
+def _thumbnail_url(page: pages.Page, files: Files, *, required: bool = False) -> str | None:
 	"""Resolve declared artwork to a local image copied by the build."""
 	source = page.file.src_uri
-	thumbnail = page.meta.get("thumbnail")
-	if level in ("unit", "chapter") or thumbnail is not None:
-		thumbnail = _required_metadata(page, "thumbnail")
-	if thumbnail is None:
+	if not required and page.meta.get("thumbnail") is None:
 		return None
+	thumbnail = _required_metadata(page, "thumbnail")
 	path = posixpath.normpath(posixpath.join(posixpath.dirname(source), thumbnail))
 	image = files.get_file_from_path(path)
 	if image is None or not image.is_media_file() or not image.inclusion.is_included():
@@ -152,14 +150,14 @@ def _record_branch(
 	book, level, local_number = paths[source]
 	if source in records:
 		raise exceptions.BuildError(f"{source}: list the page once in nav")
-	thumbnail = _thumbnail_url(page, level, files)
+	thumbnail = _thumbnail_url(page, files, required=level in ("unit", "chapter"))
 	if parent is None:
 		if not isinstance(branch, nav.Section) or branch.children[0] is not page:
 			raise exceptions.BuildError(f"{source}: list the book home first in its nav branch")
 		link = PageLink(page.url, page.title, ICON[level])
 		record = TextbookPage(
 			book, level, None, None, link, link, page.title,
-			description=page.meta.get("description"), thumbnail=thumbnail,
+			summary=page.meta.get("summary"), thumbnail=thumbnail,
 		)
 	else:
 		expected_level = PARENT_LEVEL.get(level)
@@ -174,8 +172,8 @@ def _record_branch(
 		label = _page_label(level, number, _required_metadata(page, "short_title"))
 		link = PageLink(page.url, label, ICON[level])
 		trail = (*parent.trail, parent.link) if level != "unit" else ()
-		description = _required_metadata(page, "description")
-		record = TextbookPage(book, level, number, unit, link, parent.home, page.title, trail, description, thumbnail)
+		summary = _required_metadata(page, "summary")
+		record = TextbookPage(book, level, number, unit, link, parent.home, page.title, trail, summary, thumbnail)
 		parent.children.append(record)
 	records[source] = record
 
@@ -265,10 +263,11 @@ def _svg_dimensions(path: pathlib.Path) -> tuple[float, float] | None:
 
 #============================================
 class _PageSemantics(html.parser.HTMLParser):
-	"""Add attributes to rendered Markdown without reserializing its content."""
+	"""Add artwork and attributes to rendered Markdown without reserializing its content."""
 
 	def __init__(self, content: str, page: pages.Page, files: Files) -> None:
 		super().__init__(convert_charrefs=False)
+		self.page = page
 		self.files = files
 		self.destination = posixpath.dirname(page.file.dest_uri)
 		title = next(iter(page.toc), None)
@@ -281,7 +280,15 @@ class _PageSemantics(html.parser.HTMLParser):
 	def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
 		values = dict(attrs)
 		added = []
-		if tag == "table":
+		if tag == "section" and "bp-bookend--objectives" in (values.get("class") or "").split():
+			thumbnail = _thumbnail_url(self.page, self.files)
+			if thumbnail:
+				src = html.escape(utils.get_relative_url(thumbnail, self.page.url))
+				line, column = self.getpos()
+				position = self.line_offsets[line - 1] + column + len(self.get_starttag_text())
+				image = f'<img class="bp-thumbnail" src="{src}" alt="" width="160" height="160">'
+				self.additions.append((position, image))
+		elif tag == "table":
 			self.table_headers.append(False)
 		elif tag == "thead" and self.table_headers:
 			self.table_headers[-1] = True
@@ -341,14 +348,14 @@ class _PageSemantics(html.parser.HTMLParser):
 
 #============================================
 def on_page_content(content: str, *, page: pages.Page, config: defaults.MkDocsConfig, files: Files) -> str:
-	"""Set focus, table scope, and image attributes after MkDocs resolves links."""
+	"""Add objective artwork, focus, table scope and image attributes after link resolution."""
 	parser = _PageSemantics(content, page, files)
 	parser.feed(content)
 	parser.close()
 	fragments = []
 	start = 0
-	for position, attributes in parser.additions:
-		fragments.extend((content[start:position], attributes))
+	for position, addition in parser.additions:
+		fragments.extend((content[start:position], addition))
 		start = position
 	fragments.append(content[start:])
 	return "".join(fragments)

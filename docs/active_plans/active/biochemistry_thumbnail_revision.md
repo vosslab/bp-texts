@@ -29,15 +29,14 @@ the revised artwork, gallery and built pages.
 
 The page's `thumbnail` field selects an editable SVG with a 160-unit square viewBox. These
 measurements in CSS pixels come from the book, Unit 1, Chapter 5 and the chromatography
-lesson. The 1 px border on each side leaves 70 px for drawing in a phone summary.
+lesson. The 1 px border on each side leaves 70 px for drawing in the phone objectives card.
 
 | Placement | 390 x 844 | 1366 x 768 | Source |
 | --- | ---: | ---: | --- |
-| Illustrated page summary | 72 | 96 | [textbook-reading.css](../../../books/assets/textbook-reading.css) |
+| Learning Objectives card | 72 | 96 | [textbook-reading.css](../../../books/assets/textbook-reading.css) |
 | Unit or chapter card | 122 | 128 | [textbook-cards.css](../../../books/assets/textbook-cards.css) |
 | Section or illustrated subsection card | 96 | 96 | [textbook-cards.css](../../../books/assets/textbook-cards.css) |
 | Breadcrumb symbol | 16.4 | 16.4 | [path.html](../../../overrides/partials/path.html) |
-| Subsection summary symbol | 20 | 20 | [subsection.svg](../../../books/assets/icons/subsection.svg) mask |
 
 Section thumbnails share the title link. Keep their empty alt text so the link name
 comes from the title. Check the [responsive sizing](../../../books/assets/textbook-cards.css)

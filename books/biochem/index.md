@@ -1,7 +1,7 @@
 ---
 hide: [toc]
 short_title: Biochemistry
-description: >-
+summary: >-
   Biochemistry links molecular structure to how cells work. Explore how enzymes control reaction
   rates, how molecules store information and form membranes, and how receptors let cells respond
   to signals.

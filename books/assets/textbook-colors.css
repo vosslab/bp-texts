@@ -140,8 +140,7 @@ body[data-md-color-scheme][data-md-color-primary] {
 
 	/* Material chevrons use masked backgrounds for their shape. */
 	.md-nav__icon::after,
-	.md-typeset details > summary::after,
-	.bp-subsection-icon {
+	.md-typeset details > summary::after {
 		forced-color-adjust: none;
 		background-color: CanvasText;
 	}

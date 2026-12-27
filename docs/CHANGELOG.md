@@ -3,12 +3,20 @@
 ## 2026-12-27
 
 ### Additions and New Features
-- Expanded the page description guide [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md)
+- Expanded the page summary guide [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md)
   and added [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
   Both use the ion exchange lesson to show how to write for students.
 - Added compact Learning Objectives and Key Takeaways cards to all 119 numbered terminal
   lessons with written content across 14 chapters. Replaced collapsible goals where present
   and added a test for card coverage and placement. [Lesson authoring guide](FILE_FORMATS.md#learning-cards)
+
+### Behavior or Interface Changes
+- Renamed the page preview field from `description` to `summary` and kept summaries on
+  navigation cards only. Removed 476 inline subsection previews. Lessons now open with
+  Learning Objectives directly under the title, with available artwork on the right.
+- Indented figure captions by one rem and reduced their type by one point on screen and in
+  print. Marked captions in the textbook source and documented the paragraph style in
+  [FILE_FORMATS.md](FILE_FORMATS.md#figure-captions).
 
 ## 2026-12-26
 

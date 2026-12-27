@@ -65,8 +65,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   `Ch 5: Protein Purification`.
 - I want unit and chapter cards with square images, short summaries and links to every
   child page. Keep subsection lists compact and use one column on phones.
-- Show section thumbnails on the chapter page where students choose a section and on
-  the lessons themselves.
+- Show section thumbnails on the chapter page where students choose a section. Start the
+  lesson with the Learning Objectives card right after the title. Put the thumbnail on the
+  right side of that card.
 - Give unit, chapter and section cards distinct layouts. Use the artwork in place of generic
   card icons. Separate numbers from titles, use subtle backgrounds and borders, and keep
   the summary clear of the thumbnail.
@@ -76,9 +77,12 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - For enzyme surfaces, use my Goodsell SVG generator and simplify the output for thumbnail
   size. Keep the molecular shape and the binding interface visible.
   [Enzyme thumbnail workflow](THUMBNAIL_ART.md#enzyme-surfaces)
-- I want students to see what a page covers and what they can learn from it before they open it.
-  Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
+- Use `summary` for the page preview. Show it only on the parent navigation card. Only
+  subsections with their own page need a summary. Start inline subsections directly with
+  the lesson text. Follow [SUMMARY_WRITING_GUIDE.md](SUMMARY_WRITING_GUIDE.md).
 - I want full justification as the default paragraph alignment for all textbooks.
+- I want all figure captions to have a fixed paragraph indent and type about one point
+  smaller than the body text. See [FILE_FORMATS.md](FILE_FORMATS.md#figure-captions).
 - Use my Biochemistry Lecture purple `#6B638F` as the base, with bright `#A719DB` for small
   highlights and a distinct shade for each unit. Keep unit numbers and names visible.
 - Students use this textbook as a reference to look up specific information. Make navigation

@@ -13,7 +13,7 @@
           <span class="bp-card__title">{{ child.title.removeprefix(prefix ~ " ") | e }}</span>
         </a>
       </h2>
-      <p class="bp-card__description">{{ child.description | e }}</p>
+      <p class="bp-card__summary">{{ child.summary | e }}</p>
       {% if overview and child.children %}
         <ul class="bp-card__children">
           {% for descendant in child.children %}

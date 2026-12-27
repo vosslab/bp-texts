@@ -87,7 +87,6 @@
 	}
 
 	.bp-catalog__book,
-	.bp-intro,
 	.bp-bookend,
 	.bp-card {
 		break-inside: avoid;

@@ -79,6 +79,7 @@ Explore the model of the nucleosome below. This structure shows how doubled-stra
 ![Human nucleosome structure (PDB 3afa), with histone proteins and DNA shown in distinct colors and renderings.](preface_assets/human_nucleosome.webp)
 
 iCn3D Figure 10: Human nucleosome (3afa).
+{: .bp-caption }
 
 <!-- credit
 Figure 10. Copyright credited to the source author. [NCBI iCn3D model](https://structure.ncbi.nlm.nih.gov/icn3d/share.html?hrsB2SwQHYDLj4BJ6).
